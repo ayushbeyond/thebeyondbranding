@@ -18,7 +18,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wght@500;700;800;900&family=Zilla+Slab:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Mukta:wght@700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/ll-logo-primary.webp">
 <style>
 :root{
   --red:#E3262B; --red-d:#B9181D; --yellow:#FFC928; --green:#08783E; --green-d:#05592D;
@@ -121,7 +120,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;o
 .h-stamp .in{border:2px solid var(--yellow);padding:14px 12px 16px;text-align:center}
 .h-stamp .feat{display:block;font:900 1rem/1 var(--display);letter-spacing:.08em;color:var(--yellow);margin-bottom:12px}
 .h-stamp .ph{background:var(--cream);background-image:var(--grain);border:3px solid #FBEFD6;outline:2px solid var(--ink);padding:10px;margin:0 6px}
-.h-stamp .ph img{width:100%}
+.h-stamp .ph img{width:100%;max-width:150px;margin:0 auto;display:block}
 .h-stamp .no{display:block;font:900 1.5rem/1 var(--display);color:var(--yellow);margin-top:14px}
 .h-stamp .name{display:block;font:400 2rem/1 'Alfa Slab One',var(--display);color:var(--yellow);margin-top:4px;letter-spacing:.01em}
 .h-stamp .sub{display:block;font:700 .78rem/1.35 var(--display);letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
@@ -220,7 +219,7 @@ h2 em{font-style:normal;color:var(--red)}
 .lcard.next{background:var(--cream)}
 .lcard.next .art{background:var(--paper)}
 .lcard.next .art::before{display:none}
-.ticket-blank{position:relative;width:86%;align-self:center;margin:auto 0}
+.ticket-blank{position:relative;width:min(62%,230px);align-self:center;margin:auto 0}
 .ticket-blank img{width:100%;height:auto}
 .ticket-blank span{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 16%;text-align:center;font:900 clamp(1.6rem,3.4vw,2.3rem)/.95 var(--display);color:var(--ink)}
 .ticket-blank span small{display:block;font:600 .7rem var(--mono);letter-spacing:.14em;color:var(--red);margin-top:8px}
@@ -317,7 +316,7 @@ h2 em{font-style:normal;color:var(--red)}
 .ft::before{content:"";position:absolute;left:0;right:0;top:-12px;height:24px;background:radial-gradient(circle 12px at 50% 100%,var(--ink) 98%,transparent) 0 0/24px 24px repeat-x}
 .ft-grid{display:grid;gap:34px}
 .ft-brand{display:flex;gap:20px;align-items:center}
-.ft-brand img{width:118px;flex:none}
+.ft-brand img{width:118px;flex:none;border-radius:50%}
 .ft-brand p{font:800 1.4rem/1.15 var(--display);letter-spacing:-.01em}
 .ft-brand p .deva{display:block;color:var(--yellow);font-size:1.25rem;margin-top:6px}
 .ft h5{font:600 .7rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:12px}
@@ -338,6 +337,14 @@ h2 em{font-style:normal;color:var(--red)}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* new type lockup (replaces raster badge) */
+.lockup{width:auto;margin-left:0;filter:none;padding-top:.5em}
+.ll-dev{display:block;font:800 clamp(3.6rem,7.4vw,6.4rem)/.92 var(--deva);color:var(--red);letter-spacing:-.01em;
+ text-shadow:1px 1px 0 var(--ink),2px 2px 0 var(--ink),3px 3px 0 var(--ink),4px 4px 0 var(--ink),5px 5px 0 var(--ink),6px 6px 0 var(--ink),7px 7px 0 var(--ink)}
+.ll-en{display:inline-flex;gap:.5em;align-items:center;margin-top:16px;padding:7px 14px;background:var(--green);color:var(--cream);font:700 .8rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;border-radius:999px}
+.ll-en i{font-style:normal;color:var(--yellow)}.ll-en span{font:800 .95rem/1 var(--deva);letter-spacing:0;text-transform:none;color:var(--yellow)}
+@media(max-width:600px){.lockup{text-align:center}.ll-dev{text-shadow:1px 1px 0 var(--ink),2px 2px 0 var(--ink),3px 3px 0 var(--ink),4px 4px 0 var(--ink)}}
 </style>
 </head>
 <body>
@@ -361,7 +368,7 @@ h2 em{font-style:normal;color:var(--red)}
    <div class="hero-grid">
     <div class="h-left">
       <span class="kicker">A Beyond Branding initiative</span>
-      <img class="sign logo-img" src="assets/ll-logo-primary.webp" width="1100" height="733" alt="Local Legends — ठेले से ब्रांड तक — thebeyondbranding.com" fetchpriority="high">
+      <div class="sign lockup" role="img" aria-label="Local Legends (लोकल लेजेंड्स) — ठेले से ब्रांड तक"><span class="ll-dev" lang="hi">लोकल<br>लेजेंड्स</span><span class="ll-en">Local Legends <i>·</i> <span lang="hi">ठेले से ब्रांड तक</span></span></div>
       <h1 id="h1">India's local businesses deserve a bigger identity.</h1>
       <p class="lede">Every month, one local business gets a studio-grade brand. Pro bono.</p>
       <div class="ctas">
@@ -379,7 +386,7 @@ h2 em{font-style:normal;color:var(--red)}
     <a class="h-stamp tilt" href="#legends" aria-label="Featuring edition Nº 001, Kamal Kaka, Doctor Nariyal, Indore">
       <div class="in">
         <span class="feat">FEATURING</span>
-        <div class="ph"><img src="assets/ll-badge-001.webp" width="700" height="467" alt=""></div>
+        <div class="ph"><img src="assets/ll-stamp.webp" width="700" height="828" alt=""></div>
         <span class="no">Nº 001</span>
         <span class="name">KAMAL KAKA</span>
         <span class="sub">Doctor Nariyal<br>of Indore</span>
@@ -459,7 +466,7 @@ h2 em{font-style:normal;color:var(--red)}
       <article class="lcard next rv">
         <div class="top"><span class="mono">Nº 002 · Your city?</span><span class="status">Nominations open</span></div>
         <div class="art">
-          <div class="ticket-blank"><img src="assets/ll-ticket.webp" width="1200" height="600" alt=""><span>Nº 002<small>Could be your favourite stall</small></span></div>
+          <div class="ticket-blank"><img src="assets/ll-stamp-blank.webp" width="700" height="828" alt=""><span>Nº 002<small>Could be your favourite stall</small></span></div>
         </div>
         <div class="body">
           <h3>The next Legend</h3>
@@ -606,7 +613,7 @@ h2 em{font-style:normal;color:var(--red)}
   <div class="wrap">
     <div class="ft-grid">
       <div class="ft-brand">
-        <img src="assets/ll-roundel.webp" width="640" height="640" alt="Local Legends roundel" loading="lazy">
+        <img src="assets/ll-dp.webp" width="512" height="512" alt="Local Legends stamp" loading="lazy">
         <p>Local Legends<span class="deva">ठेले से ब्रांड तक</span><span class="mono" style="display:block;margin-top:10px;font-size:.68rem;opacity:.8">A Beyond Branding initiative</span></p>
       </div>
       <div><h5>Campaign</h5><ul><li><a href="#legends">The Legends</a></li><li><a href="#how">How it works</a></li><li><a href="#nominate">Nominate</a></li><li><a href="#involve">Partner with us</a></li></ul></div>
@@ -627,7 +634,7 @@ h2 em{font-style:normal;color:var(--red)}
 const CONFIG = {
   whatsapp: '19108301588',              // digits only, with country code
   email: 'ayush@thebeyondbranding.com',
-  instagram: 'locallegends.bybb'        // confirm handle is claimed
+  instagram: 'rebrand.local'            // Local Legends Instagram
 };
 /* -------------------- */
 (() => {
