@@ -1,0 +1,13 @@
+/* Theme · Coastal: sea-glass paper, deep harbour ink, teal accent, sand highlight.
+   For beach houses, lake stays, island villas.
+   Fonts: Hanken Grotesk (display/UI) + Fraunces (text, italics). */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Hanken+Grotesk:wght@300;400;500;600&display=swap");
+:root{
+  --paper:#edf0ec; --card:#f6f8f5; --card-border:#d6ddd8; --hairline:#c4cec8;
+  --espresso:#12222a; --espresso-2:#1b3039; --roast:#3c5058;
+  --bean:#2c6670; --caramel:#4a8389; --crema:#d8b679;
+  --sand:#c6d0ca; --linen:#e4eae5; --water:#a9cdd6;
+  --display:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --ui:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --text:"Fraunces",Georgia,serif; --serif-i:"Fraunces",Georgia,serif;
+}

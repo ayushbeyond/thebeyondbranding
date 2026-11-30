@@ -1,0 +1,13 @@
+/* Theme · Terracotta: sun-baked clay, olive ink, marigold highlight.
+   For heritage homes, farm stays, desert and hill properties.
+   Fonts: Instrument Sans (display/UI) + Instrument Serif (text, italics). */
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap");
+:root{
+  --paper:#f4ece2; --card:#faf5ee; --card-border:#e6d7c6; --hairline:#d9c5b0;
+  --espresso:#2b2116; --espresso-2:#3a2d1f; --roast:#5e4a37;
+  --bean:#a4472a; --caramel:#bd6a3f; --crema:#e6ac4f;
+  --sand:#dcc6ab; --linen:#efe3d3; --water:#a6c2b4;
+  --display:"Instrument Sans",ui-sans-serif,system-ui,sans-serif;
+  --ui:"Instrument Sans",ui-sans-serif,system-ui,sans-serif;
+  --text:"Instrument Serif",Georgia,serif; --serif-i:"Instrument Serif",Georgia,serif;
+}

@@ -9,341 +9,538 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Templates, Sections &amp; Forms for Designers | Beyond Branding Market</title>
-<meta name="description" content="Website templates, sections and forms for designers, developers and studios. Single-file HTML with motion built in. Drop them into client projects and deliver in days.">
+<title>Beyond Kits · Industry website kits for building with AI</title>
+<meta name="description" content="Industry website kits for designers and developers who build with Claude, Cursor, Lovable or v0. Sections, themes, a narrative brief and the rules that stop the site looking AI-made.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://thebeyondbranding.com/templates/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Beyond Branding">
 <meta property="og:url" content="https://thebeyondbranding.com/templates/">
-<meta property="og:title" content="Beyond Branding Market: templates, sections and forms for designers">
-<meta property="og:description" content="Website parts used on real projects. Swap the content and deliver in days.">
+<meta property="og:title" content="Beyond Kits · Built with AI. Doesn't look it.">
+<meta property="og:description" content="Industry website kits: sections, themes, story brief, AI rules and a 7-prompt workflow.">
 <meta property="og:image" content="https://thebeyondbranding.com/templates/assets/homestay-1.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
 <style>
-:root{--bg:#fff;--tile:#F5F5F7;--ink:#1D1D1F;--muted:#6E6E73;--line:#E5E5EA;--dark:#0B0B0C;--red:#D91C2B;--red-h:#B8131F;--r:20px}
+:root{
+  --paper:#F2EFE9; --paper-2:#E9E4DB; --card:#FAF8F4; --ink:#15130F; --ink-2:#2A2620; --muted:#6F675C; --line:#D8D1C5; --line-2:#C7BEB0;
+  --red:#D91C2B; --red-h:#B8131F;
+  --display:"Archivo",ui-sans-serif,system-ui,sans-serif; --serif:"Instrument Serif",Georgia,serif; --text:"Instrument Sans",ui-sans-serif,system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--paper);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-button{font:inherit;color:inherit}
-.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
-.mono{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1280px,100% - 40px);margin-inline:auto}
+@media (min-width:900px){.wrap{width:min(1280px,100% - 96px)}}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
 .muted{color:var(--muted)}
+em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
 /* header */
-.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.84);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
-.logo{font-family:Archivo,sans-serif;font-weight:800;letter-spacing:-.01em;font-size:17px;white-space:nowrap}
-.logo em{font-style:normal;color:var(--red)}
-.logo .mono{font-size:11px;margin-left:6px;color:var(--muted)}
-.top nav{display:flex;gap:22px;align-items:center;font-size:14px}
-.top nav a.l{color:var(--muted)}.top nav a.l:hover{color:var(--ink)}
-@media (max-width:700px){.top nav a.l{display:none}}
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--ink);transition:background .2s,color .2s,border-color .2s;cursor:pointer;background:none;color:var(--ink);white-space:nowrap}
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:20px}
+.mark{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
+.mark b{font-family:var(--display);font-stretch:112%;font-weight:800;font-size:18px;letter-spacing:-.02em}
+.mark b i{font-style:normal;color:var(--red)}
+.mark span{color:var(--muted)}
+.top nav{display:flex;align-items:center;gap:26px;font-size:14px}
+.top nav a.l{color:var(--muted);transition:color .2s}.top nav a.l:hover{color:var(--ink)}
+@media (max-width:760px){.top nav a.l{display:none}}
+@media (max-width:480px){.mark span{display:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 22px;border-radius:2px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink);transition:background .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--paper)}
 .btn.red{background:var(--red);border-color:var(--red);color:#fff}.btn.red:hover{background:var(--red-h);border-color:var(--red-h)}
-.btn.ink{background:var(--ink);color:#fff}.btn.ink:hover{background:#000}
-.btn.sm{height:36px;padding:0 15px;font-size:13px}
-.btn.ghost{border-color:var(--line)}
-.btn:not(.red):not(.ink):hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.ink{background:var(--ink);color:var(--paper)}.btn.ink:hover{background:#000}
+.btn.sm{height:36px;padding:0 14px;font-size:11px}
+.btn svg{width:12px;height:12px}
+
 /* hero */
-.hero{padding:clamp(56px,9vw,112px) 0 clamp(32px,5vw,56px)}
-.hero h1{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(2.5rem,7vw,5.4rem);line-height:.98;letter-spacing:-.035em;max-width:15ch;margin:18px 0 22px}
-.hero h1 em{font-style:normal;color:var(--red)}
-.hero p.lede{font-size:clamp(1.05rem,1.6vw,1.22rem);color:var(--muted);max-width:58ch}
-.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:34px}
-.stats div b{display:block;font-family:"Inter Tight",sans-serif;font-size:34px;letter-spacing:-.03em;line-height:1}
-.stats div span{font-size:13px;color:var(--muted)}
-/* toolbar */
-.bar{position:sticky;top:60px;z-index:20;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px 0}
-.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.seg{display:inline-flex;background:var(--tile);border-radius:999px;padding:4px;gap:2px}
-.seg button{border:0;background:none;padding:8px 15px;border-radius:999px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap}
-.seg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
-.seg button i{font-style:normal;font-weight:500;color:var(--muted);margin-left:4px}
-.lic{display:flex;align-items:center;gap:10px;font-size:13px}
-@media (max-width:640px){.bar .wrap{flex-direction:column;align-items:stretch}.seg{overflow-x:auto}.lic{justify-content:space-between}}
-/* grid */
-.cat{padding:32px 0 clamp(64px,8vw,104px)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-@media (max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
-.item{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;transition:box-shadow .25s,transform .25s}
-.item:hover{box-shadow:0 22px 50px -30px rgba(0,0,0,.35);transform:translateY(-2px)}
-.item.big{grid-column:span 2}
-@media (max-width:1000px){.item.big{grid-column:span 2}}
-@media (max-width:620px){.item.big{grid-column:auto}}
-.thumb{position:relative;aspect-ratio:16/10;background:var(--tile);overflow:hidden;border-bottom:1px solid var(--line)}
-.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
-.item:hover .thumb img{transform:scale(1.03)}
-.kind{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);border-radius:999px;padding:5px 10px;font-size:10.5px}
-.kind.t{background:var(--red);color:#fff}
-.flag{position:absolute;top:12px;right:12px;background:var(--ink);color:#fff;border-radius:999px;padding:5px 10px;font-size:10.5px}
-.body{padding:20px 20px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
-.body h3{font-family:"Inter Tight",sans-serif;font-size:21px;letter-spacing:-.02em;font-weight:600;line-height:1.15}
-.body h3 small{display:block;font-family:Inter,sans-serif;font-size:13px;letter-spacing:0;font-weight:500;color:var(--muted);margin-top:3px}
-.body p{font-size:14px;color:var(--muted)}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:#3a3a3c}
-.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px}
-.price{font-family:"Inter Tight",sans-serif;font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1}
-.price small{font-family:Inter,sans-serif;font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0;margin-left:4px}
-.foot .acts{display:flex;gap:8px}
-/* bundles */
-section{padding:clamp(64px,8vw,104px) 0}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
-.sh h2{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(2rem,4.2vw,3.1rem);letter-spacing:-.03em;line-height:1.02;max-width:18ch}
-.sh p{max-width:46ch;color:var(--muted)}
-.bundles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media (max-width:900px){.bundles{grid-template-columns:minmax(0,1fr)}}
-.bun{border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px;background:var(--tile)}
-.bun.hi{background:var(--dark);color:#F5F5F7}
-.bun.hi .muted{color:#A1A1A6}
-.bun .p{font-family:"Inter Tight",sans-serif;font-size:46px;font-weight:600;letter-spacing:-.03em;line-height:1}
-.bun .p s{font-size:18px;color:var(--muted);margin-left:8px;font-weight:500}
-.bun ul{list-style:none;display:grid;gap:8px;font-size:14px}
-.bun ul li{padding-left:22px;position:relative}
-.bun ul li::before{content:"";position:absolute;left:0;top:7px;width:10px;height:6px;border-left:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(-45deg)}
-.bun .btn{margin-top:auto;align-self:flex-start}
-.bun.hi .btn:not(.red){border-color:#48484A;color:#fff}
-/* licence + included */
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-@media (max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
-.lc{border:1px solid var(--line);border-radius:var(--r);padding:28px}
-.lc h3{font-family:"Inter Tight",sans-serif;font-size:24px;letter-spacing:-.02em;margin:8px 0 6px}
-.lc ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:14px}
-.lc li::before{content:"→ ";color:var(--red)}
-.inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:16px}
-.inc div{background:#fff;padding:22px}
-.inc b{display:block;font-family:"Inter Tight",sans-serif;font-size:17px;margin-bottom:6px}
-.inc span{font-size:13.5px;color:var(--muted)}
-@media (max-width:900px){.inc{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:520px){.inc{grid-template-columns:minmax(0,1fr)}}
+.hero{padding:clamp(48px,8vw,104px) 0 clamp(48px,6vw,80px);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:end}
+@media (max-width:980px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+.kicker{display:flex;gap:14px;align-items:center;margin-bottom:28px}
+.kicker i{display:inline-block;width:28px;height:1px;background:var(--ink)}
+.hero h1{font-family:var(--display);font-stretch:78%;font-weight:700;font-size:clamp(3.4rem,9.6vw,8.6rem);line-height:.86;letter-spacing:-.035em;text-transform:uppercase}
+.hero h1 em.s{display:block;text-transform:none;font-size:.86em;line-height:.95;letter-spacing:-.02em;color:var(--red);margin-top:.06em}
+.hero .lede{margin-top:30px;max-width:46ch;font-size:clamp(1.02rem,1.4vw,1.15rem);color:var(--ink-2)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+
+/* compare */
+.cmp{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:14px;align-items:end}
+.cmp figure{position:relative}
+.cmp figcaption{display:flex;justify-content:space-between;gap:10px;margin-top:10px;font-size:13px}
+.cmp figcaption b{font-weight:500}
+.slop{aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#6d5dfc 0%,#8b5cf6 45%,#ec4899 100%);color:#fff;display:flex;flex-direction:column;align-items:center;padding:18px 14px;text-align:center;font-family:Inter,system-ui,sans-serif;position:relative;filter:saturate(.9)}
+.slop .nv{width:100%;display:flex;justify-content:space-between;font-size:8px;opacity:.9}
+.slop .nv span:last-child{background:#fff;color:#6d28d9;border-radius:99px;padding:3px 8px;font-weight:600}
+.slop h4{font-size:clamp(15px,1.7vw,21px);font-weight:800;line-height:1.08;margin-top:18%;letter-spacing:-.01em}
+.slop p{font-size:8.5px;opacity:.85;margin-top:8px;max-width:28ch}
+.slop .bs{display:flex;gap:6px;margin-top:12px}
+.slop .bs span{font-size:8px;padding:6px 10px;border-radius:99px;background:#fff;color:#6d28d9;font-weight:600}
+.slop .bs span+span{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.slop .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:auto;width:100%}
+.slop .cards div{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:8px 6px;font-size:7px;line-height:1.3;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.slop .cards b{display:block;font-size:12px;margin-bottom:3px}
+.slop::after{content:"";position:absolute;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.35),transparent 70%);top:-10%;right:-20%}
+.real{aspect-ratio:16/11;border-radius:4px;overflow:hidden;border:1px solid var(--line-2);background:#2a1d14}
+.real img{width:100%;height:100%;object-fit:cover;object-position:left top}
+.strike{position:absolute;top:12px;left:12px;background:var(--paper);color:var(--ink);padding:4px 8px;border-radius:2px;z-index:2}
+.tick{position:absolute;top:12px;left:12px;background:var(--red);color:#fff;padding:4px 8px;border-radius:2px;z-index:2}
+@media (max-width:560px){.cmp{grid-template-columns:minmax(0,1fr)}.slop{aspect-ratio:16/12}}
+
+/* section heads */
+section{padding:clamp(72px,9vw,128px) 0;border-bottom:1px solid var(--line)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+@media (max-width:860px){.sh{grid-template-columns:minmax(0,1fr)}}
+.sh .num{display:block;margin-bottom:18px;color:var(--red)}
+.sh h2{font-family:var(--display);font-stretch:82%;font-weight:650;font-size:clamp(2.4rem,5.6vw,4.6rem);line-height:.92;letter-spacing:-.03em}
+.sh h2 em.s{font-weight:400;font-stretch:100%}
+.sh p{color:var(--ink-2);max-width:48ch}
+
+/* problem list */
+.tells{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.tells li{list-style:none;padding:22px 22px 26px 0;border-right:1px solid var(--line);margin-right:22px}
+.tells li:last-child{border-right:0;margin-right:0}
+.tells b{display:block;font-family:var(--display);font-stretch:90%;font-size:20px;font-weight:600;letter-spacing:-.01em;margin:10px 0 8px;line-height:1.15}
+.tells p{font-size:14.5px;color:var(--muted)}
+@media (max-width:900px){.tells{grid-template-columns:repeat(2,minmax(0,1fr))}.tells li:nth-child(2){border-right:0;margin-right:0}.tells li:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:520px){.tells{grid-template-columns:minmax(0,1fr)}.tells li{border-right:0;margin-right:0;border-bottom:1px solid var(--line)}}
+
+/* anatomy */
+.anat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media (max-width:900px){.anat{grid-template-columns:minmax(0,1fr)}}
+.tree{align-self:start;background:var(--ink);color:#E9E4DB;border-radius:4px;padding:clamp(22px,3vw,34px);font-family:var(--mono);font-size:13.5px;line-height:1.9;overflow-x:auto}
+.tree .d{color:#8F877B}
+.tree a{display:flex;gap:14px;justify-content:space-between;border-radius:2px;padding:0 8px;margin:0 -8px;transition:background .2s}
+.tree a:hover,.tree a.on{background:#2A2620}
+.tree a span:last-child{color:#8F877B;font-size:12px;white-space:nowrap}
+.tree a.on span:first-child{color:#fff}
+.peek{border:1px solid var(--line-2);border-radius:4px;background:var(--card);padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:16px;min-height:100%}
+.peek h3{font-family:var(--display);font-stretch:90%;font-size:26px;font-weight:600;letter-spacing:-.02em}
+.peek pre{white-space:pre-wrap;font-family:var(--mono);font-size:12.5px;line-height:1.7;background:var(--paper);border:1px solid var(--line);border-radius:2px;padding:16px;color:var(--ink-2);max-height:300px;overflow:auto}
+
+/* industries */
+.ind{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:56px minmax(0,1.3fr) minmax(0,1fr) 150px 120px;gap:18px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);position:relative}
+.row .n{color:var(--muted)}
+.row h3{font-family:var(--display);font-stretch:86%;font-weight:600;font-size:clamp(1.5rem,2.6vw,2.2rem);letter-spacing:-.025em;line-height:1}
+.row h3 em.s{font-weight:400;font-stretch:100%;color:var(--muted);font-size:.8em}
+.row p{font-size:14.5px;color:var(--muted)}
+.st{display:inline-flex;align-items:center;gap:8px}
+.st i{width:8px;height:8px;border-radius:50%;background:var(--line-2)}
+.st.live i{background:#2f9e5b;box-shadow:0 0 0 4px color-mix(in srgb,#2f9e5b 18%,transparent)}
+.st.prod i{background:#d9962b}
+.row .go{justify-self:end}
+.row.live{cursor:pointer}
+.row.live:hover h3{color:var(--red)}
+@media (max-width:900px){.row{grid-template-columns:40px minmax(0,1fr) auto;row-gap:6px}.row p{grid-column:2 / -1}.row .st{grid-column:2}.row .go{grid-row:1;grid-column:3}}
+
+/* stay kit spread */
+.spread{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+@media (max-width:980px){.spread{grid-template-columns:minmax(0,1fr)}}
+.stage{border:1px solid var(--line-2);border-radius:4px;overflow:hidden;background:#20140d;aspect-ratio:16/10;position:relative}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .45s var(--ease)}
+.stage img.on{opacity:1}
+.stage .lab{position:absolute;left:14px;bottom:14px;background:var(--paper);padding:6px 10px;border-radius:2px;z-index:2}
+.beats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));border-top:1px solid var(--line);margin-top:14px}
+.beats button{text-align:left;padding:12px 14px 12px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:baseline;font-size:14px;color:var(--muted);transition:color .2s}
+.beats button span{font-family:var(--mono);font-size:11px}
+.beats button[aria-pressed="true"],.beats button:hover{color:var(--ink)}
+.beats button[aria-pressed="true"] span{color:var(--red)}
+.buy{position:sticky;top:84px;background:var(--card);border:1px solid var(--line-2);border-radius:4px;padding:clamp(22px,3vw,32px)}
+.buy h3{font-family:var(--display);font-stretch:84%;font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:.95;text-transform:uppercase}
+.buy h3 em.s{text-transform:none;font-weight:400;color:var(--red);font-stretch:100%}
+.buy .for{margin:10px 0 18px;color:var(--muted);font-size:15px}
+.inc{list-style:none;border-top:1px solid var(--line);margin-bottom:20px}
+.inc li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.inc li span:last-child{color:var(--muted);font-family:var(--mono);font-size:11.5px;text-align:right}
+.swatches{display:flex;gap:10px;margin:2px 0 20px}
+.sw{display:flex;flex-direction:column;gap:6px;font-size:11px}
+.sw div{display:flex;height:26px;width:84px;border-radius:2px;overflow:hidden;border:1px solid var(--line)}
+.sw div i{flex:1}
+.lic{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ink);border-radius:2px;margin-bottom:14px}
+.lic label{position:relative;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.lic label+label{border-left:1px solid var(--ink)}
+.lic input{position:absolute;opacity:0}
+.lic b{font-family:var(--display);font-stretch:86%;font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1}
+.lic small{font-size:12px;color:var(--muted)}
+.lic label:has(input:checked){background:var(--ink);color:var(--paper)}
+.lic label:has(input:checked) small{color:#B9B1A5}
+.lic label:has(input:focus-visible){outline:2px solid var(--red);outline-offset:2px}
+.buy .acts{display:grid;gap:8px}
+.buy .acts .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.buy .fine{margin-top:12px;font-size:12.5px;color:var(--muted)}
+
+/* workflow */
+.flow{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:start}
+@media (max-width:900px){.flow{grid-template-columns:minmax(0,1fr)}}
+.steps{list-style:none;border-top:1px solid var(--ink)}
+.steps li{border-bottom:1px solid var(--line)}
+.steps button{width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:16px 0;text-align:left}
+.steps button b{font-family:var(--display);font-stretch:90%;font-weight:600;font-size:20px;letter-spacing:-.01em}
+.steps button span.mono{color:var(--muted)}
+.steps button[aria-pressed="true"] b{color:var(--red)}
+.steps button i{font-style:normal;font-size:13px;color:var(--muted)}
+.term{position:sticky;top:84px;background:var(--ink);color:#E9E4DB;border-radius:4px;overflow:hidden}
+.term .bar{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid #2F2A23;color:#8F877B}
+.term pre{white-space:pre-wrap;font-family:var(--mono);font-size:13.5px;line-height:1.75;padding:22px 20px 24px;min-height:260px}
+.term .why{border-top:1px solid #2F2A23;padding:14px 20px;font-size:14px;color:#B9B1A5}
+
+/* a la carte */
+.carte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,28px)}
+@media (max-width:980px){.carte{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.carte{grid-template-columns:minmax(0,1fr)}}
+.pc{display:flex;flex-direction:column}
+.pc .im{aspect-ratio:16/10;border:1px solid var(--line-2);border-radius:4px;overflow:hidden;background:var(--paper-2)}
+.pc .im img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s var(--ease)}
+.pc:hover .im img{transform:scale(1.025)}
+.pc .meta{display:flex;justify-content:space-between;gap:10px;padding-top:12px}
+.pc h4{font-family:var(--display);font-stretch:90%;font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+.pc .pr{font-family:var(--display);font-stretch:86%;font-size:22px;font-weight:700}
+.pc p{font-size:14px;color:var(--muted);margin-top:4px}
+.pc .ft{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.chips button{border:1px solid var(--line-2);border-radius:2px;padding:8px 12px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
+@media (max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.plan{padding:28px 28px 32px 0;display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line);margin-right:28px}
+.plan:last-child{border-right:0;margin-right:0}
+@media (max-width:900px){.plan{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding-right:0}}
+.plan .p{font-family:var(--display);font-stretch:80%;font-size:64px;font-weight:700;letter-spacing:-.04em;line-height:.9}
+.plan .p small{font-family:var(--text);font-size:14px;font-weight:400;color:var(--muted);letter-spacing:0;margin-left:6px}
+.plan ul{list-style:none;display:grid;gap:7px;font-size:14.5px;color:var(--ink-2)}
+.plan ul li::before{content:"— ";color:var(--red)}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.plan.hi .p{color:var(--red)}
+
 /* faq */
-.faq{max-width:820px}
+.faq{border-top:1px solid var(--ink);max-width:880px}
 .faq details{border-bottom:1px solid var(--line);padding:20px 0}
-.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px;font-family:var(--display);font-stretch:92%;font-size:20px;font-weight:600;letter-spacing:-.01em}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--red);font-size:22px;line-height:1}
-.faq details[open] summary::after{content:"–"}
-.faq p{margin-top:10px;color:var(--muted);max-width:66ch}
-.end{background:var(--tile);border-radius:calc(var(--r) + 6px);padding:clamp(32px,6vw,64px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.end h2{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.03em;line-height:1.05;max-width:22ch}
-footer{padding:40px 0 60px;font-size:13px;color:var(--muted)}
+.faq summary::after{content:"+";font-family:var(--mono);color:var(--red)}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin-top:10px;color:var(--ink-2);max-width:68ch}
+
+.creator{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;padding:clamp(56px,7vw,96px) 0}
+.creator h2{font-family:var(--display);font-stretch:80%;font-weight:700;font-size:clamp(2.2rem,5vw,4.2rem);line-height:.92;letter-spacing:-.03em;text-transform:uppercase;max-width:16ch}
+.creator h2 em.s{text-transform:none;font-weight:400;color:var(--red);font-stretch:100%}
+@media (max-width:700px){.creator{grid-template-columns:minmax(0,1fr)}}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.empty{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+
 <header class="top"><div class="wrap">
-  <a class="logo" href="../index.html">BEYOND<em>BRANDING</em><span class="mono">Market</span></a>
-  <nav><a class="l" href="#catalogue">Catalogue</a><a class="l" href="#bundles">Bundles</a><a class="l" href="#licence">Licence</a><a class="l" href="#faq">FAQ</a><a class="btn ink sm" href="#bundles">All-access</a></nav>
+  <a class="mark" href="#top"><b>BEYOND<i>KITS</i></b><span class="mono">by Beyond Branding</span></a>
+  <nav>
+    <a class="l" href="#kits">Industries</a><a class="l" href="#stay">Stay Kit</a><a class="l" href="#workflow">Workflow</a><a class="l" href="#sections">Sections</a><a class="l" href="#pricing">Pricing</a>
+    <a class="btn ink sm" href="#stay">Get Stay Kit</a>
+  </nav>
 </div></header>
 
-<main>
-  <div class="hero"><div class="wrap">
-    <span class="mono" style="color:var(--red)">For designers, developers &amp; studios</span>
-    <h1>Ship premium client sites <em>in days.</em></h1>
-    <p class="lede">Full templates, ready-made sections and working forms, all already used on real projects. Each one is plain HTML, CSS and JavaScript with the motion already built in, so you can drop it into your next client site, swap the content and deliver.</p>
-    <div class="stats" id="stats"></div>
+<main id="top">
+  <!-- HERO -->
+  <div class="hero"><div class="wrap hero-grid">
+    <div>
+      <div class="kicker mono"><i></i>Website kits for people who build with AI</div>
+      <h1>Built with AI. <em class="s">Doesn't look it.</em></h1>
+      <p class="lede">Claude, Cursor and Lovable can write the code in minutes. What they can't do on their own is hold a point of view, so every site comes out the same. A Beyond Kit gives your AI tool our sections, palettes, story structure and design rules to follow. You still build fast, and the result looks like a studio made it.</p>
+      <div class="cta"><a class="btn red" href="#stay">See the Stay Kit <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 10 10 2M4 2h6v6"/></svg></a><a class="btn" href="#workflow">How it works</a></div>
+    </div>
+    <div class="cmp" aria-label="Comparison: typical AI output versus a site built with the Stay Kit">
+      <figure>
+        <span class="strike mono">Default</span>
+        <div class="slop" aria-hidden="true">
+          <div class="nv"><span>✦ StayCo</span><span>Book Now</span></div>
+          <h4>Your Perfect Getaway Awaits ✨</h4>
+          <p>Experience unparalleled comfort in our beautifully curated space, nestled in the heart of the city.</p>
+          <div class="bs"><span>Get Started</span><span>Learn More</span></div>
+          <div class="cards"><div><b>🛏️</b>Cozy Rooms</div><div><b>📍</b>Prime Location</div><div><b>⭐</b>5-Star Service</div></div>
+        </div>
+        <figcaption><b>What AI makes on its own</b><span class="muted mono">Illustration</span></figcaption>
+      </figure>
+      <figure>
+        <span class="tick mono">With the kit</span>
+        <div class="real"><img src="assets/homestay-1.webp" alt="Linden House demo built from the Stay Kit: a framed photo hero with a light grotesk headline and serif italic, contact buttons and a rotating rating badge" width="1440" height="900"></div>
+        <figcaption><b>Stay Kit demo, "Linden House"</b><a class="mono" href="demos/stay-kit/" target="_blank" rel="noopener">Open ↗</a></figcaption>
+      </figure>
+    </div>
   </div></div>
 
-  <div class="bar"><div class="wrap">
-    <div class="seg" role="group" aria-label="Filter" id="filters">
-      <button aria-pressed="true" data-f="all">All</button>
-      <button aria-pressed="false" data-f="template">Templates</button>
-      <button aria-pressed="false" data-f="section">Sections</button>
-      <button aria-pressed="false" data-f="form">Forms</button>
-    </div>
-    <div class="lic"><span class="muted">Licence</span>
-      <div class="seg" role="group" aria-label="Licence" id="licseg">
-        <button aria-pressed="true" data-l="single">Single project</button>
-        <button aria-pressed="false" data-l="studio">Studio · unlimited</button>
+  <!-- THE PROBLEM -->
+  <section id="why"><div class="wrap">
+    <div class="sh"><div><span class="num mono">01 — The problem</span><h2>Why AI sites all <em class="s">look the same.</em></h2></div>
+      <p>AI tools fill every gap with the most common answer: a gradient, a card grid, the word "seamless". A kit fills those gaps with decisions that have already been made.</p></div>
+    <ol class="tells">
+      <li><span class="mono muted">Tell 01</span><b>Defaults instead of design</b><p>Inter, a purple gradient, a centred hero and three icon cards. It's what the model has seen most often, so it's what it makes first.</p></li>
+      <li><span class="mono muted">Tell 02</span><b>Adjectives, no nouns</b><p>"Cozy, modern, curated." The kit's copy rules make every claim name a real object, place or number.</p></li>
+      <li><span class="mono muted">Tell 03</span><b>No story order</b><p>Sections come in random order. Each kit gives the AI an industry story to follow: promise, proof, place, person, then the ask.</p></li>
+      <li><span class="mono muted">Tell 04</span><b>Motion as decoration</b><p>Everything fades up. In a kit, motion is there to explain something: a map route, a ritual played out as you scroll, a gallery strip.</p></li>
+    </ol>
+  </div></section>
+
+  <!-- ANATOMY -->
+  <section id="anatomy"><div class="wrap">
+    <div class="sh"><div><span class="num mono">02 — What's in a kit</span><h2>A repo your AI <em class="s">actually follows.</em></h2></div>
+      <p>Every kit is a folder you open in your AI tool. Click a file to see what it does. This is the same setup we use for client work.</p></div>
+    <div class="anat">
+      <div class="tree" id="tree" role="list">
+        <div class="d">stay-kit/</div>
+        <a href="#" data-k="agents" class="on" role="listitem"><span>├─ AGENTS.md · CLAUDE.md</span><span>rules for the AI</span></a>
+        <a href="#" data-k="brief" role="listitem"><span>├─ brief/</span><span>interview + story</span></a>
+        <a href="#" data-k="themes" role="listitem"><span>├─ themes/</span><span>3 palettes + fonts</span></a>
+        <a href="#" data-k="sections" role="listitem"><span>├─ sections/</span><span>11 standalone blocks</span></a>
+        <a href="#" data-k="prompts" role="listitem"><span>├─ prompts/</span><span>7-step workflow</span></a>
+        <a href="#" data-k="checks" role="listitem"><span>├─ checklists/</span><span>anti-slop + launch QA</span></a>
+        <a href="#" data-k="assets" role="listitem"><span>└─ index.html · assets/</span><span>the finished site</span></a>
+      </div>
+      <div class="peek" aria-live="polite">
+        <span class="mono muted" id="pk-f">AGENTS.md</span>
+        <h3 id="pk-h">The rules your AI reads first.</h3>
+        <p class="muted" id="pk-p">The story order, copy rules, a list of things never to do and a definition of done. Claude Code, Cursor, Windsurf and Codex all load it automatically.</p>
+        <pre id="pk-c"></pre>
       </div>
     </div>
-  </div></div>
-
-  <div class="cat" id="catalogue"><div class="wrap"><div class="grid" id="grid"></div></div></div>
-
-  <section id="bundles" style="background:#FAFAFA;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
-    <div class="sh"><h2>Bundles for people who build a lot.</h2><p>Buy everything in a category for much less than buying each item. Bundles come with the Studio licence, so you can use them on as many client projects as you like.</p></div>
-    <div class="bundles" id="bundlegrid"></div>
   </div></section>
 
-  <section id="licence"><div class="wrap">
-    <div class="sh"><h2>Simple licences.</h2><p>Every item comes with two licence options. Switch between them at the top of the catalogue and the prices update.</p></div>
-    <div class="two">
-      <div class="lc"><span class="mono muted">Single project</span><h3>One website.</h3><p class="muted">For your own site or one client project.</p><ul><li>Use it on 1 live website</li><li>Change anything you like</li><li>Free updates to that item</li></ul></div>
-      <div class="lc"><span class="mono" style="color:var(--red)">Studio · unlimited</span><h3>Every client project.</h3><p class="muted">For freelancers and agencies who'll reuse it again and again.</p><ul><li>Unlimited client websites</li><li>No credit required</li><li>Priority email support</li></ul></div>
-    </div>
-    <div class="inc">
-      <div><b>Plain code</b><span>HTML, CSS and vanilla JavaScript. No framework or build step, so it works in any stack.</span></div>
-      <div><b>Motion included</b><span>Scroll effects and micro-interactions are already built in, and they respect reduced-motion settings.</span></div>
-      <div><b>Documented</b><span>A README for every item covering what to edit, the colour settings and where to put your content.</span></div>
-      <div><b>Accessible</b><span>Clean structure, keyboard support, ARIA labels and layouts tuned for mobile first.</span></div>
+  <!-- INDUSTRIES -->
+  <section id="kits"><div class="wrap">
+    <div class="sh"><div><span class="num mono">03 — Industries</span><h2>One kit per industry, <em class="s">each with its own story.</em></h2></div>
+      <p>A café site doesn't follow the same story as a contractor's. Each kit starts from a website we've built and launched, and is reworked for the whole industry. New kits are added in this order.</p></div>
+    <div class="ind" id="ind"></div>
+  </div></section>
+
+  <!-- STAY KIT -->
+  <section id="stay"><div class="wrap">
+    <div class="sh"><div><span class="num mono">04 — Available now</span><h2>Stay Kit, <em class="s">for hospitality.</em></h2></div>
+      <p>For homestays, villas, boutique hotels and farm stays. It's designed to win direct bookings: the guest enquires on WhatsApp, and the Airbnb listing stays as a backup.</p></div>
+    <div class="spread">
+      <div>
+        <div class="stage" id="stage"><span class="lab mono" id="stage-l">01 · The promise</span></div>
+        <div class="beats" id="beats" role="group" aria-label="Sections"></div>
+      </div>
+      <aside class="buy" aria-labelledby="buy-h">
+        <h3 id="buy-h">Stay <em class="s">Kit</em></h3>
+        <p class="for">11 sections · 3 themes · story brief · AI rules · 7-prompt workflow</p>
+        <ul class="inc">
+          <li><span>Illustrated neighbourhood map</span><span>Interactive SVG</span></li>
+          <li><span>Scroll-played ritual guide</span><span>Pinned + timer</span></li>
+          <li><span>WhatsApp enquiry form</span><span>No backend</span></li>
+          <li><span>Room filmstrip + lightbox</span><span>Swipe / keys</span></li>
+          <li><span>Works in</span><span>Claude · Cursor · Lovable · v0</span></li>
+        </ul>
+        <div class="swatches" aria-label="Included themes">
+          <div class="sw"><div><i style="background:#f3eee6"></i><i style="background:#20140d"></i><i style="background:#7e4826"></i><i style="background:#dba868"></i></div><span class="mono muted">Espresso</span></div>
+          <div class="sw"><div><i style="background:#edf0ec"></i><i style="background:#12222a"></i><i style="background:#2c6670"></i><i style="background:#d8b679"></i></div><span class="mono muted">Coastal</span></div>
+          <div class="sw"><div><i style="background:#f4ece2"></i><i style="background:#2b2116"></i><i style="background:#a4472a"></i><i style="background:#e6ac4f"></i></div><span class="mono muted">Terracotta</span></div>
+        </div>
+        <div class="lic" role="radiogroup" aria-label="Licence">
+          <label><input type="radio" name="lic" value="single" checked><b>$79</b><small>Single project</small></label>
+          <label><input type="radio" name="lic" value="studio"><b>$199</b><small>Studio · unlimited</small></label>
+        </div>
+        <div class="acts">
+          <button class="btn red" type="button" id="buy-stay">Buy Stay Kit</button>
+          <div class="row2"><a class="btn" href="demos/stay-kit/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="demos/stay-kit/gallery.html" target="_blank" rel="noopener">All sections</a></div>
+        </div>
+        <p class="fine">One-time payment and a ZIP download. UPI and Indian cards accepted.</p>
+      </aside>
     </div>
   </div></section>
 
-  <section id="faq" style="padding-top:0"><div class="wrap">
-    <div class="sh"><h2>Questions.</h2></div>
+  <!-- WORKFLOW -->
+  <section id="workflow"><div class="wrap">
+    <div class="sh"><div><span class="num mono">05 — Workflow</span><h2>Seven prompts, <em class="s">one afternoon.</em></h2></div>
+      <p>Most AI-looking sites come from asking for the whole page at once. The kit takes it in the order a studio works, one section at a time with a check after each. Every kit includes these prompts.</p></div>
+    <div class="flow">
+      <ol class="steps" id="steps"></ol>
+      <div class="term"><div class="bar mono"><span id="t-n">prompt 01</span><span>paste into your AI tool</span></div><pre id="t-c"></pre><div class="why" id="t-w"></div></div>
+    </div>
+  </div></section>
+
+  <!-- A LA CARTE -->
+  <section id="sections"><div class="wrap">
+    <div class="sh"><div><span class="num mono">06 — À la carte</span><h2>Just need <em class="s">one section?</em></h2></div>
+      <p>Single sections from each kit, with their own notes and the matching rules from the kit. Stay Kit sections are ready to download. Sections from upcoming kits are on pre-order, and you'll get them when that kit is released.</p></div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by industry"></div>
+    <div class="carte" id="carte"></div>
+  </div></section>
+
+  <!-- PRICING -->
+  <section id="pricing"><div class="wrap">
+    <div class="sh"><div><span class="num mono">07 — Pricing</span><h2>Pay once. <em class="s">Keep it.</em></h2></div>
+      <p>Single project covers one live site. Studio covers unlimited client sites. Updates to a kit you own are free.</p></div>
+    <div class="plans">
+      <div class="plan"><span class="mono muted">Single kit</span><div class="p">$79<small>one project</small></div><ul><li>One industry kit</li><li>All sections, themes, brief and prompts</li><li>1 live website</li></ul><a class="btn" href="#stay">Choose a kit</a></div>
+      <div class="plan"><span class="mono muted">Studio kit</span><div class="p">$199<small>unlimited</small></div><ul><li>One industry kit</li><li>Unlimited client websites</li><li>No credit line needed</li><li>Priority support</li></ul><a class="btn" href="#stay">Choose a kit</a></div>
+      <div class="plan hi"><span class="mono" style="color:var(--red)">All-access</span><div class="p">$249<small>founding price</small></div><ul><li>Every kit, including future releases</li><li>Studio licence on everything</li><li>Sections and theme drops</li><li>Our private prompt library</li></ul><button class="btn red" type="button" data-buy="all-access" data-label="All-access (founding price, $249)">Get All-access</button></div>
+    </div>
+  </div></section>
+
+  <!-- FAQ -->
+  <section id="faq"><div class="wrap">
+    <div class="sh"><div><span class="num mono">08 — Questions</span><h2>Before you <em class="s">buy.</em></h2></div></div>
     <div class="faq">
-      <details><summary>Can I use these for client work?</summary><p>Yes, that's what they're made for. A Single project licence covers one client website. A Studio licence covers as many as you like.</p></details>
-      <details><summary>Will sections work in my existing site?</summary><p>Yes. Each section is self-contained: one block of HTML with its own styles and script, and nothing else to install. Paste it into a static site, WordPress (custom HTML), Webflow (embed) or a React or Next.js component.</p></details>
-      <details><summary>How do I get the files?</summary><p>After you pay, you get a ZIP with the code, labelled placeholder images, a README and your licence.</p></details>
-      <details><summary>Can I resell them?</summary><p>No. You can build websites with them, but you can't resell or share the files themselves, or include them in another template product.</p></details>
-      <details><summary>Paying from India?</summary><p>UPI and Indian cards work. Tap any buy button and we'll send you a payment link.</p></details>
-      <details><summary>Refunds?</summary><p>Because the files download instantly, all sales are final. If something doesn't work the way the preview shows, we'll fix it.</p></details>
+      <details><summary>Do I need to code?</summary><p>No, but you need an AI tool that can edit files (Claude Code, Cursor, Lovable, Bolt or Windsurf). The kit includes setup notes for each one. If you only use ChatGPT or Claude chat, you can still use the brief and prompts to write all the copy, then paste it in yourself.</p></details>
+      <details><summary>Will Lovable or Bolt turn it into React?</summary><p>They try. The first prompt in TOOLS.md tells them to keep it as plain HTML and to follow AGENTS.md. If you want React later, convert it after the content is final.</p></details>
+      <details><summary>Can I use sections in Webflow, Framer or WordPress?</summary><p>Yes. Each section is HTML with shared CSS and JS, and it works in an embed or custom code block. For Framer, use the section as a reference and rebuild it natively. The rules and brief still apply.</p></details>
+      <details><summary>Are these client websites?</summary><p>They're rebuilt from sites we've designed and launched. All names, photos and content are made up for the kit. No client's brand or content is included.</p></details>
+      <details><summary>Refunds?</summary><p>The files download instantly, so all sales are final. If something doesn't work the way the demo shows, we'll fix it.</p></details>
     </div>
   </div></section>
 
-  <div class="wrap" style="margin-bottom:40px"><div class="end">
-    <h2>Want to sell your own templates here?</h2>
-    <a class="btn ink" href="https://wa.me/19108301588?text=Hi%20Ayush%2C%20I%27d%20like%20to%20sell%20templates%20on%20Beyond%20Branding%20Market." target="_blank" rel="noopener">Apply as a creator</a>
-  </div></div>
+  <div class="wrap creator">
+    <h2>Built a site you're proud of? <em class="s">Make it a kit.</em></h2>
+    <a class="btn ink" href="https://wa.me/19108301588?text=Hi%20Ayush%2C%20I%27d%20like%20to%20publish%20a%20kit%20on%20Beyond%20Kits." target="_blank" rel="noopener">Apply as a creator</a>
+  </div>
 </main>
 
-<footer><div class="wrap"><span>© <span id="yr"></span> Beyond Branding Media</span><span><a href="../index.html">Studio</a> · <a href="mailto:ayush@beyondbranding.media">ayush@beyondbranding.media</a></span></div></footer>
+<footer><div class="wrap"><span>© <span id="yr"></span> Beyond Branding Media · Beyond Kits</span><span><a href="../index.html">Studio</a> · <a href="mailto:ayush@beyondbranding.media">ayush@beyondbranding.media</a></span></div></footer>
 
 <script>
-/* =========================================================
-   CATALOGUE: edit items here.
-   price = Single project price in USD. Studio price is worked out automatically.
-   checkout = paste a Lemon Squeezy / Gumroad link per licence when ready;
-   while it's empty, the Buy button opens WhatsApp with the order filled in.
-   ========================================================= */
-var WA = "19108301588";
-var ITEMS = [
-  {id:"linden", type:"template", big:true, name:"Linden", sub:"Homestay & boutique stay", price:49, img:"assets/homestay-1.webp", demo:"demos/homestay/", flag:"Bestseller",
-   desc:"A one-page site that brings a stay direct bookings: an illustrated neighbourhood map, a swipeable room gallery, the host's story, house rules and a WhatsApp enquiry form.",
-   tags:["Single file","Lenis scroll","SVG map","WhatsApp form","9 sections"]},
-  {id:"ferro", type:"template", name:"Ferro", sub:"Construction & fit-out", price:59, img:"assets/items/tpl-ferro.webp",
-   desc:"Bold industrial layout with project cards, team bios, a brief-to-handover process and a multi-step project brief form.",
-   tags:["Multi-page","Project pages","Brief form"]},
-  {id:"encore", type:"template", name:"Encore", sub:"Musician & live performer", price:39, img:"assets/items/tpl-encore.webp",
-   desc:"Dark, stage-lit site with a cinematic hero, the artist's story, video session reels and an event booking form.",
-   tags:["Dark theme","Video reels","Booking form"]},
-  {id:"margin", type:"template", name:"Margin", sub:"Consultant & advisory", price:49, img:"assets/items/tpl-margin.webp",
-   desc:"Editorial site for consultants: a problem explainer, a three-step offer, tiered pricing with a currency switcher, a founder note, an FAQ and a lead form.",
-   tags:["Editorial","Pricing tiers","Lead form"]},
+/* ============ STORE CONFIG ============
+   CHECKOUT: paste Lemon Squeezy / Gumroad links per product when ready.
+   Until then, Buy opens WhatsApp with the order filled in. */
+var WA="19108301588";
+var CHECKOUT={ "stay-single":"", "stay-studio":"", "all-access":"" };
 
-  {id:"sec-map", type:"section", name:"Illustrated neighbourhood map", price:19, img:"assets/items/sec-map.webp", flag:"Popular",
-   desc:"Hand-drawn SVG map with numbered pins, a walking route and a tabbed list of places. Tap a row and its pin lights up.",
-   tags:["SVG","Tabs","Interactive"]},
-  {id:"sec-ritual", type:"section", name:"Scroll-driven step guide", price:19, img:"assets/items/sec-ritual.webp",
-   desc:"Pinned section where an SVG illustration animates step by step as you scroll, with a built-in countdown timer. Good for how-tos and rituals.",
-   tags:["Scroll animation","SVG","Timer"]},
-  {id:"sec-calc", type:"section", name:"Live calculator", price:19, img:"assets/items/sec-calc.webp",
-   desc:"Visitors enter their own numbers and the results update instantly. Nothing leaves the browser. Swap in your own formulas.",
-   tags:["Calculator","No backend"]},
-  {id:"sec-gallery", type:"section", name:"Swipe gallery + lightbox", price:12, img:"assets/items/sec-gallery.webp",
-   desc:"A horizontal photo strip with captions, full-screen lightbox, keyboard and swipe controls, and a counter.",
-   tags:["Gallery","Lightbox","Touch"]},
-  {id:"sec-host", type:"section", name:"Founder story + polaroid stack", price:12, img:"assets/items/sec-host.webp",
-   desc:"Story block with parallax polaroids, a rotating text badge and a profile card with stats.",
-   tags:["Parallax","About"]},
-  {id:"sec-pricing", type:"section", name:"Pricing tiers + currency switch", price:15, img:"assets/items/sec-pricing.webp",
-   desc:"Three pricing tiers with a highlighted middle plan, struck-through original prices and a USD/AED/GBP/EUR switcher.",
-   tags:["Pricing","Currency"]},
-  {id:"sec-matrix", type:"section", name:"Animated 2×2 explainer", price:15, img:"assets/items/sec-matrix.webp",
-   desc:"Items slide into the four quadrants of a 2×2 grid, with a replay button. A clear way to explain any framework.",
-   tags:["Animation","Explainer"]},
-  {id:"sec-team", type:"section", name:"Team bios", price:12, img:"assets/items/sec-team.webp",
-   desc:"Large name cards with portraits, skill chips and LinkedIn links, followed by a full-width stat.",
-   tags:["Team","Stats"]},
-  {id:"sec-reels", type:"section", name:"Video reel cards", price:12, img:"assets/items/sec-reels.webp",
-   desc:"Portrait video cards with play buttons and duration labels, laid out as a swipeable reel row.",
-   tags:["Video","Swipe"]},
-  {id:"sec-process", type:"section", name:"Process list", price:9, img:"assets/items/sec-process.webp",
-   desc:"Large-type steps (understand, plan, build, deliver), each with tag chips that come in as you scroll.",
-   tags:["Process","Typography"]},
-  {id:"sec-steps", type:"section", name:"Three-step offer", price:9, img:"assets/items/sec-steps.webp",
-   desc:"You share, we analyse, you receive: a clear offer laid out in three columns, with a decisions list underneath.",
-   tags:["Offer","Editorial"]},
-  {id:"sec-promises", type:"section", name:"Icon promise row", price:6, img:"assets/items/sec-promises.webp",
-   desc:"Five animated line icons, each with a short promise. A quick way to build trust near the top of a page.",
-   tags:["Icons","Trust"]},
-
-  {id:"frm-brief", type:"form", name:"Multi-step project brief", price:19, img:"assets/items/frm-brief.webp", flag:"New",
-   desc:"Clickable option tiles, a progress bar and checks at each step. It finishes with a summary sent by email or WhatsApp.",
-   tags:["Multi-step","Validation"]},
-  {id:"frm-whatsapp", type:"form", name:"WhatsApp enquiry form", price:15, img:"assets/items/frm-whatsapp.webp",
-   desc:"Turns the visitor's answers into a neat message and opens WhatsApp. No backend needed. Comes with an FAQ beside it.",
-   tags:["WhatsApp","No backend","FAQ"]},
-  {id:"frm-booking", type:"form", name:"Event booking form", price:12, img:"assets/items/frm-booking.webp",
-   desc:"Event-type chips, date and venue fields and a short brief, next to a list of services.",
-   tags:["Booking","Dark theme"]},
-  {id:"frm-lead", type:"form", name:"FAQ + lead capture", price:9, img:"assets/items/sec-faq.webp",
-   desc:"An accordion FAQ followed by a lead form with a service dropdown.",
-   tags:["FAQ","Lead form"]}
-];
-var BUNDLES = [
-  {id:"pack-sections", name:"Section pack", price:99, desc:"Every section, now and in the future.", list:["All 12 sections","Studio licence","Future sections free"]},
-  {id:"pack-all", name:"All-access", price:199, hi:true, desc:"Everything in the catalogue, including all future releases.", list:["4 templates + 12 sections + 4 forms","Studio licence","Every future release","Priority support"]},
-  {id:"pack-forms", name:"Form pack", price:39, desc:"All four working forms.", list:["All 4 forms","Studio licence","Future forms free"]}
-];
-var CHECKOUT = {}; /* e.g. CHECKOUT["linden-single"]="https://...lemonsqueezy.com/checkout/..." */
-
-var lic="single", filter="all";
-function studio(p){ return Math.ceil(p*2.5/10)*10-1; }
-function priceOf(it){ return lic==="studio" ? studio(it.price) : it.price; }
-function money(n){ return "$"+n; }
-function wa(msg){ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank","noopener"); }
+function wa(t){ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank","noopener"); }
 function buy(key,label){
   try{ gtag("event","begin_checkout",{item_id:key}); }catch(e){}
   if(CHECKOUT[key]) location.href=CHECKOUT[key];
-  else wa("Hi Ayush, I'd like to buy "+label+". Please send me the payment link.");
+  else wa("Hi Ayush, I'd like to buy "+label+" from Beyond Kits. Please send me the payment link.");
 }
-var KIND={template:"Template",section:"Section",form:"Form"};
-function render(){
-  var g=document.getElementById("grid"); g.innerHTML="";
-  ITEMS.filter(function(it){ return filter==="all"||it.type===filter; }).forEach(function(it){
-    var big = it.big && filter!=="section" && filter!=="form";
-    var el=document.createElement("article"); el.className="item"+(big?" big":"");
-    el.innerHTML=
-      '<div class="thumb"><img src="'+it.img+'" alt="'+it.name+' preview" loading="lazy" width="1200" height="750">'+
-        '<span class="kind mono'+(it.type==="template"?" t":"")+'">'+KIND[it.type]+'</span>'+(it.flag?'<span class="flag mono">'+it.flag+'</span>':'')+'</div>'+
-      '<div class="body"><h3>'+it.name+(it.sub?'<small>'+it.sub+'</small>':'')+'</h3><p>'+it.desc+'</p>'+
-        '<div class="tags">'+it.tags.map(function(t){return "<span>"+t+"</span>";}).join("")+'</div>'+
-        '<div class="foot"><span class="price">'+money(priceOf(it))+'<small>'+(lic==="studio"?"studio":"one project")+'</small></span><span class="acts">'+
-          (it.demo?'<a class="btn sm ghost" href="'+it.demo+'" target="_blank" rel="noopener">Demo ↗</a>':'')+
-          '<button class="btn sm red" type="button">Buy</button></span></div></div>';
-    el.querySelector(".btn.red").addEventListener("click",function(){
-      buy(it.id+"-"+lic, "the "+it.name+" "+KIND[it.type].toLowerCase()+" ("+(lic==="studio"?"Studio licence":"Single project licence")+", "+money(priceOf(it))+")");
-    });
-    g.appendChild(el);
+document.addEventListener("click",function(e){
+  var b=e.target.closest("[data-buy]"); if(!b) return;
+  buy(b.getAttribute("data-buy"), b.getAttribute("data-label"));
+});
+document.getElementById("buy-stay").addEventListener("click",function(){
+  var l=document.querySelector('input[name=lic]:checked').value;
+  buy("stay-"+l, l==="studio"?"the Stay Kit (Studio licence, $199)":"the Stay Kit (Single project, $79)");
+});
+document.getElementById("buy-stay").textContent="Buy Stay Kit · $79";
+document.querySelectorAll("input[name=lic]").forEach(function(r){ r.addEventListener("change",function(){
+  document.getElementById("buy-stay").textContent="Buy Stay Kit · "+(r.value==="studio"?"$199":"$79");
+});});
+
+/* ---------- anatomy ---------- */
+var PEEK={
+ agents:["AGENTS.md","The rules your AI reads first.","The story order, copy rules, a list of things never to do and a definition of done. Claude Code, Cursor, Windsurf and Codex all load it automatically.",
+"## 4. Design rules: what makes it not look AI-made\n\nNever introduce any of these:\n- Purple, indigo or blue gradients, or glowing blobs\n- A three-column grid of identical icon + title cards\n- A centered hero with two pill buttons\n- Inter, Poppins or Montserrat as the display face\n- `rounded-2xl shadow-lg` on everything\n\nAlways keep:\n- eyebrow → headline (with italic) → short lede\n- one accent doing the work (--bean)"],
+ brief:["brief/","An interview, then a story.","The AI interviews the owner one question at a time and pushes for specifics. Then a story workshop finds the one idea that runs through the whole site.",
+"## Step 1: Find the thread\nWhat is this place secretly about?\n\n| Coffee      | brew guide, café map, crema accent |\n| Photography | host's prints, gallery by the host |\n| The sea     | tide times, swim spot map          |\n\nWrite it as: \"[Property] is a stay about ___.\""],
+ themes:["themes/","Three palettes, chosen on purpose.","Each theme is a set of colour and font tokens. Switching one file changes the whole site, and sections never set their own colours.",
+":root{\n  --paper:#edf0ec;  --espresso:#12222a;\n  --bean:#2c6670;   /* the one accent */\n  --crema:#d8b679;  /* used sparingly */\n  --display:\"Hanken Grotesk\";\n  --serif-i:\"Fraunces\";\n}"],
+ sections:["sections/","11 blocks, each works on its own.","Every section opens as its own page and shares one stylesheet, so you can mix and reorder them and the site still looks like one piece of design.",
+"01-hero               The promise\n02-promises           Proof\n03-rating             Proof\n04-map                The place\n05-host               The person\n06-gallery            The rooms\n07-ritual             The ritual\n08-details-rules      The fine print\n09-enquiry-whatsapp   The ask\n10-finale             The last line\n11-footer"],
+ prompts:["prompts/","The studio workflow, written down.","Seven prompts in order, plus setup notes for Claude Code, Cursor, Windsurf, Codex, Lovable, Bolt and v0.",
+"## 05 · Build section by section\nNow section [NN-name]. Edit only the block\nfor this section in index.html.\nRewrite every word using brief/.\nKeep the markup structure and class names.\nChange content, not the layout.\nThen self-check against\nchecklists/anti-slop.md."],
+ checks:["checklists/","A check before you call it done.","Run the anti-slop check on every section and the launch QA once at the end. They catch what makes a site look generated.",
+"## Fails: looks generated\n[ ] A headline that fits any property\n[ ] An adjective with no noun after it\n[ ] A banned word: unlock · elevate · seamless ·\n    nestled · oasis · hidden gem · boasts\n[ ] 3+ identical cards in a row\n[ ] Buttons: \"Learn more\", \"Get started\"\n[ ] Made-up numbers or testimonials"],
+ assets:["index.html · assets/","The finished site.","A complete, motion-rich site with a full demo property, so you can see the result before you prompt anything. Plain HTML, CSS and JS with no build step.",
+"assets/kit.css   shared styles (theme tokens only)\nassets/kit.js    motion · map · gallery · form\n                 each block skips itself if its\n                 section is missing\nimg/             labelled placeholders:\n                 swap files, keep names"]
+};
+function peek(k){ var p=PEEK[k]; document.getElementById("pk-f").textContent=p[0]; document.getElementById("pk-h").textContent=p[1]; document.getElementById("pk-p").textContent=p[2]; document.getElementById("pk-c").textContent=p[3];
+  document.querySelectorAll("#tree a").forEach(function(a){ a.classList.toggle("on",a.dataset.k===k); }); }
+document.querySelectorAll("#tree a").forEach(function(a){ a.addEventListener("click",function(e){ e.preventDefault(); peek(a.dataset.k); }); a.addEventListener("mouseenter",function(){ if(matchMedia("(hover:hover)").matches) peek(a.dataset.k); }); });
+peek("agents");
+
+/* ---------- industries ---------- */
+var KITS=[
+ {n:"01",name:"Stay Kit",ind:"Hospitality",d:"Homestays, villas, boutique hotels, farm stays. Map, host story, ritual and WhatsApp booking.",st:"live",sl:"Available"},
+ {n:"02",name:"Table Kit",ind:"Cafés & F&B",d:"Cafés, bakeries, small restaurants. Menu, events, story and a margin calculator.",st:"prod",sl:"In production"},
+ {n:"03",name:"Site Kit",ind:"Construction & architecture",d:"Contractors, fit-out, architects. Projects, team, process and a multi-step brief form.",st:"prod",sl:"In production"},
+ {n:"04",name:"Stage Kit",ind:"Musicians & performers",d:"Singers, DJs, bands. A stage-lit hero, session reels and an event booking form.",st:"next",sl:"Next"},
+ {n:"05",name:"Practice Kit",ind:"Consultants & advisory",d:"Consultants and specialists. Problem explainer, tiered offers and lead capture.",st:"next",sl:"Next"},
+ {n:"06",name:"Persona Kit",ind:"Personal brands",d:"Strategists, creators and coaches. A personal site that brings in clients.",st:"next",sl:"Later"}
+];
+var ind=document.getElementById("ind");
+KITS.forEach(function(k){
+  var r=document.createElement("div"); r.className="row"+(k.st==="live"?" live":"");
+  r.innerHTML='<span class="n mono">'+k.n+'</span><h3>'+k.name+' <em class="s">'+k.ind+'</em></h3><p>'+k.d+'</p><span class="st mono '+k.st+'"><i></i>'+k.sl+'</span>'+
+    (k.st==="live"?'<a class="btn sm go" href="#stay">View kit</a>':'<button class="btn sm go" type="button">Notify me</button>');
+  if(k.st!=="live") r.querySelector("button").addEventListener("click",function(){ wa("Hi Ayush, please let me know when the "+k.name+" ("+k.ind+") is released."); });
+  else r.addEventListener("click",function(e){ if(!e.target.closest("a")) location.hash="#stay"; });
+  ind.appendChild(r);
+});
+
+/* ---------- stay kit stage ---------- */
+var BEATS=[["01","The promise","01-hero"],["02","Proof","02-promises"],["04","The place","04-map"],["05","The person","05-host"],["06","The rooms","06-gallery"],["07","The ritual","07-ritual"],["08","Fine print","08-details-rules"],["09","The ask","09-enquiry-whatsapp"],["10","Last line","10-finale"]];
+var stage=document.getElementById("stage"), beats=document.getElementById("beats"), imgs=[], cur=0, timer;
+BEATS.forEach(function(b,i){
+  var im=new Image(); im.src="demos/stay-kit/preview/"+b[2]+".webp"; im.alt="Stay Kit section "+b[0]+": "+b[1]; im.loading=i?"lazy":"eager"; if(!i) im.className="on"; stage.appendChild(im); imgs.push(im);
+  var bt=document.createElement("button"); bt.type="button"; bt.setAttribute("aria-pressed",i?"false":"true"); bt.innerHTML="<span>"+b[0]+"</span>"+b[1];
+  bt.addEventListener("click",function(){ show(i); clearInterval(timer); }); beats.appendChild(bt);
+});
+function show(i){ imgs[cur].classList.remove("on"); beats.children[cur].setAttribute("aria-pressed","false"); cur=i; imgs[cur].classList.add("on"); beats.children[cur].setAttribute("aria-pressed","true"); document.getElementById("stage-l").textContent=BEATS[i][0]+" · "+BEATS[i][1]; }
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window){
+  new IntersectionObserver(function(es){ es.forEach(function(e){ clearInterval(timer); if(e.isIntersecting) timer=setInterval(function(){ show((cur+1)%BEATS.length); },3200); }); },{threshold:.4}).observe(stage);
+}
+
+/* ---------- workflow ---------- */
+var STEPS=[
+ ["01","Load the kit","2 min","Read AGENTS.md fully, then sections/INDEX.md.\nDon't change any files yet.\nReply with: (1) the 9 story beats in order,\n(2) the 5 design rules you think are easiest\nto break by accident, (3) which files you'll edit\nand which you'll never touch.","This loads the rules into the AI's context before it has a chance to improvise."],
+ ["02","Interview the owner","20 min","Interview me to complete brief/01-property.md.\nAsk one question at a time.\nIf my answer is vague (\"it's cozy\"), ask a\nfollow-up that gets a concrete object, habit\nor number.","Vague answers turn into vague copy. The follow-up questions dig out the details that make it specific."],
+ ["03","Find the story","10 min","Using brief/01-property.md, work through\nbrief/02-narrative.md. Give me: 3 possible threads,\n3 ritual options as 4–6 steps, and 5 hero\npromise lines. Do not write any section copy yet.","You choose the one idea the whole site is about. The AI only offers options."],
+ ["04","Set the theme","5 min","Pick the theme in themes/ that fits the thread\nbest and explain why in two lines. If none fits,\nduplicate the closest one and change only the\ntoken values. Keep --bean as the single accent.","Colour decisions stay in one file, so the AI can't scatter random hex values across the page."],
+ ["05","Build, one section at a time","90 min","Now section [NN-name]. Edit only the block for\nthis section in index.html. Rewrite every word\nusing brief/. Keep the markup and class names.\nChange content, not the layout. Then self-check\nagainst checklists/anti-slop.md.","One section per turn, checked on a phone before you move on. This step does most of the work."],
+ ["06","Polish pass","15 min","Run the full checklists/anti-slop.md against\nindex.html and quote every line that fails, with\na fix. Then read the page as a guest on their\nphone: where would you stop, and where would\nyou get bored? Fix the boring one.","A fresh read catches what you miss when building one section at a time."],
+ ["07","Launch QA","15 min","Go through checklists/launch-qa.md. Fix what\nyou can. For anything that needs me (domain,\nreal photos, owner sign-off), give me a short\nto-do list.","Leftover demo content, wrong numbers, broken WhatsApp links and missing link previews."]
+];
+var steps=document.getElementById("steps");
+STEPS.forEach(function(s,i){
+  var li=document.createElement("li"); li.innerHTML='<button type="button" aria-pressed="'+(i?"false":"true")+'"><span class="mono">'+s[0]+'</span><b>'+s[1]+'</b><i>'+s[2]+'</i></button>';
+  li.firstChild.addEventListener("click",function(){ step(i); }); steps.appendChild(li);
+});
+function step(i){ [].forEach.call(steps.querySelectorAll("button"),function(b,j){ b.setAttribute("aria-pressed",j===i?"true":"false"); });
+  document.getElementById("t-n").textContent="prompt "+STEPS[i][0]; document.getElementById("t-c").textContent=STEPS[i][3]; document.getElementById("t-w").textContent=STEPS[i][4]; }
+step(0);
+
+/* ---------- a la carte ---------- */
+var SECTIONS=[
+ {i:"Hospitality",name:"Illustrated neighbourhood map",p:19,img:"assets/items/sec-map.webp",d:"SVG map with numbered pins, a walking route and a tabbed list. Tap a row and its pin lights up.",ok:1},
+ {i:"Hospitality",name:"Scroll-played ritual guide",p:19,img:"assets/items/sec-ritual.webp",d:"Pinned dark section that plays an illustration step by step as you scroll, with a working timer.",ok:1},
+ {i:"Hospitality",name:"WhatsApp enquiry + FAQ",p:15,img:"assets/items/frm-whatsapp.webp",d:"Turns the guest's answers into a ready-to-send WhatsApp message, with a live preview and copy button. No backend.",ok:1},
+ {i:"Hospitality",name:"Room filmstrip + lightbox",p:12,img:"assets/items/sec-gallery.webp",d:"A horizontal strip pinned on desktop and swipeable on mobile, with a full-screen viewer.",ok:1},
+ {i:"Hospitality",name:"Host story + polaroids",p:12,img:"assets/items/sec-host.webp",d:"Parallax polaroid stack, a rotating text badge and a profile card with stats.",ok:1},
+ {i:"Cafés & F&B",name:"Live margin calculator",p:19,img:"assets/items/sec-calc.webp",d:"Visitors enter their own numbers and see results instantly, all in the browser. Swap in your own formulas."},
+ {i:"Cafés & F&B",name:"Animated 2×2 explainer",p:15,img:"assets/items/sec-matrix.webp",d:"Items slide into the four quadrants, with a replay button. Explains any framework at a glance."},
+ {i:"Construction",name:"Multi-step project brief",p:19,img:"assets/items/frm-brief.webp",d:"Clickable option tiles, a progress bar and checks at each step. Ends in an email or WhatsApp summary."},
+ {i:"Construction",name:"Brief-to-handover process",p:9,img:"assets/items/sec-process.webp",d:"Large-type steps, each with tag chips, introduced as you scroll."},
+ {i:"Construction",name:"Team bios",p:12,img:"assets/items/sec-team.webp",d:"Large name cards with portraits, skill chips and LinkedIn links, then a full-width stat."},
+ {i:"Musicians",name:"Session reel cards",p:12,img:"assets/items/sec-reels.webp",d:"Portrait video cards with play buttons and duration labels, in a swipeable row."},
+ {i:"Musicians",name:"Event booking form",p:12,img:"assets/items/frm-booking.webp",d:"Event-type chips, date and venue fields, and a short brief next to a list of services."},
+ {i:"Consultants",name:"Pricing tiers + currency switch",p:15,img:"assets/items/sec-pricing.webp",d:"Three tiers with a highlighted middle plan, struck-through original prices and a USD/AED/GBP/EUR switch."},
+ {i:"Consultants",name:"Three-step offer",p:9,img:"assets/items/sec-steps.webp",d:"You share, we analyse, you receive: an offer in three columns with a decisions list underneath."}
+];
+var IND=["All"].concat(SECTIONS.map(function(s){return s.i;}).filter(function(v,i,a){return a.indexOf(v)===i;})), fsel="All";
+var chips=document.getElementById("chips"), carte=document.getElementById("carte");
+IND.forEach(function(n,i){ var b=document.createElement("button"); b.type="button"; b.textContent=n; b.setAttribute("aria-pressed",i?"false":"true");
+  b.addEventListener("click",function(){ fsel=n; [].forEach.call(chips.children,function(c){ c.setAttribute("aria-pressed",c===b?"true":"false"); }); drawCarte(); }); chips.appendChild(b); });
+function drawCarte(){
+  carte.innerHTML="";
+  SECTIONS.filter(function(s){ return fsel==="All"||s.i===fsel; }).forEach(function(s){
+    var a=document.createElement("article"); a.className="pc";
+    a.innerHTML='<div class="im"><img src="'+s.img+'" alt="'+s.name+' preview" loading="lazy" width="1200" height="750"></div>'+
+      '<div class="meta"><h4>'+s.name+'</h4><span class="pr">$'+s.p+'</span></div><p>'+s.d+'</p>'+
+      '<div class="ft"><span class="st mono '+(s.ok?"live":"prod")+'"><i></i>'+s.i+' · '+(s.ok?"Available":"Pre-order")+'</span><button class="btn sm" type="button">'+(s.ok?"Buy":"Pre-order")+'</button></div>';
+    a.querySelector("button").addEventListener("click",function(){ buy("sec-"+s.name.toLowerCase().replace(/[^a-z0-9]+/g,"-"), "the \""+s.name+"\" section ($"+s.p+(s.ok?"":", pre-order")+")"); });
+    carte.appendChild(a);
   });
 }
-function renderBundles(){
-  var g=document.getElementById("bundlegrid"), worth={};
-  worth["pack-sections"]=ITEMS.filter(function(i){return i.type==="section";}).reduce(function(a,i){return a+studio(i.price);},0);
-  worth["pack-forms"]=ITEMS.filter(function(i){return i.type==="form";}).reduce(function(a,i){return a+studio(i.price);},0);
-  worth["pack-all"]=ITEMS.reduce(function(a,i){return a+studio(i.price);},0);
-  BUNDLES.forEach(function(b){
-    var el=document.createElement("div"); el.className="bun"+(b.hi?" hi":"");
-    el.innerHTML='<span class="mono'+(b.hi?'" style="color:#FF5A66"':' muted"')+'>'+b.name+'</span><div class="p">'+money(b.price)+'<s>'+money(worth[b.id])+'</s></div><p class="muted">'+b.desc+'</p><ul>'+b.list.map(function(l){return "<li>"+l+"</li>";}).join("")+'</ul><button class="btn '+(b.hi?"red":"ink")+'" type="button">Get '+b.name+'</button>';
-    el.querySelector("button").addEventListener("click",function(){ buy(b.id,"the "+b.name+" bundle ("+money(b.price)+")"); });
-    g.appendChild(el);
-  });
-}
-function counts(){
-  var c={template:0,section:0,form:0}; ITEMS.forEach(function(i){c[i.type]++;});
-  document.getElementById("stats").innerHTML='<div><b>'+c.template+'</b><span>Templates</span></div><div><b>'+c.section+'</b><span>Sections</span></div><div><b>'+c.form+'</b><span>Forms</span></div><div><b>$6</b><span>Prices from</span></div>';
-  document.querySelectorAll("#filters button").forEach(function(b){ var f=b.dataset.f; if(f!=="all") b.innerHTML=b.textContent+"<i>"+c[f]+"</i>"; });
-}
-function seg(id,attr,cb){
-  document.querySelectorAll("#"+id+" button").forEach(function(b){
-    b.addEventListener("click",function(){
-      document.querySelectorAll("#"+id+" button").forEach(function(x){x.setAttribute("aria-pressed","false");});
-      b.setAttribute("aria-pressed","true"); cb(b.dataset[attr]); render();
-    });
-  });
-}
-seg("filters","f",function(v){filter=v;});
-seg("licseg","l",function(v){lic=v;});
-counts(); render(); renderBundles();
+drawCarte();
 document.getElementById("yr").textContent=new Date().getFullYear();
 </script>
 </body>

@@ -1,0 +1,11 @@
+/* Theme · Espresso: warm paper, roasted browns, crema accent. The original Linden look.
+   Fonts: Bricolage Grotesque (display/UI) + Newsreader (text, italics). */
+:root{
+  --paper:#f3eee6; --card:#f9f5ee; --card-border:#e3d8c6; --hairline:#d8cab6;
+  --espresso:#20140d; --espresso-2:#2e1f16; --roast:#54402f;
+  --bean:#7e4826; --caramel:#ac6d36; --crema:#dba868;
+  --sand:#d8c5a8; --linen:#f1e7d6; --water:#9cc1cf;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --ui:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --text:"Newsreader",Georgia,serif; --serif-i:"Newsreader",Georgia,serif;
+}

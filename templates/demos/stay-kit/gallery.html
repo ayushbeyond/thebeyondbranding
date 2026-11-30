@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stay Kit · Section gallery</title>
+<style>
+:root{--paper:#f3eee6;--ink:#20140d;--muted:#6b5948;--line:#d8cab6;--accent:#7e4826}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 ui-sans-serif,system-ui,sans-serif;padding:48px clamp(16px,4vw,56px)}
+header{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:32px}
+h1{font-weight:300;font-size:clamp(2.2rem,5vw,3.8rem);letter-spacing:-.04em;line-height:.95}
+h1 em{font-family:Georgia,serif;color:var(--accent)}
+header p{color:var(--muted);max-width:52ch;font-size:15px}
+.themes{display:flex;gap:8px;margin-top:14px}
+.themes a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:7px 13px;text-decoration:none;color:var(--ink)}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:28px}
+li a{display:block;text-decoration:none;color:inherit}
+li img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:10px;background:#e9e1d4;transition:transform .4s}
+li a:hover img{transform:translateY(-3px)}
+.m{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:14px}
+.m b{font-weight:500}.m span{color:var(--muted);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Stay Kit, <em>section by section.</em></h1></div>
+  <div><p>Click a section to open it on its own page. Every section uses the same stylesheet and the same theme tokens, so anything you build from them still looks like one website.</p>
+  <div class="themes"><a href="index.html">Full page</a><a href="../../#stay">Get the kit</a></div></div>
+</header>
+<ol>
+  <li><a href="sections/01-hero.html"><img src="preview/01-hero.webp" alt="Hero section" loading="lazy"><div class="m"><b>01 · Hero</b><span>The promise</span></div></a></li>
+  <li><a href="sections/02-promises.html"><img src="preview/02-promises.webp" alt="Five promises row" loading="lazy"><div class="m"><b>02 · Promises</b><span>Proof</span></div></a></li>
+  <li><a href="sections/03-rating.html"><img src="preview/03-rating.webp" alt="Rating section" loading="lazy"><div class="m"><b>03 · Rating</b><span>Proof</span></div></a></li>
+  <li><a href="sections/04-map.html"><img src="preview/04-map.webp" alt="Illustrated neighbourhood map" loading="lazy"><div class="m"><b>04 · Neighbourhood map</b><span>The place</span></div></a></li>
+  <li><a href="sections/05-host.html"><img src="preview/05-host.webp" alt="Host story with polaroids" loading="lazy"><div class="m"><b>05 · Host story</b><span>The person</span></div></a></li>
+  <li><a href="sections/06-gallery.html"><img src="preview/06-gallery.webp" alt="Room gallery filmstrip" loading="lazy"><div class="m"><b>06 · Room gallery</b><span>The rooms</span></div></a></li>
+  <li><a href="sections/07-ritual.html"><img src="preview/07-ritual.webp" alt="Scroll-driven ritual guide" loading="lazy"><div class="m"><b>07 · Ritual guide</b><span>The ritual</span></div></a></li>
+  <li><a href="sections/08-details-rules.html"><img src="preview/08-details-rules.webp" alt="Amenities and house rules" loading="lazy"><div class="m"><b>08 · Details &amp; rules</b><span>Fine print</span></div></a></li>
+  <li><a href="sections/09-enquiry-whatsapp.html"><img src="preview/09-enquiry-whatsapp.webp" alt="WhatsApp enquiry form with FAQ" loading="lazy"><div class="m"><b>09 · WhatsApp enquiry</b><span>The ask</span></div></a></li>
+  <li><a href="sections/10-finale.html"><img src="preview/10-finale.webp" alt="Finale sign-off" loading="lazy"><div class="m"><b>10 · Finale</b><span>Last line</span></div></a></li>
+  <li><a href="sections/11-footer.html"><img src="preview/11-footer.webp" alt="Footer" loading="lazy"><div class="m"><b>11 · Footer</b><span>Wordmark</span></div></a></li>
+</ol>
+</body>
+</html>
