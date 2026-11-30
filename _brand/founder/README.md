@@ -26,6 +26,7 @@ This folder starts with `_`, so GitHub Pages (Jekyll) does not publish it on the
 | `07-preview-light-cover-with-dp.png` | 1584×560 | Preview of the light cover with the DP in place |
 | `08-whatsapp-cover.png` | 2422×1362 | WhatsApp Business cover (16:9 upload). Text sits in crop-safe zones: left column and centre-top, clear of the centred DP; the app trims about 10% off the top and bottom |
 | `10-linkedin-cover-light-logos.png` | 4752×1188 | Light LinkedIn cover with one quiet row of client logos (Radisson, Marriott, Dubai Media Office, wazirx, ESPERTI): one headline, three text levels, one alignment line |
+| `11-linkedin-cover-global.png` | 4752×1188 | **Current pick.** Headline "Fast ideas. Premium design." as the expertise, founder-led + global regions as the label, non-hospitality logo strip at 38% opacity (Dubai Media Office, ESPERTI, Soul AV, aiolec, wazirx) |
 | `09-preview-whatsapp.png` | 1211×800 | Phone preview of the WhatsApp cover with the DP in place |
 
 Recommended LinkedIn setup: cover `01` + DP `03`.
