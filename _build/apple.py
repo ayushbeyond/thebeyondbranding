@@ -364,14 +364,14 @@ def head(title, desc, site, path, jsonld=None):
   <a class="kn-cell" href="{WA}" target="_blank" rel="noopener">WhatsApp {KCHEV}</a>
   <span class="kprog" aria-hidden="true"></span>
   <button class="kn-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="ksheet"><i></i><i></i></button>
-  <a class="kn-go" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener"><span>Start<span class="kn-x"> a project</span></span>{KCHEV}</a>
+  <a class="kn-go" href="start/"><span>Start<span class="kn-x"> a project</span></span>{KCHEV}</a>
 </header>
 <div class="ksheet" id="ksheet" aria-hidden="true">
   <nav><a href="portfolio.html"><em>01</em>Work</a><a href="websites.html"><em>02</em>Websites</a><a href="services/index.html"><em>03</em>Services</a><a href="{HOME}#about"><em>04</em>About</a><a href="guides/index.html"><em>05</em>Guides</a><a href="templates/index.html"><em>06</em>Kits</a></nav>
-  <div class="ksheet-cta"><a class="kb red" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener">Start a project {KCHEV}</a><a class="kb line" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div>
+  <div class="ksheet-cta"><a class="kb red" href="start/">Start a project {KCHEV}</a><a class="kb line" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div>
   <p class="ksheet-mail"><a href="mailto:ayush@thebeyondbranding.com?subject=New%20project%20enquiry">ayush@thebeyondbranding.com</a></p>
 </div>
-<div class="kdock" aria-label="Quick actions"><a class="kb ink" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener">Start a project {KCHEV}</a><a class="kb wa" href="{WA}" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></div>
+<div class="kdock" aria-label="Quick actions"><a class="kb ink" href="start/">Start a project {KCHEV}</a><a class="kb wa" href="{WA}" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></div>
 <div id="kwipe" aria-hidden="true"></div>
 """
 
@@ -554,7 +554,7 @@ def build_home(projects, site, variant=None, preview=False):
     <h1 class="rv"><span class="ey">Brand, packaging &amp; website design studio</span><span class="hl" data-shine="FAST IDEAS. PREMIUM DESIGN.&#10;ON TIME, EVERY TIME."><span class="r">FAST IDEAS. PREMIUM DESIGN.</span><br><span class="k">ON TIME, EVERY TIME.</span></span></h1>
     <p class="lead rv" style="--d:.12s">{E(HERO_LEAD)}</p>
     <div class="rv" style="--d:.2s">
-      <div class="bbact"><a class="btn fill lg" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener"><span class="ic">{ARROW}</span><span class="tx">Start a project<small>Fixed quote</small></span></a><a class="btn gray lg" href="portfolio.html"><span class="ic">{ARROW}</span><span class="tx">Explore our work</span></a></div>
+      <div class="bbact"><a class="btn fill lg" href="start/"><span class="ic">{ARROW}</span><span class="tx">Start a project<small>Fixed quote</small></span></a><a class="btn gray lg" href="portfolio.html"><span class="ic">{ARROW}</span><span class="tx">Explore our work</span></a></div>
     </div>
     <div class="bbh-row" aria-hidden="true"><div class="trk">{gal_row}</div></div>
     {'<div class="bbtrust rv" style="--d:.3s"><small>Trusted by teams at</small><div class="bblogos">' + logos + '</div></div>' if variant == "A" else ""}
@@ -632,7 +632,7 @@ def build_home(projects, site, variant=None, preview=False):
 <section class="sx" id="about">
   {sec_bar("05", "Founder", '<a href="https://linkedin.com/in/ayush-branding" target="_blank" rel="noopener">LinkedIn ' + KCHEV + '</a>')}
   <div class="sxb sx-pad"><div class="founder2 rv">
-    <div class="ph"><img src="assets/founder-collage.webp" alt="Ayush, founder of Beyond Branding, in a collage of portraits" loading="lazy"></div>
+    <div class="ph"><img src="assets/founder-ayush.jpg" alt="Ayush, founder of Beyond Branding" loading="lazy"></div>
     <div class="copy">
       <div class="eyebrow">Meet the founder</div>
       <q>Fast ideas. Premium design. From one person who answers for all of it.</q>
@@ -683,7 +683,7 @@ def build_home(projects, site, variant=None, preview=False):
       <h1 class="kh-h rv"><span class="sr">Brand, packaging and website design studio. </span><span class="fx r">Fast ideas. Premium design.</span><span class="fx k">On time, every time.</span></h1>
       <div class="kh-body rv" style="--d:.15s">
         <p>{E(HERO_LEAD)}</p>
-        <div class="kh-act"><div class="kh-cta"><a class="kb ink" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener">Start a project {KCHEV}</a><a class="kb line" href="portfolio.html">Explore our work</a></div>
+        <div class="kh-act"><div class="kh-cta"><a class="kb ink" href="start/">Start a project {KCHEV}</a><a class="kb line" href="portfolio.html">Explore our work</a></div>
         <small class="kh-note">Fixed quote before we start</small></div>
       </div>
     </div>
@@ -794,6 +794,104 @@ def build_websites(projects, site, packages):
   <p class="sub s rv">Tell us about your business and what the site needs to do. We'll reply with a direction and a fixed quote.</p>
   <div class="ctas rv"><a class="pill" href="{wa(msg)}" target="_blank" rel="noopener">Message on WhatsApp</a><a class="lk" href="mailto:ayush@thebeyondbranding.com">Email us</a></div>
 </section>
+</main>
+"""
+    return out + footer()
+
+
+START_CSS = r"""
+.st{max-width:1180px;margin:0 auto;padding:clamp(40px,7vw,96px) var(--g,24px) clamp(60px,8vw,110px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+.st-l{position:sticky;top:110px}
+.st-ey{display:inline-flex;align-items:center;gap:10px;font:600 .78rem/1 var(--kt);letter-spacing:.14em;text-transform:uppercase;color:#55534f}
+.st-ey i{width:8px;height:8px;background:var(--k-red)}
+.st h1{font:500 clamp(2.4rem,5vw,4.4rem)/.98 var(--kt);letter-spacing:-.045em;margin:18px 0 18px;color:var(--k-ink)}
+.st h1 span{color:var(--k-red)}
+.st-l p{font:400 1.08rem/1.6 var(--kt);color:#55534f;max-width:40ch}
+.st-alt{margin-top:28px;padding-top:22px;border-top:1px solid var(--k-line);font:400 .95rem/1.6 var(--kt);color:#55534f}
+.st-alt a{color:var(--k-red);font-weight:600}
+.sf{background:var(--k-panel);border-radius:22px;padding:clamp(22px,3.4vw,40px);box-shadow:inset 0 0 0 1px var(--k-line)}
+.sf .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sf label,.sf legend{display:block;font:600 .74rem/1 var(--kt);letter-spacing:.1em;text-transform:uppercase;color:#55534f;margin-bottom:8px}
+.sf .f{margin-bottom:20px}
+.sf input[type=text],.sf input[type=email],.sf input[type=url],.sf select,.sf textarea{width:100%;font:400 1rem/1.4 var(--kt);color:var(--k-ink);background:#fff;border:1px solid var(--k-line);border-radius:12px;padding:13px 14px;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+.sf select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23555' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:38px}
+.sf textarea{min-height:130px;resize:vertical}
+.sf input:focus,.sf select:focus,.sf textarea:focus{outline:none;border-color:var(--k-red);box-shadow:0 0 0 3px rgba(224,32,46,.14)}
+.sf fieldset{border:0;margin:0 0 20px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;font:500 .92rem/1 var(--kt);letter-spacing:0;text-transform:none;color:var(--k-ink);padding:10px 14px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--k-line);transition:all .15s}
+.chips input:checked+span{background:var(--k-ink);color:#fff;box-shadow:none}
+.chips input:focus-visible+span{outline:2px solid var(--k-red);outline-offset:2px}
+.sf .hp{position:absolute;left:-9999px}
+.sf button{display:inline-flex;align-items:center;gap:10px;font:600 .82rem/1 var(--kt);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--k-red);border:0;border-radius:12px;padding:17px 24px;cursor:pointer;transition:background .2s}
+.sf button:hover{background:var(--k-red-d)}
+.sf button[disabled]{opacity:.6;cursor:wait}
+.sf .note{font:400 .85rem/1.5 var(--kt);color:#6b675f;margin-top:14px}
+.sf .err{color:var(--k-red);font:500 .92rem/1.5 var(--kt);margin-top:12px;display:none}
+.st-ok{display:none;text-align:left}
+.st-ok h2{font:500 clamp(1.8rem,3vw,2.6rem)/1.05 var(--kt);letter-spacing:-.035em;margin-bottom:12px}
+.st-ok p{font:400 1.05rem/1.6 var(--kt);color:#55534f;max-width:44ch}
+.sent .sf form{display:none}.sent .st-ok{display:block}
+@media(max-width:860px){.st{grid-template-columns:1fr}.st-l{position:static}.sf .row{grid-template-columns:1fr}}
+"""
+
+FORM_TO = "ayush@thebeyondbranding.com"
+
+
+def build_start(site):
+    """Project enquiry form (start/). Sends via FormSubmit's AJAX endpoint; falls back to a prefilled email."""
+    needs = ["Brand identity", "Website", "Packaging", "Exhibition / event", "Campaign & social", "Brochure / deck", "Not sure yet"]
+    chips = "".join(f'<label><input type="checkbox" name="needs" value="{E(n)}"><span>{E(n)}</span></label>' for n in needs)
+    budgets = ["Under £2,500", "£2,500 – £5,000", "£5,000 – £10,000", "£10,000 – £25,000", "£25,000+", "Not sure yet"]
+    times = ["As soon as possible", "Within a month", "1–3 months", "Just exploring"]
+    opt = lambda xs: "".join(f'<option>{E(x)}</option>' for x in xs)
+    out = head("Start a project | Beyond Branding", "Tell Ayush what you're launching. Brand identity, websites, packaging and campaigns, with a fixed quote before work begins.", site, "start/")
+    out = out.replace("</head>", "<style>" + START_CSS + "</style></head>", 1)
+    out += f"""<main>
+<section class="st" id="st">
+  <div class="st-l">
+    <span class="st-ey"><i></i>Start a project</span>
+    <h1>Tell me what you're <span>launching.</span></h1>
+    <p>A few details and I'll come back with a direction and a fixed quote, agreed before any work begins. Every project is led by me, start to finish.</p>
+    <div class="st-alt">Prefer to talk? <a href="{WA}" target="_blank" rel="noopener">Message me on WhatsApp</a> or email <a href="mailto:{FORM_TO}">{FORM_TO}</a>.</div>
+  </div>
+  <div class="sf">
+    <form id="sform" novalidate>
+      <div class="row"><div class="f"><label for="n">Your name</label><input type="text" id="n" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="e">Email</label><input type="email" id="e" name="email" autocomplete="email" required></div></div>
+      <div class="row"><div class="f"><label for="c">Company</label><input type="text" id="c" name="company" autocomplete="organization"></div>
+      <div class="f"><label for="w">Website (if any)</label><input type="text" id="w" name="website" inputmode="url" placeholder="yourbrand.com"></div></div>
+      <fieldset><legend>What do you need?</legend><div class="chips">{chips}</div></fieldset>
+      <div class="row"><div class="f"><label for="b">Rough budget</label><select id="b" name="budget"><option value="">Select…</option>{opt(budgets)}</select></div>
+      <div class="f"><label for="t">Timeline</label><select id="t" name="timeline"><option value="">Select…</option>{opt(times)}</select></div></div>
+      <div class="f"><label for="m">Tell me about the project</label><textarea id="m" name="message" placeholder="What you're launching, who it's for, and anything you already have." required></textarea></div>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Send enquiry {KCHEV}</button>
+      <p class="note">I reply personally, usually within one working day.</p>
+      <p class="err" id="serr" role="alert"></p>
+    </form>
+    <div class="st-ok" aria-live="polite"><h2>Thanks, that's with me.</h2><p>I'll read it properly and come back with a direction and next steps, usually within one working day. If it's urgent, <a href="{WA}" target="_blank" rel="noopener" style="color:var(--k-red);font-weight:600">message me on WhatsApp</a>.</p></div>
+  </div>
+</section>
+<script>(function(){{
+  var f=document.getElementById('sform'),err=document.getElementById('serr'),btn=f.querySelector('button');
+  function val(n){{var x=f.elements[n];return x?x.value.trim():''}}
+  f.addEventListener('submit',function(ev){{ev.preventDefault();err.style.display='none';
+    if(!val('name')||!/^\\S+@\\S+\\.\\S+$/.test(val('email'))||!val('message')){{err.textContent='Please add your name, a valid email and a few words about the project.';err.style.display='block';return}}
+    if(val('_honey'))return;
+    var needs=[].slice.call(f.querySelectorAll('input[name=needs]:checked')).map(function(x){{return x.value}}).join(', ');
+    var data={{name:val('name'),email:val('email'),company:val('company'),website:val('website'),needs:needs,budget:val('budget'),timeline:val('timeline'),message:val('message'),
+      _subject:'New project enquiry: '+(val('company')||val('name')),_replyto:val('email'),_template:'table',_captcha:'false'}};
+    btn.disabled=true;
+    fetch('https://formsubmit.co/ajax/{FORM_TO}',{{method:'POST',headers:{{'Content-Type':'application/json','Accept':'application/json'}},body:JSON.stringify(data)}})
+      .then(function(r){{return r.json()}}).then(function(j){{if(j&&(j.success===true||j.success==='true')){{document.getElementById('st').classList.add('sent');scrollTo({{top:0,behavior:'smooth'}})}}else throw 0}})
+      .catch(function(){{btn.disabled=false;
+        var body='Name: '+data.name+'\\nCompany: '+data.company+'\\nWebsite: '+data.website+'\\nNeeds: '+needs+'\\nBudget: '+data.budget+'\\nTimeline: '+data.timeline+'\\n\\n'+data.message;
+        err.innerHTML='Something went wrong sending that. <a href="mailto:{FORM_TO}?subject='+encodeURIComponent(data._subject)+'&body='+encodeURIComponent(body)+'" style="color:inherit;text-decoration:underline">Send it by email instead</a>.';err.style.display='block'}});
+  }});
+}})();</script>
 </main>
 """
     return out + footer()
