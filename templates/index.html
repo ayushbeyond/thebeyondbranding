@@ -9,246 +9,341 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Premium Website Templates | Beyond Branding</title>
-<meta name="description" content="Website templates taken from real Beyond Branding client builds. Single-file HTML, no builder, no monthly fees. Buy once, edit, publish.">
+<title>Templates, Sections &amp; Forms for Designers | Beyond Branding Market</title>
+<meta name="description" content="Website templates, sections and forms for designers, developers and studios. Single-file HTML with motion built in. Drop them into client projects and deliver in days.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://thebeyondbranding.com/templates/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Beyond Branding">
 <meta property="og:url" content="https://thebeyondbranding.com/templates/">
-<meta property="og:title" content="Premium Website Templates | Beyond Branding">
-<meta property="og:description" content="Templates taken from real client builds. Single-file HTML, no monthly fees.">
+<meta property="og:title" content="Beyond Branding Market: templates, sections and forms for designers">
+<meta property="og:description" content="Website parts used on real projects. Swap the content and deliver in days.">
 <meta property="og:image" content="https://thebeyondbranding.com/templates/assets/homestay-1.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap">
 <style>
-:root{--bg:#fff;--tile:#F5F5F7;--ink:#1D1D1F;--muted:#6E6E73;--line:#E5E5EA;--dark:#0B0B0C;--red:#D91C2B;--red-h:#B8131F;--r:22px}
+:root{--bg:#fff;--tile:#F5F5F7;--ink:#1D1D1F;--muted:#6E6E73;--line:#E5E5EA;--dark:#0B0B0C;--red:#D91C2B;--red-h:#B8131F;--r:20px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+button{font:inherit;color:inherit}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
 .mono{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 .muted{color:var(--muted)}
 /* header */
-.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.82);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.84);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
-.logo{font-family:Archivo,sans-serif;font-weight:800;letter-spacing:-.01em;font-size:17px}
+.logo{font-family:Archivo,sans-serif;font-weight:800;letter-spacing:-.01em;font-size:17px;white-space:nowrap}
 .logo em{font-style:normal;color:var(--red)}
+.logo .mono{font-size:11px;margin-left:6px;color:var(--muted)}
 .top nav{display:flex;gap:22px;align-items:center;font-size:14px}
 .top nav a.l{color:var(--muted)}.top nav a.l:hover{color:var(--ink)}
-@media (max-width:640px){.top nav a.l{display:none}}
+@media (max-width:700px){.top nav a.l{display:none}}
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--ink);transition:background .2s,color .2s,border-color .2s;cursor:pointer;background:none;font-family:inherit;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--ink);transition:background .2s,color .2s,border-color .2s;cursor:pointer;background:none;color:var(--ink);white-space:nowrap}
 .btn.red{background:var(--red);border-color:var(--red);color:#fff}.btn.red:hover{background:var(--red-h);border-color:var(--red-h)}
 .btn.ink{background:var(--ink);color:#fff}.btn.ink:hover{background:#000}
-.btn.sm{height:38px;padding:0 16px;font-size:14px}
-.btn:not(.red):not(.ink):hover{background:var(--ink);color:#fff}
+.btn.sm{height:36px;padding:0 15px;font-size:13px}
+.btn.ghost{border-color:var(--line)}
+.btn:not(.red):not(.ink):hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 /* hero */
-.hero{padding:clamp(64px,10vw,128px) 0 clamp(40px,6vw,72px)}
-.hero h1{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(2.6rem,7.2vw,5.6rem);line-height:.98;letter-spacing:-.035em;max-width:14ch;margin:18px 0 24px}
+.hero{padding:clamp(56px,9vw,112px) 0 clamp(32px,5vw,56px)}
+.hero h1{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(2.5rem,7vw,5.4rem);line-height:.98;letter-spacing:-.035em;max-width:15ch;margin:18px 0 22px}
 .hero h1 em{font-style:normal;color:var(--red)}
-.hero p.lede{font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--muted);max-width:56ch}
-.ticks{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:14px}
-.ticks span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-right:9px;vertical-align:1px}
-/* featured product */
-.feat{background:var(--dark);color:#F5F5F7;border-radius:calc(var(--r) + 6px);overflow:hidden;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
-.feat .shots{position:relative;background:#16110d;min-height:420px}
-.feat .shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;opacity:0;transition:opacity .6s}
-.feat .shots img.on{opacity:1}
-.feat .dots{position:absolute;left:20px;bottom:18px;display:flex;gap:8px;z-index:2}
-.feat .dots button{width:8px;height:8px;border-radius:50%;border:0;background:rgba(255,255,255,.4);cursor:pointer;padding:0}
-.feat .dots button.on{background:#fff;width:22px;border-radius:8px}
-.feat .info{padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:18px}
-.feat h2{font-family:"Inter Tight",sans-serif;font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.02;letter-spacing:-.03em;font-weight:600}
-.feat .info p{color:#A1A1A6}
-.feat ul{list-style:none;display:grid;gap:8px;font-size:14px;color:#D2D2D7}
-.feat ul li::before{content:"→";color:var(--red);margin-right:10px}
-.feat .tag{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:4px 10px;font-size:11px}
-.feat .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
-.feat .btn:not(.red){border-color:#48484A;color:#fff}.feat .btn:not(.red):hover{background:#fff;color:var(--ink)}
-@media (max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.feat .shots{min-height:0;aspect-ratio:16/10}}
-/* sections */
-section{padding:clamp(64px,9vw,112px) 0}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
-.sh h2{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(2rem,4.4vw,3.2rem);letter-spacing:-.03em;line-height:1.02;max-width:18ch}
-.sh p{max-width:44ch;color:var(--muted)}
-/* catalogue */
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.hero p.lede{font-size:clamp(1.05rem,1.6vw,1.22rem);color:var(--muted);max-width:58ch}
+.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:34px}
+.stats div b{display:block;font-family:"Inter Tight",sans-serif;font-size:34px;letter-spacing:-.03em;line-height:1}
+.stats div span{font-size:13px;color:var(--muted)}
+/* toolbar */
+.bar{position:sticky;top:60px;z-index:20;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px 0}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.seg{display:inline-flex;background:var(--tile);border-radius:999px;padding:4px;gap:2px}
+.seg button{border:0;background:none;padding:8px 15px;border-radius:999px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.seg button i{font-style:normal;font-weight:500;color:var(--muted);margin-left:4px}
+.lic{display:flex;align-items:center;gap:10px;font-size:13px}
+@media (max-width:640px){.bar .wrap{flex-direction:column;align-items:stretch}.seg{overflow-x:auto}.lic{justify-content:space-between}}
+/* grid */
+.cat{padding:32px 0 clamp(64px,8vw,104px)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 @media (max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
-.card{background:var(--tile);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:12px;min-height:300px;position:relative;overflow:hidden}
-.card .sw{height:120px;border-radius:14px;margin:-4px -4px 6px;position:relative;overflow:hidden}
-.card h3{font-family:"Inter Tight",sans-serif;font-size:22px;letter-spacing:-.02em;font-weight:600}
-.card p{font-size:14px;color:var(--muted)}
-.card .soon{position:absolute;top:18px;right:18px;background:#fff;border-radius:999px;padding:4px 10px;font-size:11px}
-.card .btn{margin-top:auto;align-self:flex-start}
-.sw.cafe{background:linear-gradient(135deg,#2f4a3a,#c9b48a)}
-.sw.build{background:linear-gradient(135deg,#1b1f24,#8a8f96)}
-.sw.artist{background:linear-gradient(135deg,#150c06,#e0641e)}
-.sw.persona{background:linear-gradient(135deg,#e9e3da,#a99a86)}
-.sw::after{content:attr(data-n);position:absolute;left:14px;bottom:10px;color:#fff;font-family:Archivo,sans-serif;font-weight:800;font-size:28px;letter-spacing:-.02em;opacity:.92}
-.sw.persona::after{color:#1D1D1F}
-/* pricing */
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media (max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
-.plan{border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px}
-.plan.hi{border-color:var(--ink);box-shadow:0 18px 50px -30px rgba(0,0,0,.35)}
-.plan .price{font-family:"Inter Tight",sans-serif;font-size:44px;font-weight:600;letter-spacing:-.03em;line-height:1}
-.plan .price small{font-size:15px;color:var(--muted);font-weight:500;letter-spacing:0}
-.plan ul{list-style:none;display:grid;gap:9px;font-size:14px}
-.plan ul li{padding-left:22px;position:relative}
-.plan ul li::before{content:"";position:absolute;left:0;top:7px;width:10px;height:6px;border-left:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(-45deg)}
-.plan .btn{margin-top:auto}
-.note{margin-top:18px;font-size:14px;color:var(--muted)}
-/* included */
-.inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-.inc div{background:#fff;padding:26px}
-.inc b{display:block;font-family:"Inter Tight",sans-serif;font-size:18px;margin-bottom:6px;letter-spacing:-.01em}
-.inc span{font-size:14px;color:var(--muted)}
-@media (max-width:800px){.inc{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
+.item{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;transition:box-shadow .25s,transform .25s}
+.item:hover{box-shadow:0 22px 50px -30px rgba(0,0,0,.35);transform:translateY(-2px)}
+.item.big{grid-column:span 2}
+@media (max-width:1000px){.item.big{grid-column:span 2}}
+@media (max-width:620px){.item.big{grid-column:auto}}
+.thumb{position:relative;aspect-ratio:16/10;background:var(--tile);overflow:hidden;border-bottom:1px solid var(--line)}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
+.item:hover .thumb img{transform:scale(1.03)}
+.kind{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);border-radius:999px;padding:5px 10px;font-size:10.5px}
+.kind.t{background:var(--red);color:#fff}
+.flag{position:absolute;top:12px;right:12px;background:var(--ink);color:#fff;border-radius:999px;padding:5px 10px;font-size:10.5px}
+.body{padding:20px 20px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.body h3{font-family:"Inter Tight",sans-serif;font-size:21px;letter-spacing:-.02em;font-weight:600;line-height:1.15}
+.body h3 small{display:block;font-family:Inter,sans-serif;font-size:13px;letter-spacing:0;font-weight:500;color:var(--muted);margin-top:3px}
+.body p{font-size:14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:#3a3a3c}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px}
+.price{font-family:"Inter Tight",sans-serif;font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1}
+.price small{font-family:Inter,sans-serif;font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0;margin-left:4px}
+.foot .acts{display:flex;gap:8px}
+/* bundles */
+section{padding:clamp(64px,8vw,104px) 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.sh h2{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(2rem,4.2vw,3.1rem);letter-spacing:-.03em;line-height:1.02;max-width:18ch}
+.sh p{max-width:46ch;color:var(--muted)}
+.bundles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.bundles{grid-template-columns:minmax(0,1fr)}}
+.bun{border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px;background:var(--tile)}
+.bun.hi{background:var(--dark);color:#F5F5F7}
+.bun.hi .muted{color:#A1A1A6}
+.bun .p{font-family:"Inter Tight",sans-serif;font-size:46px;font-weight:600;letter-spacing:-.03em;line-height:1}
+.bun .p s{font-size:18px;color:var(--muted);margin-left:8px;font-weight:500}
+.bun ul{list-style:none;display:grid;gap:8px;font-size:14px}
+.bun ul li{padding-left:22px;position:relative}
+.bun ul li::before{content:"";position:absolute;left:0;top:7px;width:10px;height:6px;border-left:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(-45deg)}
+.bun .btn{margin-top:auto;align-self:flex-start}
+.bun.hi .btn:not(.red){border-color:#48484A;color:#fff}
+/* licence + included */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+.lc{border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.lc h3{font-family:"Inter Tight",sans-serif;font-size:24px;letter-spacing:-.02em;margin:8px 0 6px}
+.lc ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:14px}
+.lc li::before{content:"→ ";color:var(--red)}
+.inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:16px}
+.inc div{background:#fff;padding:22px}
+.inc b{display:block;font-family:"Inter Tight",sans-serif;font-size:17px;margin-bottom:6px}
+.inc span{font-size:13.5px;color:var(--muted)}
+@media (max-width:900px){.inc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.inc{grid-template-columns:minmax(0,1fr)}}
 /* faq */
 .faq{max-width:820px}
 .faq details{border-bottom:1px solid var(--line);padding:20px 0}
 .faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";color:var(--red);font-size:22px;line-height:1}
 .faq details[open] summary::after{content:"–"}
 .faq p{margin-top:10px;color:var(--muted);max-width:66ch}
-/* cta */
-.end{background:var(--tile);border-radius:calc(var(--r) + 6px);padding:clamp(36px,6vw,72px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.end h2{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.03em;line-height:1.05;max-width:20ch}
+.end{background:var(--tile);border-radius:calc(var(--r) + 6px);padding:clamp(32px,6vw,64px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.end h2{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.03em;line-height:1.05;max-width:22ch}
 footer{padding:40px 0 60px;font-size:13px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.empty{display:none}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="logo" href="../index.html">BEYOND<em>BRANDING</em> <span class="mono muted" style="font-size:11px;margin-left:6px">Templates</span></a>
-  <nav><a class="l" href="#catalogue">Templates</a><a class="l" href="#licences">Licences</a><a class="l" href="#faq">FAQ</a><a class="btn ink sm" href="#featured">Browse</a></nav>
+  <a class="logo" href="../index.html">BEYOND<em>BRANDING</em><span class="mono">Market</span></a>
+  <nav><a class="l" href="#catalogue">Catalogue</a><a class="l" href="#bundles">Bundles</a><a class="l" href="#licence">Licence</a><a class="l" href="#faq">FAQ</a><a class="btn ink sm" href="#bundles">All-access</a></nav>
 </div></header>
 
 <main>
   <div class="hero"><div class="wrap">
-    <span class="mono" style="color:var(--red)">Beyond Branding · Templates</span>
-    <h1>Studio-grade websites, <em>ready today.</em></h1>
-    <p class="lede">Each template is taken from a website we built for a real client, then rebuilt with new content so anyone can use it. You get one HTML file, no page builder and no monthly fees. Buy it once, put in your own photos and text, and publish it anywhere.</p>
-    <div class="ticks"><span>Single-file HTML</span><span>Scroll motion built in</span><span>Mobile-first</span><span>Free hosting guide</span></div>
+    <span class="mono" style="color:var(--red)">For designers, developers &amp; studios</span>
+    <h1>Ship premium client sites <em>in days.</em></h1>
+    <p class="lede">Full templates, ready-made sections and working forms, all already used on real projects. Each one is plain HTML, CSS and JavaScript with the motion already built in, so you can drop it into your next client site, swap the content and deliver.</p>
+    <div class="stats" id="stats"></div>
   </div></div>
 
-  <div class="wrap" id="featured">
-    <article class="feat">
-      <div class="shots" id="shots">
-        <img class="on" src="assets/homestay-1.webp" alt="Linden House template, hero section" width="1440" height="900">
-        <img src="assets/homestay-2.webp" alt="Linden House template, illustrated neighbourhood map with host's picks" width="1440" height="900" loading="lazy">
-        <img src="assets/homestay-3.webp" alt="Linden House template, scroll-driven coffee brew guide" width="1440" height="900" loading="lazy">
-        <div class="dots" role="tablist" aria-label="Preview"><button class="on" aria-label="Hero"></button><button aria-label="Map"></button><button aria-label="Brew guide"></button></div>
-      </div>
-      <div class="info">
-        <div><span class="tag mono">New</span> <span class="mono" style="color:#A1A1A6;margin-left:8px">Homestay · Airbnb · Boutique stay</span></div>
-        <h2>Linden House</h2>
-        <p>A homestay website made to get direct bookings. Guests message you on WhatsApp, so you don't have to rely only on Airbnb.</p>
-        <ul>
-          <li>Illustrated neighbourhood map with the host's favourite spots</li>
-          <li>Swipeable room-by-room photo gallery with full-screen view</li>
-          <li>Enquiry form that opens WhatsApp with the guest's message filled in</li>
-          <li>Host story, house rules and FAQ sections</li>
-          <li>A scroll-animated "house ritual" guide (a coffee guide in the demo)</li>
-        </ul>
-        <div class="actions">
-          <button class="btn red" data-buy="homestay-personal">Buy · $49</button>
-          <a class="btn" href="demos/homestay/" target="_blank" rel="noopener">Live demo ↗</a>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  <section id="catalogue"><div class="wrap">
-    <div class="sh"><h2>More templates coming soon.</h2><p>New templates are taken from websites we've already built for clients. Tap "Notify me" and we'll WhatsApp you when the one you want is ready.</p></div>
-    <div class="grid">
-      <div class="card"><div class="sw cafe" data-n="Café"></div><span class="soon mono">Soon</span><h3>Neighbourhood Café</h3><p>Menu, events, opening hours and a page that tells the café's story. For cafés, bakeries and small restaurants.</p><button class="btn sm" data-notify="Café template">Notify me</button></div>
-      <div class="card"><div class="sw build" data-n="Build"></div><span class="soon mono">Soon</span><h3>Fit-out &amp; Construction</h3><p>Project case studies, a services overview and a quote form. For contractors and architects.</p><button class="btn sm" data-notify="Construction template">Notify me</button></div>
-      <div class="card"><div class="sw artist" data-n="Live"></div><span class="soon mono">Soon</span><h3>Live Artist</h3><p>Dark theme with shows, a video reel and a booking form. For singers, DJs and bands.</p><button class="btn sm" data-notify="Live artist template">Notify me</button></div>
-      <div class="card"><div class="sw persona" data-n="Persona"></div><span class="soon mono">Soon</span><h3>Personal Brand</h3><p>A personal site for consultants, strategists and coaches, built to bring in clients.</p><button class="btn sm" data-notify="Personal brand template">Notify me</button></div>
+  <div class="bar"><div class="wrap">
+    <div class="seg" role="group" aria-label="Filter" id="filters">
+      <button aria-pressed="true" data-f="all">All</button>
+      <button aria-pressed="false" data-f="template">Templates</button>
+      <button aria-pressed="false" data-f="section">Sections</button>
+      <button aria-pressed="false" data-f="form">Forms</button>
     </div>
+    <div class="lic"><span class="muted">Licence</span>
+      <div class="seg" role="group" aria-label="Licence" id="licseg">
+        <button aria-pressed="true" data-l="single">Single project</button>
+        <button aria-pressed="false" data-l="studio">Studio · unlimited</button>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="cat" id="catalogue"><div class="wrap"><div class="grid" id="grid"></div></div></div>
+
+  <section id="bundles" style="background:#FAFAFA;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+    <div class="sh"><h2>Bundles for people who build a lot.</h2><p>Buy everything in a category for much less than buying each item. Bundles come with the Studio licence, so you can use them on as many client projects as you like.</p></div>
+    <div class="bundles" id="bundlegrid"></div>
   </div></section>
 
-  <section style="padding-top:0"><div class="wrap">
-    <div class="sh"><h2>What you get.</h2></div>
+  <section id="licence"><div class="wrap">
+    <div class="sh"><h2>Simple licences.</h2><p>Every item comes with two licence options. Switch between them at the top of the catalogue and the prices update.</p></div>
+    <div class="two">
+      <div class="lc"><span class="mono muted">Single project</span><h3>One website.</h3><p class="muted">For your own site or one client project.</p><ul><li>Use it on 1 live website</li><li>Change anything you like</li><li>Free updates to that item</li></ul></div>
+      <div class="lc"><span class="mono" style="color:var(--red)">Studio · unlimited</span><h3>Every client project.</h3><p class="muted">For freelancers and agencies who'll reuse it again and again.</p><ul><li>Unlimited client websites</li><li>No credit required</li><li>Priority email support</li></ul></div>
+    </div>
     <div class="inc">
-      <div><b>The website file</b><span>One index.html with everything inside. No build tools to learn.</span></div>
-      <div><b>Placeholder images</b><span>Each photo is labelled with its file name and size, so you just replace it with your own.</span></div>
-      <div><b>Setup guide</b><span>Step-by-step guide to changing the text, colours and contact links, then publishing free on Netlify, Vercel or GitHub Pages.</span></div>
-      <div><b>Motion included</b><span>Smooth scrolling and scroll animations work as soon as you open it. Nothing to install.</span></div>
-      <div><b>Search-ready</b><span>Page titles, link previews for social sharing and accessible, well-structured code.</span></div>
-      <div><b>Free updates</b><span>Bug fixes and improvements for that template, at no extra cost.</span></div>
+      <div><b>Plain code</b><span>HTML, CSS and vanilla JavaScript. No framework or build step, so it works in any stack.</span></div>
+      <div><b>Motion included</b><span>Scroll effects and micro-interactions are already built in, and they respect reduced-motion settings.</span></div>
+      <div><b>Documented</b><span>A README for every item covering what to edit, the colour settings and where to put your content.</span></div>
+      <div><b>Accessible</b><span>Clean structure, keyboard support, ARIA labels and layouts tuned for mobile first.</span></div>
     </div>
-  </div></section>
-
-  <section id="licences" style="padding-top:0"><div class="wrap">
-    <div class="sh"><h2>Choose a licence.</h2><p>Prices are per template. The licence only covers the website files. Your own photos and content stay yours.</p></div>
-    <div class="plans">
-      <div class="plan"><span class="mono muted">Personal</span><div class="price">$49 <small>one-time</small></div><p class="muted">For your own business, on one website.</p><ul><li>1 live website</li><li>Setup guide</li><li>Free updates</li></ul><button class="btn" data-buy="homestay-personal">Buy Personal</button></div>
-      <div class="plan hi"><span class="mono" style="color:var(--red)">Done for you</span><div class="price">$199 <small>one-time</small></div><p class="muted">We set it up with your photos, text and domain, then launch it.</p><ul><li>Personal licence included</li><li>Your content and brand colours added</li><li>Connected to your domain and launched</li><li>Live within 5 working days</li></ul><button class="btn red" data-buy="homestay-setup">Get it set up</button></div>
-      <div class="plan"><span class="mono muted">Commercial</span><div class="price">$129 <small>one-time</small></div><p class="muted">For freelancers and agencies building sites for clients.</p><ul><li>Up to 5 client websites</li><li>Removing the template credit is allowed</li><li>Priority email support</li></ul><button class="btn" data-buy="homestay-commercial">Buy Commercial</button></div>
-    </div>
-    <p class="note">Paying from India? UPI and Indian cards work too. Tap any buy button and we'll send you a payment link.</p>
   </div></section>
 
   <section id="faq" style="padding-top:0"><div class="wrap">
     <div class="sh"><h2>Questions.</h2></div>
     <div class="faq">
-      <details><summary>Do I need to know how to code?</summary><p>No. You change words, photos and links in one file, and the guide shows you exactly where each one is. If you'd rather not touch it at all, choose Done for you.</p></details>
-      <details><summary>Where can I host it?</summary><p>Anywhere that hosts a basic website. Netlify, Vercel and GitHub Pages are free and the guide covers all three. It also works on cPanel hosting, or embedded in Wix or Squarespace.</p></details>
-      <details><summary>How do I receive the files?</summary><p>Straight after payment, you get a download link for a ZIP with the template, the placeholder images, the setup guide and your licence.</p></details>
-      <details><summary>Can I resell the template?</summary><p>No. You can build websites with it, but you can't sell or give away the template files, on their own or changed.</p></details>
-      <details><summary>Refunds?</summary><p>Because the files download instantly, all sales are final. If something doesn't work as shown in the live demo, we'll fix it.</p></details>
+      <details><summary>Can I use these for client work?</summary><p>Yes, that's what they're made for. A Single project licence covers one client website. A Studio licence covers as many as you like.</p></details>
+      <details><summary>Will sections work in my existing site?</summary><p>Yes. Each section is self-contained: one block of HTML with its own styles and script, and nothing else to install. Paste it into a static site, WordPress (custom HTML), Webflow (embed) or a React or Next.js component.</p></details>
+      <details><summary>How do I get the files?</summary><p>After you pay, you get a ZIP with the code, labelled placeholder images, a README and your licence.</p></details>
+      <details><summary>Can I resell them?</summary><p>No. You can build websites with them, but you can't resell or share the files themselves, or include them in another template product.</p></details>
+      <details><summary>Paying from India?</summary><p>UPI and Indian cards work. Tap any buy button and we'll send you a payment link.</p></details>
+      <details><summary>Refunds?</summary><p>Because the files download instantly, all sales are final. If something doesn't work the way the preview shows, we'll fix it.</p></details>
     </div>
   </div></section>
 
   <div class="wrap" style="margin-bottom:40px"><div class="end">
-    <h2>Need something that's only yours?</h2>
-    <a class="btn ink" href="https://wa.me/19108301588?text=Hi%20Ayush%2C%20I%20would%20like%20a%20custom%20website." target="_blank" rel="noopener">Start a custom project</a>
+    <h2>Want to sell your own templates here?</h2>
+    <a class="btn ink" href="https://wa.me/19108301588?text=Hi%20Ayush%2C%20I%27d%20like%20to%20sell%20templates%20on%20Beyond%20Branding%20Market." target="_blank" rel="noopener">Apply as a creator</a>
   </div></div>
 </main>
 
-<footer><div class="wrap"><span>© <span id="yr"></span> Beyond Branding Media</span><span><a href="../index.html">Studio</a> · <a href="../portfolio.html">Work</a> · <a href="mailto:ayush@beyondbranding.media">ayush@beyondbranding.media</a></span></div></footer>
+<footer><div class="wrap"><span>© <span id="yr"></span> Beyond Branding Media</span><span><a href="../index.html">Studio</a> · <a href="mailto:ayush@beyondbranding.media">ayush@beyondbranding.media</a></span></div></footer>
 
 <script>
-/* ===== Checkout links =====
-   Paste your Lemon Squeezy / Gumroad / Razorpay links here when they are ready.
-   While a link is empty, the button opens WhatsApp with the order filled in. */
-var CHECKOUT = {
-  "homestay-personal":   "",
-  "homestay-commercial": "",
-  "homestay-setup":      ""
-};
-var ORDER = {
-  "homestay-personal":   "the Linden House homestay template (Personal licence, $49)",
-  "homestay-commercial": "the Linden House homestay template (Commercial licence, $129)",
-  "homestay-setup":      "the Linden House template, Done for you ($199)"
-};
+/* =========================================================
+   CATALOGUE: edit items here.
+   price = Single project price in USD. Studio price is worked out automatically.
+   checkout = paste a Lemon Squeezy / Gumroad link per licence when ready;
+   while it's empty, the Buy button opens WhatsApp with the order filled in.
+   ========================================================= */
 var WA = "19108301588";
+var ITEMS = [
+  {id:"linden", type:"template", big:true, name:"Linden", sub:"Homestay & boutique stay", price:49, img:"assets/homestay-1.webp", demo:"demos/homestay/", flag:"Bestseller",
+   desc:"A one-page site that brings a stay direct bookings: an illustrated neighbourhood map, a swipeable room gallery, the host's story, house rules and a WhatsApp enquiry form.",
+   tags:["Single file","Lenis scroll","SVG map","WhatsApp form","9 sections"]},
+  {id:"ferro", type:"template", name:"Ferro", sub:"Construction & fit-out", price:59, img:"assets/items/tpl-ferro.webp",
+   desc:"Bold industrial layout with project cards, team bios, a brief-to-handover process and a multi-step project brief form.",
+   tags:["Multi-page","Project pages","Brief form"]},
+  {id:"encore", type:"template", name:"Encore", sub:"Musician & live performer", price:39, img:"assets/items/tpl-encore.webp",
+   desc:"Dark, stage-lit site with a cinematic hero, the artist's story, video session reels and an event booking form.",
+   tags:["Dark theme","Video reels","Booking form"]},
+  {id:"margin", type:"template", name:"Margin", sub:"Consultant & advisory", price:49, img:"assets/items/tpl-margin.webp",
+   desc:"Editorial site for consultants: a problem explainer, a three-step offer, tiered pricing with a currency switcher, a founder note, an FAQ and a lead form.",
+   tags:["Editorial","Pricing tiers","Lead form"]},
+
+  {id:"sec-map", type:"section", name:"Illustrated neighbourhood map", price:19, img:"assets/items/sec-map.webp", flag:"Popular",
+   desc:"Hand-drawn SVG map with numbered pins, a walking route and a tabbed list of places. Tap a row and its pin lights up.",
+   tags:["SVG","Tabs","Interactive"]},
+  {id:"sec-ritual", type:"section", name:"Scroll-driven step guide", price:19, img:"assets/items/sec-ritual.webp",
+   desc:"Pinned section where an SVG illustration animates step by step as you scroll, with a built-in countdown timer. Good for how-tos and rituals.",
+   tags:["Scroll animation","SVG","Timer"]},
+  {id:"sec-calc", type:"section", name:"Live calculator", price:19, img:"assets/items/sec-calc.webp",
+   desc:"Visitors enter their own numbers and the results update instantly. Nothing leaves the browser. Swap in your own formulas.",
+   tags:["Calculator","No backend"]},
+  {id:"sec-gallery", type:"section", name:"Swipe gallery + lightbox", price:12, img:"assets/items/sec-gallery.webp",
+   desc:"A horizontal photo strip with captions, full-screen lightbox, keyboard and swipe controls, and a counter.",
+   tags:["Gallery","Lightbox","Touch"]},
+  {id:"sec-host", type:"section", name:"Founder story + polaroid stack", price:12, img:"assets/items/sec-host.webp",
+   desc:"Story block with parallax polaroids, a rotating text badge and a profile card with stats.",
+   tags:["Parallax","About"]},
+  {id:"sec-pricing", type:"section", name:"Pricing tiers + currency switch", price:15, img:"assets/items/sec-pricing.webp",
+   desc:"Three pricing tiers with a highlighted middle plan, struck-through original prices and a USD/AED/GBP/EUR switcher.",
+   tags:["Pricing","Currency"]},
+  {id:"sec-matrix", type:"section", name:"Animated 2×2 explainer", price:15, img:"assets/items/sec-matrix.webp",
+   desc:"Items slide into the four quadrants of a 2×2 grid, with a replay button. A clear way to explain any framework.",
+   tags:["Animation","Explainer"]},
+  {id:"sec-team", type:"section", name:"Team bios", price:12, img:"assets/items/sec-team.webp",
+   desc:"Large name cards with portraits, skill chips and LinkedIn links, followed by a full-width stat.",
+   tags:["Team","Stats"]},
+  {id:"sec-reels", type:"section", name:"Video reel cards", price:12, img:"assets/items/sec-reels.webp",
+   desc:"Portrait video cards with play buttons and duration labels, laid out as a swipeable reel row.",
+   tags:["Video","Swipe"]},
+  {id:"sec-process", type:"section", name:"Process list", price:9, img:"assets/items/sec-process.webp",
+   desc:"Large-type steps (understand, plan, build, deliver), each with tag chips that come in as you scroll.",
+   tags:["Process","Typography"]},
+  {id:"sec-steps", type:"section", name:"Three-step offer", price:9, img:"assets/items/sec-steps.webp",
+   desc:"You share, we analyse, you receive: a clear offer laid out in three columns, with a decisions list underneath.",
+   tags:["Offer","Editorial"]},
+  {id:"sec-promises", type:"section", name:"Icon promise row", price:6, img:"assets/items/sec-promises.webp",
+   desc:"Five animated line icons, each with a short promise. A quick way to build trust near the top of a page.",
+   tags:["Icons","Trust"]},
+
+  {id:"frm-brief", type:"form", name:"Multi-step project brief", price:19, img:"assets/items/frm-brief.webp", flag:"New",
+   desc:"Clickable option tiles, a progress bar and checks at each step. It finishes with a summary sent by email or WhatsApp.",
+   tags:["Multi-step","Validation"]},
+  {id:"frm-whatsapp", type:"form", name:"WhatsApp enquiry form", price:15, img:"assets/items/frm-whatsapp.webp",
+   desc:"Turns the visitor's answers into a neat message and opens WhatsApp. No backend needed. Comes with an FAQ beside it.",
+   tags:["WhatsApp","No backend","FAQ"]},
+  {id:"frm-booking", type:"form", name:"Event booking form", price:12, img:"assets/items/frm-booking.webp",
+   desc:"Event-type chips, date and venue fields and a short brief, next to a list of services.",
+   tags:["Booking","Dark theme"]},
+  {id:"frm-lead", type:"form", name:"FAQ + lead capture", price:9, img:"assets/items/sec-faq.webp",
+   desc:"An accordion FAQ followed by a lead form with a service dropdown.",
+   tags:["FAQ","Lead form"]}
+];
+var BUNDLES = [
+  {id:"pack-sections", name:"Section pack", price:99, desc:"Every section, now and in the future.", list:["All 12 sections","Studio licence","Future sections free"]},
+  {id:"pack-all", name:"All-access", price:199, hi:true, desc:"Everything in the catalogue, including all future releases.", list:["4 templates + 12 sections + 4 forms","Studio licence","Every future release","Priority support"]},
+  {id:"pack-forms", name:"Form pack", price:39, desc:"All four working forms.", list:["All 4 forms","Studio licence","Future forms free"]}
+];
+var CHECKOUT = {}; /* e.g. CHECKOUT["linden-single"]="https://...lemonsqueezy.com/checkout/..." */
+
+var lic="single", filter="all";
+function studio(p){ return Math.ceil(p*2.5/10)*10-1; }
+function priceOf(it){ return lic==="studio" ? studio(it.price) : it.price; }
+function money(n){ return "$"+n; }
 function wa(msg){ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank","noopener"); }
-document.querySelectorAll("[data-buy]").forEach(function(b){
-  b.addEventListener("click",function(){
-    var k=b.getAttribute("data-buy"), url=CHECKOUT[k];
-    try{ gtag("event","begin_checkout",{item_id:k}); }catch(e){}
-    if(url){ window.location.href=url; } else { wa("Hi Ayush, I'd like to buy "+ORDER[k]+". Please send me the payment link."); }
+function buy(key,label){
+  try{ gtag("event","begin_checkout",{item_id:key}); }catch(e){}
+  if(CHECKOUT[key]) location.href=CHECKOUT[key];
+  else wa("Hi Ayush, I'd like to buy "+label+". Please send me the payment link.");
+}
+var KIND={template:"Template",section:"Section",form:"Form"};
+function render(){
+  var g=document.getElementById("grid"); g.innerHTML="";
+  ITEMS.filter(function(it){ return filter==="all"||it.type===filter; }).forEach(function(it){
+    var big = it.big && filter!=="section" && filter!=="form";
+    var el=document.createElement("article"); el.className="item"+(big?" big":"");
+    el.innerHTML=
+      '<div class="thumb"><img src="'+it.img+'" alt="'+it.name+' preview" loading="lazy" width="1200" height="750">'+
+        '<span class="kind mono'+(it.type==="template"?" t":"")+'">'+KIND[it.type]+'</span>'+(it.flag?'<span class="flag mono">'+it.flag+'</span>':'')+'</div>'+
+      '<div class="body"><h3>'+it.name+(it.sub?'<small>'+it.sub+'</small>':'')+'</h3><p>'+it.desc+'</p>'+
+        '<div class="tags">'+it.tags.map(function(t){return "<span>"+t+"</span>";}).join("")+'</div>'+
+        '<div class="foot"><span class="price">'+money(priceOf(it))+'<small>'+(lic==="studio"?"studio":"one project")+'</small></span><span class="acts">'+
+          (it.demo?'<a class="btn sm ghost" href="'+it.demo+'" target="_blank" rel="noopener">Demo ↗</a>':'')+
+          '<button class="btn sm red" type="button">Buy</button></span></div></div>';
+    el.querySelector(".btn.red").addEventListener("click",function(){
+      buy(it.id+"-"+lic, "the "+it.name+" "+KIND[it.type].toLowerCase()+" ("+(lic==="studio"?"Studio licence":"Single project licence")+", "+money(priceOf(it))+")");
+    });
+    g.appendChild(el);
   });
-});
-document.querySelectorAll("[data-notify]").forEach(function(b){
-  b.addEventListener("click",function(){ wa("Hi Ayush, please notify me when the "+b.getAttribute("data-notify")+" is ready."); });
-});
-/* featured preview slideshow */
-(function(){
-  var imgs=[].slice.call(document.querySelectorAll("#shots img")), dots=[].slice.call(document.querySelectorAll("#shots .dots button")), i=0, t;
-  function go(n){ imgs[i].classList.remove("on"); dots[i].classList.remove("on"); i=n; imgs[i].classList.add("on"); dots[i].classList.add("on"); }
-  function auto(){ clearInterval(t); t=setInterval(function(){ go((i+1)%imgs.length); },3800); }
-  dots.forEach(function(d,n){ d.addEventListener("click",function(){ go(n); auto(); }); });
-  if(!matchMedia("(prefers-reduced-motion: reduce)").matches) auto();
-})();
+}
+function renderBundles(){
+  var g=document.getElementById("bundlegrid"), worth={};
+  worth["pack-sections"]=ITEMS.filter(function(i){return i.type==="section";}).reduce(function(a,i){return a+studio(i.price);},0);
+  worth["pack-forms"]=ITEMS.filter(function(i){return i.type==="form";}).reduce(function(a,i){return a+studio(i.price);},0);
+  worth["pack-all"]=ITEMS.reduce(function(a,i){return a+studio(i.price);},0);
+  BUNDLES.forEach(function(b){
+    var el=document.createElement("div"); el.className="bun"+(b.hi?" hi":"");
+    el.innerHTML='<span class="mono'+(b.hi?'" style="color:#FF5A66"':' muted"')+'>'+b.name+'</span><div class="p">'+money(b.price)+'<s>'+money(worth[b.id])+'</s></div><p class="muted">'+b.desc+'</p><ul>'+b.list.map(function(l){return "<li>"+l+"</li>";}).join("")+'</ul><button class="btn '+(b.hi?"red":"ink")+'" type="button">Get '+b.name+'</button>';
+    el.querySelector("button").addEventListener("click",function(){ buy(b.id,"the "+b.name+" bundle ("+money(b.price)+")"); });
+    g.appendChild(el);
+  });
+}
+function counts(){
+  var c={template:0,section:0,form:0}; ITEMS.forEach(function(i){c[i.type]++;});
+  document.getElementById("stats").innerHTML='<div><b>'+c.template+'</b><span>Templates</span></div><div><b>'+c.section+'</b><span>Sections</span></div><div><b>'+c.form+'</b><span>Forms</span></div><div><b>$6</b><span>Prices from</span></div>';
+  document.querySelectorAll("#filters button").forEach(function(b){ var f=b.dataset.f; if(f!=="all") b.innerHTML=b.textContent+"<i>"+c[f]+"</i>"; });
+}
+function seg(id,attr,cb){
+  document.querySelectorAll("#"+id+" button").forEach(function(b){
+    b.addEventListener("click",function(){
+      document.querySelectorAll("#"+id+" button").forEach(function(x){x.setAttribute("aria-pressed","false");});
+      b.setAttribute("aria-pressed","true"); cb(b.dataset[attr]); render();
+    });
+  });
+}
+seg("filters","f",function(v){filter=v;});
+seg("licseg","l",function(v){lic=v;});
+counts(); render(); renderBundles();
 document.getElementById("yr").textContent=new Date().getFullYear();
 </script>
 </body>
