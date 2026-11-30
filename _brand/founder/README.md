@@ -27,9 +27,11 @@ This folder starts with `_`, so GitHub Pages (Jekyll) does not publish it on the
 | `08-whatsapp-cover.png` | 2422×1362 | WhatsApp Business cover (16:9 upload). Text sits in crop-safe zones: left column and centre-top, clear of the centred DP; the app trims about 10% off the top and bottom |
 | `10-linkedin-cover-light-logos.png` | 4752×1188 | Light LinkedIn cover with one quiet row of client logos (Radisson, Marriott, Dubai Media Office, wazirx, ESPERTI): one headline, three text levels, one alignment line |
 | `11-linkedin-cover-global.png` | 4752×1188 | **Current pick.** Headline "Fast ideas. Premium design." as the expertise, founder-led + global regions as the label, non-hospitality logo strip at 38% opacity (Dubai Media Office, ESPERTI, Soul AV, aiolec, wazirx) |
+| `12-dp-red-pop.png` | 1080×1080 | **Recommended DP.** Red portrait (photo 10) cut out, high-contrast black & white with a cream sticker outline on brand red and halftone dots. Stands out at small sizes |
+| `13-dp-paper-red.png` | 1080×1080 | DP alternative: same cutout on paper beige with a red block |
 | `09-preview-whatsapp.png` | 1211×800 | Phone preview of the WhatsApp cover with the DP in place |
 
-Recommended LinkedIn setup: cover `01` + DP `03`.
+Recommended LinkedIn setup: cover `11` (global) + DP `12` (red pop). Profile copy is in `COPY.md`.
 
 ## Brand system
 

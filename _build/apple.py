@@ -36,10 +36,10 @@ GRID = ["marriott-indore", "valdaria", "doubletree-by-hilton", "indian-kawfee-co
         "tara-and-tot", "dhanraj-jain-jewellers", "xess", "colorado-windows-direct", "overcmr", "pride-of-cows"]
 
 WHY = [
-    ("lead", "A senior lead on every project.", "The person who pitches your project is the person who designs it. No hand-offs to juniors."),
-    ("tag", "Prices you can see before you ask.", "Every service has a published starting price. Your quote is agreed before any work begins."),
-    ("bolt", "Days, not months.", "A dedicated production team behind every project means premium work at a pace that suits launches."),
-    ("globe", "One studio. Three cities.", "London, Dubai and Mumbai, working with clients across the UK, US, Middle East and India."),
+    ("lead", "Founder-led, start to finish.", "The person you brief is the person who designs it. I lead every project myself. No account managers, no hand-offs."),
+    ("tag", "A fixed quote within 24 hours.", "Tell me what you're launching. You get a clear scope and one fixed price before any work begins."),
+    ("bolt", "Days, not months.", "Fast ideas, premium finish. A small production team behind me means launch pace without cutting corners."),
+    ("globe", "UK office. Global clients.", "Working with founders across the UK, Ireland, Europe, the US and the Middle East, on UK hours."),
     ("layers", "From print to pixels.", "Identity, packaging, exhibitions and websites under one roof, so everything looks like one brand."),
     ("chat", "One message away.", "No forms that disappear. Send a WhatsApp and talk to the person doing the work."),
 ]
@@ -51,17 +51,16 @@ ICONS = {
     "layers": '<path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/>',
     "chat": '<path d="M4 5h16v11H9l-5 4V5z"/>',
 }
-SERVICES = [("identity", "Brand Identity", "Logo, type, colour and guidelines.", "$500"),
-            ("packaging", "Packaging", "From one product to a full range.", "$400"),
-            ("web", "Websites", "Landing pages to full sites, built in-house.", "$800"),
-            ("events", "Exhibitions & Events", "Booths, stages and conference graphics.", "$800"),
-            ("campaigns", "Campaigns & Social", "Print, digital ads and social systems.", "$150"),
-            ("collateral", "Brochures", "Catalogues, profiles and sales decks.", "$400")]
+SERVICES = [("identity", "Brand Identity", "Logo, type, colour and guidelines.", "1–2 weeks"),
+            ("web", "Websites", "Landing pages to full sites, built in-house.", "1–3 weeks"),
+            ("packaging", "Packaging", "From one product to a full range.", "1–2 weeks"),
+            ("events", "Exhibitions & Events", "Booths, stages and conference graphics.", "Launch-ready"),
+            ("campaigns", "Campaigns & Social", "Print, digital ads and social systems.", "Ongoing"),
+            ("collateral", "Brochures", "Catalogues, profiles and sales decks.", "1 week")]
 SVC_PAGE = {"identity": "services/brand-identity-design/index.html", "packaging": "services/packaging-design/index.html", "web": "services/website-design/index.html"}
 # (file, alt, optical height in px). Tight-cropped copies of BEYONDCLIENTS-0x.svg, plus ESPERTI and Soul AV.
-LOGOS = [("client-marriott.svg", "Marriott", 22), ("client-dubai-media-office.svg", "Government of Dubai Media Office", 40),
-         ("client-esperti.svg", "ESPERTI", 23), ("client-soul-av.svg", "Soul AV", 23),
-         ("client-radisson.svg", "Radisson", 30), ("client-aiolec.svg", "Aiolec", 16.5),
+LOGOS = [("client-dubai-media-office.svg", "Government of Dubai Media Office", 40), ("client-esperti.svg", "ESPERTI", 23),
+         ("client-soul-av.svg", "Soul AV", 23), ("client-aiolec.svg", "Aiolec", 16.5),
          ("client-wazirx.svg", "WazirX", 18.5), ("client-wemasy.svg", "Wemasy", 23)]
 # SF-Symbols-style glyphs (2px rounded strokes) used by the button system
 ARROW = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11.5M11 5.5 15.5 10 11 14.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -73,8 +72,8 @@ SERVICE_TAG = {"web": "Website", "identity": "Identity", "packaging": "Packaging
                "campaigns": "Campaign", "signage": "Signage", "collateral": "Collateral"}
 
 # ---- hero settings -------------------------------------------------------------------------------
-HERO_LEAD = ("Branding, packaging and websites for hospitality and retail brands in the UK, US and Middle East. "
-             "Fast execution, premium craft.")
+HERO_LEAD = ("I'm Ayush. I design brands and websites for founders in the UK, Europe, the US and the Middle East. "
+             "Every project led by me, start to finish.")
 # Paste a Calendly (or similar) link here. While empty, "Book a 15-min call" opens WhatsApp with a call request.
 CALL_URL = ""
 # Hero layout. "A" = calm: logos stay in the left column, ungridded and quiet.
@@ -83,7 +82,7 @@ CALL_URL = ""
 HERO_VARIANT = "K"
 # Four projects shown in the hero work row (image file or a VIDEO_CARDS token)
 # Markets shown under the client logos in the hero panel
-HERO_MARKETS = ["United Kingdom", "Ireland", "United States", "UAE"]
+HERO_MARKETS = ["United Kingdom", "Ireland", "Europe", "United States", "UAE"]
 HERO_WORK = ["@soul-av-video", "esperti-1.webp", "dubai-media-office-stage.webp", "doubletree-hilton-signage.webp",
              "marriott-indore-hamper.webp", "aiolec-1.webp", "valdaria-exhibition-booth.webp", "overcmr-paddles-display.webp"]
 # Gallery cards that play a muted screen recording instead of a still: token -> (project slug, video, poster)
@@ -111,24 +110,23 @@ def testimonial():
 # (question, answer, optional trailing HTML link). Answers only restate claims already made elsewhere on the site.
 FAQS = [
     ("How much does a project cost?",
-     "Every service has a published starting price: brand identity from $500, packaging from $400 and websites from $800. "
-     "Your quote is scoped to your brief and agreed before any work begins, so there are no surprises.",
-     'See the full breakdown on our <a href="packages-global/index.html">pricing page</a>.'),
+     "Every project is scoped to your brief. Send me what you're launching, your timeline and a rough budget, and I'll come back "
+     "within 24 hours with a clear scope and one fixed price, agreed before any work begins.", ""),
     ("Do you work with clients in the UK, US and Middle East?",
-     "Yes. We work with brands across the UK, Ireland, the US and the Middle East. Live examples include the websites for "
+     "Yes. I work with brands across the UK, Ireland, Europe, the US and the Middle East. Live examples include the websites for "
      "Soul AV in London and ESPERTI in Dublin, and event branding for the Government of Dubai Media Office.", ""),
     ("How fast can you deliver?",
-     "Days, not months. A dedicated production team sits behind every project, so we can move at launch pace without cutting corners. "
+     "Days, not months. A small production team works behind me, so projects move at launch pace without cutting corners. "
      "Your timeline is confirmed with your quote.", ""),
     ("Who will actually work on my project?",
-     "Ayush, the founder, leads every project personally, from first call to final files, with an in-house team producing the work. "
-     "No hand-offs to juniors.", ""),
+     "I do. I lead every project personally, from first call to final files, with a small production team behind me. "
+     "No account managers, no hand-offs to juniors.", ""),
     ("Do you design and build websites in-house?",
      "Yes. Websites are designed, written and built in-house, from single landing pages to full multi-page sites, "
      "and handed over fast, responsive and ready for search.", 'See <a href="websites.html">recent website work</a>.'),
     ("How do we get started?",
      "Send a WhatsApp or email with what you're launching, your timeline and a rough budget. "
-     "You'll hear back from the person doing the work, with a clear scope and price.", ""),
+     "You'll hear back from me, the person doing the work, with a clear scope and a fixed price.", ""),
 ]
 
 CSS = r"""
@@ -331,9 +329,48 @@ JS_OLD = r"""
 
 from home_parts import CSS2, JS2
 CSS = CSS + CSS2
+CSS3 = r"""
+/* ---- Founder-led refresh (Dec 2026): paper beige, founder in the hero, newspaper break, budget chips ---- */
+:root{--paper:#ECE6DB;--paper-2:#E3DBCC;--paper-3:#F4EFE6;--bg:var(--paper);--tile:var(--paper-3);--cell:var(--paper-3);--grouped:var(--paper-2);--k-panel:var(--paper-2);--k-line:rgba(11,11,12,.13)}
+body{background:var(--paper)}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .33 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+main,footer,header{position:relative}
+.kn{background:rgba(236,230,219,.9)!important}
+.ksheet{background:var(--paper)!important}
+.ft{background:var(--paper-2)}
+.ft .note{border-bottom-color:rgba(0,0,0,.12)}
+@media(min-width:901px){.kh-h{font-size:min(4.25vw,9.4vh,6.4rem)!important}}
+.kh-logos img{opacity:.55;filter:grayscale(1) brightness(.25)}
+.kh-mk li{background:var(--paper-3)}
+.kh-me{display:flex;align-items:center;gap:14px;padding:12px;margin-bottom:6px;border-radius:14px;background:var(--paper-3);box-shadow:inset 0 0 0 1px var(--k-line);transition:box-shadow .25s}
+.kh-me:hover{box-shadow:inset 0 0 0 1.5px var(--k-red)}
+.kh-me img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 3px var(--paper-3),0 0 0 4.5px var(--k-red)}
+.kh-me span{display:flex;flex-direction:column;gap:3px;font-family:var(--kt)}
+.kh-me b{font-size:1.02rem;font-weight:600;letter-spacing:-.01em}
+.kh-me small{font-size:.8rem;color:#55534f}
+.kh-me em{font-style:normal;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--k-red);font-weight:600}
+.sx-news{padding-block:clamp(24px,4vw,56px)}
+.news{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(28px,5vw,80px);max-width:1280px;margin:0 auto;padding:0 var(--g)}
+.news-img{border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(60,10,10,.55)}
+.news-img img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.news-ey{display:inline-flex;align-items:center;gap:10px;font:600 .78rem/1 var(--kt);letter-spacing:.14em;text-transform:uppercase;color:#55534f}
+.news-ey i{width:8px;height:8px;background:var(--k-red)}
+.news h2{font:500 clamp(2.4rem,5vw,4.6rem)/.98 var(--kt);letter-spacing:-.045em;margin:18px 0 22px}
+.news h2 em{font-family:'Crimson Text','Times New Roman',serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--k-red)}
+.news p{font:400 1.12rem/1.6 var(--kt);color:#3d3b38;max-width:46ch;margin-bottom:28px}
+@media(max-width:820px){.news{grid-template-columns:1fr}.news-img{max-width:440px}}
+.budget{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 10px;margin:22px auto 0;max-width:760px}
+.budget span{font:600 .74rem/1 var(--kt);letter-spacing:.12em;text-transform:uppercase;color:#6b675f;margin-right:6px}
+.budget a{font:500 .92rem/1 var(--kt);padding:10px 16px;border-radius:999px;background:var(--paper-3);box-shadow:inset 0 0 0 1px var(--k-line);transition:all .2s}
+.srow b{white-space:nowrap}
+.kh-work,.kh-bar,.kw-trk,.sx-stats{background:transparent!important}
+.budget a:hover{background:var(--k-red);color:#fff;box-shadow:none}
+"""
+CSS = CSS + CSS3
 JS = JS2
 
-FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">'
+FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&family=Crimson+Text:ital@1&display=swap" rel="stylesheet">'
 
 
 def head(title, desc, site, path, jsonld=None):
@@ -351,7 +388,7 @@ def head(title, desc, site, path, jsonld=None):
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:image" content="{site}/assets/og-beyond-branding.jpg"><meta property="og:image:secure_url" content="{site}/assets/og-beyond-branding.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Beyond Branding: brand, packaging and website design studio">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{site}/assets/og-beyond-branding.jpg">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#ECE6DB">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 {ld}
 {FONTS}
@@ -361,16 +398,16 @@ def head(title, desc, site, path, jsonld=None):
 <body>
 <header class="kn">
   <a class="kn-logo" href="{HOME}" aria-label="Beyond Branding home"><span>BEYOND<em>BRANDING</em></span></a>
-  <nav class="kn-nav"><a href="portfolio.html">Work</a><a href="websites.html">Websites</a><a href="services/index.html">Services</a><a href="packages-global/index.html">Pricing</a><a href="{HOME}#about">About</a></nav>
+  <nav class="kn-nav"><a href="portfolio.html">Work</a><a href="websites.html">Websites</a><a href="services/index.html">Services</a><a href="{HOME}#about">About</a></nav>
   <a class="kn-cell" href="{WA}" target="_blank" rel="noopener">WhatsApp {KCHEV}</a>
   <span class="kprog" aria-hidden="true"></span>
   <button class="kn-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="ksheet"><i></i><i></i></button>
   <a class="kn-go" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener"><span>Start<span class="kn-x"> a project</span></span>{KCHEV}</a>
 </header>
 <div class="ksheet" id="ksheet" aria-hidden="true">
-  <nav><a href="portfolio.html"><em>01</em>Work</a><a href="websites.html"><em>02</em>Websites</a><a href="services/index.html"><em>03</em>Services</a><a href="packages-global/index.html"><em>04</em>Pricing</a><a href="{HOME}#about"><em>05</em>About</a><a href="guides/index.html"><em>06</em>Guides</a><a href="templates/index.html"><em>07</em>Kits</a></nav>
+  <nav><a href="portfolio.html"><em>01</em>Work</a><a href="websites.html"><em>02</em>Websites</a><a href="services/index.html"><em>03</em>Services</a><a href="{HOME}#about"><em>04</em>About</a><a href="guides/index.html"><em>05</em>Guides</a><a href="templates/index.html"><em>06</em>Kits</a></nav>
   <div class="ksheet-cta"><a class="kb red" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener">Start a project {KCHEV}</a><a class="kb line" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div>
-  <p class="ksheet-mail"><a href="mailto:ayush@beyondbranding.media?subject=New%20project%20enquiry">ayush@beyondbranding.media</a></p>
+  <p class="ksheet-mail"><a href="mailto:ayush@thebeyondbranding.com?subject=New%20project%20enquiry">ayush@thebeyondbranding.com</a></p>
 </div>
 <div class="kdock" aria-label="Quick actions"><a class="kb ink" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener">Start a project {KCHEV}</a><a class="kb wa" href="{WA}" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></div>
 <div id="kwipe" aria-hidden="true"></div>
@@ -379,12 +416,12 @@ def head(title, desc, site, path, jsonld=None):
 
 def footer():
     return f"""<footer class="ft"><div class="in">
-  <p class="note">Starting prices are in US dollars and exclude printing, fabrication and third-party costs. Every quote is scoped to your brief and agreed before work begins.</p>
+  <p class="note">Every project is quoted to its brief, with one fixed price agreed before work begins.</p>
   <div class="cols">
     <div><h4>Work</h4><a href="portfolio.html">All projects</a><a href="websites.html">Websites</a><a href="portfolio.html#identity">Brand identity</a><a href="portfolio.html#packaging">Packaging</a><a href="portfolio.html#events">Exhibitions</a></div>
-    <div><h4>Services</h4><a href="services/brand-identity-design/index.html">Brand identity</a><a href="services/packaging-design/index.html">Packaging design</a><a href="services/website-design/index.html">Website design</a><a href="services/hospitality-branding/index.html">Hospitality branding</a><a href="packages-global/index.html">All pricing</a><a href="guides/index.html">Pricing guides</a></div>
-    <div><h4>Studio</h4><a href="{HOME}#about">About Ayush</a><a href="{HOME}#why">Why Beyond Branding</a><span>London · Dubai · Mumbai</span></div>
-    <div><h4>Contact</h4><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:ayush@beyondbranding.media">Email</a><a href="https://instagram.com/thebeyondbranding" target="_blank" rel="noopener">Instagram</a><a href="https://linkedin.com/in/ayush-branding" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div><h4>Services</h4><a href="services/brand-identity-design/index.html">Brand identity</a><a href="services/packaging-design/index.html">Packaging design</a><a href="services/website-design/index.html">Website design</a><a href="services/hospitality-branding/index.html">Hospitality branding</a><a href="guides/index.html">Guides</a></div>
+    <div><h4>Studio</h4><a href="{HOME}#about">About Ayush</a><a href="{HOME}#why">Why Beyond Branding</a><span>UK office · Clients worldwide</span></div>
+    <div><h4>Contact</h4><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:ayush@thebeyondbranding.com">Email</a><a href="https://instagram.com/thebeyondbranding" target="_blank" rel="noopener">Instagram</a><a href="https://linkedin.com/in/ayush-branding" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
   <div class="legal"><span>Copyright © 2026 Beyond Branding. All rights reserved.</span><span>thebeyondbranding.com</span></div>
 </div></footer>
@@ -486,7 +523,7 @@ def build_home(projects, site, variant=None, preview=False):
                     ("valdaria", "c4"), ("indian-kawfee-co", "c6"), ("doubletree-by-hilton", "c6")]
     brand_html = "".join(image_card(by[t[0]], t[1], (i % 3) * .08, t[2] if len(t) > 2 else None) for i, t in enumerate(brand_layout) if t[0] in by)
     why = "".join(f'<div class="card"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[k]}</svg><h3>{E(t)}</h3><p>{E(d)}</p></div>' for k, t, d in WHY)
-    svcs = "".join(f'<a class="srow rv" style="--d:{i * .05:.2f}s" href="{SVC_PAGE.get(k, "packages-global/index.html#" + k)}"><span class="n">{i + 1:02d}</span><h3>{E(n)}</h3><p>{E(d)}</p><b><small>From</small>{pr}</b><span class="go">{KCHEV}</span></a>' for i, (k, n, d, pr) in enumerate(SERVICES))
+    svcs = "".join(f'<a class="srow rv" style="--d:{i * .05:.2f}s" href="{SVC_PAGE.get(k, "portfolio.html#" + k)}"><span class="n">{i + 1:02d}</span><h3>{E(n)}</h3><p>{E(d)}</p><b><small>Typical</small>{pr}</b><span class="go">{KCHEV}</span></a>' for i, (k, n, d, pr) in enumerate(SERVICES))
     words = "".join(f'<span class="w" style="transition-delay:{i * .07:.2f}s">{w}</span> ' for i, w in enumerate("Brands that look the part.".split()))
 
     col_a = ["dubai-media-office-stage.webp", "esperti-1.webp", "marriott-indore-hamper.webp", "colorado-windows-newspaper-ad.webp",
@@ -525,23 +562,22 @@ def build_home(projects, site, variant=None, preview=False):
     row_items = "".join(gi(f, False) for f in [x for pair in zip(col_a, col_b) for x in pair])
     gal_row = row_items + row_items
     desc = ("Brand identity, packaging and website design for hospitality, retail and growing brands in the UK, US and "
-            "Middle East. Trusted by Marriott and Dubai Media Office. Projects from $500.")
+            "Middle East. Founder-led by Ayush. Trusted by the Dubai Media Office, Soul AV and ESPERTI.")
     org_id = site + "/#organization"
     services = [("Brand identity design", 500), ("Packaging design", 400), ("Website design and development", 800),
                 ("Exhibition and event design", 800), ("Campaign and social media design", 150), ("Brochure and catalogue design", 400)]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "ProfessionalService", "@id": org_id, "name": "Beyond Branding", "url": site + "/",
          "logo": site + "/assets/apple-touch-icon.png", "image": site + "/assets/og-beyond-branding.jpg", "description": desc,
-         "email": "ayush@beyondbranding.media", "telephone": "+1-910-830-1588", "priceRange": "$$",
+         "email": "ayush@thebeyondbranding.com", "telephone": "+1-910-830-1588", "priceRange": "$$",
          "address": {"@type": "PostalAddress", "streetAddress": "Suite 408, 80A Ruskin Ave", "addressLocality": "Welling", "addressRegion": "London", "postalCode": "DA16 3QQ", "addressCountry": "GB"},
          "slogan": "Fast ideas. Premium design. On time, every time.",
-         "areaServed": [{"@type": "Country", "name": n} for n in ("United Kingdom", "Ireland", "United States", "United Arab Emirates", "India")],
+         "areaServed": [{"@type": "Country", "name": n} for n in ("United Kingdom", "Ireland", "United States", "United Arab Emirates")],
          "knowsAbout": ["Brand identity", "Packaging design", "Website design", "Exhibition design", "Hospitality branding", "Retail branding"],
-         "founder": {"@type": "Person", "name": "Ayush", "jobTitle": "Founder & Creative Director", "sameAs": ["https://linkedin.com/in/ayush-branding"]},
+         "founder": {"@type": "Person", "name": "Ayush", "jobTitle": "Founder & Creative Director", "image": site + "/assets/founder-ayush-portrait.webp", "sameAs": ["https://linkedin.com/in/ayush-branding"]},
          "sameAs": ["https://instagram.com/thebeyondbranding", "https://linkedin.com/in/ayush-branding"],
          "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Design services", "itemListElement": [
-             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": n},
-              "priceSpecification": {"@type": "PriceSpecification", "minPrice": pr, "priceCurrency": "USD"}} for n, pr in services]}},
+             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": n}} for n, pr in services]}},
         {"@type": "WebSite", "@id": site + "/#website", "url": site + "/", "name": "Beyond Branding", "publisher": {"@id": org_id}, "inLanguage": "en"},
         {"@type": "FAQPage", "@id": site + "/#faq", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a, _ in FAQS]},
@@ -556,7 +592,7 @@ def build_home(projects, site, variant=None, preview=False):
     <h1 class="rv"><span class="ey">Brand, packaging &amp; website design studio</span><span class="hl" data-shine="FAST IDEAS. PREMIUM DESIGN.&#10;ON TIME, EVERY TIME."><span class="r">FAST IDEAS. PREMIUM DESIGN.</span><br><span class="k">ON TIME, EVERY TIME.</span></span></h1>
     <p class="lead rv" style="--d:.12s">{E(HERO_LEAD)}</p>
     <div class="rv" style="--d:.2s">
-      <div class="bbact"><a class="btn fill lg" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener"><span class="ic">{ARROW}</span><span class="tx">Start a project<small>From $500 &middot; Fixed quote</small></span></a><a class="btn gray lg" href="portfolio.html"><span class="ic">{ARROW}</span><span class="tx">Explore our work</span></a></div>
+      <div class="bbact"><a class="btn fill lg" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener"><span class="ic">{ARROW}</span><span class="tx">Start a project<small>Fixed quote in 24 hours</small></span></a><a class="btn gray lg" href="portfolio.html"><span class="ic">{ARROW}</span><span class="tx">Explore our work</span></a></div>
     </div>
     <div class="bbh-row" aria-hidden="true"><div class="trk">{gal_row}</div></div>
     {'<div class="bbtrust rv" style="--d:.3s"><small>Trusted by teams at</small><div class="bblogos">' + logos + '</div></div>' if variant == "A" else ""}
@@ -592,8 +628,8 @@ def build_home(projects, site, variant=None, preview=False):
   <div class="kstats rv">
     <div><b><span data-n="8">8</span><em>+</em></b><span>Years of brand work</span></div>
     <div><b><span data-n="{len(real)}">{len(real)}</span></b><span>Case studies</span></div>
-    <div><b><span data-n="3">3</span></b><span>Studios: London, Dubai, Mumbai</span></div>
-    <div><b><em>$</em><span data-n="500">500</span></b><span>Projects from</span></div>
+    <div><b><span data-n="5">5</span></b><span>Markets: UK, IE, EU, US, UAE</span></div>
+    <div><b><span data-n="24">24</span><em>h</em></b><span>To a fixed quote</span></div>
   </div>
 </section>
 
@@ -603,30 +639,28 @@ def build_home(projects, site, variant=None, preview=False):
   <div class="sxb"><div class="grid">{brand_html}</div></div>
 </section>
 
+<section class="sx sx-news" aria-label="Beyond Branding, founder-led">
+  <div class="news rv">
+    <div class="news-img"><img src="assets/expansion-newspaper.webp" alt="A reader holding a newspaper that reads: This isn't a rebrand. It's an expansion. Ready? Beyond Branding" width="1086" height="1448" loading="lazy"></div>
+    <div class="news-copy">
+      <span class="news-ey"><i></i>Same studio. Now with a face.</span>
+      <h2>This isn't a rebrand. <em>It's an expansion.</em></h2>
+      <p>Big agencies hand you to an account manager. Here you work with me, the founder, from the first call to the final file. Fast ideas, premium design, and one person who answers for all of it.</p>
+      <a class="kb ink" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener">Brief me directly {KCHEV}</a>
+    </div>
+  </div>
+</section>
+
 <section class="sx" id="why">
-  {sec_bar("03", "Why us", f'<div class="why-nav"><button data-d="l" aria-label="Previous">{CHEV_L}</button><button data-d="r" aria-label="Next">{CHEV_R}</button></div>')}
-  <div class="sx-head"><h2 class="rv">Why Beyond Branding. <span>The short version.</span></h2><p class="rv" style="--d:.1s">How we work, in six points. Senior-led, priced up front and quick to move.</p></div>
+  {sec_bar("03", "Why me", f'<div class="why-nav"><button data-d="l" aria-label="Previous">{CHEV_L}</button><button data-d="r" aria-label="Next">{CHEV_R}</button></div>')}
+  <div class="sx-head"><h2 class="rv">Why work with me. <span>The short version.</span></h2><p class="rv" style="--d:.1s">How I work, in six points. Founder-led, fixed-quoted and quick to move.</p></div>
   <div class="why">{why}</div>
 </section>
 
 <section class="sx" id="services">
-  {sec_bar("04", "Services", f'<a href="packages-global/index.html">Compare all packages {KCHEV}</a>')}
-  <div class="sx-head"><h2 class="rv">Find the right service. <span>See the price first.</span></h2><p class="rv" style="--d:.1s">Every service has a published starting price. Your quote is scoped to your brief and agreed before any work begins.</p></div>
+  {sec_bar("04", "Services", f'<a href="services/index.html">All services {KCHEV}</a>')}
+  <div class="sx-head"><h2 class="rv">What I can do for you. <span>Quoted to your brief.</span></h2><p class="rv" style="--d:.1s">Every project gets one fixed price, scoped to what you're launching and agreed before any work begins.</p></div>
   <div class="sxb">
-    <a class="sfeat rv" href="/stay/" aria-label="Brand My Stay: branding for Airbnb hosts">
-      <span class="sf-copy">
-        <span class="sf-ey"><i></i>New &middot; For Airbnb hosts &amp; independent stays</span>
-        <span class="sf-h">Guests book the photos. <em>They remember the details.</em></span>
-        <span class="sf-p">Brand My Stay turns a rental into a stay people talk about: a name and logo, guest printables, a QR guest guide and a direct-booking site, all in one look. Paid once, drafts in 3 days.</span>
-        <span class="sf-chips"><span>Guest printables <b>$149</b></span><span>Brand + guest guide <b>$449</b></span><span>Full brand + website <b>$1,199</b></span></span>
-        <span class="sf-cta">Explore Brand My Stay {KCHEV}</span>
-      </span>
-      <span class="sf-vis">
-        <img src="/stay/assets/eh-living.webp" alt="Living room at Espresso House, a Superhost stay in Indore" loading="lazy" width="1600" height="1200">
-        <span class="sf-card" aria-hidden="true"><small>Stay connected</small><b>Wi-Fi</b><em>EspressoHouse_5G</em></span>
-        <span class="sf-rate">&#9733; 4.98 &middot; Superhost stay, our first case</span>
-      </span>
-    </a>
     <div class="srows">{svcs}</div>
   </div>
 </section>
@@ -634,11 +668,11 @@ def build_home(projects, site, variant=None, preview=False):
 <section class="sx" id="about">
   {sec_bar("05", "Founder", '<a href="https://linkedin.com/in/ayush-branding" target="_blank" rel="noopener">LinkedIn ' + KCHEV + '</a>')}
   <div class="sxb sx-pad"><div class="founder2 rv">
-    <div class="ph"><img src="assets/founder-ayush.jpg" alt="Ayush, founder of Beyond Branding" loading="lazy"></div>
+    <div class="ph"><img src="assets/founder-collage.webp" alt="Ayush, founder of Beyond Branding, in a collage of portraits" loading="lazy"></div>
     <div class="copy">
       <div class="eyebrow">Meet the founder</div>
-      <q>I help brands move faster without compromising quality.</q>
-      <p>Eight years designing identities, packaging, campaigns and websites for startups and global names like Marriott, DoubleTree by Hilton and the Dubai Government Media Office. Every project is led by me and produced by a dedicated in-house team.</p>
+      <q>Fast ideas. Premium design. From one person who answers for all of it.</q>
+      <p>Eight years designing identities, packaging, campaigns and websites for founders and global names, from the Dubai Government Media Office to Marriott and DoubleTree by Hilton. Today I work with founders across the UK, Europe, the US and the Middle East. Every project is led by me, start to finish, with a small production team behind me.</p>
       <div class="who"><b>Ayush</b> · Founder &amp; Creative Director</div>
       <div class="ctas"><a class="pill o" href="https://linkedin.com/in/ayush-branding" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
     </div>
@@ -648,17 +682,18 @@ def build_home(projects, site, variant=None, preview=False):
 <section class="sx sx-faq" id="faq">
   {sec_bar("06", "FAQ")}
   <div class="sxb fq">
-    <div class="fq-h"><h2 class="rv">Questions, answered.</h2><p class="rv" style="--d:.1s">What most clients ask before we start. Anything else, just message us.</p></div>
+    <div class="fq-h"><h2 class="rv">Questions, answered.</h2><p class="rv" style="--d:.1s">What most clients ask before we start. Anything else, just message me.</p></div>
     <div class="faq rv">{faq}</div>
   </div>
 </section>
 
 <section class="close sx">
   {sec_bar("07", "Start a project")}
-  <h2 class="h-xl rv">Bring us the brief. <span class="r">We'll bring the direction.</span></h2>
-  <p class="sub s rv">Tell us what you're launching, your timeline and a rough budget. You'll hear back from the person doing the work.</p>
-  <div class="ctas rv"><a class="pill" href="{wa("Hi Ayush, I'd like to discuss a project.")}" target="_blank" rel="noopener">Message on WhatsApp</a><a class="pill t" href="{E(CALL_URL or wa("Hi Ayush, I'd like to book a 15-minute call about a project."))}" target="_blank" rel="noopener">Book a 15-min call</a><a class="lk" href="mailto:ayush@beyondbranding.media?subject=New%20project%20enquiry">Email us</a></div>
-  <p class="lines"><a href="mailto:ayush@beyondbranding.media">ayush@beyondbranding.media</a> · <a href="{WA}" target="_blank" rel="noopener">+1 (910) 830-1588</a></p>
+  <h2 class="h-xl rv">Bring me the brief. <span class="r">I'll bring the direction.</span></h2>
+  <p class="sub s rv">Tell me what you're launching and roughly what you'd like to invest. I'll reply within 24 hours with a direction and a fixed quote.</p>
+  <div class="budget rv" role="group" aria-label="Rough budget"><span>Rough budget</span>{"".join(f'<a href="{wa("Hi Ayush, I would like to start a project. Rough budget: " + b + ".")}" target="_blank" rel="noopener">{b}</a>' for b in ("Under £2.5k", "£2.5k–£5k", "£5k–£10k", "£10k+", "Not sure yet"))}</div>
+  <div class="ctas rv"><a class="pill" href="{wa("Hi Ayush, I'd like to discuss a project.")}" target="_blank" rel="noopener">Message on WhatsApp</a><a class="pill t" href="{E(CALL_URL or wa("Hi Ayush, I'd like to book a 15-minute call about a project."))}" target="_blank" rel="noopener">Book a 15-min call</a><a class="lk" href="mailto:ayush@thebeyondbranding.com?subject=New%20project%20enquiry">Email me</a></div>
+  <p class="lines"><a href="mailto:ayush@thebeyondbranding.com">ayush@thebeyondbranding.com</a> · <a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></p>
 </section>
 </main>
 """
@@ -681,16 +716,17 @@ def build_home(projects, site, variant=None, preview=False):
         hero_k = f"""<section class="kh" aria-label="Beyond Branding">
   <div class="kh-main">
     <div class="kh-left">
-      <span class="kh-ey kin" style="--i:0"><i></i>Brand, packaging &amp; website design studio</span>
+      <span class="kh-ey kin" style="--i:0"><i></i>Founder-led brand &amp; website studio</span>
       <h1 class="kh-h rv"><span class="sr">Brand, packaging and website design studio. </span><span class="fx r">Fast ideas. Premium design.</span><span class="fx k">On time, every time.</span></h1>
       <div class="kh-body rv" style="--d:.15s">
         <p>{E(HERO_LEAD)}</p>
         <div class="kh-act"><div class="kh-cta"><a class="kb ink" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener">Start a project {KCHEV}</a><a class="kb line" href="portfolio.html">Explore our work</a></div>
-        <small class="kh-note">From $500 &middot; Fixed quote before we start</small></div>
+        <small class="kh-note">Fixed quote within 24 hours &middot; Replies on UK hours</small></div>
       </div>
     </div>
     <aside class="kh-side" aria-label="Clients">
-      <div class="kh-tr"><span class="kh-lbl"><i></i>Trusted by</span><p>Global hotel groups, government media and growing brands.</p></div>
+      <a class="kh-me" href="#about"><img src="assets/founder-ayush-thumb.webp" alt="Ayush, founder of Beyond Branding" width="64" height="64"><span><b>Ayush</b><small>Founder &amp; Creative Director</small><em>Leads every project personally</em></span></a>
+      <div class="kh-tr"><span class="kh-lbl"><i></i>Trusted by</span><p>Government media, B2B brands and founders in the UK, Europe, the US and the Middle East.</p></div>
       <div class="kh-logos">{logos}</div>
       <div class="kh-mk"><span class="kh-lbl">Clients across</span><ul>{"".join(f"<li>{E(m)}</li>" for m in HERO_MARKETS)}</ul></div>
     </aside>
@@ -762,7 +798,7 @@ def build_websites(projects, site, packages):
             ("Launch and handover", "We help you go live on your domain and hand over everything you need to own it.")]
     incl_html = "".join(f"<div class=\"rv\"><h3>{E(t)}</h3><p>{E(d)}</p></div>" for t, d in incl)
     msg = "Hi Ayush, I'm interested in a new website."
-    out = head("Website Design & Development Studio | Beyond Branding", "Websites designed and built in-house by Beyond Branding: custom design, mobile-first build and enquiry flows. Landing pages from $800.", site, "websites.html")
+    out = head("Website Design & Development Studio | Beyond Branding", "Websites designed and built in-house by Beyond Branding: custom design, mobile-first build and enquiry flows. Founder-led, fixed-quoted.", site, "websites.html")
     out += f"""<main>
 <section class="hero2" style="padding-bottom:clamp(48px,6vw,80px)">
   <div class="eyebrow rv">Websites</div>
@@ -783,18 +819,18 @@ def build_websites(projects, site, packages):
 </section>
 
 <section class="sec" id="pricing">
-  <div class="sec-t rv"><h2>Pick your website. <span>Clear prices, agreed up front.</span></h2><a class="lk" href="packages-global/index.html#web">Full pricing</a></div>
+  <div class="sec-t rv"><h2>Pick your website. <span>One fixed quote, agreed up front.</span></h2></div>
   <div class="tiers rv">
-    <div class="tier"><small>Single page</small><h3>Landing Page</h3><b>$800–$1,800</b><p>One focused page for a launch, a campaign or a new business. Designed, written and built.</p><a class="pill o" href="{wa('Hi Ayush, I would like a landing page.')}" target="_blank" rel="noopener">Get a quote</a></div>
-    <div class="tier hi"><small>Most popular</small><h3>Full Website</h3><b>$2,000–$5,000</b><p>Five to eight pages, matched to your brand, with enquiry flows and SEO basics built in.</p><a class="pill" href="{wa('Hi Ayush, I would like a full website.')}" target="_blank" rel="noopener">Get a quote</a></div>
-    <div class="tier"><small>Custom</small><h3>E-commerce &amp; Custom</h3><b>Scoped</b><p>Online stores, 3D and interactive builds, quizzes, calculators and custom tools.</p><a class="pill o" href="{wa('Hi Ayush, I need a custom website build.')}" target="_blank" rel="noopener">Talk to us</a></div>
+    <div class="tier"><small>Single page</small><h3>Landing Page</h3><b>About 1 week</b><p>One focused page for a launch, a campaign or a new business. Designed, written and built.</p><a class="pill o" href="{wa('Hi Ayush, I would like a landing page.')}" target="_blank" rel="noopener">Get a quote</a></div>
+    <div class="tier hi"><small>Most popular</small><h3>Full Website</h3><b>2–3 weeks</b><p>Five to eight pages, matched to your brand, with enquiry flows and SEO basics built in.</p><a class="pill" href="{wa('Hi Ayush, I would like a full website.')}" target="_blank" rel="noopener">Get a quote</a></div>
+    <div class="tier"><small>Custom</small><h3>E-commerce &amp; Custom</h3><b>Scoped to brief</b><p>Online stores, 3D and interactive builds, quizzes, calculators and custom tools.</p><a class="pill o" href="{wa('Hi Ayush, I need a custom website build.')}" target="_blank" rel="noopener">Talk to me</a></div>
   </div>
 </section>
 
 <section class="close">
   <h2 class="h-xl rv">Your next website starts with one message.</h2>
-  <p class="sub s rv">Tell us about your business and what the site needs to do. We'll reply with a direction and a price range.</p>
-  <div class="ctas rv"><a class="pill" href="{wa(msg)}" target="_blank" rel="noopener">Message on WhatsApp</a><a class="lk" href="mailto:ayush@beyondbranding.media">Email us</a></div>
+  <p class="sub s rv">Tell me about your business and what the site needs to do. I'll reply within 24 hours with a direction and a fixed quote.</p>
+  <div class="ctas rv"><a class="pill" href="{wa(msg)}" target="_blank" rel="noopener">Message on WhatsApp</a><a class="lk" href="mailto:ayush@thebeyondbranding.com">Email me</a></div>
 </section>
 </main>
 """

@@ -202,6 +202,8 @@ def build_pricing(site, inr=False):
            f'<link rel="alternate" hreflang="en-IN" href="{site}/packages-india/">'
            f'<link rel="alternate" hreflang="x-default" href="{site}/packages-global/">')
     out = out.replace("</head>", alt + PRICE_CSS + "</head>", 1)
+    # Pricing is now a send-on-request page: keep it out of search; it's no longer linked from the homepage nav.
+    out = out.replace('<meta name="robots" content="index,follow,max-image-preview:large">', '<meta name="robots" content="noindex,follow">', 1)
     out += f"""<main>
 <section class="hero2" style="padding-bottom:0">
   <div class="eyebrow rv">Pricing · {'India' if inr else 'Global'}</div>
