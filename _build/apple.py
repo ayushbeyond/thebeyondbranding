@@ -94,6 +94,65 @@ VIDEO_CARDS = {"@soul-av-video": ("soul-av", "soul-av-scroll.mp4", "soul-av-scro
 TESTIMONIAL = None
 
 
+# ---- Beyond Motion (sister studio: launch films, reels, ads) -------------------------------------------
+# Set MOTION_URL once the Beyond Motion site is live on its own domain; until then the section links to Instagram.
+MOTION_URL = ""
+MOTION_IG = "https://instagram.com/thebeyond.motion"
+MOTION_FILMS = [("wingstop-rushmere", "Wingstop Rushmere", "Opening film", "Craigavon"),
+                ("soulav-signal", "Soul AV", "Brand film", "London"),
+                ("ottimo", "Ottimo", "Café launch reel", "Dubai"),
+                ("pinned-coffee", "Pinned Coffee", "Café reel", "Melbourne")]
+
+
+def motion_section():
+    films = "".join(f'<figure class="mo-f" style="--i:{i}"><video src="assets/motion/{f}-p.mp4" poster="assets/motion/{f}.webp" muted loop playsinline preload="none" aria-label="{E(c)} {E(k).lower()}"></video>'
+                    f'<figcaption><b>{E(c)}</b><span>{E(k)} · {E(w)}</span></figcaption></figure>' for i, (f, c, k, w) in enumerate(MOTION_FILMS))
+    visit = (f'<a class="mo-b line" href="{MOTION_URL}" target="_blank" rel="noopener">Visit Beyond Motion {KCHEV}</a>' if MOTION_URL
+             else f'<a class="mo-b line" href="{MOTION_IG}" target="_blank" rel="noopener">@thebeyond.motion {KCHEV}</a>')
+    return f"""<section class="sx" id="motion">
+  {sec_bar("03", "Motion", visit.replace('class="mo-b line" ', ''))}
+  <div class="sxb sx-pad"><div class="mo rv">
+    <div class="mo-copy">
+      <img class="mo-logo" src="assets/motion/logo-stacked-white.svg" alt="beyond motion" width="168" height="85">
+      <span class="mo-ey">A Beyond Branding studio</span>
+      <h2>Launch films for brands <em>going live.</em></h2>
+      <p>Opening films, brand films, reels and ads, made to launch the brands we build. One team from identity to the first frame, so the film looks like the brand from day one.</p>
+      <ul class="mo-tags"><li>Launch films</li><li>Reels</li><li>Ads</li><li>Instagram launches</li></ul>
+      <div class="mo-act"><a class="mo-b fill" href="start/?need=film">Start a film {KCHEV}</a>{visit}</div>
+    </div>
+    <div class="mo-reel" aria-label="Recent Beyond Motion films">{films}</div>
+  </div></div>
+<script>(function(){{var r=matchMedia('(prefers-reduced-motion: reduce)').matches;if(r)return;
+  var io=new IntersectionObserver(function(es){{es.forEach(function(e){{var v=e.target;if(e.isIntersecting){{v.preload='auto';var p=v.play();if(p)p.catch(function(){{}})}}else v.pause()}})}},{{rootMargin:'200px 0px',threshold:.1}});
+  document.querySelectorAll('#motion video').forEach(function(v){{io.observe(v)}});}})();</script>
+</section>
+"""
+
+
+MOTION_CSS = """
+.mo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:center;background:#2A1F19;color:#F3ECE1;border-radius:28px;padding:clamp(28px,4.4vw,64px);overflow:hidden;position:relative;isolation:isolate}
+.mo:before{content:"";position:absolute;width:520px;height:520px;right:-120px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(227,98,42,.32),transparent 65%);z-index:-1;pointer-events:none}
+.mo-logo{width:clamp(120px,12vw,168px);height:auto;display:block}
+.mo-ey{display:block;margin-top:22px;font:600 .74rem/1 var(--kt);letter-spacing:.14em;text-transform:uppercase;color:rgba(243,236,225,.6)}
+.mo h2{font:500 clamp(2rem,3.6vw,3.3rem)/1.02 var(--kt);letter-spacing:-.04em;margin:14px 0 16px;color:#F3ECE1}
+.mo h2 em{font-style:normal;color:#E3622A}
+.mo p{font:400 1.04rem/1.6 var(--kt);color:rgba(243,236,225,.72);max-width:44ch}
+.mo-tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px;padding:0}
+.mo-tags li{font:500 .84rem/1 var(--kt);padding:9px 13px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(243,236,225,.22);color:#F3ECE1}
+.mo-act{display:flex;flex-wrap:wrap;gap:10px}
+.mo-b{display:inline-flex;align-items:center;gap:8px;font:600 .8rem/1 var(--kt);letter-spacing:.08em;text-transform:uppercase;padding:15px 20px;border-radius:999px;transition:background .25s,color .25s}
+.mo-b .chv{width:14px;height:14px}
+.mo-b.fill{background:#E3622A;color:#fff}.mo-b.fill:hover{background:#c94f1b}
+.mo-b.line{box-shadow:inset 0 0 0 1.5px rgba(243,236,225,.5);color:#F3ECE1}.mo-b.line:hover{background:#F3ECE1;color:#2A1F19}
+.mo-reel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.mo-f{margin:0;transform:translateY(calc(var(--i) * 18px - 27px))}
+.mo-f video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#1c1511;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.mo-f figcaption{margin-top:10px;font:400 .76rem/1.35 var(--kt);color:rgba(243,236,225,.6)}
+.mo-f figcaption b{display:block;font-weight:600;font-size:.86rem;color:#F3ECE1}
+@media(max-width:900px){.mo{grid-template-columns:1fr}.mo-reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * clamp(28px,4.4vw,64px));padding:0 clamp(28px,4.4vw,64px) 6px;scrollbar-width:none}
+  .mo-reel::-webkit-scrollbar{display:none}.mo-f{flex:0 0 42%;transform:none;scroll-snap-align:start}}
+"""
+
 def sec_bar(n, label, right=""):
     """Kern-style section bar: red square, number, label; optional link/controls on the right."""
     return f'<div class="sx-bar"><span><i></i><em>{n}</em>{label}</span>{right}</div>'
@@ -329,7 +388,7 @@ JS_OLD = r"""
 """
 
 from home_parts import CSS2, JS2
-CSS = CSS + CSS2 + "@media(min-width:901px){.kh-h{font-size:min(4.25vw,9.4vh,6.4rem)!important}}.srow b{white-space:nowrap}"
+CSS = CSS + CSS2 + MOTION_CSS + "@media(min-width:901px){.kh-h{font-size:min(4.25vw,9.4vh,6.4rem)!important}}.srow b{white-space:nowrap}"
 JS = JS2
 
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">'
@@ -601,14 +660,15 @@ def build_home(projects, site, variant=None, preview=False):
   <div class="sxb"><div class="grid">{brand_html}</div></div>
 </section>
 
+{motion_section()}
 <section class="sx" id="why">
-  {sec_bar("03", "Why us", f'<div class="why-nav"><button data-d="l" aria-label="Previous">{CHEV_L}</button><button data-d="r" aria-label="Next">{CHEV_R}</button></div>')}
+  {sec_bar("04", "Why us", f'<div class="why-nav"><button data-d="l" aria-label="Previous">{CHEV_L}</button><button data-d="r" aria-label="Next">{CHEV_R}</button></div>')}
   <div class="sx-head"><h2 class="rv">Why Beyond Branding. <span>The short version.</span></h2><p class="rv" style="--d:.1s">How we work, in six points. Senior-led, fixed-quoted and quick to move.</p></div>
   <div class="why">{why}</div>
 </section>
 
 <section class="sx" id="services">
-  {sec_bar("04", "Services", f'<a href="services/index.html">All services {KCHEV}</a>')}
+  {sec_bar("05", "Services", f'<a href="services/index.html">All services {KCHEV}</a>')}
   <div class="sx-head"><h2 class="rv">Find the right service. <span>Quoted to your brief.</span></h2><p class="rv" style="--d:.1s">Every project gets one fixed price, scoped to your brief and agreed before any work begins.</p></div>
   <div class="sxb">
     <a class="sfeat rv" href="/stay/" aria-label="Brand My Stay: branding for Airbnb hosts">
@@ -630,7 +690,7 @@ def build_home(projects, site, variant=None, preview=False):
 </section>
 
 <section class="sx" id="about">
-  {sec_bar("05", "Founder", '<a href="https://linkedin.com/in/ayush-branding" target="_blank" rel="noopener">LinkedIn ' + KCHEV + '</a>')}
+  {sec_bar("06", "Founder", '<a href="https://linkedin.com/in/ayush-branding" target="_blank" rel="noopener">LinkedIn ' + KCHEV + '</a>')}
   <div class="sxb sx-pad"><div class="founder2 rv">
     <div class="ph"><img src="assets/founder-ayush.jpg" alt="Ayush, founder of Beyond Branding" loading="lazy"></div>
     <div class="copy">
@@ -644,7 +704,7 @@ def build_home(projects, site, variant=None, preview=False):
 </section>
 
 <section class="sx sx-faq" id="faq">
-  {sec_bar("06", "FAQ")}
+  {sec_bar("07", "FAQ")}
   <div class="sxb fq">
     <div class="fq-h"><h2 class="rv">Questions, answered.</h2><p class="rv" style="--d:.1s">What most clients ask before we start. Anything else, just message us.</p></div>
     <div class="faq rv">{faq}</div>
@@ -652,7 +712,7 @@ def build_home(projects, site, variant=None, preview=False):
 </section>
 
 <section class="close sx">
-  {sec_bar("07", "Start a project")}
+  {sec_bar("08", "Start a project")}
   <h2 class="h-xl rv">Bring us the brief. <span class="r">We'll bring the direction.</span></h2>
   <p class="sub s rv">Tell us what you're launching, your timeline and a rough budget. You'll hear back from the person doing the work.</p>
   <div class="ctas rv"><a class="pill" href="{wa("Hi Ayush, I'd like to discuss a project.")}" target="_blank" rel="noopener">Message on WhatsApp</a><a class="pill t" href="{E(CALL_URL or wa("Hi Ayush, I'd like to book a 15-minute call about a project."))}" target="_blank" rel="noopener">Book a 15-min call</a><a class="lk" href="mailto:ayush@thebeyondbranding.com?subject=New%20project%20enquiry">Email us</a></div>
@@ -842,7 +902,7 @@ FORM_TO = "ayush@thebeyondbranding.com"
 
 def build_start(site):
     """Project enquiry form (start/). Sends via FormSubmit's AJAX endpoint; falls back to a prefilled email."""
-    needs = ["Brand identity", "Website", "Packaging", "Exhibition / event", "Campaign & social", "Brochure / deck", "Not sure yet"]
+    needs = ["Brand identity", "Website", "Launch film / reel", "Packaging", "Exhibition / event", "Campaign & social", "Brochure / deck", "Not sure yet"]
     chips = "".join(f'<label><input type="checkbox" name="needs" value="{E(n)}"><span>{E(n)}</span></label>' for n in needs)
     budgets = ["Under £2,500", "£2,500 – £5,000", "£5,000 – £10,000", "£10,000 – £25,000", "£25,000+", "Not sure yet"]
     times = ["As soon as possible", "Within a month", "1–3 months", "Just exploring"]
@@ -877,6 +937,7 @@ def build_start(site):
 </section>
 <script>(function(){{
   var f=document.getElementById('sform'),err=document.getElementById('serr'),btn=f.querySelector('button');
+  var pre={{film:'Launch film / reel',web:'Website',brand:'Brand identity'}}[new URLSearchParams(location.search).get('need')];if(pre){{var cb=f.querySelector('input[value="'+pre+'"]');if(cb)cb.checked=true}}
   function val(n){{var x=f.elements[n];return x?x.value.trim():''}}
   f.addEventListener('submit',function(ev){{ev.preventDefault();err.style.display='none';
     if(!val('name')||!/^\\S+@\\S+\\.\\S+$/.test(val('email'))||!val('message')){{err.textContent='Please add your name, a valid email and a few words about the project.';err.style.display='block';return}}
