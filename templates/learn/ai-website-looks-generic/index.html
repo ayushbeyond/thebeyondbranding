@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- google-tag --><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6XNBKNC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Why Your AI Website Looks AI-Generated (12 Tells + Free Fix) | Beyond Kits</title>
+<meta name="description" content="Built a site with Lovable, Bolt, v0 or Claude and it looks generic? The 12 tells of AI-generated websites, why they happen, and a free AGENTS.md rules file to fix it.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://thebeyondbranding.com/templates/learn/ai-website-looks-generic/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Beyond Branding">
+<meta property="og:url" content="https://thebeyondbranding.com/templates/learn/ai-website-looks-generic/"><meta property="og:title" content="Why your AI-built website looks [[AI-generated]]"><meta property="og:description" content="Built a site with Lovable, Bolt, v0 or Claude and it looks generic? The 12 tells of AI-generated websites, why they happen, and a free AGENTS.md rules file to fix it.">
+<meta property="og:image" content="https://thebeyondbranding.com/templates/assets/og-kits.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-11-30">
+<link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="../../assets/learn.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Why your AI-built website looks [[AI-generated]]", "description": "Built a site with Lovable, Bolt, v0 or Claude and it looks generic? The 12 tells of AI-generated websites, why they happen, and a free AGENTS.md rules file to fix it.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Ayush", "url": "https://thebeyondbranding.com/"}, "publisher": {"@type": "Organization", "name": "Beyond Branding", "logo": {"@type": "ImageObject", "url": "https://thebeyondbranding.com/assets/apple-touch-icon.png"}}, "mainEntityOfPage": "https://thebeyondbranding.com/templates/learn/ai-website-looks-generic/", "image": "https://thebeyondbranding.com/templates/assets/og-kits.jpg"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beyond Branding", "item": "https://thebeyondbranding.com/"}, {"@type": "ListItem", "position": 2, "name": "Beyond Kits", "item": "https://thebeyondbranding.com/templates/"}, {"@type": "ListItem", "position": 3, "name": "Why your AI-built website looks [[AI-generated]]", "item": "https://thebeyondbranding.com/templates/learn/ai-website-looks-generic/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why do AI website builders all produce similar designs?", "acceptedAnswer": {"@type": "Answer", "text": "Language models produce the most statistically common answer. When a prompt leaves design decisions open, the model fills them with the average of its training data: Inter, purple gradients, centred heroes and icon card grids."}}, {"@type": "Question", "name": "How do I make a Lovable or v0 site look less generic?", "acceptedAnswer": {"@type": "Answer", "text": "Make the design decisions before prompting and put them in a rules file the tool reads (AGENTS.md, CLAUDE.md or Cursor rules): a palette with one accent, a type pairing, a list of banned patterns and words, and a story order for the sections. Then build one section at a time."}}, {"@type": "Question", "name": "What is AGENTS.md?", "acceptedAnswer": {"@type": "Answer", "text": "AGENTS.md is a plain Markdown file at the root of a project that coding agents read as standing instructions. It's supported by tools including OpenAI Codex, Cursor and Windsurf. Claude Code reads CLAUDE.md, which can import AGENTS.md."}}]}]</script>
+</head>
+<body>
+<header class="top"><div><a class="mark" href="../../"><b>BEYOND<i>KITS</i></b></a><a class="btn" href="../../#stay">See the kits</a></div></header>
+<article>
+<nav class="crumbs mono" aria-label="Breadcrumb"><a href="../../../">Beyond Branding</a> / <a href="../../">Kits</a> / Learn</nav>
+<h1>Why your AI-built website looks <em class="s">AI-generated</em></h1>
+<p class="dek">The 12 tells, why every AI tool falls back on them, and a free rules file you can drop into Claude, Cursor or Lovable to stop it.</p>
+<div class="byline mono"><span>By Ayush, Beyond Branding</span><span>8 min read</span><span>Updated 30 Nov 2026</span></div>
+
+<div class="toc"><span class="mono" style="color:var(--muted)">In this guide</span><ol>
+<li><a href="#why">Why AI defaults to the same site</a></li><li><a href="#tells">The 12 tells</a></li><li><a href="#fix">The fix: decide before you prompt</a></li><li><a href="#rules">Free rules file (copy-paste)</a></li><li><a href="#workflow">A workflow that keeps it from drifting</a></li></ol></div>
+
+<p>You ask Lovable, Bolt, v0 or Claude for "a premium website for my business". Ninety seconds later you have one: a gradient hero, a big centred headline, two rounded buttons, and three cards with icons underneath. It works and it's responsive, and everyone can tell an AI made it.</p>
+<p>That isn't because the tools are bad. It's because the prompt left the design decisions open, so the model filled them with the most common answers it has seen. This guide covers why that happens, the specific things that give it away, and a free rules file you can drop into any project to stop it.</p>
+
+<h2 id="why">Why AI defaults to <em class="s">the same site</em></h2>
+<p>A language model predicts the most likely next token. Ask it for a landing page and the most likely landing page is the average of the thousands of SaaS templates, Tailwind examples and starter kits it learned from. Inter, an indigo-to-purple gradient, <code>rounded-2xl shadow-lg</code>, "Get started" and "Learn more".</p>
+<p>Every decision you don't make gets made for you, and it gets made the same way for everyone else too. So the fix isn't a better adjective in your prompt ("make it more premium"). <strong>The fix is to make the decisions yourself, before the AI starts building, and write them down somewhere it has to read them.</strong></p>
+
+<h2 id="tells">The 12 tells of an <em class="s">AI-generated</em> website</h2>
+<p>These are what people notice within a few seconds, even if they couldn't name them:</p>
+<div class="tw"><table><thead><tr><th>#</th><th>The tell</th><th>What to do instead</th></tr></thead><tbody>
+<tr><td>01</td><td>Purple, indigo or blue gradient hero, often with a glowing blob</td><td>A palette chosen for the business: one accent colour, one highlight, the rest neutrals</td></tr>
+<tr><td>02</td><td>Inter (or Poppins) for everything</td><td>A display face with character, paired with a serif or a mono for contrast</td></tr>
+<tr><td>03</td><td>Centred hero, one headline, grey subline, two pill buttons</td><td>A left-aligned or framed hero with one clear action and a hard fact</td></tr>
+<tr><td>04</td><td>Three identical cards with an icon, a title and two lines</td><td>A ruled list, a numbered row or a table, with varied density</td></tr>
+<tr><td>05</td><td>Lucide or Heroicons at the default stroke</td><td>Custom line icons, or none at all</td></tr>
+<tr><td>06</td><td>"Unlock", "elevate", "seamless", "nestled", "world-class"</td><td>Nouns: name the object, the place, the number</td></tr>
+<tr><td>07</td><td>Every section fades up as you scroll</td><td>Motion only where it explains something (a route, a step, a comparison)</td></tr>
+<tr><td>08</td><td>Glassmorphism cards on a dark background</td><td>Hairline rules and plain surfaces</td></tr>
+<tr><td>09</td><td>Same padding top and bottom on every section</td><td>A rhythm: tight for proof, generous for story, one dark section to change pace</td></tr>
+<tr><td>10</td><td>Made-up testimonials and "10,000+ happy customers"</td><td>Real numbers or none</td></tr>
+<tr><td>11</td><td>Emoji in headings and buttons</td><td>Typography does the emphasis: one italic word per headline</td></tr>
+<tr><td>12</td><td>Sections in a random order (features, pricing, testimonials, FAQ)</td><td>An order that tells a story for <em>that</em> industry</td></tr>
+</tbody></table></div>
+
+<h2 id="fix">The fix: <em class="s">decide before you prompt</em></h2>
+<p>Studios don't start in the code editor. They start with a brief, a story, a type and colour system, and a short list of things they won't do. The AI is very good at following decisions like these, as long as they're written down where it will read them.</p>
+<p>Most coding agents now look for a rules file at the root of the project. Claude Code reads <code>CLAUDE.md</code>, and Cursor reads <code>.cursor/rules</code>. Codex, Cursor, Windsurf and a growing list of other tools also read <code>AGENTS.md</code>. Put your design decisions there and they become instructions the AI loads automatically at the start of every session, instead of a suggestion you have to repeat every time.</p>
+
+<h2 id="rules">Free rules file: <em class="s">copy, paste, edit</em></h2>
+<p>This is a shortened version of the rules we ship in every Beyond Kit. Save it as <code>AGENTS.md</code> in your project root (and add a one-line <code>CLAUDE.md</code> containing <code>@AGENTS.md</code> if you use Claude Code).</p>
+<div class="copy"><pre><code># AGENTS.md: design rules
+
+## Before writing code
+- Read brief.md. All copy comes from it. Never invent names, numbers or reviews.
+- Build ONE section per turn. Show it, then wait for approval.
+
+## Never introduce
+- Purple/indigo/blue gradients, gradient text, glow blobs
+- Glassmorphism cards, neon borders
+- A 3-column grid of identical icon + title + 2-line cards
+- A centred hero with headline + grey subline + two pill buttons
+- Inter, Poppins or Montserrat as the display face
+- Default Lucide/Heroicons; emoji in UI
+- rounded-2xl shadow-lg on everything (use hairlines: 1px solid var(--line))
+- Fade-up animation on every element
+- Words: unlock, elevate, seamless, nestled, curated, world-class,
+  unparalleled, "look no further", "whether you're… or…"
+
+## Always
+- Colours and fonts only from tokens in theme.css. One accent, one highlight.
+- Headlines: 2–6 words, one italic word in the serif.
+- Every claim names a real object, place or number.
+- Buttons say what happens ("Send on WhatsApp"), never "Learn more".
+- Vary section rhythm; include one dark section; never two dark in a row.
+- Check every section at 390px and 1440px before calling it done.
+- Respect prefers-reduced-motion.
+
+## Definition of done (per section)
+- No placeholder content left
+- Passes the "never" list above
+- No console errors, no horizontal scroll on mobile</code></pre></div>
+<p>Change the specifics to suit your project. The important part is the format: a short, explicit "never" list and an "always" list. An instruction the AI can check itself against works better than "make it look premium".</p>
+
+<h2 id="workflow">A workflow that keeps it <em class="s">from drifting</em></h2>
+<ol>
+<li><strong>Load the rules.</strong> Ask the AI to read AGENTS.md and repeat back the five rules it thinks it's most likely to break. This loads them into context before it writes any code.</li>
+<li><strong>Interview, don't describe.</strong> Have the AI interview you (or your client) one question at a time, pushing for concrete objects and numbers. Vague answers turn into vague copy.</li>
+<li><strong>Pick one thread.</strong> Decide the one idea the whole site is about, before any copy is written.</li>
+<li><strong>Set the tokens.</strong> Colours and fonts go in one theme file. Sections never set their own.</li>
+<li><strong>One section per turn.</strong> Check it on a phone, then move on. Asking for the whole page at once is where most generic output comes from.</li>
+<li><strong>Polish pass.</strong> Ask the AI to quote every line that breaks the rules. It's surprisingly good at catching its own mistakes when it has a list to check against.</li>
+</ol>
+<div class="cta"><h3>Want this done for a whole industry?</h3><p>Beyond Kits are complete starter repos with sections, themes, a story brief, the full rules file and a 7-prompt workflow. The Stay Kit for hospitality is available now.</p><div><a class="btn red" href="../../">See Beyond Kits</a><a class="btn" href="../../demos/stay-kit/" target="_blank" rel="noopener">Open the live demo</a></div></div>
+<h2>FAQ</h2><h3>Why do AI website builders all produce similar designs?</h3><p>Language models produce the most statistically common answer. When a prompt leaves design decisions open, the model fills them with the average of its training data: Inter, purple gradients, centred heroes and icon card grids.</p><h3>How do I make a Lovable or v0 site look less generic?</h3><p>Make the design decisions before prompting and put them in a rules file the tool reads (AGENTS.md, CLAUDE.md or Cursor rules): a palette with one accent, a type pairing, a list of banned patterns and words, and a story order for the sections. Then build one section at a time.</p><h3>What is AGENTS.md?</h3><p>AGENTS.md is a plain Markdown file at the root of a project that coding agents read as standing instructions. It&#x27;s supported by tools including OpenAI Codex, Cursor and Windsurf. Claude Code reads CLAUDE.md, which can import AGENTS.md.</p>
+<div class="related"><span class="mono" style="color:var(--muted)">Keep reading</span><a href="../agents-md-for-web-design/">AGENTS.md for web design: a template that works →</a><a href="../homestay-website-direct-bookings/">How to build a homestay website that gets direct bookings →</a><a href="../../">Beyond Kits: industry website kits for building with AI →</a></div>
+</article>
+<footer>© 2026 Beyond Branding Media · <a href="../../../">Studio</a> · <a href="../../">Beyond Kits</a></footer>
+<script>document.querySelectorAll('.copy').forEach(function(c){var b=document.createElement('button');b.type='button';b.textContent='Copy';b.onclick=function(){navigator.clipboard.writeText(c.querySelector('pre').innerText).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)});try{gtag('event','copy_snippet',{page:location.pathname})}catch(e){}};c.appendChild(b)});</script>
+</body>
+</html>

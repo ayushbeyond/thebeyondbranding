@@ -368,7 +368,7 @@ def head(title, desc, site, path, jsonld=None):
   <a class="kn-go" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener"><span>Start<span class="kn-x"> a project</span></span>{KCHEV}</a>
 </header>
 <div class="ksheet" id="ksheet" aria-hidden="true">
-  <nav><a href="portfolio.html"><em>01</em>Work</a><a href="websites.html"><em>02</em>Websites</a><a href="services/index.html"><em>03</em>Services</a><a href="packages-global/index.html"><em>04</em>Pricing</a><a href="{HOME}#about"><em>05</em>About</a><a href="guides/index.html"><em>06</em>Guides</a></nav>
+  <nav><a href="portfolio.html"><em>01</em>Work</a><a href="websites.html"><em>02</em>Websites</a><a href="services/index.html"><em>03</em>Services</a><a href="packages-global/index.html"><em>04</em>Pricing</a><a href="{HOME}#about"><em>05</em>About</a><a href="guides/index.html"><em>06</em>Guides</a><a href="templates/index.html"><em>07</em>Kits</a></nav>
   <div class="ksheet-cta"><a class="kb red" href="{wa('Hi Ayush, I would like to start a project.')}" target="_blank" rel="noopener">Start a project {KCHEV}</a><a class="kb line" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div>
   <p class="ksheet-mail"><a href="mailto:ayush@beyondbranding.media?subject=New%20project%20enquiry">ayush@beyondbranding.media</a></p>
 </div>
