@@ -96,7 +96,7 @@ TESTIMONIAL = None
 
 # ---- Beyond Motion (sister studio: launch films, reels, ads) -------------------------------------------
 # Set MOTION_URL once the Beyond Motion site is live on its own domain; until then the section links to Instagram.
-MOTION_URL = ""
+MOTION_URL = "https://thebeyondmotion.com"
 MOTION_IG = "https://instagram.com/thebeyond.motion"
 MOTION_FILMS = [("wingstop-rushmere", "Wingstop Rushmere", "Opening film", "Craigavon"),
                 ("soulav-signal", "Soul AV", "Brand film", "London"),
@@ -107,10 +107,10 @@ MOTION_FILMS = [("wingstop-rushmere", "Wingstop Rushmere", "Opening film", "Crai
 def motion_section():
     films = "".join(f'<figure class="mo-f" style="--i:{i}"><video src="assets/motion/{f}-p.mp4" poster="assets/motion/{f}.webp" muted loop playsinline preload="none" aria-label="{E(c)} {E(k).lower()}"></video>'
                     f'<figcaption><b>{E(c)}</b><span>{E(k)} · {E(w)}</span></figcaption></figure>' for i, (f, c, k, w) in enumerate(MOTION_FILMS))
-    visit = (f'<a class="mo-b line" href="{MOTION_URL}" target="_blank" rel="noopener">Visit Beyond Motion {KCHEV}</a>' if MOTION_URL
+    visit = (f'<a class="mo-b line" href="{MOTION_URL}" target="_blank" rel="noopener">Visit site {KCHEV}</a>' if MOTION_URL
              else f'<a class="mo-b line" href="{MOTION_IG}" target="_blank" rel="noopener">@thebeyond.motion {KCHEV}</a>')
     return f"""<section class="sx" id="motion">
-  {sec_bar("03", "Motion", visit.replace('class="mo-b line" ', ''))}
+  {sec_bar("03", "Motion", f'<a href="{MOTION_URL or MOTION_IG}" target="_blank" rel="noopener">{"thebeyondmotion.com" if MOTION_URL else "@thebeyond.motion"} {KCHEV}</a>')}
   <div class="sxb sx-pad"><div class="mo rv">
     <div class="mo-copy">
       <img class="mo-logo" src="assets/motion/logo-stacked-white.svg" alt="beyond motion" width="168" height="85">
@@ -149,6 +149,7 @@ MOTION_CSS = """
 .mo-f video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#1c1511;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
 .mo-f figcaption{margin-top:10px;font:400 .76rem/1.35 var(--kt);color:rgba(243,236,225,.6)}
 .mo-f figcaption b{display:block;font-weight:600;font-size:.86rem;color:#F3ECE1}
+@media(max-width:600px){.mo-act{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mo-b{justify-content:center;padding:14px 10px;font-size:.72rem;letter-spacing:.06em;white-space:nowrap}}
 @media(max-width:900px){.mo{grid-template-columns:1fr}.mo-reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * clamp(28px,4.4vw,64px));padding:0 clamp(28px,4.4vw,64px) 6px;scrollbar-width:none}
   .mo-reel::-webkit-scrollbar{display:none}.mo-f{flex:0 0 42%;transform:none;scroll-snap-align:start}}
 """
