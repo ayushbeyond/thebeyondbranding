@@ -238,7 +238,7 @@ def build_showcase_case(p, nxt, site, packages):
     <div class="rv">
       <div class="price"><small>One fixed quote</small>Agreed up front</div>
       <p>Designed and built in-house, from first wireframe to launch. Send us a line about your business and we'll come back with a direction and a fixed quote.</p>
-      <div class="btns"><a class="btn" href="../start/">⊟ Start a website</a>{('<a class="btn ghost" href="../construction/">For construction firms</a>' if p["slug"] == "esperti" else f'<a class="btn ghost" href="{wa(msg)}" target="_blank" rel="noopener">WhatsApp</a>')}</div>
+      <div class="btns"><a class="btn" href="../start/">⊟ Start a website</a>{('<a class="btn ghost" href="../construction/">For construction firms</a>' if p["slug"] == "esperti" else '<a class="btn ghost" href="../av/">For AV integrators</a>' if p["slug"] == "soul-av" else f'<a class="btn ghost" href="{wa(msg)}" target="_blank" rel="noopener">WhatsApp</a>')}</div>
     </div>
   </div>
 </section>

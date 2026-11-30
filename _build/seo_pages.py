@@ -336,7 +336,7 @@ def crumbs_ld(site, items):
 
 
 # Industry tags that have their own landing page
-INDUSTRY_LINKS = {"Construction & fit-out": "construction/index.html"}
+INDUSTRY_LINKS = {"Construction & fit-out": "construction/index.html", "AV & event services": "av/index.html"}
 
 ORG = lambda site: {"@id": site + "/#organization"}
 
