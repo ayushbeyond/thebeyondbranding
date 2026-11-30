@@ -619,10 +619,10 @@ def build_case(p, idx):
 
 def build_sitemap():
     from seo_pages import SITEMAP_URLS
-    urls = ["", "services/"] + [u for u in SITEMAP_URLS if u != "services/"] + ["portfolio.html", "websites.html", "start/", "stay/", "stay/india/", "templates/", "templates/learn/", "templates/learn/ai-website-looks-generic/", "templates/learn/homestay-website-direct-bookings/", "templates/learn/agents-md-for-web-design/"] + [f"work/{p['slug']}.html" for p in PROJECTS]
+    urls = ["", "services/"] + [u for u in SITEMAP_URLS if u != "services/"] + ["portfolio.html", "websites.html", "start/", "construction/", "stay/", "stay/india/", "templates/", "templates/learn/", "templates/learn/ai-website-looks-generic/", "templates/learn/homestay-website-direct-bookings/", "templates/learn/agents-md-for-web-design/"] + [f"work/{p['slug']}.html" for p in PROJECTS]
     import datetime
     today = datetime.date.today().isoformat()
-    pri = {"": "1.0", "portfolio.html": "0.9", "websites.html": "0.9", "services/": "0.9", "guides/": "0.7", "stay/": "0.8", "templates/": "0.9"}
+    pri = {"": "1.0", "portfolio.html": "0.9", "websites.html": "0.9", "services/": "0.9", "guides/": "0.7", "stay/": "0.8", "construction/": "0.9", "templates/": "0.9"}
     pri.update({u: "0.9" for u in SITEMAP_URLS if u.startswith("services/") and u != "services/"})
     pri.update({u: "0.8" for u in SITEMAP_URLS if u.startswith("guides/") and u != "guides/"})
     body = "".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod><priority>{pri.get(u, '0.6')}</priority></url>\n" for u in urls)
