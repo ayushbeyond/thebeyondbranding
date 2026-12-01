@@ -151,7 +151,7 @@ SERVICES = [
             ("Launch & hand-over", "Help with domain and hosting set-up, analytics in place and a walkthrough of your new site."),
         ],
         tiers_from="web",
-        industries=["AV & event services", "Construction & fit-out", "Hospitality & consulting", "Property", "Healthcare & pharma", "Creative & film", "Startups & web apps"],
+        industries=["AV & event services", "Construction & fit-out", "Display & product brands", "Hospitality & consulting", "Property", "Healthcare & pharma", "Creative & film", "Startups & web apps"],
         work_filter=lambda p: "web" in p["filters"],
         faqs=[
             ("How much does a website cost?", "A single-page landing page or microsite is $800 to $1,800. A full website of five to eight pages is $2,000 to $5,000. E-commerce, 3D and custom builds are scoped on request. Hosting and domains are paid separately."),
@@ -336,7 +336,7 @@ def crumbs_ld(site, items):
 
 
 # Industry tags that have their own landing page
-INDUSTRY_LINKS = {"Construction & fit-out": "construction/index.html", "AV & event services": "av/index.html"}
+INDUSTRY_LINKS = {"Construction & fit-out": "construction/index.html", "AV & event services": "av/index.html", "Display & product brands": "product-brands/index.html"}
 
 ORG = lambda site: {"@id": site + "/#organization"}
 
