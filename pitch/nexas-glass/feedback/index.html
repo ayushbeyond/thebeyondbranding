@@ -139,6 +139,7 @@ textarea{min-height:76px}
 .rec-box p{font-size:14.5px;color:var(--ink2)}
 .rec-box ul{margin:12px 0 0 18px;font-size:14px;color:var(--ink2);display:grid;gap:6px}
 .rec-box .small{font-size:13.5px;color:var(--mut);margin-top:12px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .links2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
 .links2 .btn{padding:12px 10px;font-size:14px}
 @media (min-width:640px){.cmp{grid-template-columns:1fr 1fr}}
@@ -164,11 +165,12 @@ footer a{color:var(--mut);text-decoration:none}
   <div class="wrap"><nav class="steps" id="steps">
     <a href="#s0" data-s="0">Our thinking</a>
     <a href="#s1" data-s="1">1 · Your business</a>
-    <a href="#s2" data-s="2">2 · Direction</a>
-    <a href="#s3" data-s="3">3 · Sections</a>
-    <a href="#s4" data-s="4">4 · Look &amp; feel</a>
-    <a href="#s5" data-s="5">5 · References</a>
-    <a href="#s6" data-s="6">6 · Send</a>
+    <a href="#sL" data-s="L">2 · Legacy</a>
+    <a href="#s2" data-s="2">3 · Direction</a>
+    <a href="#s3" data-s="3">4 · Sections</a>
+    <a href="#s4" data-s="4">5 · Look &amp; feel</a>
+    <a href="#s5" data-s="5">6 · References</a>
+    <a href="#s6" data-s="6">7 · Send</a>
   </nav></div>
 </header>
 
@@ -213,6 +215,7 @@ footer a{color:var(--mut);text-decoration:none}
     <ul>
       <li><b>For launch, keep it lean.</b> Glass guides and some overlapping sections can come in phase two.</li>
       <li><b>Real photos matter most.</b> Your factory, stock and finished projects will build more trust than any design choice. The current images are placeholders.</li>
+      <li><b>Show your legacy.</b> Years in business, client names, real projects and certifications are what make a builder trust a new supplier. Step 2 collects these, and step 4 suggests new sections for them.</li>
       <li><b>WhatsApp stays the main door.</b> Quotes, catalogues and drawings all flow through one chat.</li>
     </ul>
     <p class="small">If specialty glass is a big part of your business (around 40% or more), tell us in step 1. That would push the homepage closer to the Showroom.</p>
@@ -257,9 +260,45 @@ footer a{color:var(--mut);text-decoration:none}
     <textarea id="t_comp" data-t="comp" placeholder="Names or links, and what you like about them"></textarea></div>
 </section>
 
+<!-- LEGACY -->
+<section class="card" id="sL">
+  <div class="sh"><div class="num">2</div><div><h2>Legacy &amp; clients</h2><p>Your history is your strongest selling point. Builders trust a supplier who has been around and has supplied names they know. Share whatever you're comfortable showing publicly.</p></div></div>
+
+  <div class="q"><label for="t_year">When did the business start, and who started it?</label><div class="hint">Year, founder's name, and whether it's a family business across generations.</div>
+    <textarea id="t_year" data-t="origin" placeholder="e.g. Started in 1998 by my father as a glass shop in…, I joined in 2012"></textarea></div>
+
+  <div class="q"><label for="t_story">The journey in a few lines</label><div class="hint">Shop to processing unit? New machines? New city? Moments you're proud of.</div>
+    <textarea id="t_story" data-t="story" placeholder="e.g. 2005 first toughening plant, 2015 DGU line, 2022 glass brick range…"></textarea></div>
+
+  <div class="q"><span class="ql">Numbers we can show</span><div class="hint">Rough is fine, we'll confirm before publishing.</div>
+    <div class="nums">
+      <input type="text" data-t="nYears" placeholder="Years in business">
+      <input type="text" data-t="nProjects" placeholder="Projects supplied">
+      <input type="text" data-t="nArea" placeholder="Glass supplied (sq ft / yr)">
+      <input type="text" data-t="nClients" placeholder="Builders / repeat clients">
+      <input type="text" data-t="nCities" placeholder="Cities / states supplied">
+      <input type="text" data-t="nFactory" placeholder="Factory size / team size">
+    </div></div>
+
+  <div class="q"><label for="t_clients">Client names we can mention</label><div class="hint">Builders, developers, hotels, brands, architects. One per line. Tell us if any are not to be shown publicly.</div>
+    <textarea id="t_clients" data-t="clients" placeholder="e.g. ABC Developers (Tower X)&#10;XYZ Hotels&#10;Studio Name Architects"></textarea></div>
+
+  <div class="q"><label for="t_projects">3 to 5 projects you're proudest of</label><div class="hint">Name, city, what glass you supplied. Photos can come on WhatsApp.</div>
+    <textarea id="t_projects" data-t="projects" placeholder="e.g. Hotel lobby in Indore, 400 glass bricks + fluted partitions"></textarea></div>
+
+  <div class="q"><span class="ql">Which of these can we show?</span><div class="hint">Tap everything that applies.</div>
+    <div class="chips" data-q="cred" data-opts="ISI / BIS marked glass|ISO certification|Authorised processor of a glass brand|Brand dealership (Saint-Gobain, AIS, etc.)|Own toughening plant|DGU line|CNC / waterjet machines|GST registered company|Test reports / warranties|Awards or press|Google reviews|Government or large tenders"></div></div>
+
+  <div class="q"><label for="t_brands">Glass brands you work with or are authorised for</label>
+    <input type="text" id="t_brands" data-t="brands" placeholder="e.g. Saint-Gobain, AIS, Modiguard"></div>
+
+  <div class="q"><label for="t_quote">A line from a happy client?</label><div class="hint">Real words only, with their name and company if they're okay with it.</div>
+    <textarea id="t_quote" data-t="testimonial" placeholder="Paste a WhatsApp message or review"></textarea></div>
+</section>
+
 <!-- 2 DIRECTION -->
 <section class="card" id="s2">
-  <div class="sh"><div class="num">2</div><div><h2>Pick a direction</h2><p>Open each one, scroll through, then tap the one that feels most like Nexas.</p></div></div>
+  <div class="sh"><div class="num">3</div><div><h2>Pick a direction</h2><p>Open each one, scroll through, then tap the one that feels most like Nexas.</p></div></div>
   <div class="dirs" id="dirs">
     <button type="button" class="dir" data-dir="Direction 1 · Showroom" aria-pressed="false">
       <span class="tick">✓</span>
@@ -295,14 +334,14 @@ footer a{color:var(--mut);text-decoration:none}
 
 <!-- 3 SECTIONS -->
 <section class="card" id="s3">
-  <div class="sh"><div class="num">3</div><div><h2>Section by section</h2><p>Tap "See it" to jump to that part of the site, then Keep, Change or Remove. Add a line only if you want something changed.</p></div></div>
+  <div class="sh"><div class="num">4</div><div><h2>Section by section</h2><p>New suggested sections are at the end of the first list. Tap "See it" to jump to that part of the site, then Keep, Change or Remove. Add a line only if you want something changed.</p></div></div>
   <div class="all"><button type="button" id="allKeep">Mark all untouched as Keep</button></div>
   <div id="secList"></div>
 </section>
 
 <!-- 4 LOOK -->
 <section class="card" id="s4">
-  <div class="sh"><div class="num">4</div><div><h2>Look &amp; feel</h2><p>How should people feel when they open the site?</p></div></div>
+  <div class="sh"><div class="num">5</div><div><h2>Look &amp; feel</h2><p>How should people feel when they open the site?</p></div></div>
   <div class="q"><span class="ql">Pick 3 words</span>
     <div class="chips" data-q="words" data-max="3" data-opts="Trustworthy|Technical|Premium|Modern|Simple|Bold|Friendly|Big company|Local &amp; personal|Fast"></div></div>
   <div class="q"><span class="ql">Colour mood</span>
@@ -315,7 +354,7 @@ footer a{color:var(--mut);text-decoration:none}
 
 <!-- 5 REFERENCES -->
 <section class="card" id="s5">
-  <div class="sh"><div class="num">5</div><div><h2>References &amp; material</h2><p>Easiest on WhatsApp. Just forward or attach, no need to explain each one.</p></div></div>
+  <div class="sh"><div class="num">6</div><div><h2>References &amp; material</h2><p>Easiest on WhatsApp. Just forward or attach, no need to explain each one.</p></div></div>
   <ul class="send-list">
     <li><span>1</span>Photos of finished projects (even phone photos are fine)</li>
     <li><span>2</span>Photos or a short video of the factory, machines and stock</li>
@@ -332,7 +371,7 @@ footer a{color:var(--mut);text-decoration:none}
 
 <!-- 6 SEND -->
 <section class="card final" id="s6">
-  <div class="sh"><div class="num">6</div><div><h2>Send your feedback</h2><p>Everything goes as one WhatsApp message. You can read it before sending.</p></div></div>
+  <div class="sh"><div class="num">7</div><div><h2>Send your feedback</h2><p>Everything goes as one WhatsApp message. You can read it before sending.</p></div></div>
   <div class="q" style="border:0;padding-top:0"><label for="t_name" style="color:#fff">Your name</label>
     <input type="text" id="t_name" data-t="name" placeholder="Name" autocomplete="name" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff"></div>
   <div class="missing" id="missing"></div>
@@ -368,6 +407,14 @@ const SECTIONS=[
   {id:'d2-guides',n:'Glass guides',d:'Short notes on choosing the right glass and getting an accurate quote.',u:D2+'#guides'},
   {id:'d2-quote',n:'Quote form + catalogues',d:'Enquiry form and catalogues sent on WhatsApp.',u:D2+'#enquire'},
   {id:'d2-footer',n:'Footer',d:'Address, contact, product links and social.',u:D2+'#enquire'},
+  {g:'New sections we suggest adding · tap Keep to approve'},
+  {id:'n-story',n:'Our story · since [year]',d:'Founder, generations, how a glass shop grew into a processing unit. A short timeline with real photos.',u:D2+'#'},
+  {id:'n-numbers',n:'Legacy in numbers',d:'Years in business, projects supplied, sq ft processed, cities served.',u:D2+'#'},
+  {id:'n-clients',n:'Trusted by · client names',d:'A strip of builder, developer, hotel and architect names or logos.',u:D2+'#'},
+  {id:'n-projects',n:'Featured projects',d:'3 to 5 real jobs: name, city, glass supplied, photos.',u:D2+'#'},
+  {id:'n-cert',n:'Certifications & brand partners',d:'ISI / BIS, ISO, authorised processor or dealer badges, test reports.',u:D2+'#'},
+  {id:'n-factory',n:'Inside our unit',d:'Machines, toughening plant, DGU line, stock yard. Proof you process in-house.',u:D2+'#'},
+  {id:'n-words',n:'What clients say',d:'Real messages or Google reviews, with name and company.',u:D2+'#'},
   {g:'Only in Direction 1 · Showroom'},
   {id:'d1-hero',n:'"See what glass can do" banner',d:'Dark, image-led opening with six category links.',u:D1+'#'},
   {id:'d1-doors',n:'"Two ways into glass"',d:'Separate doors for designers and builders.',u:D1+'#applications'},
@@ -447,18 +494,29 @@ function build(){
   if(t.usp&&t.usp.trim())biz.push('What makes us different: '+t.usp.trim());
   if(t.comp&&t.comp.trim())biz.push('Competitors / sites: '+t.comp.trim());
   if(biz.length)o.push('\n*1. Business*\n• '+biz.join('\n• '));
+  const lg=[],T=k=>(t[k]||'').trim();
+  if(T('origin'))lg.push('Started: '+T('origin'));
+  if(T('story'))lg.push('Journey: '+T('story'));
+  const nm=[['nYears','Years'],['nProjects','Projects'],['nArea','Glass supplied'],['nClients','Clients'],['nCities','Cities/states'],['nFactory','Factory/team']].filter(x=>T(x[0])).map(x=>x[1]+' '+T(x[0]));
+  if(nm.length)lg.push('Numbers: '+nm.join(' · '));
+  if(L(c.cred))lg.push('Can show: '+L(c.cred));
+  if(T('brands'))lg.push('Brands: '+T('brands'));
+  if(T('clients'))lg.push('Clients:\n  '+T('clients').split(/\n+/).join('\n  '));
+  if(T('projects'))lg.push('Proud projects:\n  '+T('projects').split(/\n+/).join('\n  '));
+  if(T('testimonial'))lg.push('Client words: '+T('testimonial'));
+  if(lg.length)o.push('\n*2. Legacy & clients*\n• '+lg.join('\n• '));
   const d=[];
   if(S.dir)d.push('Chosen: '+S.dir);
   if(L(c.keepD1))d.push('Keep from D1: '+L(c.keepD1));
   if(L(c.keepD2))d.push('Useful in D2: '+L(c.keepD2));
   if(t.dirNote&&t.dirNote.trim())d.push('Note: '+t.dirNote.trim());
-  if(d.length)o.push('\n*2. Direction*\n• '+d.join('\n• '));
+  if(d.length)o.push('\n*3. Direction*\n• '+d.join('\n• '));
   const k=[],ch=[],rm=[];
   SECTIONS.forEach(s=>{if(!s.id)return;const v=S.v[s.id],n=(S.notes[s.id]||'').trim(),tag=s.id.startsWith('d1')?' (D1)':'';
-    const line=s.n+tag+(n?' — '+n:'');
-    if(v==='keep')k.push(s.n+tag+(n?' — '+n:''));else if(v==='change')ch.push(line);else if(v==='remove')rm.push(line);else if(n)ch.push(line+' (comment)');});
+    const line=(s.id.startsWith('n-')?'[NEW] ':'')+s.n+tag+(n?' — '+n:'');
+    if(v==='keep')k.push(line);else if(v==='change')ch.push(line);else if(v==='remove')rm.push(line);else if(n)ch.push(line+' (comment)');});
   if(k.length||ch.length||rm.length){
-    let x='\n*3. Sections*';
+    let x='\n*4. Sections*';
     if(ch.length)x+='\n✏️ Change:\n• '+ch.join('\n• ');
     if(rm.length)x+='\n✕ Remove:\n• '+rm.join('\n• ');
     if(k.length)x+='\n👍 Keep: '+k.join(', ');
@@ -469,8 +527,8 @@ function build(){
   if(L(c.colour))lk.push('Colour: '+L(c.colour));
   if(L(c.logo))lk.push('Logo: '+L(c.logo));
   if(L(c.photos))lk.push('Photos: '+L(c.photos));
-  if(lk.length)o.push('\n*4. Look & feel*\n• '+lk.join('\n• '));
-  if(t.links&&t.links.trim())o.push('\n*5. Reference links*\n'+t.links.trim());
+  if(lk.length)o.push('\n*5. Look & feel*\n• '+lk.join('\n• '));
+  if(t.links&&t.links.trim())o.push('\n*6. Reference links*\n'+t.links.trim());
   return o.join('\n');
 }
 const wa=txt=>'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(txt);
@@ -484,11 +542,12 @@ function update(){
   const secIds=SECTIONS.filter(s=>s.id).map(s=>s.id);
   const votes=secIds.filter(i=>S.v[i]).length;
   const done4=['words','colour','logo','photos'].filter(q=>(S.chips[q]||[]).length).length;
+  const leg=['origin','clients','projects'].filter(k=>(S.t[k]||'').trim()).length;
   const refs=S.refSent||(S.t.links||'').trim()?1:0;
-  const score=(done1/6)*25+(S.dir?20:0)+(votes/secIds.length)*35+(done4/4)*12+refs*8;
+  const score=(done1/6)*20+(leg/3)*15+(S.dir?15:0)+(votes/secIds.length)*30+(done4/4)*12+refs*8;
   const p=Math.round(score);
   document.getElementById('barFill').style.width=p+'%';document.getElementById('pct').textContent=p+'%';
-  const st={1:done1>=4,2:!!S.dir,3:votes>=secIds.length*.6,4:done4>=3,5:!!refs,6:false};
+  const st={L:!!((S.t.origin||'').trim()||(S.t.clients||'').trim()),1:done1>=4,2:!!S.dir,3:votes>=secIds.length*.6,4:done4>=3,5:!!refs,6:false};
   document.querySelectorAll('#steps a').forEach(a=>a.classList.toggle('done',!!st[a.dataset.s]));
   const miss=[];if(!S.dir)miss.push('pick a direction');if(votes<secIds.length)miss.push((secIds.length-votes)+' sections not rated');
   document.getElementById('missing').textContent=miss.length?'Optional: '+miss.join(' · ')+'. You can still send now.':'';
