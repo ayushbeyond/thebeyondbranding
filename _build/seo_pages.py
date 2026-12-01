@@ -151,7 +151,7 @@ SERVICES = [
             ("Launch & hand-over", "Help with domain and hosting set-up, analytics in place and a walkthrough of your new site."),
         ],
         tiers_from="web",
-        industries=["AV & event services", "Construction & fit-out", "Hospitality & consulting", "Property", "Healthcare & pharma", "Creative & film", "Startups & web apps"],
+        industries=["AV & event services", "Construction & fit-out", "Display & product brands", "Hospitality & consulting", "Property", "Healthcare & pharma", "Creative & film", "Startups & web apps"],
         work_filter=lambda p: "web" in p["filters"],
         faqs=[
             ("How much does a website cost?", "A single-page landing page or microsite is $800 to $1,800. A full website of five to eight pages is $2,000 to $5,000. E-commerce, 3D and custom builds are scoped on request. Hosting and domains are paid separately."),
@@ -335,6 +335,9 @@ def crumbs_ld(site, items):
     return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": f"{site}/{u}"} for i, (n, u) in enumerate(items)]}
 
 
+# Industry tags that have their own landing page
+INDUSTRY_LINKS = {"Construction & fit-out": "construction/index.html", "AV & event services": "av/index.html", "Display & product brands": "product-brands/index.html"}
+
 ORG = lambda site: {"@id": site + "/#organization"}
 
 
@@ -352,7 +355,7 @@ def build_service(s, projects, site):
     cards = "".join(image_card(p, "c4", (i % 3) * .06) for i, p in enumerate(work))
     get = "".join(f"<div class='rv' style='--d:{(i % 3) * .05:.2f}s'><h3>{E(a)}</h3><p>{E(b)}</p></div>" for i, (a, b) in enumerate(s["get"]))
     steps = "".join(f"<div class='rv'><h3>{E(a)}</h3><p>{E(b)}</p></div>" for a, b in PROCESS)
-    inds = "".join(f"<span>{E(x)}</span>" for x in s["industries"])
+    inds = "".join((f'<a href="{INDUSTRY_LINKS[x]}"><span>{E(x)}</span></a>' if x in INDUSTRY_LINKS else f"<span>{E(x)}</span>") for x in s["industries"])
     intro = "".join(f"<p>{E(x)}</p>" for x in s["intro"])
     if s["tiers_from"]:
         price = f"""<section class="sec2" id="pricing"><div class="wrap" style="max-width:1100px">

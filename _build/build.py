@@ -619,10 +619,10 @@ def build_case(p, idx):
 
 def build_sitemap():
     from seo_pages import SITEMAP_URLS
-    urls = ["", "services/"] + [u for u in SITEMAP_URLS if u != "services/"] + ["portfolio.html", "websites.html", "packages-global/", "packages-india/", "stay/", "stay/india/", "templates/", "templates/learn/", "templates/learn/ai-website-looks-generic/", "templates/learn/homestay-website-direct-bookings/", "templates/learn/agents-md-for-web-design/"] + [f"work/{p['slug']}.html" for p in PROJECTS]
+    urls = ["", "services/"] + [u for u in SITEMAP_URLS if u != "services/"] + ["portfolio.html", "websites.html", "start/", "construction/", "av/", "product-brands/", "stay/", "stay/india/", "templates/", "templates/learn/", "templates/learn/ai-website-looks-generic/", "templates/learn/homestay-website-direct-bookings/", "templates/learn/agents-md-for-web-design/"] + [f"work/{p['slug']}.html" for p in PROJECTS]
     import datetime
     today = datetime.date.today().isoformat()
-    pri = {"": "1.0", "portfolio.html": "0.9", "websites.html": "0.9", "services/": "0.9", "guides/": "0.7", "packages-global/": "0.8", "stay/": "0.8", "templates/": "0.9"}
+    pri = {"": "1.0", "portfolio.html": "0.9", "websites.html": "0.9", "services/": "0.9", "guides/": "0.7", "stay/": "0.8", "construction/": "0.9", "av/": "0.9", "product-brands/": "0.9", "templates/": "0.9"}
     pri.update({u: "0.9" for u in SITEMAP_URLS if u.startswith("services/") and u != "services/"})
     pri.update({u: "0.8" for u in SITEMAP_URLS if u.startswith("guides/") and u != "guides/"})
     body = "".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod><priority>{pri.get(u, '0.6')}</priority></url>\n" for u in urls)
@@ -670,6 +670,8 @@ def main():
     with open(os.path.join(ROOT, "index.html"), "w") as f: f.write(apple.build_home(allp, SITE))
     # Preview other hero layouts locally with: apple.build_home(allp, SITE, "a"|"b"|"k", preview=True)
     with open(os.path.join(ROOT, "websites.html"), "w") as f: f.write(apple.build_websites(allp, SITE, PACKAGES))
+    os.makedirs(os.path.join(ROOT, "start"), exist_ok=True)
+    with open(os.path.join(ROOT, "start", "index.html"), "w") as f: f.write(pages.sub(apple.build_start(SITE)))
     with open(os.path.join(ROOT, "packages-global", "index.html"), "w") as f: f.write(pages.build_pricing(SITE))
     with open(os.path.join(ROOT, "packages-india", "index.html"), "w") as f: f.write(pages.build_pricing(SITE, inr=True))
     with open(os.path.join(ROOT, "sitemap.xml"), "w") as f: f.write(build_sitemap())
