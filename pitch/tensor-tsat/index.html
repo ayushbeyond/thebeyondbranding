@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Logic &gt; Ratta — T-SAT Campaign Plan for Tensor School · Beyond Branding</title>
+<meta name="description" content="A short-form ad campaign plan for T-SAT, Tensor School of CS & AI's entrance exam. Strategy, priority storyboards, scripts, budget model and rollout.">
+<meta property="og:title" content="Logic > Ratta: T-SAT campaign plan for Tensor School">
+<meta property="og:description" content="Strategy, priority storyboards, scripts, budget model and rollout for T-SAT short-form ads.">
+<meta property="og:image" content="https://thebeyondbranding.com/pitch/tensor-tsat/assets/hero.jpg">
+<meta property="og:url" content="https://thebeyondbranding.com/pitch/tensor-tsat/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B1324; --ink2:#1A2338; --muted:#5B6478; --line:#E4E6EF; --paper:#F7F7FB; --white:#fff;
+  --indigo:#4338CA; --indigo2:#3730A3; --violet:#7C3AED; --mint:#1ECC97; --mint2:#12A97C; --mintbg:#E6F8F1;
+  --amber:#F5B301; --red:#E5484D;
+  --r:18px; --max:1180px;
+  --sans:"Plus Jakarta Sans",Inter,"Helvetica Neue",Arial,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--indigo)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.grid-bg{background-image:linear-gradient(rgba(11,19,36,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(11,19,36,.045) 1px,transparent 1px);background-size:28px 28px}
+
+/* top banner + nav, mirroring tensorschool.com */
+.banner{background:linear-gradient(90deg,#5B21B6,var(--violet));color:#fff;text-align:center;font-size:14px;padding:10px 16px}
+.banner b{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+nav.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:20px}
+.lockup{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}
+.wordmark{font-weight:700;font-size:26px;letter-spacing:-.04em;line-height:1;position:relative;padding-right:22px}
+.wordmark svg{position:absolute;right:0;top:-6px;width:20px;height:20px}
+.wordmark small{display:block;font-size:10.5px;font-weight:500;letter-spacing:0;margin-top:3px;color:var(--ink2)}
+.lockup .x{color:var(--muted);font-weight:500;font-size:14px}
+.lockup .bb{font-weight:700;font-size:14px;letter-spacing:.02em}
+.navlinks{display:flex;gap:22px;font-size:14px;font-weight:500}
+.navlinks a{color:var(--ink2);text-decoration:none}
+.navlinks a:hover{color:var(--indigo)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--indigo);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:12px;border:1px solid var(--indigo);transition:background .2s}
+.btn:hover{background:var(--indigo2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost.light{color:#fff;border-color:rgba(255,255,255,.5)}
+@media(max-width:900px){.navlinks{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:640px;color:#fff;overflow:hidden;display:flex;align-items:flex-end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,24,.92) 0%,rgba(8,12,24,.78) 45%,rgba(8,12,24,.25) 100%),linear-gradient(0deg,rgba(8,12,24,.8),transparent 40%)}
+.hero .wrap{position:relative;z-index:2;padding-top:90px;padding-bottom:72px;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 14px;font-size:13.5px;background:rgba(255,255,255,.06)}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--mint);display:inline-block}
+.hero h1{font-size:clamp(44px,7.2vw,96px);line-height:.98;letter-spacing:-.045em;font-weight:800;max-width:900px}
+.hero h1 .gt{color:var(--mint)}
+.hero p.lede{font-size:clamp(17px,1.6vw,21px);max-width:640px;margin-top:22px;color:rgba(255,255,255,.86)}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:44px;font-size:13.5px;color:rgba(255,255,255,.7)}
+.meta b{color:#fff;font-weight:600;display:block;font-size:15px}
+
+/* sections */
+section{padding:96px 0;border-bottom:1px solid var(--line)}
+section.white{background:#fff}
+section.dark{background:var(--ink);color:#fff;border-bottom-color:#1d2740}
+.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--indigo);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:22px;height:2px;background:var(--mint)}
+.dark .kicker{color:var(--mint)}
+h2{font-size:clamp(32px,4.2vw,54px);line-height:1.04;letter-spacing:-.035em;font-weight:800;max-width:860px}
+h3{font-size:22px;letter-spacing:-.02em;font-weight:700;line-height:1.2}
+.sub{font-size:18px;color:var(--muted);max-width:720px;margin-top:16px}
+.dark .sub{color:rgba(255,255,255,.7)}
+.mt{margin-top:48px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;box-shadow:0 1px 0 rgba(11,19,36,.03)}
+.stat .n{font-size:clamp(34px,3.6vw,48px);font-weight:800;letter-spacing:-.04em;color:var(--indigo);line-height:1}
+.stat .l{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:12px;font-weight:600}
+.stat p{font-size:14.5px;margin-top:10px;color:var(--ink2)}
+.stat .src{font-size:12px;margin-top:12px;color:var(--muted)}
+.stat .src a{color:var(--muted)}
+@media(max-width:980px){.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.stats{grid-template-columns:1fr}}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+@media(max-width:900px){.two{grid-template-columns:1fr;gap:32px}}
+.prose p{font-size:17px;color:var(--ink2);margin-bottom:16px}
+.dark .prose p{color:rgba(255,255,255,.8)}
+.callout{border-left:3px solid var(--mint);padding:6px 0 6px 20px;font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.4;margin:8px 0 20px}
+
+/* big idea */
+.idea{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+@media(max-width:900px){.idea{grid-template-columns:1fr}}
+.bigline{font-size:clamp(64px,10vw,140px);font-weight:800;letter-spacing:-.06em;line-height:.9}
+.bigline .gt{color:var(--mint)}
+.bigline .r{color:rgba(255,255,255,.35);text-decoration:line-through;text-decoration-thickness:6px;text-decoration-color:var(--red)}
+.pillars{display:grid;gap:12px}
+.pillar{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px 18px}
+.pillar .no{font-family:var(--mono);color:var(--mint);font-size:13px;padding-top:3px}
+.pillar b{display:block;font-size:16px}
+.pillar span{font-size:14px;color:rgba(255,255,255,.65)}
+
+/* brand kit */
+.kit{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+@media(max-width:980px){.kit{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:16px}
+.sw{border-radius:10px;height:78px;position:relative}
+.sw span{position:absolute;left:8px;bottom:6px;font-family:var(--mono);font-size:10px;color:#fff}
+.sw.l span{color:var(--ink)}
+.capdemo{margin-top:16px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.cap{display:inline;background:var(--mint);color:#fff;font-weight:800;font-size:19px;padding:1px 8px;line-height:1.35;letter-spacing:-.01em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.endcard{margin-top:16px;aspect-ratio:9/12;border-radius:14px;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#fff}
+.endcard .wordmark{font-size:30px}
+.endcard .t{font-size:13px;color:var(--muted);text-align:center;padding:0 16px}
+.endcard .t b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+.rules{list-style:none;margin-top:14px;display:grid;gap:10px;font-size:14.5px}
+.rules li{display:grid;grid-template-columns:22px 1fr;gap:8px}
+.rules li::before{content:"→";color:var(--mint2);font-weight:700}
+
+/* concept / storyboard */
+.concept{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px;margin-top:28px}
+.concept-head{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:start}
+.pno{font-family:var(--mono);font-size:12px;background:var(--ink);color:#fff;border-radius:8px;padding:6px 10px;white-space:nowrap}
+.pno.sprint{background:var(--red)}
+.concept h3{font-size:clamp(24px,2.6vw,32px);letter-spacing:-.03em}
+.concept .why{color:var(--muted);margin-top:8px;max-width:720px;font-size:15.5px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.tag{font-size:12px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:5px 11px;white-space:nowrap;background:var(--paper)}
+.tag.m{background:var(--mintbg);border-color:#bfeedd;color:#0b7a58}
+@media(max-width:760px){.concept{padding:22px}.concept-head{grid-template-columns:1fr}.tags{justify-content:flex-start}}
+
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(148px,1fr);gap:14px;overflow-x:auto;padding:26px 2px 12px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.frame{scroll-snap-align:start}
+.shot{aspect-ratio:9/16;border-radius:14px;position:relative;overflow:hidden;background:linear-gradient(160deg,#1c2540,#0b1324);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:12px}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot.ph::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:16px 16px}
+.shot.paper{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.shot.indigo{background:linear-gradient(160deg,#4f46e5,#312e81)}
+.shot .lbl{position:relative;z-index:2;font-family:var(--mono);font-size:10px;letter-spacing:.08em;background:rgba(0,0,0,.55);align-self:flex-start;padding:3px 7px;border-radius:5px}
+.shot.paper .lbl{background:var(--ink);color:#fff}
+.shot .ill{position:relative;z-index:2;text-align:center;font-size:12.5px;color:rgba(255,255,255,.66);line-height:1.35;padding:0 6px}
+.shot.paper .ill{color:var(--muted)}
+.shot .ill .em{display:block;font-size:34px;margin-bottom:8px;line-height:1}
+.shot .ov{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.shot .ov .cap{font-size:12.5px;padding:1px 6px}
+.shot .ov .cap.w{background:#fff;color:var(--ink)}
+.shot .ov .cap.k{background:var(--ink);color:#fff}
+.shot .ov.c{align-items:center;text-align:center}
+.shot::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 45%);pointer-events:none}
+.shot.paper::after,.shot.ph::after,.shot.indigo::after{display:none}
+.fmeta{margin-top:10px;font-size:12.5px;line-height:1.45}
+.fmeta .tc{font-family:var(--mono);font-size:11px;color:var(--indigo);font-weight:500}
+.fmeta .a{color:var(--muted);margin-top:4px}
+.fmeta .a b{color:var(--ink2);font-weight:600}
+
+.script{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;margin-top:22px;border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:860px){.script{grid-template-columns:1fr}}
+.script h4{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;font-weight:500}
+.lines{display:grid;gap:8px;font-size:15px}
+.line{display:grid;grid-template-columns:78px 1fr;gap:12px}
+.line .who{font-weight:700;font-size:13px;padding-top:2px}
+.line .who.v{color:var(--indigo)}
+.line i{color:var(--muted)}
+.notes{display:grid;gap:12px;font-size:14.5px}
+.notes div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.notes b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+
+/* shortlist matrix */
+.matrix{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;font-size:14.5px}
+.matrix th,.matrix td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.matrix th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--paper)}
+.matrix tr:last-child td{border-bottom:0}
+.matrix td.c{text-align:center}
+.dots{letter-spacing:2px;color:var(--mint2);font-size:13px}
+.dots s{color:#d4d8e3;text-decoration:none}
+.pri{font-weight:700;font-size:12px;border-radius:6px;padding:3px 8px;white-space:nowrap}
+.pri.p{background:var(--ink);color:#fff}
+.pri.b{background:var(--paper);border:1px solid var(--line);color:var(--muted)}
+.tablewrap{overflow-x:auto}
+
+
+/* cinematic track */
+.films{display:grid;gap:28px;margin-top:48px}
+.film{background:#111a2e;border:1px solid #1f2a44;border-radius:22px;overflow:hidden}
+.film a.img{display:block;position:relative}
+.film a.img img{width:100%;aspect-ratio:1672/941;object-fit:cover}
+.film a.img span{position:absolute;right:14px;bottom:14px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:600;padding:6px 10px;border-radius:8px;opacity:0;transition:opacity .2s}
+.film a.img:hover span{opacity:1}
+.film .fm{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:24px;padding:22px 26px}
+.film .fm h3{font-size:20px}
+.film .fm .ty{font-family:var(--mono);font-size:11.5px;color:var(--mint);letter-spacing:.08em;margin-bottom:6px}
+.film .fm p{font-size:14px;color:rgba(255,255,255,.7)}
+.film .fm b.k{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:4px;font-weight:600}
+@media(max-width:860px){.film .fm{grid-template-columns:1fr}}
+.twotrack{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+.twotrack div{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:20px 22px;background:rgba(255,255,255,.03)}
+.twotrack b{display:block;font-size:17px;margin-bottom:6px}
+.twotrack p{font-size:14.5px;color:rgba(255,255,255,.68)}
+@media(max-width:760px){.twotrack{grid-template-columns:1fr}}
+
+/* additional ideas */
+.ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:980px){.ideas{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.ideas{grid-template-columns:1fr}}
+.idea-c{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px}
+.idea-c .top{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.idea-c h3{font-size:19px}
+.idea-c p{font-size:14.5px;color:var(--ink2)}
+.idea-c .hook{font-size:14px;background:var(--mintbg);border-radius:10px;padding:10px 12px;color:#0b5e45;font-weight:600}
+
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:8px;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:rgba(255,255,255,.14)}
+.ph{position:relative;padding-right:16px}
+.ph .dot{width:32px;height:32px;border-radius:50%;background:var(--ink);border:2px solid var(--mint);display:grid;place-items:center;font-family:var(--mono);font-size:11px;color:var(--mint);position:relative;z-index:2}
+.ph.now .dot{background:var(--mint);color:var(--ink)}
+.ph .when{font-family:var(--mono);font-size:11.5px;color:var(--mint);margin-top:16px}
+.ph b{display:block;font-size:17px;margin-top:4px}
+.ph p{font-size:13.5px;color:rgba(255,255,255,.66);margin-top:6px}
+.ph .split{font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.5);margin-top:10px}
+@media(max-width:980px){.tl{grid-template-columns:1fr 1fr;row-gap:32px}.tl::before{display:none}}
+@media(max-width:560px){.tl{grid-template-columns:1fr}}
+
+/* budget */
+.calc{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;margin-top:40px}
+@media(max-width:900px){.calc{grid-template-columns:1fr}}
+.calc .card h3{font-size:18px}
+.range{width:100%;margin:22px 0 6px;accent-color:var(--indigo)}
+.spend{font-size:44px;font-weight:800;letter-spacing:-.04em;color:var(--indigo)}
+.spend small{font-size:16px;color:var(--muted);font-weight:600;letter-spacing:0}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.presets button{font:600 13px var(--sans);border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 14px;cursor:pointer;color:var(--ink)}
+.presets button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.assump{margin-top:20px;font-size:13.5px;display:grid;gap:8px}
+.assump div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.assump span{color:var(--muted)}
+.outs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.out{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px}
+.out .v{font-size:28px;font-weight:800;letter-spacing:-.03em}
+.out .k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:4px}
+.out.hl{background:var(--ink);color:#fff;border-color:var(--ink)}
+.out.hl .k{color:rgba(255,255,255,.6)}
+.out.hl .v{color:var(--mint)}
+@media(max-width:560px){.outs{grid-template-columns:1fr 1fr}}
+.bar{height:12px;border-radius:999px;background:var(--line);overflow:hidden;display:flex;margin-top:18px}
+.bar i{display:block;height:100%}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:10px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.fine{font-size:12.5px;color:var(--muted);margin-top:14px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+@media(max-width:900px){.tiers{grid-template-columns:1fr}}
+.tier{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.tier.rec{border:2px solid var(--indigo);position:relative}
+.tier.rec::before{content:"Recommended";position:absolute;top:-12px;left:20px;background:var(--indigo);color:#fff;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:6px}
+.tier .p{font-size:30px;font-weight:800;letter-spacing:-.03em;margin:8px 0 4px}
+.tier .p small{font-size:14px;color:var(--muted);font-weight:600}
+.tier ul{list-style:none;font-size:14px;display:grid;gap:7px;margin-top:14px;color:var(--ink2)}
+.tier li::before{content:"✓ ";color:var(--mint2);font-weight:700}
+
+/* kpi */
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.kpis{grid-template-columns:1fr}}
+.kpi{border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:24px;background:rgba(255,255,255,.03)}
+.kpi .v{font-size:34px;font-weight:800;color:var(--mint);letter-spacing:-.03em}
+.kpi b{display:block;margin-top:6px}
+.kpi p{font-size:14px;color:rgba(255,255,255,.65);margin-top:6px}
+
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px;list-style:none;font-size:15px}
+@media(max-width:760px){.checks{grid-template-columns:1fr}}
+.checks li{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
+.checks li::before{content:"";width:16px;height:16px;border:2px solid var(--indigo);border-radius:5px;margin-top:3px}
+
+.close{background:var(--ink);color:#fff;text-align:center;padding:110px 0}
+.close h2{margin:0 auto;max-width:900px}
+.close .sub{margin:18px auto 0;color:rgba(255,255,255,.7)}
+.close .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.sources{font-size:13px;color:var(--muted);padding:48px 0 140px;background:#fff}
+.sources ol{padding-left:20px;display:grid;gap:6px;margin-top:12px}
+.sources a{color:var(--muted)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="arrow" viewBox="0 0 100 100">
+      <g transform="rotate(-3 50 50)" fill="none" stroke="#1ECC97" stroke-width="14" stroke-linecap="round" stroke-linejoin="miter">
+        <path d="M14 46 H52 V86"/>
+        <path d="M38 22 H76 V62"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="banner">Campaign proposal for Tensor School of CS &amp; AI · Prepared 1 Dec 2026 · <b>T-SAT applications close 5 Dec</b></div>
+
+<nav class="top">
+  <div class="wrap">
+    <a class="lockup" href="#top" aria-label="Tensor x Beyond Branding">
+      <span class="wordmark">tensor<svg><use href="#arrow"/></svg><small>School of CS &amp; AI</small></span>
+      <span class="x">×</span>
+      <span class="bb">BEYOND BRANDING</span>
+    </a>
+    <div class="navlinks">
+      <a href="#research">Research</a>
+      <a href="#idea">Big idea</a>
+      <a href="#priority">Priority ads</a>
+      <a href="#cinematic">Hero films</a>
+      <a href="#more">More ideas</a>
+      <a href="#budget">Budget</a>
+      <a href="#rollout">Rollout</a>
+    </div>
+    <a class="btn" href="#next">Start the sprint</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="bg" src="assets/hero.jpg" alt="Tensor School students working together on a laptop in a classroom">
+  <div class="wrap">
+    <div class="chips">
+      <span class="chip"><i></i>T-SAT campaign plan</span>
+      <span class="chip">Reels + Shorts · under 30s</span>
+      <span class="chip">Class 12 students &amp; parents</span>
+    </div>
+    <h1>Logic <span class="gt">&gt;</span> Ratta.</h1>
+    <p class="lede">A short-form campaign that sells T-SAT the way a 17-year-old actually discovers things: a puzzle, a laugh, a number that stops the scroll. No Physics. No Chemistry. Just the part of you that's actually smart.</p>
+    <div class="ctas">
+      <a class="btn" href="#priority">See the priority ads</a>
+      <a class="btn ghost light" href="#budget">Budget model</a>
+    </div>
+    <div class="meta">
+      <div><b>13 ad concepts</b>4 priority · 5 hero films · 4 backup</div>
+      <div><b>3 ready in 72 hrs</b>from footage you already have</div>
+      <div><b>8–30 seconds</b>9:16, Hinglish, sound-off safe</div>
+      <div><b>Prepared by</b>Ayush · Beyond Branding Media</div>
+    </div>
+  </div>
+</header>
+
+<!-- INTRO -->
+<section class="white">
+  <div class="wrap two">
+    <div class="reveal">
+      <div class="kicker">The opportunity</div>
+      <h2>Your content is honest and good. It just isn't built for the scroll yet.</h2>
+    </div>
+    <div class="prose reveal">
+      <p>Tensor already has what most colleges spend crores trying to fake: deans students actually like, 2nd-years earning ₹1L+ a month in stipends, a Meta Hacker Cup global #1, and an entrance exam that is genuinely different.</p>
+      <p>But recent reels open on a name card or a logo, run past a minute, and sit at 53–109 likes. On a teen's feed, the first 1.5 seconds decide everything. This plan rebuilds T-SAT's story around that window.</p>
+      <div class="callout">One idea, eight short ads, a puzzle series students forward to their batch groups, and a parent ad that does the fee maths for them.</div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Impact research</div>
+      <h2>The audience is huge, on Reels daily, and stuck in a single exam.</h2>
+      <p class="sub">Tensor needs a few hundred students. India's engineering pool is 16 lakh. The job is finding the right 1 in 9,000 — and that's a creative problem, not a reach problem.</p>
+    </div>
+    <div class="stats mt reveal">
+      <div class="stat"><div class="n">16L+</div><div class="l">JEE Main unique registrations, 2026</div><p>The highest ever. Most of them are being taught to memorise Physics and Chemistry.</p><div class="src">Source: <a href="https://engineering.careers360.com/articles/total-registration-in-jee-main-2027" target="_blank" rel="noopener">Careers360</a></div></div>
+      <div class="stat"><div class="n">89%</div><div class="l">of Indian Gen Z use Reels daily</div><p>Reels is where this audience lives, ahead of every other short-video surface.</p><div class="src">Source: <a href="https://about.fb.com/news/2026/06/reels-is-shaping-indias-video-first-future-across-gen-z-women-bharat/" target="_blank" rel="noopener">Meta × IPSOS, Jun 2026</a></div></div>
+      <div class="stat"><div class="n">84%</div><div class="l">of Gen Z discover brands on Meta</div><p>A college is a brand to a 17-year-old. Discovery happens in the feed, not on a website.</p><div class="src">Source: <a href="https://about.fb.com/news/2026/06/reels-is-shaping-indias-video-first-future-across-gen-z-women-bharat/" target="_blank" rel="noopener">Meta × IPSOS, Jun 2026</a></div></div>
+      <div class="stat"><div class="n">232:1</div><div class="l">applicants per seat last year</div><p>41,736+ aspirants for 180 seats. Selectivity is a hook in itself.</p><div class="src">Source: tensorschool.com</div></div>
+    </div>
+
+    <div class="two mt">
+      <div class="reveal">
+        <h3>What a Class 12 student is feeling in December</h3>
+        <div class="prose" style="margin-top:14px">
+          <p>Pre-boards, coaching till late, and JEE Main in January. Many are strong at maths and logic but expect an average percentile because two of three subjects are memory-heavy.</p>
+          <div class="callout">"I'm smart. The exam just doesn't measure the part of me that's smart."</div>
+          <p>T-SAT is the exam that measures that part. That's the whole campaign.</p>
+        </div>
+      </div>
+      <div class="reveal">
+        <h3>What we learned from the category</h3>
+        <ul class="rules" style="margin-top:18px">
+          <li><span><b>Competitors sell outcomes with static banners.</b> Newton School has run 354 Meta ads in 8 months, 80% of them images (<a href="https://hawky.ai/ad-gallery/newton-school" target="_blank" rel="noopener">Hawky</a>). Scaler leads on stipends.</span></li>
+          <li><span><b>Nobody owns "the exam itself is fun".</b> T-SAT puzzles are ownable, shareable, and pre-qualify the exact student you want.</span></li>
+          <li><span><b>Meta targets under-18s by <a href="https://www.thedrum.com/news/2023/01/10/meta-restricts-ad-targeting-teens-instagram-and-facebook" target="_blank" rel="noopener">age and location only</a>.</b> So the hook has to do the targeting: the right student stops, the wrong one scrolls.</span></li>
+          <li><span><b>Parents sign the cheque.</b> A new college reads as risky. Every ad carries one trust token: YC, IIIT-H, a named dean or a real student.</span></li>
+          <li><span><b>Your best post was the MacBook drop.</b> Tangible perks travel; abstract curriculum claims don't.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BIG IDEA -->
+<section class="dark grid-bg" id="idea" style="background-color:var(--ink);background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px)">
+  <div class="wrap">
+    <div class="kicker">The big idea</div>
+    <div class="idea">
+      <div class="reveal">
+        <div class="bigline">Logic <span class="gt">&gt;</span><br><span class="r">Ratta</span></div>
+        <div class="prose" style="margin-top:28px;max-width:560px">
+          <p>"Ratta" is what every Indian student calls rote learning. T-SAT is the one entrance exam where ratta is useless and logic is everything. The line is Hinglish, fits on a sticker, and works as a hashtag: <b style="color:#fff">#LogicOverRatta</b>.</p>
+          <p>It positions T-SAT as a second door that's open alongside JEE, not an attack on it — so parents stay on side.</p>
+        </div>
+      </div>
+      <div class="pillars reveal">
+        <div class="pillar"><span class="no">01</span><div><b>The exam is the hook</b><span>T-SAT-style puzzles as content. Comment your answer.</span></div></div>
+        <div class="pillar"><span class="no">02</span><div><b>The second door</b><span>No Physics. No Chemistry. Your rank isn't the only way in.</span></div></div>
+        <div class="pillar"><span class="no">03</span><div><b>Proof in rupees</b><span>2nd-years on ₹1L+/month stipends. Real students, real offers.</span></div></div>
+        <div class="pillar"><span class="no">04</span><div><b>Inside the Hacker House</b><span>Deans you can talk to, MacBooks on day one, hackathons.</span></div></div>
+        <div class="pillar"><span class="no">05</span><div><b>Parent maths</b><span>Stipends ≈ tuition. YC-backed. IIIT-H founders. Up to 100% scholarship.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND KIT -->
+<section class="white">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Built on Tensor's identity</div>
+      <h2>Native to the feed. Unmistakably Tensor by the last frame.</h2>
+      <p class="sub">We keep your mint arrow, indigo CTA and white-grid end card, and add one thing your reels are missing: a caption system that hooks on mute.</p>
+    </div>
+    <div class="kit mt">
+      <div class="card reveal">
+        <h3>Palette, as used in ads</h3>
+        <div class="swatches">
+          <div class="sw" style="background:#0B1324"><span>#0B1324</span></div>
+          <div class="sw" style="background:#4338CA"><span>#4338CA</span></div>
+          <div class="sw" style="background:#1ECC97"><span>#1ECC97</span></div>
+          <div class="sw" style="background:#7C3AED"><span>#7C3AED</span></div>
+          <div class="sw l" style="background:#F7F7FB;border:1px solid var(--line)"><span>#F7F7FB</span></div>
+        </div>
+        <p class="fine">Mint = hooks and answers. Indigo = CTAs. Ink = text and dark scenes. Violet only for deadline cards, echoing your site banner.</p>
+        <h3 style="margin-top:24px">Caption system</h3>
+        <div class="capdemo">
+          <span class="cap">An entrance exam with</span>
+          <span class="cap">ZERO Physics?</span>
+        </div>
+        <p class="fine">Lifted from your own faculty reel: white bold on mint blocks. Max 7 words per line, top third of frame, readable in 1 second.</p>
+      </div>
+      <div class="card reveal">
+        <h3>The 2-second end card</h3>
+        <div class="endcard grid-bg">
+          <span class="wordmark">tensor<svg><use href="#arrow"/></svg><small>School of CS &amp; AI</small></span>
+          <div class="t"><b>T-SAT · Logic &gt; Ratta</b>Register at tensorschool.com</div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3>Rules every ad follows</h3>
+        <ul class="rules">
+          <li><span>No logo in the first 3 seconds. Frame 1 is a face, a number or a puzzle.</span></li>
+          <li><span>One open loop: ask at 0s, pay off at the end.</span></li>
+          <li><span>A built-in comment trigger and a share line.</span></li>
+          <li><span>Shot on phone, graded premium. Real students in black Tensor tees.</span></li>
+          <li><span>Hook 0–2s → tension 2–8s → proof 8–20s → CTA last 3s.</span></li>
+          <li><span>One trust token on screen: YC, IIIT-H, a named dean or a real student.</span></li>
+          <li><span>Real dates only. No fake countdowns.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHORTLIST -->
+<section id="priority">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Shortlist</div>
+      <h2>Four priority ads. One can go live this week.</h2>
+      <p class="sub">We scored eight concepts on how far they'll travel, how well they convert, how fast we can make them, and cost. The top four cover every stage of the funnel.</p>
+    </div>
+    <div class="tablewrap mt reveal">
+      <table class="matrix">
+        <thead><tr><th>Concept</th><th>Funnel</th><th class="c">Virality</th><th class="c">Conversion</th><th class="c">Speed</th><th class="c">Cost</th><th>Call</th></tr></thead>
+        <tbody>
+          <tr><td><b>P1 · Dean, What If You Were 17 Again?</b></td><td>Consideration</td><td class="c dots">●●●<s>●●</s></td><td class="c dots">●●●●<s>●</s></td><td class="c dots">●●●●●</td><td class="c dots">●●●●●</td><td><span class="pri p">Priority · Sprint</span></td></tr>
+          <tr><td><b>P2 · The 30-Second Challenge</b></td><td>Awareness</td><td class="c dots">●●●●●</td><td class="c dots">●●●<s>●●</s></td><td class="c dots">●●●●<s>●</s></td><td class="c dots">●●●●●</td><td><span class="pri p">Priority</span></td></tr>
+          <tr><td><b>P3 · POV: The Exam With No Physics</b></td><td>Awareness</td><td class="c dots">●●●●●</td><td class="c dots">●●●<s>●●</s></td><td class="c dots">●●●●●</td><td class="c dots">●●●●●</td><td><span class="pri p">Priority · Sprint</span></td></tr>
+          <tr><td><b>P4 · The Fee Maths (parents)</b></td><td>Conversion</td><td class="c dots">●●<s>●●●</s></td><td class="c dots">●●●●●</td><td class="c dots">●●●<s>●●</s></td><td class="c dots">●●●<s>●●</s></td><td><span class="pri p">Priority</span></td></tr>
+          <tr><td>Coaching-Hub Street Quiz</td><td>Awareness</td><td class="c dots">●●●●●</td><td class="c dots">●●●<s>●●</s></td><td class="c dots">●●<s>●●●</s></td><td class="c dots">●●●<s>●●</s></td><td><span class="pri b">Phase 2</span></td></tr>
+          <tr><td>Relatives vs Me</td><td>Consideration</td><td class="c dots">●●●●<s>●</s></td><td class="c dots">●●●●<s>●</s></td><td class="c dots">●●●<s>●●</s></td><td class="c dots">●●●<s>●●</s></td><td><span class="pri b">Phase 2</span></td></tr>
+          <tr><td>What I Was Scared Of in 12th</td><td>Consideration</td><td class="c dots">●●●<s>●●</s></td><td class="c dots">●●●●<s>●</s></td><td class="c dots">●●●<s>●●</s></td><td class="c dots">●●●●<s>●</s></td><td><span class="pri b">Phase 2</span></td></tr>
+          <tr><td>Day 1, They Handed Me This</td><td>Awareness</td><td class="c dots">●●●●<s>●</s></td><td class="c dots">●●<s>●●●</s></td><td class="c dots">●●●●●</td><td class="c dots">●●●●●</td><td><span class="pri b">Sprint backup</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- P1 -->
+    <article class="concept reveal" id="p1">
+      <div class="concept-head">
+        <span class="pno sprint">P1 · SPRINT</span>
+        <div>
+          <h3>"Dean, what if you were 17 again?"</h3>
+          <p class="why">A recut of your existing faculty interview, from 76 seconds to 25. It leads with the most impressive fact on screen instead of a name card. Editable today, live before the 5 Dec deadline.</p>
+        </div>
+        <div class="tags"><span class="tag m">25s</span><span class="tag">Consideration</span><span class="tag">Existing footage</span><span class="tag">Pillar 04</span></div>
+      </div>
+      <div class="board">
+        <div class="frame"><div class="shot"><img src="assets/f27.jpg" alt="Nikita Agarwal being interviewed" style="object-position:62% center"><span class="lbl">MCU · HOOK</span><div class="ov"><span class="cap">I asked a Meta Hacker Cup</span><span class="cap">gold medallist what she'd</span><span class="cap">do differently at 17</span></div></div><div class="fmeta"><div class="tc">00:00 – 00:03</div>Open on her mid-answer. Question as the super, no name card yet.<div class="a"><b>Audio:</b> her voice, room tone</div></div></div>
+        <div class="frame"><div class="shot"><img src="assets/f24.jpg" alt="Student coding on a laptop" style="object-position:40% center"><span class="lbl">B-ROLL</span><div class="ov"><span class="cap">"I'll build products…</span><span class="cap">ready when I graduate"</span></div></div><div class="fmeta"><div class="tc">00:03 – 00:10</div>Her answer over students building. Super: Dean of AI &amp; ML.<div class="a"><b>Audio:</b> her real answer, tight jump-cuts</div></div></div>
+        <div class="frame"><div class="shot"><img src="assets/f46.jpg" alt="Nalin Abrol answering" style="object-position:55% center"><span class="lbl">MCU · BEAT 2</span><div class="ov"><span class="cap w">Dean of Software Engg.</span><span class="cap">"I was waiting for fest…"</span></div></div><div class="fmeta"><div class="tc">00:10 – 00:16</div>Nalin's honest, funny answer. The likeability beat.<div class="a"><b>Audio:</b> his line + light laugh</div></div></div>
+        <div class="frame"><div class="shot"><img src="assets/f72.jpg" alt="Swapnil Daga answering" style="object-position:72% center"><span class="lbl">MCU · BEAT 3</span><div class="ov"><span class="cap w">Dean of Academics</span><span class="cap">"…but also non-technical"</span></div></div><div class="fmeta"><div class="tc">00:16 – 00:19</div>Swapnil on doing more than studying.<div class="a"><b>Audio:</b> his line</div></div></div>
+        <div class="frame"><div class="shot"><img src="assets/f52.jpg" alt="Students hanging out in a lounge" style="object-position:55% center"><span class="lbl">B-ROLL · LIFE</span><div class="ov"><span class="cap">These are your teachers.</span></div></div><div class="fmeta"><div class="tc">00:19 – 00:22</div>Lounge, clubs, campus energy. Music lifts.<div class="a"><b>Audio:</b> chatter, beat</div></div></div>
+        <div class="frame"><div class="shot paper grid-bg"><span class="lbl">END CARD</span><div class="ill"><span class="wordmark" style="font-size:22px;color:var(--ink)">tensor<svg><use href="#arrow"/></svg></span></div><div class="ov c"><span class="cap">Learn from them.</span><span class="cap k">Start with T-SAT</span></div></div><div class="fmeta"><div class="tc">00:22 – 00:25</div>White grid, mint arrow, real deadline.<div class="a"><b>Audio:</b> logo sting</div></div></div>
+      </div>
+      <div class="script">
+        <div>
+          <h4>Script</h4>
+          <div class="lines">
+            <div class="line"><span class="who">SUPER</span><span>I asked a Meta Hacker Cup gold medallist what she'd do differently at 17.</span></div>
+                        <div class="line"><span class="who">NIKITA</span><span><i>[Her real answer, trimmed]</i> "…I'll build products, I'll interact with people who are… that way I'll be ready when I graduate."</span></div>
+            <div class="line"><span class="who">NALIN</span><span><i>[Real answer]</i> "…I think I was waiting for fest… in the first year only."</span></div>
+            <div class="line"><span class="who">SWAPNIL</span><span><i>[Real answer]</i> "…participate in a lot of different topics… but also non-technical."</span></div>
+            <div class="line"><span class="who v">END</span><span>Learn from them. Start with T-SAT. Applications close 5 Dec.</span></div>
+          </div>
+        </div>
+        <div class="notes">
+          <div><b>Caption</b>Three deans, one question, zero PR answers. Which one are you? Comment 1, 2 or 3. #LogicOverRatta</div>
+          <div><b>Comment trigger</b>"Which dean would you want as a mentor?"</div>
+          <div><b>Run as</b>Paid, 16–19 + parents 38–55, India. Deadline end card until 5 Dec, evergreen after.</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- P2 -->
+    <article class="concept reveal" id="p2">
+      <div class="concept-head">
+        <span class="pno">P2</span>
+        <div>
+          <h3>The 30-Second Challenge</h3>
+          <p class="why">A weekly T-SAT-style puzzle at a glass whiteboard with a live timer. It's content students want to beat, comment on and forward, and it pre-qualifies exactly the problem-solvers T-SAT is built for.</p>
+        </div>
+        <div class="tags"><span class="tag m">15s</span><span class="tag">Awareness</span><span class="tag">Weekly series</span><span class="tag">Pillar 01</span></div>
+      </div>
+      <div class="board">
+        <div class="frame"><div class="shot ph"><span class="lbl">ECU · HOOK</span><div class="ill">Marker draws a clock at 3:15 on glass</div><div class="ov"><span class="cap">Bet you can't solve</span><span class="cap">this in 30 seconds.</span></div></div><div class="fmeta"><div class="tc">00:00 – 00:01.5</div>Tight on the marker. Squeak, then ticking.<div class="a"><b>Audio:</b> marker, tick starts</div></div></div>
+        <div class="frame"><div class="shot ph"><span class="lbl">MS · STUDENT</span><div class="ill">Student in Tensor tee turns, taps the clock</div><div class="ov"><span class="cap w">Angle between the</span><span class="cap w">hands at 3:15?</span></div></div><div class="fmeta"><div class="tc">00:01.5 – 00:04</div>Direct to camera, playful challenge.<div class="a"><b>VO:</b> "3:15. Angle between the hands. Go."</div></div></div>
+        <div class="frame"><div class="shot ph"><span class="lbl">SPLIT · TIMER</span><div class="ill"><span class="em">00:30</span>Clock left, big countdown right</div><div class="ov"><span class="cap w">A) 0°  B) 7.5°</span><span class="cap w">C) 15°  D) 22.5°</span></div></div><div class="fmeta"><div class="tc">00:04 – 00:09</div>Timer sped up. Options pop in one by one.<div class="a"><b>Audio:</b> tick accelerates, synth rise</div></div></div>
+        <div class="frame"><div class="shot ph"><span class="lbl">ORGANIC CUT</span><div class="ill">Freeze on 00:00, student smirks</div><div class="ov"><span class="cap">Comment your answer.</span><span class="cap k">Most people say 0°</span></div></div><div class="fmeta"><div class="tc">00:09 – 00:12</div>No reveal. Answer goes in the pinned comment.<div class="a"><b>Audio:</b> hard stop</div></div></div>
+        <div class="frame"><div class="shot ph"><span class="lbl">PAID CUT · REVEAL</span><div class="ill">Hour hand slides ¼ toward 4, arc glows mint</div><div class="ov"><span class="cap">7.5°.</span><span class="cap w">The hour hand moves too.</span></div></div><div class="fmeta"><div class="tc">00:09 – 00:13</div>Satisfying payoff for paid placements.<div class="a"><b>Audio:</b> ding</div></div></div>
+        <div class="frame"><div class="shot paper grid-bg"><span class="lbl">END CARD</span><div class="ill"><span class="wordmark" style="font-size:22px;color:var(--ink)">tensor<svg><use href="#arrow"/></svg></span></div><div class="ov c"><span class="cap">T-SAT has 60 like this.</span><span class="cap k">No Physics. No Chem.</span></div></div><div class="fmeta"><div class="tc">00:13 – 00:15</div>The puzzle sells the exam.<div class="a"><b>Audio:</b> sting</div></div></div>
+      </div>
+      <div class="script">
+        <div>
+          <h4>Script</h4>
+          <div class="lines">
+            <div class="line"><span class="who">SUPER</span><span>Bet you can't solve this in 30 seconds.</span></div>
+            <div class="line"><span class="who">STUDENT</span><span>"3:15. Angle between the hands. Thirty seconds. Go."</span></div>
+            <div class="line"><span class="who">SUPER</span><span>A) 0°  B) 7.5°  C) 15°  D) 22.5°</span></div>
+            <div class="line"><span class="who">STUDENT</span><span><i>(organic)</i> "Comment karo. Answer pinned hai." / <i>(paid)</i> "7.5. Hour hand bhi chalti hai na."</span></div>
+            <div class="line"><span class="who v">END</span><span>T-SAT has 60 questions like this. No Physics. No Chemistry. Logic &gt; Ratta.</span></div>
+          </div>
+        </div>
+        <div class="notes">
+          <div><b>Series</b>"T-SAT Tuesday": a new puzzle every week. The top performer each month becomes a paid ad.</div>
+          <div><b>Next puzzles</b>5 machines / 5 widgets trap · 2, 6, 12, 20, 30, ? · river-crossing logic · cube painting</div>
+          <div><b>Seeding</b>Student ambassadors drop each puzzle into their school and coaching WhatsApp groups.</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- P3 -->
+    <article class="concept reveal" id="p3">
+      <div class="concept-head">
+        <span class="pno sprint">P3 · SPRINT</span>
+        <div>
+          <h3>POV: the exam with no Physics</h3>
+          <p class="why">Meme-native and built for shares. One desk, one student, one hour to shoot. It says the single most surprising fact about T-SAT without a word of voiceover.</p>
+        </div>
+        <div class="tags"><span class="tag m">12s</span><span class="tag">Awareness</span><span class="tag">1-hour shoot</span><span class="tag">Pillar 02</span></div>
+      </div>
+      <div class="board">
+        <div class="frame"><div class="shot ph"><span class="lbl">TOP-DOWN · HOOK</span><div class="ill">Desk buried in Physics &amp; Chem modules, student slumped</div><div class="ov"><span class="cap">POV: you find an</span><span class="cap">entrance exam with</span><span class="cap k">NO Physics. NO Chem.</span></div></div><div class="fmeta"><div class="tc">00:00 – 00:02</div>The whole joke lands in frame 1.<div class="a"><b>Audio:</b> trending slow build</div></div></div>
+        <div class="frame"><div class="shot ph"><span class="lbl">MACRO · EYES</span><div class="ill">Reads phone, eyes go wide</div><div class="ov"></div></div><div class="fmeta"><div class="tc">00:02 – 00:05</div>Reaction beat, no text.<div class="a"><b>Audio:</b> record scratch</div></div></div>
+        <div class="frame"><div class="shot ph"><span class="lbl">SLOW-MO</span><div class="ill">Slides the Chem stack off the desk</div><div class="ov"><span class="cap w">Logic + Maths only.</span><span class="cap w">90 minutes.</span></div></div><div class="fmeta"><div class="tc">00:05 – 00:08</div>The money shot. Books hit the floor on the beat.<div class="a"><b>Audio:</b> beat drop</div></div></div>
+        <div class="frame"><div class="shot ph"><span class="lbl">MS · RELIEF</span><div class="ill">Leans back, solves a puzzle on a notepad, smiles</div><div class="ov"><span class="cap">Scholarships up to 100%</span></div></div><div class="fmeta"><div class="tc">00:08 – 00:10</div>Pay-off: the reward.<div class="a"><b>Audio:</b> beat continues</div></div></div>
+        <div class="frame"><div class="shot paper grid-bg"><span class="lbl">END CARD</span><div class="ill"><span class="wordmark" style="font-size:22px;color:var(--ink)">tensor<svg><use href="#arrow"/></svg></span></div><div class="ov c"><span class="cap">T-SAT</span><span class="cap k">Send this to your JEE group</span></div></div><div class="fmeta"><div class="tc">00:10 – 00:12</div>The share line is the CTA.<div class="a"><b>Audio:</b> sting</div></div></div>
+      </div>
+      <div class="script">
+        <div>
+          <h4>Script (no dialogue)</h4>
+          <div class="lines">
+            <div class="line"><span class="who">SUPER 1</span><span>POV: you find an entrance exam with NO Physics and NO Chemistry</span></div>
+            <div class="line"><span class="who">SUPER 2</span><span>Logic + Maths only. 90 minutes.</span></div>
+            <div class="line"><span class="who">SUPER 3</span><span>Scholarships up to 100%</span></div>
+            <div class="line"><span class="who v">END</span><span>T-SAT · Send this to your JEE group</span></div>
+          </div>
+        </div>
+        <div class="notes">
+          <div><b>Caption</b>Tag the friend who's a genius at maths but has beef with Chemistry. #LogicOverRatta</div>
+          <div><b>Variants</b>Swap super 1 for hooks: "Maths mein 95, Chemistry mein 'hum dekh lenge'" · "Tum JEE ke liye bane ho ya JEE tumhare liye?"</div>
+          <div><b>Music</b>Trending audio on organic only. Paid uses Meta Sound Collection or a licensed track.</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- P4 -->
+    <article class="concept reveal" id="p4">
+      <div class="concept-head">
+        <span class="pno">P4</span>
+        <div>
+          <h3>The fee maths (for Papa)</h3>
+          <p class="why">A kitchen-table scene where the student sells Tensor to his dad with a pen and a notebook. It answers the three questions every parent asks: what does it cost, who's behind it, and when's the exam.</p>
+        </div>
+        <div class="tags"><span class="tag m">25s</span><span class="tag">Conversion</span><span class="tag">Parents 38–55</span><span class="tag">Pillar 05</span></div>
+      </div>
+      <div class="board">
+        <div class="frame"><div class="shot ph"><span class="lbl">WIDE · HOOK</span><div class="ill">Dad reading the paper; son slides a notebook across</div><div class="ov"><span class="cap">Papa ko kaise samjhaun…</span></div></div><div class="fmeta"><div class="tc">00:00 – 00:02</div>Every student's real dilemma.<div class="a"><b>SON:</b> "Papa, do minute?"</div></div></div>
+        <div class="frame"><div class="shot paper"><span class="lbl">OVERHEAD · NOTEBOOK</span><div class="ill">Two hand-drawn timelines</div><div class="ov"><span class="cap w" style="border:1px solid var(--line)">Normal college: 0 yrs exp.</span><span class="cap">Tensor: 18 months paid work</span></div></div><div class="fmeta"><div class="tc">00:02 – 00:08</div>Mirrors your "experience gap" chart, by hand.<div class="a"><b>SON:</b> "Teen paid internships, phir 12 mahine ki residency."</div></div></div>
+        <div class="frame"><div class="shot paper"><span class="lbl">ECU · CIRCLE</span><div class="ill">Pen circles the bottom line</div><div class="ov"><span class="cap">Stipends earned ≈ tuition fee</span></div></div><div class="fmeta"><div class="tc">00:08 – 00:13</div>The line that does the selling.<div class="a"><b>SON:</b> "Stipend se fees nikal jaati hai."</div></div></div>
+        <div class="frame"><div class="shot ph"><span class="lbl">MCU · DAD</span><div class="ill">Dad lowers the paper, one eyebrow up</div><div class="ov"></div></div><div class="fmeta"><div class="tc">00:13 – 00:17</div>The skeptic beat parents relate to.<div class="a"><b>DAD:</b> "College kiska hai?"</div></div></div>
+        <div class="frame"><div class="shot ph"><span class="lbl">INSERT · PHONE</span><div class="ill">Phone screen with YC and IIIT-H marks</div><div class="ov"><span class="cap w">Built by IIIT-H alumni</span><span class="cap w">Backed by Y Combinator</span><span class="cap">Scholarships up to 100%</span></div></div><div class="fmeta"><div class="tc">00:17 – 00:21</div>The trust layer, all at once.<div class="a"><b>SON:</b> "IIIT Hyderabad alumni ne banaya hai. Y Combinator backed."</div></div></div>
+        <div class="frame"><div class="shot paper grid-bg"><span class="lbl">DAD + END CARD</span><div class="ill"><span class="wordmark" style="font-size:22px;color:var(--ink)">tensor<svg><use href="#arrow"/></svg></span></div><div class="ov c"><span class="cap k">"Exam kab hai?"</span><span class="cap">T-SAT · tensorschool.com</span></div></div><div class="fmeta"><div class="tc">00:21 – 00:25</div>Dad asks the CTA for us.<div class="a"><b>DAD:</b> "Exam kab hai?"</div></div></div>
+      </div>
+      <div class="script">
+        <div>
+          <h4>Script</h4>
+          <div class="lines">
+            <div class="line"><span class="who">SON</span><span>"Papa, do minute?"</span></div>
+            <div class="line"><span class="who">SON</span><span>"Normal college: chaar saal, zero experience. Yahan teen paid internships, phir 12 mahine ki industry residency."</span></div>
+            <div class="line"><span class="who">SON</span><span>"Aur stipend se lagbhag fees nikal jaati hai."</span></div>
+            <div class="line"><span class="who">DAD</span><span>"Hmm. College kiska hai?"</span></div>
+            <div class="line"><span class="who">SON</span><span>"IIIT Hyderabad alumni ne banaya hai. Y Combinator backed. Aur scholarship 100% tak."</span></div>
+            <div class="line"><span class="who">DAD</span><span><i>(folds paper)</i> "Exam kab hai?"</span></div>
+            <div class="line"><span class="who v">END</span><span>T-SAT · Register at tensorschool.com</span></div>
+          </div>
+        </div>
+        <div class="notes">
+          <div><b>Cast</b>Real Tensor student as the son; one hired actor as Dad.</div>
+          <div><b>Regional</b>Telugu dialogue version for Hyderabad, Warangal and AP event cities, English supers.</div>
+          <div><b>Placement</b>Facebook Reels + Feed for 38–55; retarget site visitors.</div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- CINEMATIC TRACK -->
+<section class="dark" id="cinematic">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Cinematic track</div>
+      <h2>Five hero films for reach, alongside the native ads.</h2>
+      <p class="sub">The priority ads win on authenticity and shares. These five concept boards add polish and scale for YouTube, pre-roll and your profile grid. Each maps to a priority ad, so the two tracks reinforce each other.</p>
+    </div>
+    <div class="twotrack reveal">
+      <div><b>Native track · P1–P4</b><p>Phone-shot, real students, Hinglish captions. Built for the first 1.5 seconds, comments and forwards. Carries most of the paid spend.</p></div>
+      <div><b>Cinematic track · 01–05</b><p>Graded, art-directed 20-second films. Built for brand recall, YouTube Shorts, pre-roll, and parents who want to see a serious institution.</p></div>
+    </div>
+    <div class="films">
+      <article class="film reveal">
+        <a class="img" href="assets/gpt1.jpg" target="_blank" rel="noopener"><img src="assets/gpt1.jpg" alt="The JEE Disruption concept board" loading="lazy"><span>Open full size ↗</span></a>
+        <div class="fm">
+          <div><div class="ty">01 · STUDENT ACQUISITION · 20s</div><h3>The JEE Disruption</h3><p style="margin-top:8px">“Who said engineering has only one route?” Late-night JEE pressure, a pause, then T-SAT as the aptitude-first way in.</p></div>
+          <div><b class="k">How it fits the plan</b><p>Cinematic twin of P3. Run P3 for shares, this for reach on YouTube Shorts and Reels.</p></div>
+          <div><b class="k">Funnel · audience</b><p>Awareness · students 16–19</p></div>
+        </div>
+      </article>
+      <article class="film reveal">
+        <a class="img" href="assets/gpt2.jpg" target="_blank" rel="noopener"><img src="assets/gpt2.jpg" alt="BRAIN.exe concept board" loading="lazy"><span>Open full size ↗</span></a>
+        <div class="fm">
+          <div><div class="ty">02 · VIRAL ENGAGEMENT · 15–20s</div><h3>BRAIN.exe</h3><p style="margin-top:8px">“Stop scrolling. Solve this.” A clean 3×3 pattern puzzle, a beat to think, the reveal, then “that’s the kind of thinking T-SAT evaluates.”</p></div>
+          <div><b class="k">How it fits the plan</b><p>A motion-graphics format for the P2 series. Alternate weeks: whiteboard (P2) and BRAIN.exe.</p></div>
+          <div><b class="k">Funnel · audience</b><p>Awareness · comments + saves</p></div>
+        </div>
+      </article>
+      <article class="film reveal">
+        <a class="img" href="assets/gpt3.jpg" target="_blank" rel="noopener"><img src="assets/gpt3.jpg" alt="18 Months Ahead concept board" loading="lazy"><span>Open full size ↗</span></a>
+        <div class="fm">
+          <div><div class="ty">03 · PROGRAMME HIGHLIGHT · 20s</div><h3>18 Months Ahead</h3><p style="margin-top:8px">“Four years of college. Then what?” Builds to graduating with 18 months of paid industry experience.</p></div>
+          <div><b class="k">How it fits the plan</b><p>The student-facing version of P4. The timeline will follow your exact structure: three 2-month paid internships plus a 12-month industry residency.</p></div>
+          <div><b class="k">Funnel · audience</b><p>Consideration · students + parents</p></div>
+        </div>
+      </article>
+      <article class="film reveal">
+        <a class="img" href="assets/gpt4.jpg" target="_blank" rel="noopener"><img src="assets/gpt4.jpg" alt="Your Future Is Being Built Now concept board" loading="lazy"><span>Open full size ↗</span></a>
+        <div class="fm">
+          <div><div class="ty">04 · TECHNOLOGY INSIGHT · 20s</div><h3>Your Future Is Being Built Now</h3><p style="margin-top:8px">AI is changing every industry, from factories to films to finance. What if you started building with it in college?</p></div>
+          <div><b class="k">How it fits the plan</b><p>The brand film. Best as YouTube pre-roll and the pinned reel on your profile.</p></div>
+          <div><b class="k">Funnel · audience</b><p>Awareness · brand</p></div>
+        </div>
+      </article>
+      <article class="film reveal">
+        <a class="img" href="assets/gpt5.jpg" target="_blank" rel="noopener"><img src="assets/gpt5.jpg" alt="Never Written a Line of Code? concept board" loading="lazy"><span>Open full size ↗</span></a>
+        <div class="fm">
+          <div><div class="ty">05 · OBJECTION HANDLING · 15–20s</div><h3>Never Written a Line of Code?</h3><p style="margin-top:8px">“That’s okay. What matters is how you think.” Removes the fear that you must already code to apply.</p></div>
+          <div><b class="k">How it fits the plan</b><p>A retargeting ad for students who visited but didn’t register. Pairs with P2 puzzle viewers.</p></div>
+          <div><b class="k">Funnel · audience</b><p>Conversion · warm audiences</p></div>
+        </div>
+      </article>
+    </div>
+    <p class="fine reveal" style="color:rgba(255,255,255,.5);margin-top:20px">Boards are mood references made with AI imagery. Final films are shot with real Tensor students, faculty and your actual campus, so nothing in the ads shows a building or a person that isn’t yours.</p>
+  </div>
+</section>
+
+<!-- ADDITIONAL IDEAS -->
+<section class="white" id="more">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Additional ideas</div>
+      <h2>Phase 2 and always-on: eight more ways to spread Logic &gt; Ratta.</h2>
+      <p class="sub">Scripted and costed after the priority four prove which pillar wins.</p>
+    </div>
+    <div class="ideas mt">
+      <div class="idea-c reveal"><div class="top"><span>A · 25s REEL</span><span>Awareness</span></div><h3>Coaching-Hub Street Quiz</h3><p>Mic in hand outside a coaching area. Ask JEE aspirants the "5 machines, 5 widgets" trap on camera. Most say 100 minutes; one says 5.</p><div class="hook">"Asking JEE aspirants a real entrance-exam question"</div></div>
+      <div class="idea-c reveal"><div class="top"><span>B · 20s REEL</span><span>Consideration</span></div><h3>Relatives vs Me</h3><p>Family function. Aunty: "JEE rank kya aaya?" Hard cut to a real 2nd-year at an Uber desk: ₹1.2L/month stipend. Aunty quietly puts down her pakoda.</p><div class="hook">"Every family function:"</div></div>
+      <div class="idea-c reveal"><div class="top"><span>C · 20s REEL</span><span>Consideration</span></div><h3>What I Was Scared Of in 12th</h3><p>A real student holds up her old Class 12 notebook, then match-cuts to her Google STEP badge. Her own words, then vs now.</p><div class="hook">"2 years ago I thought my percentile decided my life."</div></div>
+      <div class="idea-c reveal"><div class="top"><span>D · 12s REEL</span><span>Awareness</span></div><h3>Day 1, They Handed Me This</h3><p>Cut from your Mactober footage: POV unboxing ASMR, then a hall full of 170 MacBook Pros. Unboxing is native teen content.</p><div class="hook">"Day 1 of college and they handed me this"</div></div>
+      <div class="idea-c reveal"><div class="top"><span>E · WEB + UGC</span><span>Awareness → Lead</span></div><h3>The Logic &gt; Ratta Mini-Test</h3><p>A 5-question, 3-minute T-SAT taster on a microsite. Students get a shareable score card for Stories ("I'm in the top 12%") and a nudge to register.</p><div class="hook">"Can you beat a Tensor student's score?"</div></div>
+      <div class="idea-c reveal"><div class="top"><span>F · CREATORS</span><span>Awareness</span></div><h3>Creators Attempt T-SAT</h3><p>3–5 maths-puzzle or study-vlog creators (50K–300K followers) attempt one T-SAT question live. Cheaper than celebrities, more credible to teens.</p><div class="hook">"I tried a college entrance exam with no Physics"</div></div>
+      <div class="idea-c reveal"><div class="top"><span>G · STORIES</span><span>Consideration</span></div><h3>Ask a Dean, Every Friday</h3><p>Students drop questions in a Story sticker; one dean answers five on video. Builds trust with parents watching over shoulders, and feeds A7-style ads.</p><div class="hook">"Ask Tensor's deans anything about college"</div></div>
+      <div class="idea-c reveal"><div class="top"><span>H · STATIC + WHATSAPP</span><span>Organic</span></div><h3>Forwardable Puzzle Cards</h3><p>1:1 puzzle cards with the mint arrow and "Answer: tensorschool.com/tsat". Made for WhatsApp batch groups and Telegram channels, where ads can't go.</p><div class="hook">"Forward to the topper in your group"</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROLLOUT -->
+<section class="dark" id="rollout">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Rollout</div>
+      <h2>Sprint now. Test in December. Scale after boards.</h2>
+      <p class="sub">The calendar follows the student's year: deadline push this week, quiet during JEE and boards, full scale when T-SAT city events return.</p>
+    </div>
+    <div class="tl mt reveal">
+      <div class="ph now"><div class="dot">01</div><div class="when">1 – 5 DEC</div><b>Deadline sprint</b><p>P1 and Day-1 MacBook recuts from existing footage. P3 shot in an hour. Deadline cut for retargeting.</p><div class="split">TOFU 30 · MOFU 20 · BOFU 50</div></div>
+      <div class="ph"><div class="dot">02</div><div class="when">6 – 14 DEC</div><b>Pre-production</b><p>Lock next T-SAT dates. Cast real students. Two-day shoot for P2, P4 and Phase 2 ideas.</p><div class="split">Organic only</div></div>
+      <div class="ph"><div class="dot">03</div><div class="when">15 DEC – JAN</div><b>Test</b><p>4 concepts × 3 hooks. Kill anything under a 25% hook rate after ~3,000 impressions. Scale the top two.</p><div class="split">TOFU 70 · MOFU 20 · BOFU 10</div></div>
+      <div class="ph"><div class="dot">04</div><div class="when">JEE MAIN WEEK</div><b>Quiet + kind</b><p>Pause student pushes in exam week. After results, a supportive "one exam doesn't measure all of you" message.</p><div class="split">Low spend</div></div>
+      <div class="ph"><div class="dot">05</div><div class="when">FEB – MAR</div><b>Parents + warm</b><p>Board exams. P4 and retargeting carry the load while students study.</p><div class="split">TOFU 20 · MOFU 30 · BOFU 50</div></div>
+      <div class="ph"><div class="dot">06</div><div class="when">LATE MAR – MAY</div><b>Peak</b><p>Scale winners. City-event ads with Telugu and Hindi supers. Fresh hooks every two weeks.</p><div class="split">TOFU 40 · MOFU 30 · BOFU 30</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BUDGET -->
+<section class="white" id="budget">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Budget &amp; forecast</div>
+      <h2>What each rupee of media is likely to buy.</h2>
+      <p class="sub">Drag the slider to see a planning forecast. The assumptions come from 2026 India benchmarks and are deliberately conservative; we replace them with your real numbers after the first 10 days.</p>
+    </div>
+
+    <div class="calc reveal">
+      <div class="card">
+        <h3>Monthly media spend</h3>
+        <div class="spend" id="spendOut">₹2,50,000<small> / month</small></div>
+        <input class="range" id="spend" type="range" min="50000" max="1000000" step="25000" value="250000" aria-label="Monthly media spend in rupees">
+        <div class="presets">
+          <button data-v="75000">Sprint · ₹75K</button>
+          <button data-v="250000" class="on">Growth · ₹2.5L</button>
+          <button data-v="600000">Scale · ₹6L</button>
+        </div>
+        <div class="assump">
+          <div><span>Students (70% of spend), Reels CPM</span><b>₹100</b></div>
+          <div><span>Parents + retargeting (30%), CPM</span><b>₹300</b></div>
+          <div><span>Average frequency</span><b>2.5</b></div>
+          <div><span>Click-through rate</span><b>0.8%</b></div>
+          <div><span>Landing page → T-SAT registration</span><b>10%</b></div>
+        </div>
+        <p class="fine">India Instagram Reels CPMs run roughly ₹45–140, Feed ₹150–350 and retargeting up to ₹800 (<a href="https://upgrowth.in/instagram-ads-pricing-india-2026/" target="_blank" rel="noopener">upGrowth, 2026</a>). Education Reels CTR benchmarks sit around 0.65% (<a href="https://emplifi.io/resources/q2-2026-education-worldwide-benchmarks/" target="_blank" rel="noopener">Emplifi Q2 2026</a>); strong hooks should beat it. Conversion rate is our assumption until we see your page data.</p>
+      </div>
+      <div>
+        <div class="outs">
+          <div class="out"><div class="v" id="oImp">–</div><div class="k">Impressions</div></div>
+          <div class="out"><div class="v" id="oReach">–</div><div class="k">People reached</div></div>
+          <div class="out"><div class="v" id="oClk">–</div><div class="k">Site visits</div></div>
+          <div class="out hl"><div class="v" id="oReg">–</div><div class="k">T-SAT registrations</div></div>
+          <div class="out hl"><div class="v" id="oCpr">–</div><div class="k">Cost / registration</div></div>
+          <div class="out"><div class="v" id="oSeat">–</div><div class="k">Registrations per seat</div></div>
+        </div>
+        <div class="card" style="margin-top:12px">
+          <h3>Where the money goes in the test phase</h3>
+          <div class="bar"><i style="width:55%;background:var(--indigo)"></i><i style="width:15%;background:var(--violet)"></i><i style="width:20%;background:var(--mint)"></i><i style="width:10%;background:var(--amber)"></i></div>
+          <div class="legend"><span style="--c:var(--indigo)">Instagram Reels 55%</span><span style="--c:var(--violet)">YouTube Shorts 15%</span><span style="--c:var(--mint)">Parents (FB Reels + Feed) 20%</span><span style="--c:var(--amber)">Snapchat test 10%</span></div>
+          <p class="fine">Shorts uses contextual placements (JEE prep, maths and coding channels), since Google doesn't personalise ads for under-18s.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="mt reveal">Production &amp; management (indicative)</h3>
+    <div class="tiers reveal">
+      <div class="tier">
+        <div class="kicker" style="margin:0">Sprint</div>
+        <div class="p">₹45,000 <small>one-time</small></div>
+        <p class="fine" style="margin:0">Live before 5 Dec</p>
+        <ul><li>P1 Dean recut from existing footage</li><li>P3 POV ad, 1-hour shoot</li><li>Day-1 MacBook recut</li><li>Deadline motion card</li><li>Caption + end-card system</li></ul>
+      </div>
+      <div class="tier rec">
+        <div class="kicker" style="margin:0">Campaign</div>
+        <div class="p">₹2,85,000 <small>one-time</small></div>
+        <p class="fine" style="margin:0">Sprint + full priority four + Phase 2 footage</p>
+        <ul><li>2-day shoot: crew, gear, locations</li><li>Talent: host + 2 actors</li><li>8 masters × 3 hook variants = 24 ads</li><li>Telugu parent version of P4</li><li>Puzzle-card template kit (20 cards)</li></ul>
+      </div>
+      <div class="tier">
+        <div class="kicker" style="margin:0">Always-on</div>
+        <div class="p">₹60,000 <small>/ month</small></div>
+        <p class="fine" style="margin:0">Media management + creative refresh</p>
+        <ul><li>Media buying on Meta, YouTube, Snap</li><li>Weekly T-SAT Tuesday puzzle</li><li>2 new hooks every 2 weeks</li><li>Weekly report: hook rate to registrations</li><li>Creator outreach (fees billed at cost)</li></ul>
+      </div>
+    </div>
+    <p class="fine reveal">Hero films 01–05 are an add-on at about ₹35,000 each, shot on the same campus days. Media spend is paid directly to platforms and isn't included above. Final quote after a 30-minute scope call.</p>
+  </div>
+</section>
+
+<!-- KPIs -->
+<section class="dark">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">How we'll measure it</div>
+      <h2>We judge creative by the first second, and the campaign by registrations.</h2>
+    </div>
+    <div class="kpis mt reveal">
+      <div class="kpi"><div class="v">30%+</div><b>Hook rate</b><p>3-second views ÷ impressions. Tells us if frame 1 stops the scroll. Below 25% gets cut.</p></div>
+      <div class="kpi"><div class="v">25%+</div><b>Hold rate</b><p>15-second views ÷ 3-second views. Tells us if the story keeps them.</p></div>
+      <div class="kpi"><div class="v">₹ / reg</div><b>Cost per T-SAT registration</b><p>Tracked per concept and hook with UTMs and the Meta Conversions API. The number we optimise.</p></div>
+      <div class="kpi"><div class="v">Shares</div><b>Shares + saves per 1,000 views</b><p>The organic multiplier. Top-decile ads get more budget.</p></div>
+      <div class="kpi"><div class="v">Comments</div><b>Puzzle engagement</b><p>Comment volume on P2 week over week shows the series is building an audience.</p></div>
+      <div class="kpi"><div class="v">Show-up</div><b>Registration → exam attendance</b><p>Lead quality by concept. Shared by your admissions team.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPLIANCE + NEEDS -->
+<section class="white">
+  <div class="wrap two">
+    <div class="reveal">
+      <div class="kicker">Safe to scale</div>
+      <h2>Built to pass ASCI on day one.</h2>
+      <div class="prose" style="margin-top:18px">
+        <p>Education is one of the most-flagged ad categories in India, and ASCI requires every claim to be <a href="https://www.storyboard18.com/how-it-works/asci-refreshes-advertising-guidelines-for-the-education-sector-8531.htm" target="_blank" rel="noopener">substantiated with evidence</a>. It also treats a <a href="https://www.mediainfoline.com/education/asci-invites-public-consultation-as-it-updates-advertising-guidelines-for-the-education-sector" target="_blank" rel="noopener">false sense of urgency</a> as a violation.</p>
+        <p>So every outcome number carries a source super, "up to 100%" always keeps "up to", deadlines are real dates, and only real students appear in stipend roles, with signed consent (a parent's signature for under-18s).</p>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="kicker">What we need from you</div>
+      <ul class="checks">
+        <li>Next T-SAT dates, cities and mode after 5 Dec</li>
+        <li>Annual fee, to show or confidently avoid</li>
+        <li>One seat number: 180 or a 300 cohort</li>
+        <li>Campus city for the 2027 batch</li>
+        <li>Written source for each outcome number</li>
+        <li>Consent from featured students</li>
+        <li>Raw Mactober and interview footage</li>
+        <li>A T-SAT sample paper we can link</li>
+        <li>Ads Manager + pixel access</li>
+        <li>Monthly media budget range</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="close" id="next">
+  <div class="wrap">
+    <div class="kicker" style="justify-content:center">Next step</div>
+    <h2>Approve the sprint today. Three ads live before applications close.</h2>
+    <p class="sub">Send the raw interview and Mactober footage, and we'll deliver P1, P3 and the deadline cut within 72 hours.</p>
+    <div class="ctas">
+      <a class="btn" href="https://wa.me/19108301588?text=Hi%20Ayush%2C%20I%20saw%20the%20T-SAT%20campaign%20plan%20for%20Tensor%20School.%20Let%27s%20talk." target="_blank" rel="noopener">Talk to Ayush on WhatsApp</a>
+      <a class="btn ghost light" href="#priority">Review the priority ads</a>
+    </div>
+  </div>
+</section>
+
+<footer class="sources">
+  <div class="wrap">
+    <b style="color:var(--ink)">Sources</b>
+    <ol>
+      <li>Tensor School website and T-SAT event page (tensorschool.com), viewed 1 Dec 2026: programme facts, outcomes, T-SAT format, applicant numbers.</li>
+      <li><a href="https://engineering.careers360.com/articles/total-registration-in-jee-main-2027" target="_blank" rel="noopener">Careers360: JEE Main registrations</a></li>
+      <li><a href="https://about.fb.com/news/2026/06/reels-is-shaping-indias-video-first-future-across-gen-z-women-bharat/" target="_blank" rel="noopener">Meta × IPSOS: Reels is shaping India's video-first future (Jun 2026)</a></li>
+      <li><a href="https://upgrowth.in/instagram-ads-pricing-india-2026/" target="_blank" rel="noopener">upGrowth: Instagram ads pricing India 2026</a></li>
+      <li><a href="https://emplifi.io/resources/q2-2026-education-worldwide-benchmarks/" target="_blank" rel="noopener">Emplifi: Q2 2026 education benchmarks</a></li>
+      <li><a href="https://www.thedrum.com/news/2023/01/10/meta-restricts-ad-targeting-teens-instagram-and-facebook" target="_blank" rel="noopener">The Drum: Meta restricts ad targeting of teens</a></li>
+      <li><a href="https://hawky.ai/ad-gallery/newton-school" target="_blank" rel="noopener">Hawky: Newton School ad gallery</a></li>
+      <li><a href="https://www.storyboard18.com/how-it-works/asci-refreshes-advertising-guidelines-for-the-education-sector-8531.htm" target="_blank" rel="noopener">Storyboard18: ASCI refreshes education ad guidelines</a></li>
+    </ol>
+    <p style="margin-top:20px">Speculative proposal by Beyond Branding Media for Tensor School of CS &amp; AI. Tensor name, marks and imagery belong to Tensor School / AlgoUniversity and are used here only to illustrate the proposal.</p>
+  </div>
+</footer>
+
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Tensor School" data-offer="Like this plan? Three ads can be live before 5 Dec." data-note="Sprint package · Ayush, Beyond Branding" data-sector="education"></script>
+<script>
+(function(){
+  var r=document.getElementById('spend'),o=document.getElementById('spendOut');
+  var inr=function(n){return '₹'+Math.round(n).toLocaleString('en-IN')};
+  var short=function(n){if(n>=1e7)return (n/1e7).toFixed(1)+' Cr';if(n>=1e5)return (n/1e5).toFixed(1)+'L';if(n>=1e3)return (n/1e3).toFixed(1)+'K';return Math.round(n)+''};
+  function calc(){
+    var s=+r.value, stu=s*.7, par=s*.3;
+    var imp=stu/100*1000+par/300*1000, reach=imp/2.5, clk=imp*.008, reg=clk*.10;
+    o.innerHTML=inr(s)+'<small> / month</small>';
+    document.getElementById('oImp').textContent=short(imp);
+    document.getElementById('oReach').textContent=short(reach);
+    document.getElementById('oClk').textContent=short(clk);
+    document.getElementById('oReg').textContent=Math.round(reg).toLocaleString('en-IN');
+    document.getElementById('oCpr').textContent=inr(s/reg);
+    document.getElementById('oSeat').textContent=(reg/180).toFixed(1)+'×';
+    document.querySelectorAll('.presets button').forEach(function(b){b.classList.toggle('on',+b.dataset.v===s)});
+  }
+  r.addEventListener('input',calc);
+  document.querySelectorAll('.presets button').forEach(function(b){b.addEventListener('click',function(){r.value=b.dataset.v;calc()})});
+  calc();
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  } else els.forEach(function(e){e.classList.add('in')});
+})();
+</script>
+</body>
+</html>
