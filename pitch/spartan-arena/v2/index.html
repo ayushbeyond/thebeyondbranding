@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spartan Arena · Light</title>
+<meta name="description" content="A website redesign concept for Spartan Arena, by Beyond Branding.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  classical, commanding, calm — a war-museum gallery at night, not a casino
+   IDEA   a bronze relief in a temple: gold light falling on stone, figures read like inscriptions
+   PICTURE the gilded horseman under the eclipse arc over the ruined temple
+   COLOUR obsidian #0b0907 ground, bronze-gold #c9a15a → #f1d79a light, stone #e9e1d2 text
+   TYPE   Cormorant Garamond for titles (carved-stone serif), Manrope for interface and figures
+   LAYOUT full-bleed hero, stat ledger, manifesto, pillar grid, product ledger, mechanism diagram, genesis, footer */
+:root{color-scheme:dark;--bg:#0b0907;--bg2:#120e0a;--line:rgba(214,178,110,.18);--ink:#ece4d4;--mute:#a79c8a;--gold:#d6b26e;--gold2:#f2d99c;--deep:#8a6a35;--gg:linear-gradient(180deg,#f7e3ad 0%,#d9b56d 45%,#9c7535 100%)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,128px) 0;position:relative}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,56px)}
+h3{font-size:26px}
+.au{background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kick{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-size:14px;font-weight:600;margin-bottom:18px}
+.kick::before{content:"";width:28px;height:1px;background:var(--gold)}
+.lead{color:var(--mute);font-size:17px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;transition:.25s}
+.btn.pri{background:var(--gg);color:#1a1207;box-shadow:0 8px 30px -10px rgba(214,178,110,.6),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn.pri:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn.gh{border:1px solid var(--line);color:var(--ink)}
+.btn.gh:hover{border-color:var(--gold);color:var(--gold2)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:.3s;background:linear-gradient(180deg,rgba(11,9,7,.85),rgba(11,9,7,0))}
+.nav.s{background:rgba(11,9,7,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.nav .lg img{height:40px!important;width:auto}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0 auto 0 0;padding:0;font-size:14px;color:var(--mute)}
+.nav ul a:hover{color:var(--gold2)}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
+.mb{display:none;background:none;border:1px solid var(--line);color:var(--ink);width:44px;height:44px;border-radius:50%;cursor:pointer}
+/* hero */
+.hero{position:relative;min-height:max(720px,100svh);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-3;background:url(../assets/temple.webp) center/cover no-repeat;transform:scale(1.06)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(11,9,7,.92) 0%,rgba(11,9,7,.55) 45%,rgba(11,9,7,.1) 75%),linear-gradient(0deg,var(--bg) 2%,transparent 45%)}
+.hero .war{position:absolute;z-index:-1;right:-5vw;bottom:60px;width:min(52vw,820px);-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);mask-image:linear-gradient(180deg,#000 75%,transparent);filter:drop-shadow(0 40px 60px rgba(0,0,0,.7)) drop-shadow(0 0 80px rgba(214,178,110,.18));animation:rise 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.hero .copy{padding-top:150px;padding-bottom:56px;max-width:640px}
+.hero h1{font-size:clamp(52px,7.4vw,104px);letter-spacing:-.01em}
+.hero h1 em{font-style:italic}
+.hero p{font-size:18px;color:#cfc4b0;max-width:46ch;margin:22px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.ledger{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(11,9,7,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.ledger div{padding:26px 24px;border-left:1px solid var(--line)}
+.ledger div:first-child{border-left:0;padding-left:0}
+.ledger small{display:block;color:var(--mute);font-size:13px;margin-bottom:6px}
+.ledger b{font:500 clamp(24px,2.6vw,34px)/1.1 Manrope,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.ledger b.au{font-weight:600}
+.hero .snap{font-size:13px;color:var(--mute);margin:0;padding:12px 0 0;max-width:none}
+/* manifesto */
+.mani{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
+.mani .big{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,2.8vw,36px);line-height:1.3;color:var(--ink)}
+.mani .big span{color:var(--gold2)}
+.mani .side p{color:var(--mute)}
+.helm{width:120px;opacity:.9;margin-bottom:28px}
+/* pillars */
+.pil{background:var(--bg2);border-block:1px solid var(--line)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:56px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.pgrid div{padding:34px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:flex-start;transition:background .3s}
+.pgrid div:hover{background:rgba(214,178,110,.05)}
+.pgrid svg{flex:none;width:34px;height:34px;stroke:var(--gold);fill:none;stroke-width:1.3}
+.pgrid h3{font-size:24px;margin-bottom:6px}
+.pgrid p{margin:0;color:var(--mute);font-size:15px}
+/* products */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:44px 0 28px}
+.tabs button{font:600 14px Manrope,sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--gg);color:#1a1207;border-color:transparent}
+.tabs button:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.prods.c4{grid-template-columns:repeat(4,minmax(0,1fr))}.prods.c5 .card:first-child{grid-column:span 2}
+.card{position:relative;padding:30px 28px 26px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(214,178,110,.06),rgba(214,178,110,0) 60%),var(--bg2);display:flex;flex-direction:column;gap:12px;transition:.3s;overflow:hidden}
+.card:hover{border-color:rgba(214,178,110,.5);transform:translateY(-3px)}
+.card .term{font:600 13px Manrope,sans-serif;color:var(--gold)}
+.card h3{font-size:28px}
+.card p{margin:0;color:var(--mute);font-size:15px;flex:1}
+.card .go{font-size:14px;font-weight:600;color:var(--gold2);display:inline-flex;gap:8px;align-items:center}
+.card .go::after{content:"→";transition:.25s}
+.card:hover .go::after{transform:translateX(4px)}
+/* mechanism */
+.mech{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
+.steps{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:22px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px}
+.steps i{font-style:normal;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:22px}
+.steps b{display:block;font-weight:600;margin-bottom:2px}
+.steps span{color:var(--mute);font-size:15px}
+.dia{border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,40px);background:radial-gradient(120% 80% at 100% 0%,rgba(214,178,110,.12),transparent 60%),var(--bg2)}
+.dia h3{font-size:30px;margin-bottom:6px}
+.dia .sub{color:var(--mute);font-size:15px;margin:0 0 28px}
+.split{display:flex;height:64px;border-radius:12px;overflow:hidden;font-weight:600;font-size:15px}
+.split div{display:flex;align-items:center;padding:0 18px;white-space:nowrap}
+.split .burn{width:65%;background:var(--gg);color:#1a1207}
+.split .pool{width:35%;background:#2a2116;color:var(--gold2);border:1px solid var(--line);border-left:0;border-radius:0 12px 12px 0}
+.leg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px;font-size:14px;color:var(--mute)}
+.leg b{display:block;color:var(--ink);font-size:15px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.facts div{border:1px solid var(--line);border-radius:14px;padding:16px}
+.facts b{display:block;font-size:24px;font-weight:600;color:var(--gold2);white-space:nowrap}
+.facts span{font-size:13px;color:var(--mute)}
+.gov{margin-top:22px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+/* genesis */
+.gen{position:relative;overflow:hidden;border-block:1px solid var(--line);background:radial-gradient(60% 90% at 80% 50%,rgba(214,178,110,.14),transparent 70%),var(--bg2)}
+.gen .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:center}
+.phase{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;margin-bottom:20px}
+.perks{list-style:none;padding:0;margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.perks li{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);font-size:16px}
+.perks li span{color:var(--gold2);font-weight:600;white-space:nowrap}
+/* community */
+.comm{text-align:center;position:relative;overflow:hidden}
+.comm::before{content:"";position:absolute;left:50%;top:50%;width:min(900px,120vw);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(214,178,110,.35);box-shadow:0 0 120px rgba(214,178,110,.12),inset 0 0 120px rgba(214,178,110,.06);z-index:-1}
+.comm img{width:min(440px,80%);margin:0 auto 34px}
+.comm .cta{justify-content:center;margin-top:30px}
+/* footer */
+footer{border-top:1px solid var(--line);background:#080605;padding-top:72px}
+.fgrid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3fr);gap:48px}
+.fgrid img{height:48px!important;width:auto;margin-bottom:20px}
+.fgrid p{color:var(--mute);font-size:14px;margin:0}
+.fgrid h4{font-size:14px;font-weight:600;margin:0 0 16px;color:var(--gold)}
+.fnav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;font-size:14px;color:var(--mute)}
+.fnav a:hover,.fcom a:hover{color:var(--gold2)}
+.fcom{display:grid;gap:10px;font-size:14px;color:var(--mute)}
+.risk{margin-top:56px;padding:20px 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute)}
+.bb{border-top:1px solid rgba(255,255,255,.06);background:#050404}
+.bb .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-block:16px;font-size:13px;color:#8d877e}
+.bb a{color:#f3efe9;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.bb a::before{content:"";width:8px;height:8px;border-radius:50%;background:#e2231a;box-shadow:0 0 12px #e2231a}
+.bb a:hover{color:#fff}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media (max-width:1000px){
+ .nav ul{display:none}.mb{display:grid;place-items:center;margin-left:auto}.nav .btn{display:none}
+ .nav.open{background:rgba(11,9,7,.96)}
+ .nav.open ul{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;padding:20px max(5vw,18px) 28px;background:rgba(11,9,7,.96);border-bottom:1px solid var(--line);gap:4px;font-size:17px}
+ .nav.open ul a{display:block;padding:10px 0}
+ .ledger{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ledger div:nth-child(3){border-left:0;padding-left:0}
+ .ledger div:nth-child(n+3){border-top:1px solid var(--line)}
+ .mani,.mech,.gen .wrap,.fgrid{grid-template-columns:minmax(0,1fr)}
+ .prods,.prods.c4,.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.prods.c5 .card:first-child{grid-column:auto}
+}
+@media (max-width:760px){
+ .hero{justify-content:flex-start}
+ .hero .war{position:relative;right:auto;bottom:auto;width:100%;margin:84px 0 8px;order:-1}
+ .hero .copy{padding-top:0}
+ .hero::after{background:linear-gradient(0deg,var(--bg) 30%,rgba(11,9,7,.4) 70%,rgba(11,9,7,.3))}
+ .ledger div{padding:20px 14px}.ledger div:nth-child(odd){padding-left:0}
+ .prods,.prods.c4,.pgrid,.facts{grid-template-columns:minmax(0,1fr)}
+ .leg{grid-template-columns:minmax(0,1fr)}
+ .split .burn,.split .pool{padding:0 12px;font-size:14px}
+}
+
+/* V2 LIGHT — the same temple, by day: ivory marble, gilt bronze, espresso ink; dark bands kept for genesis and footer */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#f6f1e7;--bg2:#fffdf8;--line:rgba(130,95,40,.2);--ink:#1c160f;--mute:#6a5f50;--gold:#9a7230;--gold2:#7c5a20;--gg:linear-gradient(180deg,#c7963f 0%,#a57a32 50%,#6f4f1c 100%)}
+body{background:var(--bg)}
+.dk{--bg2:#16110b;--line:rgba(214,178,110,.2);--ink:#ece4d4;--mute:#b3a792;--gold:#d6b26e;--gold2:#f2d99c;--gg:linear-gradient(180deg,#f7e3ad 0%,#d9b56d 45%,#9c7535 100%);color:var(--ink)}
+.btn.pri{background:linear-gradient(180deg,#ecd08f,#c9a052 55%,#a77e37);color:#1a1207;box-shadow:0 10px 26px -12px rgba(120,85,30,.6),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn.gh{background:rgba(255,255,255,.5)}
+.nav{background:linear-gradient(180deg,rgba(246,241,231,.9),rgba(246,241,231,0))}
+.nav.s{background:rgba(246,241,231,.85)}
+.mb{color:var(--ink)}
+.hero .bg{transform:none!important;background:radial-gradient(42% 55% at 74% 42%,rgba(255,222,150,.65),rgba(255,222,150,0) 70%),repeating-linear-gradient(100deg,rgba(255,255,255,0) 0 90px,rgba(255,255,255,.55) 90px 130px,rgba(255,255,255,0) 130px 260px),linear-gradient(180deg,#f3ece0,#ebe2d2)}
+.hero .bg::before{content:"";position:absolute;width:min(48vw,700px);aspect-ratio:1;right:7vw;top:12%;border-radius:50%;border:1.5px solid rgba(176,130,50,.55);box-shadow:0 0 60px rgba(214,170,90,.35),inset 0 0 80px rgba(255,230,170,.4)}
+.hero::after{background:linear-gradient(90deg,rgba(246,241,231,.95) 0%,rgba(246,241,231,.6) 40%,rgba(246,241,231,0) 70%),linear-gradient(0deg,var(--bg) 2%,transparent 40%)}
+.hero .war{filter:drop-shadow(0 40px 50px rgba(90,60,20,.35)) drop-shadow(0 0 60px rgba(255,220,150,.45))}
+.hero p{color:#4a4033}
+.ledger{background:rgba(255,253,248,.72)}
+.card{background:linear-gradient(180deg,rgba(214,178,110,.08),rgba(214,178,110,0) 60%),var(--bg2);box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 20px 40px -30px rgba(90,60,20,.35)}
+.card:hover{border-color:rgba(154,114,48,.55)}
+.pil{background:#efe8da}
+.pgrid div:hover{background:rgba(255,255,255,.6)}
+.dia{background:radial-gradient(120% 80% at 100% 0%,rgba(214,178,110,.18),transparent 60%),var(--bg2);box-shadow:0 30px 60px -40px rgba(90,60,20,.4)}
+.split .pool{background:#efe4cf;color:#6f4f1c}
+.split .burn{color:#1a1207;background:linear-gradient(180deg,#ecd08f,#c9a052 55%,#a77e37)}
+.gen{background:linear-gradient(90deg,rgba(11,9,7,.93),rgba(11,9,7,.65)),url(../assets/temple.webp) center/cover no-repeat;border:0}
+.gen .btn.pri{background:linear-gradient(180deg,#f7e3ad,#d9b56d 45%,#9c7535)}
+.comm::before{border-color:rgba(160,118,45,.4);box-shadow:0 0 120px rgba(214,170,90,.25),inset 0 0 120px rgba(255,230,170,.3)}
+footer.dk{background:#120e0a}
+@media (max-width:1000px){.nav.open,.nav.open ul{background:rgba(246,241,231,.97)}}
+@media (max-width:760px){.hero::after{background:linear-gradient(0deg,var(--bg) 30%,rgba(246,241,231,.3) 70%,rgba(246,241,231,.1))}.hero .bg::before{width:90vw;right:5vw;top:70px}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+ <div class="wrap">
+  <a class="lg" href="#top" aria-label="Spartan Arena home"><img src="../assets/logo.webp" alt="Spartan Arena" width="240" height="92"></a>
+  <ul id="menu">
+   <li><a href="#protocol">Protocol</a></li>
+   <li><a href="#products">Products</a></li>
+   <li><a href="#mechanism">Mechanism</a></li>
+   <li><a href="#genesis">Genesis</a></li>
+   <li><a href="#community">Community</a></li>
+   <li><a href="../" style="color:var(--gold)">Dark version</a></li>
+  </ul>
+  <a class="btn pri" href="https://spartanar.io">Launch app</a>
+  <button class="mb" id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6"><path d="M2 5h14M2 9h14M2 13h14"/></svg></button>
+ </div>
+</header>
+
+<main id="top">
+ <section class="hero">
+  <div class="bg" id="hbg"></div>
+  <img class="war" id="war" src="../assets/warrior.webp" alt="Gilded statue of a Spartan warrior on horseback holding a spear" width="1481" height="1062">
+  <div class="wrap">
+   <div class="copy">
+    <span class="kick">Built on AnubisChain</span>
+    <h1>Enter the <em class="au">Arena</em></h1>
+    <p>An on-chain entertainment and traffic distribution protocol — one entry point for prediction, interaction and digital experience.</p>
+    <div class="cta">
+     <a class="btn pri" href="https://spartanar.io">Launch app</a>
+     <a class="btn gh" href="#mechanism">How it works</a>
+    </div>
+   </div>
+   <div class="ledger" id="stats">
+    <div><small>Total staked amount</small><b data-n="9882460.78" data-d="2">9,882,460.78</b></div>
+    <div><small>Treasury asset balance</small><b data-n="14096377.98" data-d="2" data-p="$">$14,096,377.98</b></div>
+    <div><small>Market capitalisation</small><b data-n="487211371.11" data-d="2" data-p="$">$487,211,371.11</b></div>
+    <div><small>Current annualised yield</small><b class="au" data-n="495.9" data-d="1" data-s="%">495.9%</b></div>
+   </div>
+   <p class="snap">Snapshot from the last rebase, 1 Dec 2026 — live figures update every rebase in the app.</p>
+  </div>
+ </section>
+
+ <section class="band" id="protocol">
+  <div class="wrap mani rv">
+   <div class="side">
+    <img class="helm" src="../assets/helmet.webp" alt="" width="120" height="135">
+    <span class="kick">The protocol</span>
+    <h2>Fragmented entertainment, <span class="au">one arena.</span></h2>
+   </div>
+   <div>
+    <p class="big">Spartan Arena aggregates a diverse range of entertainment applications for users around the world, <span>connecting content, users and the digital scenarios of tomorrow.</span></p>
+    <p class="lead" style="margin-top:24px">Centred on prediction, interaction and digital experience, the protocol continuously absorbs the growing demand for entertainment and application content — bringing fragmented on-chain entertainment into a clearer platform entry point and a more efficient traffic organisation system.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="band pil">
+  <div class="wrap">
+   <div class="rv">
+    <span class="kick">Web3.0 foundations</span>
+    <h2>Nine pillars the arena <span class="au">stands on</span></h2>
+   </div>
+   <div class="pgrid rv" id="pgrid"></div>
+  </div>
+ </section>
+
+ <section class="band" id="products">
+  <div class="wrap">
+   <div class="rv">
+    <span class="kick">Ecosystem</span>
+    <h2>Stake, bond, govern — <span class="au">every product, one place</span></h2>
+    <p class="lead" style="margin-top:18px">Choose your term and your role. Rewards accrue at every rebase and flow through the Turbine on a linear release schedule.</p>
+   </div>
+   <div class="tabs" role="tablist" id="tabs"></div>
+   <div class="prods" id="prods" role="tabpanel"></div>
+  </div>
+ </section>
+
+ <section class="band pil" id="mechanism">
+  <div class="wrap mech">
+   <div class="rv">
+    <span class="kick">SpartanOS mechanism</span>
+    <h2>Price protection, <span class="au">written into the code</span></h2>
+    <ol class="steps">
+     <li><i>I</i><div><b>Trigger</b><span>When the RM price falls sharply — a single drop exceeding 5% — the protocol enters a price protection cycle.</span></div></li>
+     <li><i>II</i><div><b>Protect</b><span>The price-protection fee activates within the sell fee, burning supply and building the Dip-Buy Incentive Pool.</span></div></li>
+     <li><i>III</i><div><b>Reward</b><span>Users whose single order exceeds 200 USDT during the cycle qualify for a dip-buy incentive airdrop.</span></div></li>
+     <li><i>IV</i><div><b>Reset</b><span>When the price-protection fee returns to 0%, the cycle ends and final airdrop amounts are announced.</span></div></li>
+    </ol>
+   </div>
+   <div class="dia rv">
+    <h3>Where the 10% protection fee goes</h3>
+    <p class="sub">Applied only during a price protection cycle. The 5% base sell fee runs as normal.</p>
+    <div class="split" role="img" aria-label="65 percent burned, 35 percent to the dip-buy incentive pool"><div class="burn">65% burned</div><div class="pool">35% pool</div></div>
+    <div class="leg">
+     <div><b>Burned directly</b>Removed from circulation the moment it is collected.</div>
+     <div><b>Dip-Buy Incentive Pool</b>Shared by weight of each user's effective participating funds in the cycle.</div>
+    </div>
+    <div class="facts">
+     <div><b>&gt;5%</b><span>single drop triggers protection</span></div>
+     <div><b>1.5%</b><span>reward on 360-day products</span></div>
+     <div><b>3%</b><span>reward on 540-day products</span></div>
+    </div>
+    <p class="gov">Buyback fund: sourced from the 1% sell fee and used to buy back and burn RM and GD. Every buyback and burn starts as a community DAO proposal and runs only after it passes governance.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="band gen dk" id="genesis">
+  <div class="wrap">
+   <div class="rv">
+    <span class="phase">Phase 1 · Genesis Pioneer</span>
+    <h2>Genesis <span class="au">Cornerstone</span> Program</h2>
+    <p class="lead" style="margin:20px 0 32px">Lead the entry and lock higher-tier yield rights, governance airdrops and genesis membership. Become one of the first Spartan genesis members and share in the long-term growth of the ecosystem.</p>
+    <a class="btn pri" href="https://spartanar.io">Join the genesis round</a>
+   </div>
+   <ul class="perks rv">
+    <li>Genesis Governance NFT<span>Membership</span></li>
+    <li>S2 Round Yield Rights<span>Tier access</span></li>
+    <li>S4 Top-Tier Yield Rights<span>Top tier</span></li>
+    <li>GD Governance Airdrop<span>Linear release</span></li>
+    <li>Bond priority<span>10–15% off</span></li>
+   </ul>
+  </div>
+ </section>
+
+ <section class="band comm" id="community">
+  <div class="wrap rv">
+   <img src="../assets/logo.webp" alt="Spartan Arena" width="440" height="168">
+   <h2>Stand with the <span class="au">phalanx</span></h2>
+   <p class="lead" style="margin:18px auto 0">Follow announcements, governance votes and airdrop rules from the official channels.</p>
+   <div class="cta">
+    <a class="btn pri" href="https://x.com/Spartan_Arena_">Follow on X</a>
+    <a class="btn gh" href="https://home.spartanar.org/">Official website</a>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer class="dk">
+ <div class="wrap">
+  <div class="fgrid">
+   <div>
+    <img src="../assets/logo.webp" alt="Spartan Arena" width="126" height="48">
+    <p>Spartan Arena is a Web3 on-chain entertainment and traffic distribution protocol built on AnubisChain.</p>
+   </div>
+   <div>
+    <h4>Navigation</h4>
+    <div class="fnav" id="fnav"></div>
+   </div>
+   <div>
+    <h4>Community</h4>
+    <div class="fcom">
+     <a href="https://home.spartanar.org/">home.spartanar.org</a>
+     <a href="https://x.com/Spartan_Arena_">X · @Spartan_Arena_</a>
+     <a href="https://spartanar.io">spartanar.io</a>
+    </div>
+   </div>
+  </div>
+  <div class="risk"><span>Crypto prices are volatile — participate responsibly. Smart contracts are audited but residual risk remains.</span><span>© 2026 Spartan Arena</span></div>
+ </div>
+ <div class="bb"><div class="wrap"><span>Concept by <a href="https://thebeyondbranding.com/?utm_source=pitch&amp;utm_medium=footer&amp;utm_campaign=spartan-arena">Beyond Branding</a> for Spartan Arena. Brand figures and copy are taken from spartanar.io for this proposal only.</span><span>Fast ideas. Premium design.</span></div></div>
+</footer>
+
+<script>
+{
+const APP='https://spartanar.io';
+const ic={
+ chain:'<circle cx="17" cy="17" r="4"/><circle cx="6" cy="7" r="3"/><circle cx="28" cy="7" r="3"/><circle cx="6" cy="27" r="3"/><circle cx="28" cy="27" r="3"/><path d="M8.5 9l5.5 5M25.5 9l-5.5 5M8.5 25l5.5-5M25.5 25l-5.5-5"/>',
+ globe:'<circle cx="17" cy="17" r="13"/><path d="M4 17h26M17 4c4 4 5 9 5 13s-1 9-5 13c-4-4-5-9-5-13s1-9 5-13z"/>',
+ meta:'<path d="M17 4l12 7v12l-12 7-12-7V11z"/><path d="M5 11l12 7 12-7M17 18v12"/>',
+ cube:'<path d="M6 6h6M6 6v6M28 6h-6M28 6v6M6 28h6M6 28v-6M28 28h-6M28 28v-6"/><path d="M17 10l6 3.5v7L17 24l-6-3.5v-7z"/>',
+ node:'<rect x="10" y="10" width="14" height="14" rx="2"/><rect x="14" y="14" width="6" height="6"/><path d="M14 5v5M20 5v5M14 24v5M20 24v5M5 14h5M5 20h5M24 14h5M24 20h5"/>',
+ id:'<path d="M9 26c1.5-3 1.5-6 1.5-9a6.5 6.5 0 0113 0c0 4-.5 8-2 11"/><path d="M14 29c1.5-3.5 2-7.5 2-12a1 1 0 012 0c0 5-.5 9-2 12"/><path d="M6 21c.7-1.5 1-3 1-4.5a10 10 0 0120 0"/>',
+ pay:'<rect x="4" y="9" width="22" height="15" rx="2"/><circle cx="15" cy="16.5" r="3.5"/><path d="M30 13v13a2 2 0 01-2 2H9"/>',
+ ai:'<path d="M17 4v26M11 8h8a4 4 0 010 8h-8 9a4.5 4.5 0 010 9h-9V8z"/>',
+ shield:'<path d="M17 4l11 4v8c0 7-5 12-11 14-6-2-11-7-11-14V8z"/><path d="M12 17l3.5 3.5L23 13"/>'
+};
+const pillars=[
+ ['chain','Blockchain','A verifiable ledger under every stake, bond and claim.'],
+ ['globe','Semantic web','Content and users linked by meaning, not silos.'],
+ ['meta','Metaverse','Entertainment scenarios built for the worlds of tomorrow.'],
+ ['cube','3D graphics','Immersive digital experience at the heart of play.'],
+ ['node','Decentralization','No single gatekeeper — governance sits with the DAO.'],
+ ['id','Digital identities','One wallet, one identity across the ecosystem.'],
+ ['pay','Micropayments','Small, instant value transfer between users and apps.'],
+ ['ai','AI & big data','Smarter traffic distribution across applications.'],
+ ['shield','Trustless','Rules enforced on-chain, open to anyone to inspect.']
+];
+document.getElementById('pgrid').innerHTML=pillars.map(p=>`<div><svg viewBox="0 0 34 34" aria-hidden="true">${ic[p[0]]}</svg><span><h3>${p[1]}</h3><p>${p[2]}</p></span></div>`).join('');
+
+const prods={
+ Stake:[
+  ['No lock','Flexible Stake','Stake RM with no lock-up and earn at every rebase. Move flexible principal into a 360-day position whenever you are ready.',APP],
+  ['180 days','180-Day Long-Term Stake','Lock profit for 180 days. Rebase profit and extra rewards flow to the Turbine, up to the position’s return cap.',APP+'/long-term-stake/180'],
+  ['360 days','360-Day Long-Term Stake','Principal staked for 360 days, earning Energy alongside rebase rewards and access to GD governance rewards.',APP+'/long-term-stake/360'],
+  ['540 days','540-Day Long-Term Stake','The longest term and the highest tier, with GD released linearly over 540 days straight to your wallet.',APP+'/long-term-stake/540']
+ ],
+ Bond:[
+  ['USDT → RM','Long-Term Liquidity Bond','Bond USDT into protocol-owned liquidity, deepening the RM market while your rewards vest over the term.',APP],
+  ['Stablecoin','Long-Term Stablecoin Bond','A stablecoin-backed bond for steady treasury growth, with total rewards capped and released linearly.',APP],
+  ['Vault','RM Stability Vault','Pledge RM to open a locked position and support market stability through every cycle.',APP]
+ ],
+ Rewards:[
+  ['30-day release','Turbine','Rebase profit and extra rewards are claimed into the Turbine and unlock on a 30-day linear release schedule.',APP],
+  ['1 : 1','Energy','Claims burn Energy one-to-one with the RM claimed. Earn more through 360-day Energy Value Staking.',APP],
+  ['Pool','Charge Incentive Pool','Fuelled by the protection fee and shared with users who step in during a price protection cycle.',APP],
+  ['Network','Spider Web Rewards','Invite friends and earn on your network’s participation — claimed against your Energy.',APP],
+  ['Airdrop','GD Airdrop','GD governance tokens released linearly and claimed straight to your wallet.',APP]
+ ],
+ Govern:[
+  ['DAO','DAO','Hold a DAO level and earn DAO rewards. Buybacks and burns only happen through community governance.',APP],
+  ['Vote','DAO Vote','Propose and vote on protocol decisions, from the buyback fund to future products.',APP],
+  ['Genesis','Genesis Cornerstone','Founding membership with higher-tier yield rights, a governance NFT and bond priority.','#genesis']
+ ]
+};
+const tabs=document.getElementById('tabs'),grid=document.getElementById('prods');
+const show=k=>{
+ tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
+ grid.className='prods c'+prods[k].length;
+ grid.innerHTML=prods[k].map(p=>`<a class="card" href="${p[3]}"><span class="term">${p[0]}</span><h3>${p[1]}</h3><p>${p[2]}</p><span class="go">Open</span></a>`).join('');
+};
+tabs.innerHTML=Object.keys(prods).map(k=>`<button role="tab" data-k="${k}">${k}</button>`).join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+tabs.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;const bs=[...tabs.children],i=bs.indexOf(document.activeElement),n=bs[(i+(e.key==='ArrowRight'?1:-1)+bs.length)%bs.length];n.focus();show(n.dataset.k)});
+show('Stake');
+
+const nav=['Home','Trading Center','Dashboard','Flexible Stake','180-Day Long-Term Stake','360-Day Long-Term Stake','540-Day Long-Term Stake','Long-Term Liquidity Bond','RM Stability Vault','Charge Incentive Pool','My Invite','Spider Web Rewards','DAO','Turbine','Energy','Genesis Cornerstone','GD Airdrop','DAO Vote'];
+document.getElementById('fnav').innerHTML=nav.map(n=>`<a href="${APP}">${n}</a>`).join('');
+
+const navEl=document.getElementById('nav'),mb=document.getElementById('mb');
+const onScroll=()=>{navEl.classList.toggle('s',scrollY>30);const y=Math.min(scrollY,900);document.getElementById('hbg').style.transform=`scale(1.06) translateY(${y*.15}px)`;document.getElementById('war').style.translate=`0 ${y*-.06}px`};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+mb.addEventListener('click',()=>{const o=navEl.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+document.getElementById('menu').addEventListener('click',e=>{if(e.target.closest('a')){navEl.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const count=b=>{const n=+b.dataset.n,d=+b.dataset.d,p=b.dataset.p||'',s=b.dataset.s||'',t0=performance.now(),D=1600;
+ const f=t=>{const k=Math.min((t-t0)/D,1),v=n*(1-Math.pow(1-k,4));b.textContent=p+v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+if(!reduce){const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('b[data-n]').forEach(count);so.disconnect()}}),{threshold:.4});so.observe(document.getElementById('stats'))}
+}
+</script>
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Spartan Arena" data-offer="Like this? Let’s make Spartan Arena’s new site real." data-note="Website redesign, brand refresh &amp; launch visuals · Ayush, Beyond Branding" data-sector="web3" data-logos="marriott,radisson,dubai-media-office,esperti,soul-av,aiolec"></script>
+</body>
+</html>
