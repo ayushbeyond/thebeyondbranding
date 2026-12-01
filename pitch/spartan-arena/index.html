@@ -57,6 +57,7 @@ h3{font-size:24px}
 .nav ul a{transition:color .2s}.nav ul a:hover{color:var(--gold2)}
 .nav .btn{min-height:44px;padding:0 20px;font-size:14px}
 .navw{padding:0 max(3vw,12px)}
+.wbtn{border:1px solid var(--line);background:none;cursor:pointer;color:var(--ink)}.mw{display:none}
 .mb{display:none;background:none;border:0;color:var(--ink);width:44px;height:44px;border-radius:50%;cursor:pointer;margin-left:auto}
 /* hero */
 .hero{position:relative;min-height:max(760px,100svh);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
@@ -161,7 +162,7 @@ footer{border-top:1px solid var(--line);background:#060504;padding-top:72px}
 .rv.in{opacity:1;transform:none;filter:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;filter:none}.split .burn{width:65%}}
 @media (max-width:1100px){
- .nav ul{display:none}.mb{display:grid;place-items:center}.nav .pill>.btn{display:none}
+ .nav.open .mw{display:list-item}.nav ul{display:none}.mb{display:grid;place-items:center}.nav .pill>.btn{display:none}
  .nav .pill{position:relative}
  .nav.open ul{display:flex;flex-direction:column;position:absolute;top:74px;left:0;right:0;padding:18px 24px;border-radius:26px;gap:2px;font-size:17px;background:rgba(16,12,8,.92);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border:1px solid var(--line)}
  .nav.open ul a{display:block;padding:10px 0}
@@ -196,8 +197,10 @@ footer{border-top:1px solid var(--line);background:#060504;padding-top:72px}
     <li><a href="#mechanism">Mechanism</a></li>
     <li><a href="#genesis">Genesis</a></li>
     <li><a href="#community">Community</a></li>
+    <li class="mw"><a href="#wallet" data-wallet>Connect wallet</a></li>
     <li><a href="v2/" style="color:var(--gold)">Light version</a></li>
    </ul>
+   <button class="btn gh wbtn" data-wallet>Connect wallet</button>
    <a class="btn pri" href="https://spartanar.io">Launch app</a>
    <button class="mb" id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6"><path d="M2 5h14M2 9h14M2 13h14"/></svg></button>
   </div>
@@ -452,7 +455,7 @@ document.getElementById('menu').addEventListener('click',e=>{if(e.target.closest
 /* smooth scroll (Lenis) with native fallback */
 let lenis=null;
 if(!reduce&&window.Lenis){
- lenis=new Lenis({lerp:.085,smoothWheel:true,wheelMultiplier:.9});
+ lenis=new Lenis({lerp:.085,smoothWheel:true,wheelMultiplier:.9});window.__lenis=lenis;
  const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf);
 }
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href');const t=id==='#top'?0:document.querySelector(id);if(t===null)return;e.preventDefault();
@@ -479,6 +482,7 @@ const count=b=>{const n=+b.dataset.n,d=+b.dataset.d,p=b.dataset.p||'',s=b.datase
 if(!reduce){const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('b[data-n]').forEach(count);so.disconnect()}}),{threshold:.3});so.observe(document.getElementById('stats'))}
 }
 </script>
+<script src="wallet.js" defer></script>
 <script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Spartan Arena" data-offer="Like this? Let’s make Spartan Arena’s new site real." data-note="Website redesign, brand refresh &amp; launch visuals · Ayush, Beyond Branding" data-sector="web3" data-logos="marriott,radisson,dubai-media-office,esperti,soul-av,aiolec"></script>
 </body>
 </html>
