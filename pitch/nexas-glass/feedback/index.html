@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nexas Glass · Website feedback</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A 5-minute, tap-to-answer feedback form for the new Nexas Glass website.">
+<link rel="icon" href="img/mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#fff;--soft:#F1F6FD;--sky:#E3EEFC;--line:#DDE6F1;--line2:#C6D3E3;--ink:#0B1E3A;--ink2:#22344F;--mut:#566A84;--mut2:#8597AE;--blue:#1A73E8;--blue-dk:#0D5BC6;--blue-lt:#D6E6FC;--navy:#0A2A5E;--ok:#1F8A5B;--warn:#C27A12;--no:#C2412D;--f:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;--m:"Geist Mono",ui-monospace,Menlo,monospace;--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--f);color:var(--ink);background:var(--soft);line-height:1.5;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:var(--blue-dk)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+input,textarea,select{font:inherit;color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left))}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.06em;font-size:14px;text-transform:uppercase}
+.logo img{width:26px;height:26px;border-radius:6px}
+.prog{flex:1;display:flex;align-items:center;gap:10px;justify-content:flex-end}
+.bar{width:120px;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .4s}
+.pct{font:500 12px var(--m);color:var(--mut)}
+.steps{display:flex;gap:6px;overflow-x:auto;padding:10px 0 12px;scrollbar-width:none}
+.steps::-webkit-scrollbar{display:none}
+.steps a{flex:none;text-decoration:none;font-size:13px;font-weight:500;color:var(--mut);padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:#fff;white-space:nowrap}
+.steps a.done{color:var(--ok);border-color:#BFE3D1;background:#EEF8F3}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:44px 0 40px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -10% -60% 40%;height:120%;background:radial-gradient(closest-side,rgba(26,115,232,.55),transparent);pointer-events:none;white-space:nowrap}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{font:500 12px var(--m);letter-spacing:.12em;text-transform:uppercase;color:#9CC2F5}
+.hero h1{font-size:clamp(30px,7vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:600;margin:12px 0 14px}
+.hero p{color:#C9D9EF;max-width:560px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
+.how div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px;font-size:13px;color:#DCE7F6}
+.how b{display:block;font:600 20px var(--f);color:#fff;margin-bottom:2px}
+
+/* cards */
+section.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 22px;margin:18px 0}
+.sh{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--blue-lt);color:var(--blue-dk);font:600 15px var(--m);display:grid;place-items:center}
+.sh h2{font-size:22px;line-height:1.2;letter-spacing:-.01em;font-weight:600}
+.sh p{color:var(--mut);font-size:14.5px;margin-top:4px}
+.q{padding:18px 0;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0;padding-top:4px}
+.q>label,.q>.ql{display:block;font-weight:600;font-size:16px;margin-bottom:4px}
+.hint{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line2);background:#fff;border-radius:99px;padding:9px 14px;font-size:14.5px;font-weight:500;color:var(--ink2);transition:all .15s;-webkit-tap-highlight-color:transparent}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chip:active{transform:scale(.97)}
+textarea,input[type=text]{width:100%;border:1.5px solid var(--line2);border-radius:12px;padding:12px 14px;font-size:15px;background:#fff;resize:vertical;outline:none}
+textarea:focus,input[type=text]:focus{border-color:var(--blue)}
+textarea{min-height:76px}
+.split{margin-top:6px}
+.split input{width:100%;accent-color:var(--blue)}
+.split .lbls{display:flex;justify-content:space-between;font-size:13.5px;color:var(--mut);margin-top:6px}
+.split .lbls b{color:var(--ink)}
+
+/* directions */
+.dirs{display:grid;gap:12px}
+.dir{position:relative;text-align:left;border:2px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;transition:border-color .15s,box-shadow .15s;display:block;width:100%}
+.dir[aria-pressed=true]{border-color:var(--blue);box-shadow:0 0 0 4px var(--blue-lt)}
+.dir img{display:block;width:100%;height:150px;object-fit:cover;background:var(--sky)}
+.dir .db{padding:14px 16px 16px}
+.dir .tag{font:500 11px var(--m);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.dir h3{font-size:18px;margin:4px 0 6px;font-weight:600}
+.dir p{font-size:14px;color:var(--ink2)}
+.dir ul{margin:8px 0 0 18px;font-size:13.5px;color:var(--mut)}
+.dir .rec{position:absolute;top:12px;left:12px;background:var(--ok);color:#fff;font:600 11px var(--m);letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:99px}
+.dir .tick{position:absolute;top:12px;right:12px;width:28px;height:28px;border-radius:50%;background:#fff;border:2px solid var(--line2);display:grid;place-items:center;font-size:15px;color:transparent}
+.dir[aria-pressed=true] .tick{background:var(--blue);border-color:var(--blue);color:#fff}
+.dir .open{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:600}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.duo .dir img{height:120px}
+
+/* sections feedback */
+.secs{display:grid;gap:10px}
+.sec{border:1.5px solid var(--line);border-radius:14px;padding:14px;background:#fff;transition:border-color .15s,background .15s}
+.sec[data-v=keep]{border-color:#BFE3D1;background:#F6FBF8}
+.sec[data-v=change]{border-color:#F0D3A6;background:#FFFBF3}
+.sec[data-v=remove]{border-color:#F0C3BB;background:#FFF7F5}
+.sec .row{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.sec h4{font-size:15.5px;font-weight:600}
+.sec .d{font-size:13.5px;color:var(--mut);margin-top:2px}
+.sec .see{flex:none;font-size:12.5px;font-weight:600;text-decoration:none;border:1px solid var(--line2);border-radius:99px;padding:5px 10px;background:#fff;white-space:nowrap}
+.vote{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+.vote button{border:1.5px solid var(--line2);border-radius:10px;padding:9px 4px;font-size:13.5px;font-weight:600;background:#fff;color:var(--ink2)}
+.vote button[data-k=keep][aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.vote button[data-k=change][aria-pressed=true]{background:var(--warn);border-color:var(--warn);color:#fff}
+.vote button[data-k=remove][aria-pressed=true]{background:var(--no);border-color:var(--no);color:#fff}
+.sec textarea{display:none;margin-top:10px;min-height:60px;font-size:14px}
+.sec[data-v=change] textarea,.sec[data-v=remove] textarea,.sec.note textarea{display:block}
+.addnote{font-size:12.5px;color:var(--mut);margin-top:8px;text-decoration:underline;display:inline-block}
+.sec[data-v=change] .addnote,.sec[data-v=remove] .addnote,.sec.note .addnote{display:none}
+.grp{font:500 12px var(--m);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:18px 0 8px}
+.grp:first-child{margin-top:0}
+.all{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.all button{font-size:13px;color:var(--blue-dk);font-weight:600;text-decoration:underline}
+
+/* references */
+.send-list{list-style:none;display:grid;gap:8px;margin:4px 0 16px}
+.send-list li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;background:var(--soft);border-radius:12px;padding:10px 12px}
+.send-list li span{flex:none;width:22px;height:22px;border-radius:6px;background:var(--blue-lt);color:var(--blue-dk);display:grid;place-items:center;font:600 12px var(--m)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:12px;padding:14px 18px;font-weight:600;font-size:15.5px;text-decoration:none;width:100%}
+.btn.wa{background:#1FAF55;color:#fff}
+.btn.pri{background:var(--blue);color:#fff}
+.btn.sec2{background:#fff;color:var(--ink);border:1.5px solid var(--line2)}
+.btn svg{width:20px;height:20px;flex:none}
+.btns{display:grid;gap:10px}
+
+/* finish */
+.final{background:var(--navy);color:#fff;border-color:var(--navy)}
+.final .sh p,.final .hint{color:#C9D9EF}
+.final .num{background:rgba(255,255,255,.12);color:#fff}
+.preview{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px;font:13px/1.55 var(--m);color:#DCE7F6;white-space:pre-wrap;max-height:260px;overflow:auto;margin:14px 0}
+.missing{font-size:13.5px;color:#FFD9A0;margin-bottom:12px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:99px;font-size:14px;opacity:0;transition:all .25s;z-index:50;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.cmp{display:grid;gap:12px}
+.cm{border:1.5px solid var(--line);border-radius:14px;padding:16px;background:var(--soft)}
+.cm .tag,.rec-box .tag{font:500 11.5px var(--m);letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.cm-l{font-size:14.5px;color:var(--ink2);margin:6px 0 10px}
+.pm{font-size:14px;color:var(--ink2);padding:8px 0;border-top:1px solid var(--line)}
+.pm b{display:block;font-size:12.5px;margin-bottom:2px}
+.plus{color:var(--ok)}.minus{color:var(--no)}
+.rec-box{margin-top:14px;border:2px solid #BFE3D1;background:#F6FBF8;border-radius:16px;padding:18px}
+.rec-box h3{font-size:19px;line-height:1.25;margin:6px 0 8px;font-weight:600}
+.rec-box p{font-size:14.5px;color:var(--ink2)}
+.rec-box ul{margin:12px 0 0 18px;font-size:14px;color:var(--ink2);display:grid;gap:6px}
+.rec-box .small{font-size:13.5px;color:var(--mut);margin-top:12px}
+.links2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.links2 .btn{padding:12px 10px;font-size:14px}
+@media (min-width:640px){.cmp{grid-template-columns:1fr 1fr}}
+footer{text-align:center;color:var(--mut2);font-size:12.5px;padding:24px 0 40px}
+footer a{color:var(--mut);text-decoration:none}
+@media (min-width:640px){
+  section.card{padding:32px 34px}
+  .dirs{grid-template-columns:1fr 1fr}
+  .dirs .dir.wide{grid-column:1/-1}
+  .dirs .dir.wide img{height:180px}
+  .btns{grid-template-columns:1fr 1fr}
+}
+@media (max-width:420px){.how{grid-template-columns:1fr}.duo .dir img,.duo img{height:110px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo"><img src="img/mark.svg" alt="">Nexas Glass</div>
+    <div class="prog"><div class="bar"><i id="barFill"></i></div><span class="pct" id="pct">0%</span></div>
+  </div>
+  <div class="wrap"><nav class="steps" id="steps">
+    <a href="#s0" data-s="0">Our thinking</a>
+    <a href="#s1" data-s="1">1 · Your business</a>
+    <a href="#s2" data-s="2">2 · Direction</a>
+    <a href="#s3" data-s="3">3 · Sections</a>
+    <a href="#s4" data-s="4">4 · Look &amp; feel</a>
+    <a href="#s5" data-s="5">5 · References</a>
+    <a href="#s6" data-s="6">6 · Send</a>
+  </nav></div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Website feedback · Nexas Glass</div>
+    <h1>Tell us what works.<br>We'll build around it.</h1>
+    <p>About 5 minutes, mostly taps. There are no wrong answers. Skip anything you're unsure about, and your answers are saved on this phone as you go.</p>
+    <div class="how">
+      <div><b>Tap</b>Answer quick questions about the business</div>
+      <div><b>Judge</b>Keep, change or remove each section</div>
+      <div><b>Send</b>One WhatsApp message with everything</div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- 0 OUR THINKING -->
+<section class="card" id="s0">
+  <div class="sh"><div class="num">i</div><div><h2>Our thinking, before you start</h2><p>Why there are two directions, and what we'd recommend. A 1-minute read.</p></div></div>
+
+  <div class="cmp">
+    <div class="cm">
+      <div class="tag">Direction 1 · The Showroom</div>
+      <p class="cm-l">Opens with glass bricks, colour and light. Dark, dramatic, built to impress architects and designers.</p>
+      <div class="pm"><b class="plus">Strong at</b>Showing what glass can do. The light wall, brick library and wall builder make people stop and explore.</div>
+      <div class="pm"><b class="minus">Weak at</b>Serving builders and contractors. Toughened, laminated and DGU glass sit far down the page, so a site engineer looking for a quick quote has to dig.</div>
+    </div>
+    <div class="cm">
+      <div class="tag">Direction 2 · The Project Desk</div>
+      <p class="cm-l">Opens with project glass, processing to drawing and quotes. Clean, light, practical.</p>
+      <div class="pm"><b class="plus">Strong at</b>Getting enquiries. Every buyer finds their product in seconds, works out area and weight, and sends a requirement on WhatsApp.</div>
+      <div class="pm"><b class="minus">Weak at</b>Showing off the specialty range. Bricks and decorative glass get one section, so the "wow" is quieter.</div>
+    </div>
+  </div>
+
+  <div class="rec-box">
+    <div class="tag" style="color:var(--ok)">What we suggest</div>
+    <h3>Project desk at the front, Showroom behind it.</h3>
+    <p>Most glass businesses earn the bulk of their money from builders, contractors and fabricators. They want proof you have the product, can process it to drawing, and reply fast. So <b>Direction 2 becomes the main website</b>, and the best parts of Direction 1 (brick library, light wall, wall builder) move to a separate <b>"Nexas Studio"</b> page for architects and designers. Each audience gets the site that suits them, and nobody has to wade through the other.</p>
+    <ul>
+      <li><b>For launch, keep it lean.</b> Glass guides and some overlapping sections can come in phase two.</li>
+      <li><b>Real photos matter most.</b> Your factory, stock and finished projects will build more trust than any design choice. The current images are placeholders.</li>
+      <li><b>WhatsApp stays the main door.</b> Quotes, catalogues and drawings all flow through one chat.</li>
+    </ul>
+    <p class="small">If specialty glass is a big part of your business (around 40% or more), tell us in step 1. That would push the homepage closer to the Showroom.</p>
+  </div>
+
+  <div class="links2">
+    <a class="btn sec2" href="https://thebeyondbranding.com/pitch/nexas-glass/" target="_blank" rel="noopener">Open Direction 1 ↗</a>
+    <a class="btn sec2" href="https://thebeyondbranding.com/pitch/nexas-glass/v2/" target="_blank" rel="noopener">Open Direction 2 ↗</a>
+  </div>
+</section>
+
+<!-- 1 BUSINESS -->
+<section class="card" id="s1">
+  <div class="sh"><div class="num">1</div><div><h2>Your business</h2><p>This tells us who the website should speak to first.</p></div></div>
+
+  <div class="q"><span class="ql">Who buys from you most?</span><div class="hint">Pick up to 3.</div>
+    <div class="chips" data-q="buyers" data-max="3" data-opts="Builders &amp; developers|Civil contractors|Facade &amp; glazing contractors|Architects|Interior designers|Fabricators &amp; dealers|Hotels, cafés &amp; retail|Homeowners"></div></div>
+
+  <div class="q"><span class="ql">Roughly, where does your business come from?</span><div class="hint">Drag to the closest split.</div>
+    <div class="split"><input type="range" min="0" max="100" step="10" value="50" id="split" aria-label="Project glass versus specialty glass">
+      <div class="lbls"><span>Project glass <b id="spA">50%</b><br><small>toughened, laminated, DGU</small></span><span style="text-align:right">Specialty <b id="spB">50%</b><br><small>bricks, decorative</small></span></div></div></div>
+
+  <div class="q"><span class="ql">Which products should the website push hardest?</span><div class="hint">Pick as many as you like.</div>
+    <div class="chips" data-q="push" data-opts="Toughened glass|Laminated glass|DGU / insulated|Glass railings|Partitions &amp; doors|Shower glass|Facade glazing|Glass bricks|Rainbow / dichroic|Fluted &amp; textured|One-way mirror|Custom decorative"></div></div>
+
+  <div class="q"><span class="ql">Where do you supply?</span>
+    <div class="chips" data-q="area" data-max="1" data-opts="Our city only|Our state|Pan-India|India + export"></div></div>
+
+  <div class="q"><span class="ql">When someone lands on the site, what should they do first?</span>
+    <div class="chips" data-q="action" data-max="1" data-opts="WhatsApp us|Call us|Fill a quote form|Download a catalogue|Visit the showroom"></div></div>
+
+  <div class="q"><span class="ql">What do you already have that we can use?</span><div class="hint">Real material makes the site far more trustworthy.</div>
+    <div class="chips" data-q="assets" data-opts="Real project photos|Factory / machine photos|Product catalogue PDFs|Client or builder logos|Certificates (ISI / BIS / ISO)|Logo files|Team photos|Videos"></div></div>
+
+  <div class="q"><span class="ql">Which language should the site use?</span>
+    <div class="chips" data-q="lang" data-max="1" data-opts="English only|English + Hindi|English, Hindi later"></div></div>
+
+  <div class="q"><label for="t_usp">What makes Nexas different from other glass suppliers?</label><div class="hint">Speed, price, range, quality, service, anything. In your own words.</div>
+    <textarea id="t_usp" data-t="usp" placeholder="e.g. We deliver toughened glass in 3 days, we have 35 brick designs in stock…"></textarea></div>
+
+  <div class="q"><label for="t_comp">Any competitors or websites you like or dislike?</label>
+    <textarea id="t_comp" data-t="comp" placeholder="Names or links, and what you like about them"></textarea></div>
+</section>
+
+<!-- 2 DIRECTION -->
+<section class="card" id="s2">
+  <div class="sh"><div class="num">2</div><div><h2>Pick a direction</h2><p>Open each one, scroll through, then tap the one that feels most like Nexas.</p></div></div>
+  <div class="dirs" id="dirs">
+    <button type="button" class="dir" data-dir="Direction 1 · Showroom" aria-pressed="false">
+      <span class="tick">✓</span>
+      <img src="img/d1-hero.webp" alt="Direction 1 preview" loading="lazy">
+      <div class="db"><div class="tag">Direction 1</div><h3>The Showroom</h3>
+        <p>Dark, visual and design-led. Opens with glass bricks and light, made to impress architects and designers.</p>
+        <ul><li>Interactive light wall and brick library</li><li>Wall builder with instant brick count</li><li>Fabrication is a smaller part of the page</li></ul>
+        <a class="open" href="https://thebeyondbranding.com/pitch/nexas-glass/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Open Direction 1 ↗</a></div>
+    </button>
+    <button type="button" class="dir" data-dir="Direction 2 · Project desk" aria-pressed="false">
+      <span class="tick">✓</span>
+      <img src="img/d2-hero.webp" alt="Direction 2 preview" loading="lazy">
+      <div class="db"><div class="tag">Direction 2</div><h3>The Project Desk</h3>
+        <p>Clean, practical and builder-first. Leads with toughened, laminated and DGU glass, quotes and dispatch.</p>
+        <ul><li>"Who are you?" role picker and product range</li><li>Area and weight calculator for quotes</li><li>Specialty glass sits in its own section</li></ul>
+        <a class="open" href="https://thebeyondbranding.com/pitch/nexas-glass/v2/" target="_blank" rel="noopener" onclick="event.stopPropagation()">Open Direction 2 ↗</a></div>
+    </button>
+    <button type="button" class="dir wide" data-dir="Mix · Project desk + Nexas Studio page" aria-pressed="false">
+      <span class="rec">Our suggestion</span><span class="tick">✓</span>
+      <div class="duo" style="padding:0"><img src="img/d2-builders.webp" alt="" loading="lazy"><img src="img/d1-blocks.webp" alt="" loading="lazy"></div>
+      <div class="db"><div class="tag">Mix</div><h3>Project desk at the front, Showroom behind it</h3>
+        <p>Direction 2 is the main website, so builders and contractors find what they need in seconds. The best of Direction 1 (brick library, light wall, wall builder) moves to a separate "Nexas Studio" page for architects and designers.</p></div>
+    </button>
+  </div>
+
+  <div class="q" style="margin-top:18px"><span class="ql">From Direction 1, what would you hate to lose?</span><div class="hint">Even if you didn't pick it.</div>
+    <div class="chips" data-q="keepD1" data-opts="Dark premium look|Moving light wall|Brick library|Wall builder|Shortlist feature|Designer / builder split|Nothing"></div></div>
+  <div class="q"><span class="ql">From Direction 2, what feels most useful?</span>
+    <div class="chips" data-q="keepD2" data-opts="Role picker|Product range|Area &amp; weight calculator|Applications slider|How we work steps|Guides|Catalogues on WhatsApp|Nothing"></div></div>
+  <div class="q"><label for="t_dir">Anything else about the directions?</label>
+    <textarea id="t_dir" data-t="dirNote" placeholder="What felt right, what felt off"></textarea></div>
+</section>
+
+<!-- 3 SECTIONS -->
+<section class="card" id="s3">
+  <div class="sh"><div class="num">3</div><div><h2>Section by section</h2><p>Tap "See it" to jump to that part of the site, then Keep, Change or Remove. Add a line only if you want something changed.</p></div></div>
+  <div class="all"><button type="button" id="allKeep">Mark all untouched as Keep</button></div>
+  <div id="secList"></div>
+</section>
+
+<!-- 4 LOOK -->
+<section class="card" id="s4">
+  <div class="sh"><div class="num">4</div><div><h2>Look &amp; feel</h2><p>How should people feel when they open the site?</p></div></div>
+  <div class="q"><span class="ql">Pick 3 words</span>
+    <div class="chips" data-q="words" data-max="3" data-opts="Trustworthy|Technical|Premium|Modern|Simple|Bold|Friendly|Big company|Local &amp; personal|Fast"></div></div>
+  <div class="q"><span class="ql">Colour mood</span>
+    <div class="chips" data-q="colour" data-max="1" data-opts="Light &amp; blue (Direction 2)|Dark &amp; dramatic (Direction 1)|Light site, dark Studio page|Show me options"></div></div>
+  <div class="q"><span class="ql">The logo</span>
+    <div class="chips" data-q="logo" data-max="1" data-opts="Love it, keep it|Small tweaks|Want to explore more|Use our existing logo"></div></div>
+  <div class="q"><span class="ql">Photos on the site</span>
+    <div class="chips" data-q="photos" data-max="1" data-opts="We'll send real photos|Book a shoot at our unit|Use good stock until then"></div></div>
+</section>
+
+<!-- 5 REFERENCES -->
+<section class="card" id="s5">
+  <div class="sh"><div class="num">5</div><div><h2>References &amp; material</h2><p>Easiest on WhatsApp. Just forward or attach, no need to explain each one.</p></div></div>
+  <ul class="send-list">
+    <li><span>1</span>Photos of finished projects (even phone photos are fine)</li>
+    <li><span>2</span>Photos or a short video of the factory, machines and stock</li>
+    <li><span>3</span>Catalogues, price lists or product PDFs</li>
+    <li><span>4</span>Screenshots or links of websites and Instagram pages you like</li>
+    <li><span>5</span>Logo files, certificates and client names you're proud of</li>
+  </ul>
+  <div class="btns">
+    <a class="btn wa" id="refBtn" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Send references on WhatsApp</a>
+  </div>
+  <div class="q" style="margin-top:14px"><label for="t_links">Or paste links here</label>
+    <textarea id="t_links" data-t="links" placeholder="One link per line"></textarea></div>
+</section>
+
+<!-- 6 SEND -->
+<section class="card final" id="s6">
+  <div class="sh"><div class="num">6</div><div><h2>Send your feedback</h2><p>Everything goes as one WhatsApp message. You can read it before sending.</p></div></div>
+  <div class="q" style="border:0;padding-top:0"><label for="t_name" style="color:#fff">Your name</label>
+    <input type="text" id="t_name" data-t="name" placeholder="Name" autocomplete="name" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff"></div>
+  <div class="missing" id="missing"></div>
+  <div class="preview" id="preview"></div>
+  <div class="btns">
+    <a class="btn wa" id="sendBtn" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>Send on WhatsApp</a>
+    <button type="button" class="btn sec2" id="copyBtn">Copy text</button>
+  </div>
+</section>
+
+</main>
+<footer>Prepared for Nexas Glass by <a href="https://thebeyondbranding.com" target="_blank" rel="noopener">Beyond Branding</a></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+/* Put the studio WhatsApp number here (country code, no +). Left empty, WhatsApp asks which chat to send to. */
+const WA_NUMBER = '';
+
+const D1='https://thebeyondbranding.com/pitch/nexas-glass/';
+const D2='https://thebeyondbranding.com/pitch/nexas-glass/v2/';
+const SECTIONS=[
+  {g:'Direction 2 · Project desk'},
+  {id:'d2-hero',n:'Top banner',d:'"Glass for every project, processed to your drawing." Quote and product buttons, plus quick product links.',u:D2+'#'},
+  {id:'d2-about',n:'About Nexas + numbers',d:'"You imagine it. We make it possible." with key numbers (categories, brick designs, pan-India).',u:D2+'#'},
+  {id:'d2-roles',n:'"Tell us who you are"',d:'Builder, contractor, architect or fabricator each get their own path.',u:D2+'#roles'},
+  {id:'d2-products',n:'Product range',d:'All products with filters. Each opens details and can be added to a quote.',u:D2+'#products'},
+  {id:'d2-apps',n:'Applications slider',d:'Towers, facades, railings, partitions, showers, with the glass each one needs.',u:D2+'#applications'},
+  {id:'d2-who',n:'Who we supply',d:'Developers, contractors, architects, designers, hotels, dealers.',u:D2+'#process'},
+  {id:'d2-process',n:'How we work (6 steps)',d:'From drawing to dispatch, one contact throughout.',u:D2+'#process'},
+  {id:'d2-cap',n:'Processing capabilities',d:'Cutting, edging, drilling, toughening, DGU, decorative finishes.',u:D2+'#estimate'},
+  {id:'d2-est',n:'Area & weight calculator',d:'Enter panel sizes, get area and weight, send it for a price.',u:D2+'#estimate'},
+  {id:'d2-spec',n:'Nexas Studio · Specialty',d:'Glass bricks, fluted, rainbow and one-way glass in one section.',u:D2+'#specialty'},
+  {id:'d2-guides',n:'Glass guides',d:'Short notes on choosing the right glass and getting an accurate quote.',u:D2+'#guides'},
+  {id:'d2-quote',n:'Quote form + catalogues',d:'Enquiry form and catalogues sent on WhatsApp.',u:D2+'#enquire'},
+  {id:'d2-footer',n:'Footer',d:'Address, contact, product links and social.',u:D2+'#enquire'},
+  {g:'Only in Direction 1 · Showroom'},
+  {id:'d1-hero',n:'"See what glass can do" banner',d:'Dark, image-led opening with six category links.',u:D1+'#'},
+  {id:'d1-doors',n:'"Two ways into glass"',d:'Separate doors for designers and builders.',u:D1+'#applications'},
+  {id:'d1-wall',n:'Moving light wall',d:'35 bricks that react to your finger or mouse.',u:D1+'#collection'},
+  {id:'d1-lib',n:'Glass brick library',d:'Every brick with size, weight and pieces per m², plus a shortlist.',u:D1+'#collection'},
+  {id:'d1-builder',n:'Wall builder',d:'Paint a wall with bricks and get the count and weight instantly.',u:D1+'#builder'}
+];
+const KEY='nexas-feedback-v1';
+let S={chips:{},t:{},v:{},notes:{},open:{},dir:'',split:50};
+try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){};update()};
+const esc=s=>s.replace(/&amp;/g,'&');
+
+/* chips */
+document.querySelectorAll('[data-q]').forEach(box=>{
+  const q=box.dataset.q,max=+box.dataset.max||0;
+  S.chips[q]=S.chips[q]||[];
+  box.dataset.opts.split('|').forEach(o=>{
+    o=esc(o);
+    const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=o;
+    b.setAttribute('aria-pressed',S.chips[q].includes(o));
+    b.onclick=()=>{
+      let a=S.chips[q];
+      if(a.includes(o))a=a.filter(x=>x!==o);
+      else{ if(max===1)a=[o]; else{ if(max&&a.length>=max)a.shift(); a.push(o);} }
+      if(o==='Nothing'&&a.includes('Nothing'))a=['Nothing']; else a=a.filter(x=>x!=='Nothing');
+      S.chips[q]=a;
+      box.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',a.includes(c.textContent)));
+      save();
+    };
+    box.appendChild(b);
+  });
+});
+/* text */
+document.querySelectorAll('[data-t]').forEach(el=>{el.value=S.t[el.dataset.t]||'';el.addEventListener('input',()=>{S.t[el.dataset.t]=el.value;save()})});
+/* split */
+const sp=document.getElementById('split');
+const setSplit=()=>{document.getElementById('spA').textContent=(100-S.split)+'%';document.getElementById('spB').textContent=S.split+'%'};
+sp.value=S.split;setSplit();
+sp.addEventListener('input',()=>{S.split=+sp.value;S.splitSet=1;setSplit();save()});
+/* directions */
+const dirs=[...document.querySelectorAll('.dir')];
+const paintDir=()=>dirs.forEach(d=>d.setAttribute('aria-pressed',d.dataset.dir===S.dir));
+dirs.forEach(d=>d.addEventListener('click',()=>{S.dir=S.dir===d.dataset.dir?'':d.dataset.dir;paintDir();save()}));
+paintDir();
+/* sections */
+const list=document.getElementById('secList');
+SECTIONS.forEach(s=>{
+  if(s.g){const h=document.createElement('div');h.className='grp';h.textContent=s.g;list.appendChild(h);return}
+  const el=document.createElement('div');el.className='sec'+(S.open[s.id]?' note':'');el.dataset.v=S.v[s.id]||'';
+  el.innerHTML=`<div class="row"><div><h4></h4><div class="d"></div></div><a class="see" target="_blank" rel="noopener">See it ↗</a></div>
+  <div class="vote"><button type="button" data-k="keep">👍 Keep</button><button type="button" data-k="change">✏️ Change</button><button type="button" data-k="remove">✕ Remove</button></div>
+  <a href="#" class="addnote">Add a comment</a><textarea placeholder="What should change? e.g. show our real factory, shorter text…"></textarea>`;
+  el.querySelector('h4').textContent=s.n;el.querySelector('.d').textContent=s.d;el.querySelector('.see').href=s.u;
+  const ta=el.querySelector('textarea');ta.value=S.notes[s.id]||'';
+  ta.addEventListener('input',()=>{S.notes[s.id]=ta.value;save()});
+  el.querySelector('.addnote').onclick=e=>{e.preventDefault();S.open[s.id]=1;el.classList.add('note');ta.focus();save()};
+  const paint=()=>{el.dataset.v=S.v[s.id]||'';el.querySelectorAll('.vote button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===S.v[s.id]))};
+  el.querySelectorAll('.vote button').forEach(b=>b.onclick=()=>{S.v[s.id]=S.v[s.id]===b.dataset.k?'':b.dataset.k;paint();if(S.v[s.id]==='change')ta.focus();save()});
+  paint();s.el=el;s.paint=paint;list.appendChild(el);
+});
+document.getElementById('allKeep').onclick=()=>{SECTIONS.forEach(s=>{if(s.id&&!S.v[s.id]){S.v[s.id]='keep';s.paint()}});save();toast('Untouched sections marked Keep')};
+
+/* message */
+const L=a=>a&&a.length?a.join(', '):'';
+function build(){
+  const c=S.chips,t=S.t,o=[];
+  o.push('*Nexas Glass · Website feedback*'+(t.name?'\nFrom: '+t.name.trim():''));
+  const biz=[];
+  if(L(c.buyers))biz.push('Main buyers: '+L(c.buyers));
+  if(S.splitSet)biz.push('Business split: '+(100-S.split)+'% project glass / '+S.split+'% specialty');
+  if(L(c.push))biz.push('Push hardest: '+L(c.push));
+  if(L(c.area))biz.push('Supply area: '+L(c.area));
+  if(L(c.action))biz.push('First action on site: '+L(c.action));
+  if(L(c.assets))biz.push('We have: '+L(c.assets));
+  if(L(c.lang))biz.push('Language: '+L(c.lang));
+  if(t.usp&&t.usp.trim())biz.push('What makes us different: '+t.usp.trim());
+  if(t.comp&&t.comp.trim())biz.push('Competitors / sites: '+t.comp.trim());
+  if(biz.length)o.push('\n*1. Business*\n• '+biz.join('\n• '));
+  const d=[];
+  if(S.dir)d.push('Chosen: '+S.dir);
+  if(L(c.keepD1))d.push('Keep from D1: '+L(c.keepD1));
+  if(L(c.keepD2))d.push('Useful in D2: '+L(c.keepD2));
+  if(t.dirNote&&t.dirNote.trim())d.push('Note: '+t.dirNote.trim());
+  if(d.length)o.push('\n*2. Direction*\n• '+d.join('\n• '));
+  const k=[],ch=[],rm=[];
+  SECTIONS.forEach(s=>{if(!s.id)return;const v=S.v[s.id],n=(S.notes[s.id]||'').trim(),tag=s.id.startsWith('d1')?' (D1)':'';
+    const line=s.n+tag+(n?' — '+n:'');
+    if(v==='keep')k.push(s.n+tag+(n?' — '+n:''));else if(v==='change')ch.push(line);else if(v==='remove')rm.push(line);else if(n)ch.push(line+' (comment)');});
+  if(k.length||ch.length||rm.length){
+    let x='\n*3. Sections*';
+    if(ch.length)x+='\n✏️ Change:\n• '+ch.join('\n• ');
+    if(rm.length)x+='\n✕ Remove:\n• '+rm.join('\n• ');
+    if(k.length)x+='\n👍 Keep: '+k.join(', ');
+    o.push(x);
+  }
+  const lk=[];
+  if(L(c.words))lk.push('Feel: '+L(c.words));
+  if(L(c.colour))lk.push('Colour: '+L(c.colour));
+  if(L(c.logo))lk.push('Logo: '+L(c.logo));
+  if(L(c.photos))lk.push('Photos: '+L(c.photos));
+  if(lk.length)o.push('\n*4. Look & feel*\n• '+lk.join('\n• '));
+  if(t.links&&t.links.trim())o.push('\n*5. Reference links*\n'+t.links.trim());
+  return o.join('\n');
+}
+const wa=txt=>'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(txt);
+function update(){
+  const msg=build();
+  document.getElementById('preview').textContent=msg;
+  document.getElementById('sendBtn').href=wa(msg);
+  /* progress */
+  const qs=['buyers','push','area','action','assets','lang','words','colour','logo','photos'];
+  const done1=['buyers','push','area','action','assets','lang'].filter(q=>(S.chips[q]||[]).length).length;
+  const secIds=SECTIONS.filter(s=>s.id).map(s=>s.id);
+  const votes=secIds.filter(i=>S.v[i]).length;
+  const done4=['words','colour','logo','photos'].filter(q=>(S.chips[q]||[]).length).length;
+  const refs=S.refSent||(S.t.links||'').trim()?1:0;
+  const score=(done1/6)*25+(S.dir?20:0)+(votes/secIds.length)*35+(done4/4)*12+refs*8;
+  const p=Math.round(score);
+  document.getElementById('barFill').style.width=p+'%';document.getElementById('pct').textContent=p+'%';
+  const st={1:done1>=4,2:!!S.dir,3:votes>=secIds.length*.6,4:done4>=3,5:!!refs,6:false};
+  document.querySelectorAll('#steps a').forEach(a=>a.classList.toggle('done',!!st[a.dataset.s]));
+  const miss=[];if(!S.dir)miss.push('pick a direction');if(votes<secIds.length)miss.push((secIds.length-votes)+' sections not rated');
+  document.getElementById('missing').textContent=miss.length?'Optional: '+miss.join(' · ')+'. You can still send now.':'';
+}
+document.getElementById('refBtn').addEventListener('click',e=>{
+  e.currentTarget.href=wa('*Nexas Glass · Website references*'+(S.t.name?'\nFrom: '+S.t.name.trim():'')+'\n\nSending photos, catalogues and sites we like below 👇');
+  S.refSent=1;save();
+});
+document.getElementById('copyBtn').onclick=async()=>{
+  const m=build();
+  try{await navigator.clipboard.writeText(m);toast('Copied. Paste it in WhatsApp')}
+  catch(e){const ta=document.createElement('textarea');ta.value=m;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast('Copied')}catch(_){toast('Select the text above to copy')}ta.remove()}
+};
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200)}
+update();
+</script>
+</body>
+</html>
