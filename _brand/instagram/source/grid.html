@@ -1,47 +1,37 @@
 <!doctype html><meta charset=utf-8><style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:3240px;height:1440px;position:relative;overflow:hidden;background:#ECE6DB;font-family:Inter,sans-serif;color:#0B0B0C}
-.grid{position:absolute;left:0;top:0;width:2200px;height:1440px;background-image:linear-gradient(rgba(0,0,0,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.055) 1px,transparent 1px);background-size:90px 90px;background-position:0 0}
-.ph{position:absolute;left:2160px;top:0;width:1080px;height:1440px;background:#0B0B0C url(../../founder/raw/photos/13-collage-portrait.png) 50% 0/cover no-repeat;filter:contrast(1.06)}
-.fade{position:absolute;left:2160px;top:0;width:1080px;height:1440px;background:linear-gradient(180deg,rgba(11,11,12,0) 50%,rgba(11,11,12,.7) 64%,rgba(11,11,12,.97) 78%)}
-.tear{position:absolute;left:2130px;top:0;width:60px;height:1440px;background:#ECE6DB;clip-path:polygon(0 0,67.6% 0.00%,91.2% 1.16%,70.4% 2.23%,54.2% 3.41%,76.5% 4.52%,49.7% 5.92%,49.5% 6.82%,79.7% 8.23%,94.1% 8.87%,77.7% 10.44%,52.9% 11.65%,71.4% 12.27%,54.5% 12.93%,46.5% 13.77%,67.0% 14.83%,71.0% 16.28%,70.0% 17.52%,67.9% 18.78%,94.9% 19.66%,87.0% 21.25%,60.8% 22.56%,59.5% 23.39%,83.3% 24.06%,87.3% 25.06%,92.9% 26.05%,45.0% 27.49%,90.5% 28.30%,94.0% 29.37%,48.7% 30.37%,83.9% 31.60%,49.4% 32.47%,93.2% 33.40%,50.9% 34.76%,50.1% 35.61%,84.9% 36.27%,73.0% 37.05%,54.5% 38.09%,51.5% 39.42%,50.8% 40.67%,55.6% 41.69%,93.5% 42.56%,60.2% 43.96%,55.5% 45.45%,87.7% 46.44%,50.0% 47.68%,55.7% 49.27%,83.6% 50.13%,59.8% 51.06%,49.5% 51.73%,57.2% 52.92%,63.6% 54.12%,93.0% 55.17%,73.7% 56.25%,54.1% 57.72%,90.4% 58.47%,57.5% 59.89%,82.0% 60.68%,54.8% 62.22%,89.1% 63.77%,66.1% 64.98%,46.9% 65.68%,56.9% 67.24%,57.8% 68.55%,74.8% 69.97%,53.8% 70.86%,48.4% 72.19%,73.0% 73.01%,75.7% 74.47%,90.9% 75.35%,45.8% 76.15%,67.3% 77.02%,53.8% 77.68%,73.6% 78.65%,63.1% 79.38%,94.0% 80.87%,79.6% 82.13%,52.0% 83.31%,45.9% 83.95%,80.0% 85.46%,46.1% 87.02%,69.1% 88.26%,60.9% 89.59%,48.8% 91.19%,81.9% 92.33%,81.9% 93.83%,84.7% 95.14%,62.6% 96.65%,90.0% 97.94%,65.9% 99.41%,60% 100%,0 100%);filter:drop-shadow(4px 0 3px rgba(0,0,0,.4))}
-.lab{position:absolute;top:96px;font:500 26px 'DejaVu Sans Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#55524c}
+.ph{position:absolute;left:1900px;top:0;width:1340px;height:1440px;background:url(../../founder/raw/photos/13-collage-portrait.png) 50% 0/cover no-repeat}
+.tear{position:absolute;left:1870px;top:0;width:70px;height:1440px;background:#ECE6DB;filter:drop-shadow(5px 0 3px rgba(0,0,0,.35))}
+.top{position:absolute;left:110px;top:110px;font:600 34px 'DejaVu Sans Mono',monospace;letter-spacing:.06em}
+.top i{color:#D91C2B;font-style:normal;margin-right:14px}
+.lab{position:absolute;left:110px;top:250px;font:500 30px 'DejaVu Sans Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:#55524c}
 .lab b{color:#D91C2B;font-weight:500}
-.big{position:absolute;font-family:Anton;text-transform:uppercase;line-height:.88;letter-spacing:.005em}
-.it{position:absolute;font:italic 400 46px/1.25 'Crimson Text',serif;color:#2a2826}
-.it u{text-decoration:none;border-bottom:3px solid #D91C2B}
-.rule{position:absolute;left:0;right:0;top:1300px;height:3px;background:#D91C2B}
-.tick{position:absolute;top:1286px;width:3px;height:31px;background:#D91C2B}
-.foot{position:absolute;top:1340px;font:500 24px 'DejaVu Sans Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
-.w{color:#F3EFE8}
-.ast{position:absolute;color:#D91C2B;font:700 150px Inter;line-height:1}
-.grain{position:absolute;inset:0;background:url(../../founder/source/grain.svg);opacity:.55;mix-blend-mode:multiply;pointer-events:none}
-.grain2{position:absolute;left:2160px;top:0;width:1080px;height:1440px;background:url(../../founder/source/grain.svg);opacity:.5;mix-blend-mode:overlay}
+.h{position:absolute;left:100px;top:320px;font-family:Anton;text-transform:uppercase;line-height:.98;white-space:nowrap}
+.h span{color:#D91C2B}
+.it{position:absolute;left:110px;font:italic 400 60px 'Crimson Text',serif;color:#2a2826}
+.logos{position:absolute;left:110px;top:1235px;display:flex;align-items:center;gap:110px}
+.logos img{height:58px;filter:grayscale(1) brightness(.3);opacity:.6}
+.logos img.t{height:84px}
+.tag{position:absolute;right:60px;bottom:60px;background:#0B0B0C;color:#F3EFE8;font:600 26px 'DejaVu Sans Mono',monospace;letter-spacing:.14em;text-transform:uppercase;padding:16px 22px}
+.tag b{color:#D91C2B}
+.grain{position:absolute;inset:0;background:url(../../founder/source/grain.svg);opacity:.5;mix-blend-mode:multiply;pointer-events:none}
 </style>
-<div class=grid></div>
-<div class=ph></div><div class=fade></div><div class=tear></div>
-
-<!-- TILE 1 -->
-<div class=lab style="left:96px">Founder-led <b>·</b> Brand &amp; Web</div>
-<div class=ast style="left:92px;top:300px">✱</div>
-<div class=big style="left:92px;top:480px;font-size:330px">Fast<br>ideas.</div>
-<div class=it style="left:98px;top:1085px">Brand, web &amp; launch films.</div>
-<div style="position:absolute;left:98px;top:1180px;display:flex;align-items:center;gap:44px;opacity:.55;filter:grayscale(1) brightness(.3)"><img src=../../../assets/client-aiolec.svg style="height:30px"><img src=../../../assets/client-wazirx.svg style="height:32px"></div>
-
-<!-- TILE 2 -->
-<div class=lab style="left:1176px">UK · Europe · US · UAE</div>
-<div class=big style="left:1172px;top:300px;font-size:255px;color:#D91C2B">Premium</div>
-<div class=big style="left:1172px;top:540px;font-size:330px">design.</div>
-<div class=it style="left:1178px;top:1000px">On time, <u>every time.</u></div>
-<div style="position:absolute;left:1178px;top:1110px;display:flex;align-items:center;gap:44px;opacity:.55;filter:grayscale(1) brightness(.3)"><img src=../../../assets/client-dubai-media-office.svg style="height:56px"><img src=../../../assets/client-esperti.svg style="height:34px"><img src=../../../assets/client-soul-av.svg style="height:34px"></div>
-
-<!-- TILE 3 -->
-<div class="lab w" style="left:2290px;top:84px;color:#F3EFE8;background:#0B0B0C;padding:12px 18px">Meet the founder</div>
-<div style="position:absolute;left:2286px;top:935px;font:700 140px/0.92 Inter;letter-spacing:-.05em;color:#F5F3EF">Hi, I'm<br>Ayush<span style="color:#E0202E">.</span></div>
-<div style="position:absolute;left:2292px;top:1212px;font:500 30px Inter;color:#d8d2c8">Every project led by me, start to finish.</div>
-<div class=rule></div>
-<div class=tick style="left:96px"></div><div class=tick style="left:1176px"></div><div class=tick style="left:2290px"></div>
-<div class=foot style="left:96px">→ thebeyondbranding.com</div>
-<div class=foot style="left:1176px;color:#55524c">Fixed quote · 24h reply</div>
-<div class="foot w" style="left:2290px">DM “BRIEF” →</div>
-<div class=grain></div><div class=grain2></div>
+<div class=ph></div><div class=tear id=tear></div>
+<div class=top><i>→</i>thebeyondbranding.com</div>
+<div class=lab>Founder-led brand &amp; web studio <b>·</b> UK · US · Global</div>
+<div class=h id=h>Fast ideas.<br><span>Premium</span> design.</div>
+<div class=it id=it>On time, every time. Every project led by me, start to finish.</div>
+<div class=logos><img src=../../../assets/client-dubai-media-office.svg class=t><img src=../../../assets/client-esperti.svg><img src=../../../assets/client-soul-av.svg><img src=../../../assets/client-aiolec.svg><img src=../../../assets/client-wazirx.svg></div>
+<div class=tag>Ayush <b>·</b> Founder</div>
+<div class=grain></div>
+<script>
+// fit headline to 1720px
+const h=document.getElementById('h');let f=400;h.style.fontSize=f+'px';
+while(h.scrollWidth>1720&&f>100){f-=4;h.style.fontSize=f+'px'}
+document.getElementById('it').style.top=(320+h.offsetHeight+40)+'px';
+// torn edge
+let p=['0 0'],y=0;let s=7;function r(){s=(s*9301+49297)%233280;return s/233280}
+while(y<100){p.push((45+r()*50).toFixed(1)+'% '+y.toFixed(2)+'%');y+=0.6+r()}
+p.push('60% 100%','0 100%');document.getElementById('tear').style.clipPath='polygon('+p.join(',')+')';
+</script>
