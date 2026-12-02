@@ -33,7 +33,7 @@ Founder · Work · Process · Motion · Reviews · Start
   > ↓ Free website concept
 
 ## Pinned grid (`grid/`, three 1080×1440 posts = one 3240×1440 panorama)
-- `grid-1.png` FAST IDEAS. · `grid-2.png` PREMIUM DESIGN. · `grid-3.png` I'M AYUSH. (founder portrait)
+- `grid-1.png` FAST IDEAS. · `grid-2.png` PREMIUM DESIGN. · `grid-3.png` "Hi, I'm Ayush." on the red collage portrait
 - Each tile reads on its own in the feed; together they form one banner. The red rule and the torn edge run across the seams.
 - Post order: 3 → 2 → 1, then pin 3, then 2, then 1, so they sit left-to-right as 1 · 2 · 3. Unpin the three old posts first.
 - Upload at 3:4 (tap the crop icon and pick 3:4) so nothing is cropped.
