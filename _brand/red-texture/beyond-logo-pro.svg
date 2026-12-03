@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600">
+<path fill="#0B0B0C" d="M24 0H976Q1000 0 1000 24V516Q1000 540 976 540H600V600L520 540H24Q0 540 0 516V24Q0 0 24 0Z"/>
+<g font-family="Archivo Black" fill="#F4F1EA">
+<text transform="translate(128 412) rotate(-90)" font-size="118" textLength="372" lengthAdjust="spacingAndGlyphs">THE</text>
+<text x="152" y="196" font-size="206" textLength="818" lengthAdjust="spacingAndGlyphs">BEYOND</text>
+<rect x="152" y="226" width="818" height="186" fill="#F4F1EA"/>
+<text x="178" y="378" font-size="158" fill="#0B0B0C" textLength="766" lengthAdjust="spacingAndGlyphs">BRANDING</text>
+<circle cx="640" cy="490" r="20" fill="#E30613"/>
+<text x="672" y="512" font-size="112" textLength="298" lengthAdjust="spacingAndGlyphs">COM</text>
+</g></svg>
