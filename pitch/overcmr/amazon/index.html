@@ -48,6 +48,7 @@ body.phone .site{width:390px;height:820px;overflow-y:auto;border-radius:42px;bor
 .lbl{position:relative}
 .lbl:after{content:attr(data-l);position:absolute;left:8px;top:8px;background:#F2C230;color:#111;font:700 11px Arial;padding:4px 7px;border-radius:3px;display:none;z-index:3}
 body.labels .lbl:after{display:block}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.pcard{border:1px solid #e3e6e6;border-radius:8px;overflow:hidden;background:#fff}.pcard img{width:100%;display:block}.pcard p{font-size:14px;padding:10px 12px 4px;color:#0f1111}.pcard span{display:block;margin:6px 12px 12px;background:#ffd814;border-radius:20px;text-align:center;font-size:13px;padding:7px}
 .foot{background:#232f3e;color:#ddd;text-align:center;font-size:12px;padding:26px}
 @container (max-width:760px){
  .az1{flex-wrap:wrap;gap:8px}.az1 .dl,.az1 .ac{display:none}.az1 .sr{order:3;flex-basis:100%}
@@ -56,7 +57,7 @@ body.labels .lbl:after{display:block}
  .brand{flex-wrap:wrap;gap:10px;padding:10px 10px}.brand .lo{width:80px;height:40px}.brand .lo img{width:84px}.srch{display:none}
  .nav{order:3;flex-basis:100%;overflow-x:auto;gap:18px;font-size:12px;white-space:nowrap}
  .split,.two,.tri{grid-template-columns:1fr;gap:8px}.split .stk{gap:8px}
- .sec{margin-bottom:8px}.h3{font-size:19px;margin:18px 0 10px}
+ .pgrid{grid-template-columns:1fr 1fr;gap:8px}.sec{margin-bottom:8px}.h3{font-size:19px;margin:18px 0 10px}
  .dot{width:22px;height:22px;margin:-11px 0 0 -11px;font-size:14px}
 }
 </style></head><body>
@@ -79,6 +80,7 @@ body.labels .lbl:after{display:block}
 <section class="page on" id="p-home" data-hero="H01">
  <div class="h3">SHOP BY CATEGORY</div>
  <div class="tri sec"><a class="lbl" data-l="X01 · 1500×1500 (suggested)" data-go="train"><img src="img/X01a.jpg"></a><a class="lbl" data-l="X01 · 1500×1500 (suggested)" data-go="recover"><img src="img/X01b.jpg"></a><a class="lbl" data-l="X01 · 1500×1500 (suggested)" data-go="sports"><img src="img/X01c.jpg"></a></div>
+ <div class="sec full lbl" data-l="X02 · Collection banner 3000×1000 (suggested)"><img src="img/X02.jpg"></div>
  <div class="h3">TRAIN · GYM &amp; YOGA</div>
  <div class="sec full shop lbl" data-l="H02 · Shoppable 3000×1500 · rough layout for AI"><img src="img/H02.jpg"><i class="dot" style="left:22%;top:55%">+</i><i class="dot" style="left:60%;top:60%">+</i><i class="dot" style="left:84%;top:62%">+</i><i class="dot" style="left:85%;top:22%">+</i></div>
  <div class="split sec"><div class="lbl" data-l="H03 · 1500×1500"><img src="img/H03.jpg"></div><div class="stk"><div class="lbl" data-l="H04 · 1500×750"><img src="img/H04.jpg"></div><div class="lbl" data-l="H05 · 1500×750"><img src="img/H05.jpg"></div></div></div>
@@ -89,7 +91,8 @@ body.labels .lbl:after{display:block}
  <div class="h3">SPORTS EQUIPMENT</div>
  <div class="sec full shop lbl" data-l="H13 · Shoppable 3000×1500"><img src="img/H13.jpg"><i class="dot" style="left:22%;top:62%">+</i><i class="dot" style="left:77%;top:48%">+</i></div>
  <div class="two sec"><div class="lbl" data-l="H14 · 1500×1500"><img src="img/H14.jpg"></div><div class="lbl" data-l="H15 · 1500×1500"><img src="img/H15.jpg"></div></div>
- <div class="sec full lbl" data-l="X02 · 3000×600 (suggested)"><img src="img/X02.jpg"></div>
+ <div class="h3">EXPLORE HERO PRODUCTS</div>
+ <div class="pgrid sec lbl" data-l="Amazon product grid (native, uses listing images)"><div class="pcard"><img src="img/pc-yoga-mat-purple-main.jpg"><p>OVERCMR Yoga Mat</p><span>View product</span></div><div class="pcard"><img src="img/pc-gloves-pair.jpg"><p>OVERCMR Gym Gloves</p><span>View product</span></div><div class="pcard"><img src="img/pc-wraps-product.jpg"><p>OVERCMR Wrist Wraps</p><span>View product</span></div><div class="pcard"><img src="img/pc-knee-gel-black-pair.jpg"><p>Knee Support with Patella Gel</p><span>View product</span></div><div class="pcard"><img src="img/pc-knee-red-pair.jpg"><p>OVERCMR Knee Support</p><span>View product</span></div><div class="pcard"><img src="img/pc-elbow-red-arm.jpg"><p>OVERCMR Elbow Support</p><span>View product</span></div><div class="pcard"><img src="img/pc-pb-kit.jpg"><p>Fibreglass Pickleball Set</p><span>View product</span></div><div class="pcard"><img src="img/pc-sf-overhead.jpg"><p>Starforge X Pro Padel Racket</p><span>View product</span></div></div>
 </section>
 <!-- TRAIN -->
 <section class="page" id="p-train" data-hero="T01">
@@ -111,10 +114,11 @@ body.labels .lbl:after{display:block}
 <!-- HERO PRODUCTS -->
 <section class="page" id="p-hero" data-hero="P01">
  <div class="sec full lbl" data-l="P02 · 3000×1000"><img src="img/P02.jpg"></div>
- <div class="tri sec"><div class="lbl" data-l="X01"><img src="img/X01a.jpg"></div><div class="lbl" data-l="X01"><img src="img/X01b.jpg"></div><div class="lbl" data-l="X01"><img src="img/X01c.jpg"></div></div>
+ <div class="sec full lbl" data-l="X02"><img src="img/X02.jpg"></div>
+ <div class="pgrid sec"><div class="pcard"><img src="img/pc-yoga-mat-purple-main.jpg"><p>OVERCMR Yoga Mat</p><span>View product</span></div><div class="pcard"><img src="img/pc-gloves-pair.jpg"><p>OVERCMR Gym Gloves</p><span>View product</span></div><div class="pcard"><img src="img/pc-wraps-product.jpg"><p>OVERCMR Wrist Wraps</p><span>View product</span></div><div class="pcard"><img src="img/pc-knee-gel-black-pair.jpg"><p>Knee Support with Patella Gel</p><span>View product</span></div><div class="pcard"><img src="img/pc-knee-red-pair.jpg"><p>OVERCMR Knee Support</p><span>View product</span></div><div class="pcard"><img src="img/pc-elbow-red-arm.jpg"><p>OVERCMR Elbow Support</p><span>View product</span></div><div class="pcard"><img src="img/pc-pb-kit.jpg"><p>Fibreglass Pickleball Set</p><span>View product</span></div><div class="pcard"><img src="img/pc-sf-overhead.jpg"><p>Starforge X Pro Padel Racket</p><span>View product</span></div></div>
 </section>
 </div>
-<div class="foot">Preview only · not live on Amazon · Draft designs by Beyond Branding for OVERCMR</div>
+<div class="foot"><a href="deck/" style="color:#febd69">View the deliverables deck →</a><br><br>Preview only · not live on Amazon · Draft designs by Beyond Branding for OVERCMR</div>
 </div></div>
 <script>
 const heroSpec={H01:'H01 · 3000×600',T01:'T01 · 3000×600',R01:'R01 · 3000×600',S01:'S01 · 3000×600',P01:'P01 · 3000×600'};
