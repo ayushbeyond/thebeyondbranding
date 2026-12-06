@@ -63,6 +63,17 @@ body.phone .site::-webkit-scrollbar{display:none}
 .ft{background:#0f0e0e;padding:56px 48px 30px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;font-size:14px;color:#b8b2ad}
 .ft img{height:44px}.ft h4{color:#F4F1EE;font-size:12px;letter-spacing:.18em;margin-bottom:14px}.ft li{list-style:none;margin:8px 0}
 .cp{grid-column:1/-1;border-top:1px solid #262222;padding-top:22px;font-size:12px;color:#6f6964}
+
+/* light theme */
+body.lt .site{background:#F4F1EE;color:#161414}
+body.lt .hd{background:#F4F1EE;border-color:#e2ddd8}
+body.lt .ic svg{stroke:#161414}
+body.lt .h2 small{color:#7a746f}
+body.lt .cat:after{background:linear-gradient(180deg,transparent 45%,rgba(16,14,14,.75))}body.lt .cat{color:#F4F1EE}
+body.lt .pr p{color:#7a746f}body.lt .pr .im{background:#e8e4e0}
+body.lt .ft{background:#EAE6E2;color:#5a5450}body.lt .ft h4{color:#161414}body.lt .cp{border-color:#d6d0cb;color:#8a847f}
+body.lt .arr{background:rgba(244,241,238,.7);border-color:rgba(22,20,20,.2)}body.lt .arr svg{stroke:#161414}
+body.lt.phone .stage{background:radial-gradient(circle at 50% 0,#3a3636,#0b0a0a 70%)}
 /* phone layout via container */
 @container (max-width:760px){
  .hd{padding:14px 18px}.hd img{height:30px}.nav{display:none}.burger{display:block}.ic .srch{display:none}
@@ -75,9 +86,9 @@ body.phone .site::-webkit-scrollbar{display:none}
  .ann{font-size:10px}
 }
 @media (max-width:760px){.tb .lbl{display:none}}
-</style></head><body>
+</style></head><body class="lt">
 <div class="tb"><div class="lbl"><b>OVERCMR</b> &nbsp;<span>Homepage hero preview · Train / Recover / Play</span></div>
-<div class="seg"><button data-v="desktop" class="on">DESKTOP</button><button data-v="phone">PHONE</button></div></div>
+<div style="display:flex;gap:10px"><div class="seg" id="th"><button data-t="lt" class="on">LIGHT</button><button data-t="dk">DARK</button></div><div class="seg" id="vw"><button data-v="desktop" class="on">DESKTOP</button><button data-v="phone">PHONE</button></div></div></div>
 <div class="stage"><div class="site" id="site">
 <div class="ann">TRAIN · RECOVER · PLAY</div>
 <header class="hd"><a href="#"><img src="img/logo.svg" alt="OVERCMR"></a>
@@ -121,7 +132,12 @@ let x0=null;const h=document.getElementById('hero');
 h.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
 h.addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(i+(d<0?1:-1));x0=null});
 go(0);
-document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.seg button').forEach(x=>x.classList.toggle('on',x===b));document.body.classList.toggle('phone',b.dataset.v==='phone');window.scrollTo(0,0)});
+document.querySelectorAll('#vw button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#vw button').forEach(x=>x.classList.toggle('on',x===b));document.body.classList.toggle('phone',b.dataset.v==='phone');window.scrollTo(0,0)});
 if(window.innerWidth<760){document.querySelector('[data-v=phone]').classList.add('on');document.querySelector('[data-v=desktop]').classList.remove('on')}
+
+function theme(t){document.body.classList.toggle('lt',t==='lt');document.querySelectorAll('#th button').forEach(x=>x.classList.toggle('on',x.dataset.t===t));
+document.querySelectorAll('.sl img').forEach(im=>{const b=im.getAttribute('src').replace('-Light.webp','.webp');im.src=t==='lt'?b.replace('.webp','-Light.webp'):b});
+document.querySelector('.hd img').src=t==='lt'?'img/logo-black.svg':'img/logo.svg'}
+document.querySelectorAll('#th button').forEach(b=>b.onclick=()=>theme(b.dataset.t));theme('lt');
 </script>
 </body></html>
