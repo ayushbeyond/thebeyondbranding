@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>OVERCMR Amazon Brand Store · Preview</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Amazon Ember",Arial,Helvetica,sans-serif;background:#e3e6e6;color:#0f1111}
+a{color:inherit;text-decoration:none}
+/* preview bar */
+.pv{position:sticky;top:0;z-index:60;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:9px 16px;background:#1b1b1b;color:#eee;font-size:12px}
+.pv b{letter-spacing:.06em}.pv span{color:#9a9a9a}
+.seg{display:flex;background:#0d0d0d;border:1px solid #3a3a3a;border-radius:99px;padding:3px}
+.seg button{font:700 11px Arial;letter-spacing:.08em;color:#aaa;background:none;border:0;padding:7px 13px;border-radius:99px;cursor:pointer}
+.seg button.on{background:#fff;color:#111}
+.ctr{display:flex;gap:8px;flex-wrap:wrap}
+.stage{padding:0}
+body.phone .stage{display:flex;justify-content:center;padding:30px 0 60px;background:#2b2b2b}
+body.phone .site{width:390px;height:820px;overflow-y:auto;border-radius:42px;border:11px solid #050505;box-shadow:0 30px 70px rgba(0,0,0,.6);scrollbar-width:none}
+.site{container-type:inline-size;background:#fff;margin:0 auto}
+/* amazon chrome */
+.az1{background:#131921;color:#fff;display:flex;align-items:center;gap:18px;padding:8px 18px;font-size:12px}
+.az1 .lg{font:700 24px Arial;letter-spacing:-.5px}.az1 .lg i{color:#ff9900;font-style:normal;font-size:14px}
+.az1 .sr{flex:1;display:flex;height:40px;border-radius:6px;overflow:hidden}
+.az1 .sr div{background:#e6e6e6;color:#555;padding:0 10px;display:flex;align-items:center;font-size:12px}
+.az1 .sr input{flex:1;border:0;padding:0 10px;font-size:15px}
+.az1 .sr b{background:#febd69;width:46px;display:grid;place-items:center}
+.az1 small{display:block;color:#ccc;font-size:11px}
+.az2{background:#232f3e;color:#fff;font-size:13px;display:flex;gap:18px;padding:8px 18px;white-space:nowrap;overflow:hidden}
+.wrap{max-width:1500px;margin:0 auto;padding:0 20px}
+.hero img{width:100%;display:block;aspect-ratio:5/1;object-fit:cover}
+.brand{display:flex;align-items:center;gap:22px;padding:14px 20px;border-bottom:1px solid #ddd;box-shadow:0 2px 4px rgba(0,0,0,.08)}
+.brand .lo{width:120px;height:54px;display:grid;place-items:center}.brand .lo img{width:120px}
+.brand .fl{border:1px solid #d5d9d9;border-radius:8px;padding:6px 18px;font-size:13px;background:#f7fafa}
+.nav{display:flex;gap:26px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;flex:1}
+.nav a{padding:6px 0;cursor:pointer;color:#565959}.nav a.on{color:#007185;border-bottom:3px solid #007185;font-weight:700}
+.srch{border:1px solid #888;border-radius:4px;padding:8px 12px;color:#777;font-size:13px;min-width:220px}
+.page{display:none;padding:14px 0 40px}.page.on{display:block}
+.sec{margin-bottom:14px}
+.full img{width:100%;display:block}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.split .stk{display:grid;grid-template-rows:1fr 1fr;gap:14px}
+.split img,.tri img{width:100%;height:100%;display:block;object-fit:cover}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two img{width:100%;display:block}
+.h3{font:700 26px Arial;text-align:center;margin:26px 0 16px;letter-spacing:.02em}
+.shop{position:relative}
+.dot{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 0 0 6px rgba(255,255,255,.35),0 2px 8px rgba(0,0,0,.3);display:grid;place-items:center;font:700 18px Arial;color:#111}
+.lbl{position:relative}
+.lbl:after{content:attr(data-l);position:absolute;left:8px;top:8px;background:#F2C230;color:#111;font:700 11px Arial;padding:4px 7px;border-radius:3px;display:none;z-index:3}
+body.labels .lbl:after{display:block}
+.foot{background:#232f3e;color:#ddd;text-align:center;font-size:12px;padding:26px}
+@container (max-width:760px){
+ .az1{flex-wrap:wrap;gap:8px}.az1 .dl,.az1 .ac{display:none}.az1 .sr{order:3;flex-basis:100%}
+ .wrap{padding:0 8px}
+ .hero img{aspect-ratio:3.6/1;object-position:42% 50%}
+ .brand{flex-wrap:wrap;gap:10px;padding:10px 10px}.brand .lo{width:80px;height:40px}.brand .lo img{width:84px}.srch{display:none}
+ .nav{order:3;flex-basis:100%;overflow-x:auto;gap:18px;font-size:12px;white-space:nowrap}
+ .split,.two,.tri{grid-template-columns:1fr;gap:8px}.split .stk{gap:8px}
+ .sec{margin-bottom:8px}.h3{font-size:19px;margin:18px 0 10px}
+ .dot{width:22px;height:22px;margin:-11px 0 0 -11px;font-size:14px}
+}
+</style></head><body>
+<div class="pv"><div><b>OVERCMR</b> &nbsp;<span>Amazon Brand Store preview · draft designs · Beyond Branding</span></div>
+<div class="ctr"><div class="seg" id="vw"><button data-v="d" class="on">DESKTOP</button><button data-v="p">PHONE</button></div>
+<div class="seg" id="lb"><button data-l="0" class="on">CLEAN</button><button data-l="1">SHOW SPEC LABELS</button></div></div></div>
+<div class="stage"><div class="site" id="site">
+<div class="az1"><div class="lg">amazon<i>.in</i></div><div class="dl"><small>Deliver to</small><b>Mumbai 400001</b></div>
+<div class="sr"><div>All ▾</div><input placeholder="Search Amazon.in" disabled><b>⌕</b></div>
+<div class="ac"><small>Hello, sign in</small><b>Account &amp; Lists</b></div><div class="ac"><small>Returns</small><b>&amp; Orders</b></div><b>🛒</b></div>
+<div class="az2"><span>☰ All</span><span>Today's Deals</span><span>Coupons</span><span>Amazon Pay</span><span>Fresh</span><span>Customer Service</span></div>
+
+<div class="hero lbl" id="hero" data-l="H01 · 3000×600"><img id="heroImg" src="img/H01.jpg" alt="OVERCMR"></div>
+<div class="brand"><div class="lo"><img src="img/logo-black.svg" alt="OVERCMR"></div><span class="fl">Follow</span>
+<nav class="nav"><a data-p="home" class="on">Home</a><a data-p="train">Train</a><a data-p="recover">Recovery &amp; Support</a><a data-p="sports">Sports Equipment</a><a data-p="hero">Hero Products</a></nav>
+<div class="srch">⌕ Search all OVERCMR</div></div>
+
+<div class="wrap">
+<!-- HOME -->
+<section class="page on" id="p-home" data-hero="H01">
+ <div class="h3">SHOP BY CATEGORY</div>
+ <div class="tri sec"><a class="lbl" data-l="X01 · 1500×1500 (suggested)" data-go="train"><img src="img/X01a.jpg"></a><a class="lbl" data-l="X01 · 1500×1500 (suggested)" data-go="recover"><img src="img/X01b.jpg"></a><a class="lbl" data-l="X01 · 1500×1500 (suggested)" data-go="sports"><img src="img/X01c.jpg"></a></div>
+ <div class="h3">TRAIN · GYM &amp; YOGA</div>
+ <div class="sec full shop lbl" data-l="H02 · Shoppable 3000×1500 · rough layout for AI"><img src="img/H02.jpg"><i class="dot" style="left:22%;top:55%">+</i><i class="dot" style="left:60%;top:60%">+</i><i class="dot" style="left:84%;top:62%">+</i><i class="dot" style="left:85%;top:22%">+</i></div>
+ <div class="split sec"><div class="lbl" data-l="H03 · 1500×1500"><img src="img/H03.jpg"></div><div class="stk"><div class="lbl" data-l="H04 · 1500×750"><img src="img/H04.jpg"></div><div class="lbl" data-l="H05 · 1500×750"><img src="img/H05.jpg"></div></div></div>
+ <div class="split sec"><div class="lbl" data-l="H06 · 1500×1500"><img src="img/H06.jpg"></div><div class="stk"><div class="lbl" data-l="H07 · 1500×750"><img src="img/H07.jpg"></div><div class="lbl" data-l="H08 · 1500×750"><img src="img/H08.jpg"></div></div></div>
+ <div class="h3">RECOVERY &amp; SUPPORT</div>
+ <div class="sec full shop lbl" data-l="H09 · Shoppable 3000×1500 · rough layout for AI"><img src="img/H09.jpg"><i class="dot" style="left:30%;top:62%">+</i><i class="dot" style="left:62%;top:40%">+</i><i class="dot" style="left:83%;top:42%">+</i><i class="dot" style="left:80%;top:80%">+</i></div>
+ <div class="split sec"><div class="lbl" data-l="H10 · 1500×1500"><img src="img/H10.jpg"></div><div class="stk"><div class="lbl" data-l="H11 · 1500×750"><img src="img/H11.jpg"></div><div class="lbl" data-l="H12 · 1500×750"><img src="img/H12.jpg"></div></div></div>
+ <div class="h3">SPORTS EQUIPMENT</div>
+ <div class="sec full shop lbl" data-l="H13 · Shoppable 3000×1500"><img src="img/H13.jpg"><i class="dot" style="left:22%;top:62%">+</i><i class="dot" style="left:77%;top:48%">+</i></div>
+ <div class="two sec"><div class="lbl" data-l="H14 · 1500×1500"><img src="img/H14.jpg"></div><div class="lbl" data-l="H15 · 1500×1500"><img src="img/H15.jpg"></div></div>
+ <div class="sec full lbl" data-l="X02 · 3000×600 (suggested)"><img src="img/X02.jpg"></div>
+</section>
+<!-- TRAIN -->
+<section class="page" id="p-train" data-hero="T01">
+ <div class="sec full lbl" data-l="T02 · 3000×1000"><img src="img/T02.jpg"></div>
+ <div class="split sec"><div class="lbl" data-l="H03 · 1500×1500"><img src="img/H03.jpg"></div><div class="stk"><div class="lbl" data-l="H04"><img src="img/H04.jpg"></div><div class="lbl" data-l="H05"><img src="img/H05.jpg"></div></div></div>
+ <div class="sec full lbl" data-l="T03 · 3000×1000"><img src="img/T03.jpg"></div>
+ <div class="split sec"><div class="lbl" data-l="H06"><img src="img/H06.jpg"></div><div class="stk"><div class="lbl" data-l="H07"><img src="img/H07.jpg"></div><div class="lbl" data-l="H08"><img src="img/H08.jpg"></div></div></div>
+</section>
+<!-- RECOVER -->
+<section class="page" id="p-recover" data-hero="R01">
+ <div class="sec full lbl" data-l="R02 · 3000×1000"><img src="img/R02.jpg"></div>
+ <div class="split sec"><div class="lbl" data-l="H10"><img src="img/H10.jpg"></div><div class="stk"><div class="lbl" data-l="H11"><img src="img/H11.jpg"></div><div class="lbl" data-l="H12"><img src="img/H12.jpg"></div></div></div>
+</section>
+<!-- SPORTS -->
+<section class="page" id="p-sports" data-hero="S01">
+ <div class="sec full lbl" data-l="S02 · 3000×1000"><img src="img/S02.jpg"></div>
+ <div class="two sec"><div class="lbl" data-l="H14"><img src="img/H14.jpg"></div><div class="lbl" data-l="H15"><img src="img/H15.jpg"></div></div>
+</section>
+<!-- HERO PRODUCTS -->
+<section class="page" id="p-hero" data-hero="P01">
+ <div class="sec full lbl" data-l="P02 · 3000×1000"><img src="img/P02.jpg"></div>
+ <div class="tri sec"><div class="lbl" data-l="X01"><img src="img/X01a.jpg"></div><div class="lbl" data-l="X01"><img src="img/X01b.jpg"></div><div class="lbl" data-l="X01"><img src="img/X01c.jpg"></div></div>
+</section>
+</div>
+<div class="foot">Preview only · not live on Amazon · Draft designs by Beyond Branding for OVERCMR</div>
+</div></div>
+<script>
+const heroSpec={H01:'H01 · 3000×600',T01:'T01 · 3000×600',R01:'R01 · 3000×600',S01:'S01 · 3000×600',P01:'P01 · 3000×600'};
+function go(p){document.querySelectorAll('.page').forEach(s=>s.classList.toggle('on',s.id==='p-'+p));
+ document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('on',a.dataset.p===p));
+ const h=document.getElementById('p-'+p).dataset.hero;document.getElementById('heroImg').src='img/'+h+'.jpg';document.getElementById('hero').dataset.l=heroSpec[h];
+ (document.body.classList.contains('phone')?document.getElementById('site'):window).scrollTo(0,0)}
+document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>go(a.dataset.p));
+document.querySelectorAll('[data-go]').forEach(a=>{a.style.cursor='pointer';a.onclick=()=>go(a.dataset.go)});
+document.querySelectorAll('#vw button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#vw button').forEach(x=>x.classList.toggle('on',x===b));document.body.classList.toggle('phone',b.dataset.v==='p')});
+document.querySelectorAll('#lb button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#lb button').forEach(x=>x.classList.toggle('on',x===b));document.body.classList.toggle('labels',b.dataset.l==='1')});
+if(innerWidth<760){document.querySelectorAll('#vw button').forEach(x=>x.classList.toggle('on',x.dataset.v==='p'))}
+</script></body></html>
