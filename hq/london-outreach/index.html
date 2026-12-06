@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>London Outreach Playbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, lazy-proof launch pad. One tap opens the channel, one tap copies the note.
+   IDEA: a studio's outreach board: waves of leads, a 10-day cadence, free-sample hooks.
+   PICTURE: the cadence calendar at the top, three waves across two weeks.
+   COLOUR and TYPE: plum-black ground, white ink, rose accent, dusk support; Inter Tight 300 + Inter.
+   LAYOUT: how it works, cadence, lead cards with big action buttons, reply kit. */
+:root{color-scheme:dark;--bg:#1a0f1f;--panel:#24172b;--line:#3a2a42;--ink:#fbf7fc;--mute:#bfb0c9;--rose:#ff8fa3;--dusk:#8f7aa8;--wa:#25d366}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:var(--rose)}
+button,select,input,.btn{font:inherit;font-size:15px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+input{font-size:16px;cursor:text;width:100%}
+button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;max-width:22ch}
+.hero p{color:var(--mute);max-width:64ch;margin:14px 0 0}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:26px}
+.how div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:15px}
+.how b{display:block;font-family:"Inter Tight";font-size:19px;font-weight:500;margin-bottom:4px}
+.cal{margin-top:32px;border-top:1px solid var(--line)}
+.cal-row{display:grid;grid-template-columns:150px repeat(13,minmax(0,1fr));align-items:center;border-bottom:1px solid var(--line);min-height:58px}
+.cal-row.head{min-height:44px;font-size:13px;color:var(--mute)}
+.cal-row .lbl{font-size:14px;padding-right:10px}
+.cal-row .lbl b{display:block;font-weight:600}
+.cal-row .lbl span{color:var(--mute);font-size:13px}
+.d{text-align:center;font-size:13px}.d.we{opacity:.45}
+.pip{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:600}
+.p1{background:var(--rose);color:#1a0f1f}.p5{background:var(--dusk);color:#fff}.p10{border:2px solid var(--dusk);color:var(--ink)}
+.key{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px;font-size:13px;color:var(--mute)}
+@media(max-width:760px){.cal-row{grid-template-columns:90px repeat(13,minmax(0,1fr))}.pip{width:20px;height:20px;font-size:10px}.d{font-size:11px}.cal-row .lbl span{display:none}}
+</style>
+<section class="band hero"><div class="wrap">
+  <h1>Every note opens with a free sample. Tap, paste, send.</h1>
+  <p>The hook is simple: congrats on the launch, here's something free I'll make for you, just reply "yes". You only make the sample for people who say yes, so no wasted work.</p>
+  <div class="how">
+    <div><b>Email leads</b>Drafts are already in your Gmail, addressed and written. Open Drafts, read once, hit Send. Or tap "Open in Gmail" here.</div>
+    <div><b>Instagram leads</b>Tap "Copy", then "Open Instagram". Their profile opens; tap Message, paste, send.</div>
+    <div><b>WhatsApp</b>Tap the green button. WhatsApp opens with the message typed. Add their number on the card first and it goes straight to their chat.</div>
+    <div><b>When they say yes</b>Each card says exactly what the free sample is and roughly how long it takes you.</div>
+  </div>
+  <div class="cal" id="cal"></div>
+  <div class="key"><span><span class="pip p1" style="width:14px;height:14px"></span> First note</span><span><span class="pip p5" style="width:14px;height:14px"></span> Day 5 nudge</span><span><span class="pip p10" style="width:14px;height:14px"></span> Day 10 close</span></div>
+</div></section>
+
+<style>
+.wave h2{font-weight:500;font-size:clamp(26px,3vw,34px)}
+.wave>.wrap>p{color:var(--mute);margin:8px 0 22px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.alt .card{background:var(--bg)}
+.card.done{opacity:.5}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.top h3{font-size:24px;font-weight:500;line-height:1.1}
+.top .area{color:var(--mute);font-size:14px;margin-top:4px}
+.tag{font-size:13px;padding:4px 10px;border-radius:99px;background:#3b1f33;color:var(--rose);white-space:nowrap}
+.go{display:flex;gap:8px;flex-wrap:wrap}
+.go .btn{font-weight:600}
+.go .ig{background:linear-gradient(135deg,#f58529,#dd2a7b 55%,#8134af);border:0;color:#fff}
+.go .wa{background:var(--wa);border:0;color:#0b2b17}
+.go .gm{background:var(--ink);color:#1a0f1f;border:0}
+.go .cp{background:var(--rose);color:#1a0f1f;border:0}
+.sample{background:#140b18;border:1px dashed var(--dusk);border-radius:12px;padding:12px 14px;font-size:14px}
+.sample b{color:var(--rose);font-weight:600}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{min-height:38px;font-size:14px;padding:0 12px}
+.tabs button[aria-selected=true]{background:var(--dusk);border-color:var(--dusk);font-weight:600}
+.subj{font-size:14px;color:var(--mute)}.subj b{color:var(--ink);font-weight:500}
+.msg{white-space:pre-wrap;background:#140b18;border:1px solid var(--line);border-radius:12px;padding:16px;font-size:15px;line-height:1.6;margin:0;font-family:inherit}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row input{flex:1 1 180px;width:auto;min-height:40px}
+.ok{font-size:13px;color:var(--rose);min-height:1em}
+details{font-size:14px;color:var(--mute)}
+details summary{cursor:pointer;min-height:32px}
+</style>
+<section class="band wave" id="w1"><div class="wrap"><h2>Wave 1 · send Mon 7 Dec</h2><p>Four emails waiting in your Gmail drafts and one Instagram DM. About 15 minutes.</p><div class="grid" data-wave="1"></div></div></section>
+<section class="band wave alt" id="w2" style="background:var(--panel)"><div class="wrap"><h2>Wave 2 · send Wed 9 Dec</h2><p>Bigger operators. Same free-sample hook, a slightly more polished sample.</p><div class="grid" data-wave="2"></div></div></section>
+<section class="band wave" id="w3"><div class="wrap"><h2>Wave 3 · send Mon 14 Dec</h2><p>Instagram and contact forms. Tap "Find on Instagram", the first result is almost always the profile.</p><div class="grid" data-wave="3"></div></div></section>
+
+<style>
+.kit{background:var(--panel)}
+.kit h2{font-weight:500;font-size:clamp(26px,3vw,34px)}
+.kit .grid{margin-top:20px}.kit .card{background:var(--bg)}
+.rule{max-width:72ch;color:var(--mute);margin-top:10px}
+</style>
+<section class="band kit"><div class="wrap">
+  <h2>When they reply</h2>
+  <p class="rule">Reply within a few hours if you can. Deliver the free sample within 48 hours, then send the paid offer in the same message.</p>
+  <div class="grid" id="kit"></div>
+  <h2 style="margin-top:44px">Five rules so it stays human</h2>
+  <ol class="rule" style="padding-left:22px;display:grid;gap:8px;color:var(--ink)">
+    <li>Send one at a time from ayush@thebeyondbranding.com. Never BCC a batch.</li>
+    <li>Only make the sample once they say yes. That's the whole point of the hook.</li>
+    <li>For property samples, use only the photos they send or approve, label staged rooms "Virtually staged", and never change the layout, size or condition.</li>
+    <li>Samples stay private: screenshot to them only, nothing on your socials without their OK.</li>
+    <li>If someone says no, mark the card "Closed" and stop. Every note already says so. <a href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/">ICO B2B guidance</a></li>
+  </ol>
+</div></section>
+
+<style>footer{padding:28px max(5vw,16px);color:var(--mute);font-size:13px;border-top:1px solid var(--line)}</style>
+<footer><div class="wrap">Built from your research snapshot of 6 Dec 2026. Only Liman's Instagram handle is confirmed; the others open a search. No lead had a WhatsApp number in the research.</div></footer>
+
+<script>
+{
+const SIG="Ayush\nBeyond Branding · thebeyondbranding.com";
+const NO="If it's not for you, just say and I won't message again.";
+const L=[
+{id:"liman",w:1,name:"Liman",area:"Palmers Green · Big Has's first restaurant",tag:"Website lead",ig:"limanlondon",email:"",form:"",
+sample:"A one-screen mobile homepage mockup: menu, specials, hours, map. About 45 min. Paid after: £299–£499 to make it live.",
+subj:"",
+m:`Hey Has, congrats on opening Liman! Saw the Harden's write-up and the specials board sounds unreal.
+
+I run a small design studio and I'd love to make you a free sample: a one-page mobile site with your menu, specials, hours and directions. Right now people searching "Liman" also get a different Liman in Angel, so a proper page helps them find you.
+
+Totally free, no catch. Just reply "yes" and I'll send it over within 48 hours.
+
+Ayush, Beyond Branding`,
+f5:`Hey Has, just floating this back up. The free sample's still yours if you want it, just reply "yes".`,
+f10:`Last one from me! Good luck with the opening weeks, I'll be down for the döner.`},
+{id:"orato",w:1,name:"Orato Estates",area:"London · design-led homes agency",tag:"Gmail draft ready",ig:"",email:"hello@oratoestates.co.uk",form:"",
+sample:"One 15-second listing reel + one virtually staged room, from photos they send. About 1 hour. Paid after: £149 per listing, bundles £299–£499.",
+subj:"A free sample for Orato: one listing, reel-ready",
+m:`Hi Andreas,
+
+Congrats on launching Orato. I read about it in The Negotiator, and design-led homes is a lovely niche.
+
+I'd like to make you a free sample: send me any one listing and I'll turn your existing photos into a 15-second reel plus one clearly labelled, virtually staged room. Your originals stay untouched.
+
+Keep it either way. If you like it, we can talk about doing more.
+
+Just reply with a listing link and I'll have it back within 48 hours.
+
+${NO}
+
+${SIG}`,
+f5:`Hi Andreas, just bumping this up. The free listing reel is still on offer. Reply with any listing and I'll get started.
+
+Ayush`,
+f10:`Hi Andreas, I'll leave it here. If a vacant listing ever needs more life, I'm one email away.
+
+Ayush`},
+{id:"draper",w:1,name:"Draper London",area:"West London · prime residential",tag:"Gmail draft ready",ig:"",email:"hello@draperlondon.com",form:"",
+sample:"One 15-second white-label reel from one listing's photos, in their branding. About 1 hour. Paid after: £199–£499.",
+subj:"For Craig: a free listing reel, in your branding",
+m:`Hi Craig,
+
+Congrats on how fast Draper London is growing. I saw the plans for five offices.
+
+I'd like to offer you a free sample: pick one listing and I'll make a 15-second reel from your existing photos, in Draper London's branding, not ours. If it's up to your standard, I can take listing content off your team's plate as you grow.
+
+Just reply with a listing link and I'll send it back within 48 hours.
+
+${NO}
+
+${SIG}`,
+f5:`Hi Craig, quick nudge. The free reel offer still stands, just send any listing link.
+
+Ayush`,
+f10:`Hi Craig, I'll stop here. If you ever need extra hands on listing content, I'm around.
+
+Ayush`},
+{id:"sitwithus",w:1,name:"Sit With Us",area:"Notting Hill · bakery and coffee house",tag:"Gmail draft ready",ig:"",igq:"Sit With Us Notting Hill bakery",email:"hello@sitwithuslondon.com",form:"",
+sample:"A festive \"order for the office\" page design (one screen) in their style. About 45 min. Paid after: £399–£799 with reels.",
+subj:"A free Christmas sample for Sit With Us",
+m:`Hi Polina and Eugene,
+
+Congratulations on opening Sit With Us. It looks beautiful.
+
+With Christmas coming, I'd like to make you a free sample: a festive "order for the office or party" page, designed in your style, so people can pre-order pastries and coffee for groups without calling you.
+
+No cost, no commitment. Just reply "yes" and I'll send it within 48 hours.
+
+${NO}
+
+${SIG}`,
+f5:`Hi both, a quick nudge before the rush. The free festive order page is still yours if you'd like it, just reply "yes".
+
+Ayush`,
+f10:`Hi both, I'll leave it here so I don't clutter your inbox at Christmas. Wishing you a great first season.
+
+Ayush`},
+{id:"braai",w:1,name:"Braai Bird",area:"Nunhead · new restaurant (Kudu team)",tag:"Gmail draft ready",ig:"",igq:"Braai Bird Nunhead",email:"info@braaibird.com",form:"",
+sample:"Three launch posts for Instagram built from their menu (type-led, no photos needed). About 45 min. Paid after: £399–£799 launch pack.",
+subj:"A free sample for Braai Bird: 3 launch posts",
+m:`Hi Amy and Patrick,
+
+Congrats on opening Braai Bird. Bringing that Kudu energy to Nunhead is a great move.
+
+I run a small design studio and I'd like to make you a free sample: three ready-to-post launch graphics built around your menu, to help locals find you in the first few weeks.
+
+Free, no strings. Just reply "yes" and you'll have them within 48 hours.
+
+${NO}
+
+${SIG}`,
+f5:`Hi both, just bumping this. The three free launch posts are still on offer, reply "yes" and I'll get going.
+
+Ayush`,
+f10:`Hi both, last note from me. Good luck with the opening!
+
+Ayush`},
+{id:"anderson",w:2,name:"Anderson Rose",area:"Central London · new buying division",tag:"Gmail draft ready",ig:"",email:"towerbridge@andersonrose.co.uk",form:"",
+sample:"Cover + one inside page of a branded buyer's guide for the new division. About 1.5 hours. Paid after: £499–£999 full guide + landing page.",
+subj:"A free sample for your new buying division",
+m:`Hi Jon and Archie,
+
+Congratulations on launching the buying division. I saw it in Estate Agent Today.
+
+New services need a way to explain themselves, so I'd like to make you a free sample: the cover and first page of a branded buyer's guide your team can send after a first call.
+
+No cost, no obligation. Just reply "yes" and I'll send it within 48 hours.
+
+${NO}
+
+${SIG}`,
+f5:`Hi both, a quick nudge. The free buyer's guide sample is still on offer, just reply "yes".
+
+Ayush`,
+f10:`Hi Jon and Archie, I'll leave it there. Good luck with the new division.
+
+Ayush`},
+{id:"bunso",w:2,name:"Bunso",area:"Kentish Town · bakery (Maginhawa Group)",tag:"Gmail draft ready",ig:"",igq:"Bunso Kentish Town",email:"bunso@mgnhw.com",form:"",
+sample:"A private-hire poster + matching Instagram story. About 45 min. Paid after: £399–£799 campaign.",
+subj:"A free sample for Bunso: private hire poster",
+m:`Hi Omar,
+
+Congrats on opening Bunso. I really enjoyed the opening-day post on your blog.
+
+I'd like to make you a free sample: a festive private-hire poster and matching Instagram story, so people know they can book the space for parties this season.
+
+Free, no catch. Just reply "yes" and you'll have it within 48 hours.
+
+${NO}
+
+${SIG}`,
+f5:`Hi Omar, quick nudge. The free private-hire poster is still yours if you want it, just reply "yes".
+
+Ayush`,
+f10:`Hi Omar, leaving it here. Congrats again on the opening.
+
+Ayush`},
+{id:"maison",w:2,name:"Maison Sage",area:"Chiswick · small independent agency",tag:"Gmail draft ready",ig:"",email:"hello@maisonsage.co.uk",form:"",
+sample:"One virtually staged room from a listing photo they send, labelled \"Virtually staged\". About 30 min. Paid after: £99–£149 per listing.",
+subj:"A free staged room for one of your listings",
+m:`Hi there,
+
+Congrats on launching Maison Sage. It's great to see a new independent agency in Chiswick.
+
+I'd like to offer you a free sample: send me a photo of an empty room from any listing and I'll return it virtually staged and clearly labelled, so it looks as polished as the big agencies' listings.
+
+Just reply with the photo and I'll send it back within 48 hours.
+
+${NO}
+
+${SIG}`,
+f5:`Hi, quick nudge. The free staged room is still on offer, just reply with any empty-room photo.
+
+Ayush`,
+f10:`Hi, I'll leave it here. Best of luck building the agency.
+
+Ayush`},
+{id:"maritxu",w:2,name:"La Maritxu",area:"Covent Garden · fifth London site",tag:"Contact form",ig:"",igq:"La Maritxu cheesecake London",email:"",form:"https://www.lamaritxucheesecake.co.uk/contact-form",
+sample:"A one-screen gifting / office-order page design for whole cheesecakes. About 45 min. Paid after: £499–£999.",
+subj:"",
+m:`Hi Lucía and team,
+
+Congratulations on opening in Covent Garden. Five London sites is a real milestone.
+
+I run a small design studio and I'd love to make you a free sample: a Christmas gifting page for whole cheesecakes and office orders, designed in your style.
+
+Free, no strings. Just reply "yes" to ayush@thebeyondbranding.com and I'll send it within 48 hours.
+
+${SIG}`,
+f5:`(Contact forms don't get follow-ups. Try their Instagram DM with the first note instead.)`,
+f10:`(Mark "Closed" if there's no reply.)`},
+{id:"stow",w:2,name:"The Stow Brothers",area:"Islington · sixth branch",tag:"Contact form",ig:"",igq:"The Stow Brothers estate agents",email:"",form:"https://www.stowbrothers.com/",
+sample:"One 15-second reel for an Islington listing, in their style. About 1 hour. Paid after: £299–£699 overflow work.",
+subj:"",
+m:`Hi Kenny,
+
+Congrats on opening Islington. Your marketing is some of the best among London agents, so I'll keep this short.
+
+New branches mean a rush of listings. I'd like to make you a free sample: one 15-second reel for any Islington listing, in your style, so you can see if I'd be useful as overflow help.
+
+Just reply with a listing and I'll send it back within 48 hours.
+
+${NO}
+
+${SIG}
+ayush@thebeyondbranding.com`,
+f5:`(Form: no follow-up. Try a LinkedIn note to Kenny with the same text.)`,
+f10:`(Mark "Closed" if there's no reply.)`},
+{id:"duck",w:3,name:"Duck & Dry",area:"Liverpool Street · new City salon",tag:"Contact form",ig:"",igq:"Duck and Dry salon London",email:"",form:"https://duckanddry.com/pages/contact-us",
+sample:"A one-screen landing page design for the Liverpool Street salon. About 1 hour. Paid after: £699–£1,500.",
+subj:"",
+m:`Hi Yulia,
+
+Congratulations on opening in the City. Liverpool Street feels like a perfect fit for Duck & Dry.
+
+I run a small design studio and I'd like to make you a free sample: a landing page just for the Liverpool Street salon, aimed at people who work nearby.
+
+Free, no obligation. Just reply "yes" to ayush@thebeyondbranding.com and I'll send it within 48 hours.
+
+${SIG}`,
+f5:`(Contact form: no follow-up. Try their Instagram DM instead.)`,
+f10:`(Mark "Closed" if there's no reply.)`},
+{id:"ralphies",w:3,name:"Ralphie's",area:"Belgravia · Tom Booton's debut",tag:"Instagram",ig:"",igq:"Ralphie's Tom Booton Belgravia",email:"",form:"",
+sample:"A one-screen private dining page design with an enquiry form. About 45 min. Paid after: £399–£799.",
+subj:"",
+m:`Hi Tom, congrats on Ralphie's! A first solo restaurant is a huge deal.
+
+I run a small design studio and I'd love to make you a free sample: a private dining page that makes it easy for people to enquire about the room and menus.
+
+Totally free. Just reply "yes" and I'll send it over within 48 hours.
+
+Ayush, Beyond Branding`,
+f5:`Hi Tom, just floating this back up. The free private dining page is still yours if you'd like it.`,
+f10:`Last one from me. Wishing you a brilliant first season!`},
+{id:"marthas",w:3,name:"Martha's",area:"King's Cross · nail salon and bar",tag:"Instagram",ig:"",igq:"Martha's Coal Drops Yard nail bar",email:"",form:"https://linktr.ee/marthas_london",
+sample:"Three festive booking posts in their style. About 45 min. Paid after: £399–£799.",
+subj:"",
+m:`Hi Martha's team, congrats on opening at Coal Drops Yard! The salon-and-bar idea is so good.
+
+I run a small design studio and I'd love to make you a free sample: three festive booking posts in your style, ready to go up this month.
+
+No cost at all. Just reply "yes" and you'll have them within 48 hours.
+
+Ayush, Beyond Branding`,
+f5:`Hi! Just bumping this. The three free festive posts are still yours if you want them.`,
+f10:`Last one from me. Have a great first Christmas!`},
+{id:"milk",w:3,name:"Milk Burger",area:"Notting Hill · burger restaurant",tag:"Instagram",ig:"",igq:"Milk Burger Notting Hill",email:"",form:"",
+sample:"If no site: a one-screen menu page. If they have one: three menu posts. About 45 min. Paid after: £399–£799.",
+subj:"",
+m:`Hi Alina and Dima, congratulations on Milk Burger! Notting Hill is lucky to have you.
+
+I run a small design studio and I'd love to make you a free sample: three menu posts for Instagram, designed to make people hungry on their scroll.
+
+Free, no strings. Just reply "yes" and I'll send them within 48 hours.
+
+Ayush, Beyond Branding`,
+f5:`Hi both, just floating this up. The free menu posts are still on offer.`,
+f10:`Last note from me. Good luck with the launch!`}
+];
+const KIT=[
+["They say \"yes\"",`Amazing, thank you! I'll have it with you by [day]. Anything you'd like me to include or avoid?`],
+["Sending the sample",`Here it is: [link/screenshot]. It's yours to keep.
+
+If you'd like the full version, it's a fixed £[price] for [scope], ready in about a week. Happy to tweak anything first.`],
+["\"How much?\"",`Thanks for asking. For [scope] it's a fixed £[price]. Domain, hosting or ad spend would be at cost, and I'll tell you the numbers upfront. Want a one-page quote?`],
+["\"We already have an agency\"",`Totally fair, thanks for letting me know. If they ever need extra hands on a busy week, I'm happy to work in the background under their direction.`],
+["\"Not now\"",`No problem at all. Shall I check back in January, or would you rather I leave it with you?`],
+["\"No thanks\"",`No problem, thanks for letting me know. I won't message again. All the best with [business].`]
+];
+const KEY="bb-outreach-v2";
+let st={};try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const STATUSES=["To send","Sent","Day 5 sent","Day 10 sent","Said yes","Sample sent","Won","Closed"];
+const cur={};
+
+/* calendar */
+const days=[];for(let i=0;i<14;i++){const d=new Date(2026,11,7+i);if(d.getDay()===0)continue;days.push(d)}
+const waves=[[1,"Wave 1","5 leads",[7,11,16]],[2,"Wave 2","5 leads",[9,14,18]],[3,"Wave 3","4 leads",[14,18,23]]];
+const dn=["Su","Mo","Tu","We","Th","Fr","Sa"];
+document.getElementById("cal").innerHTML=`<div class="cal-row head"><div></div>${days.map(d=>`<div class="d${d.getDay()===6?" we":""}">${dn[d.getDay()]}<br>${d.getDate()}</div>`).join("")}</div>`+
+waves.map(([n,t,c,ds])=>`<div class="cal-row"><div class="lbl"><b><a href="#w${n}" style="color:inherit;text-decoration:none">${t}</a></b><span>${c}</span></div>${days.map(d=>{const k=ds.indexOf(d.getDate());return `<div class="d">${k<0?"":`<span class="pip ${["p1","p5","p10"][k]}">${["1","5","10"][k]}</span>`}</div>`}).join("")}</div>`).join("");
+
+const text=l=>[l.m,l.f5,l.f10][cur[l.id]||0];
+const igUrl=l=>l.ig?`https://www.instagram.com/${l.ig}/`:`https://www.google.com/search?q=${encodeURIComponent("site:instagram.com "+(l.igq||l.name+" London"))}`;
+const waUrl=l=>{const n=((st[l.id+"_wa"]||"").replace(/\D/g,""));return `https://wa.me/${n}?text=${encodeURIComponent(text(l))}`};
+const gmUrl=l=>{const k=cur[l.id]||0;return `https://mail.google.com/mail/?authuser=ayush@thebeyondbranding.com&view=cm&fs=1&to=${encodeURIComponent(l.email)}&su=${encodeURIComponent(k?"Re: "+l.subj:l.subj)}&body=${encodeURIComponent(text(l))}`};
+const links=l=>{let b=`<button class="btn cp" data-copy="${l.id}">Copy</button>`;
+  if(l.email)b+=`<a class="btn gm" id="gm-${l.id}" href="${esc(gmUrl(l))}" target="_blank" rel="noopener">Open in Gmail</a>`;
+  if(l.form)b+=`<a class="btn" href="${esc(l.form)}" target="_blank" rel="noopener">Open contact form</a>`;
+  b+=`<a class="btn ig" href="${esc(igUrl(l))}" target="_blank" rel="noopener">${l.ig?"Open Instagram":"Find on Instagram"}</a>`;
+  b+=`<a class="btn wa" id="wa-${l.id}" href="${esc(waUrl(l))}" target="_blank" rel="noopener">WhatsApp</a>`;return b};
+const card=l=>{const s=st[l.id]||"To send";return `<article class="card${s==="Closed"||s==="Won"?" done":""}" id="c-${l.id}">
+<div class="top"><div><h3>${esc(l.name)}</h3><div class="area">${esc(l.area)}</div></div><span class="tag">${esc(l.tag)}</span></div>
+<div class="go">${links(l)}</div>
+<div class="tabs" role="tablist">${["First note","Day 5","Day 10"].map((t,i)=>`<button role="tab" data-id="${l.id}" data-k="${i}" aria-selected="${i===0}">${t}</button>`).join("")}</div>
+<div class="subj" id="s-${l.id}">${l.subj?`Subject: <b>${esc(l.subj)}</b>`:(l.email?"":"No subject (DM or form)")}${l.email?` · to ${esc(l.email)}`:""}</div>
+<pre class="msg" id="m-${l.id}">${esc(l.m)}</pre>
+<div class="sample"><b>Free sample if they say yes:</b> ${esc(l.sample)}</div>
+<div class="row"><select data-st="${l.id}" aria-label="Status for ${esc(l.name)}">${STATUSES.map(x=>`<option${x===s?" selected":""}>${x}</option>`).join("")}</select><span class="ok" id="ok-${l.id}"></span></div>
+<details><summary>Got their WhatsApp number?</summary><div class="row" style="margin-top:8px"><input inputmode="tel" placeholder="+44 7…" data-wa="${l.id}" value="${esc(st[l.id+"_wa"]||"")}" aria-label="WhatsApp number for ${esc(l.name)}"></div></details>
+</article>`};
+document.querySelectorAll(".grid[data-wave]").forEach(g=>{g.innerHTML=L.filter(l=>l.w==+g.dataset.wave).map(card).join("")});
+document.getElementById("kit").innerHTML=KIT.map(([t,m],i)=>`<article class="card"><h3 style="font-size:20px;font-weight:500">${esc(t)}</h3><pre class="msg" id="k-${i}">${esc(m)}</pre><div class="row"><button class="btn cp" data-kit="${i}" style="background:var(--rose);color:#1a0f1f;border:0;font-weight:600">Copy reply</button><span class="ok" id="kok-${i}"></span></div></article>`).join("");
+
+const refresh=l=>{const w=document.getElementById("wa-"+l.id);if(w)w.href=waUrl(l);const g=document.getElementById("gm-"+l.id);if(g)g.href=gmUrl(l)};
+const copy=async(t,el)=>{try{await navigator.clipboard.writeText(t);el.textContent="Copied. Now paste it."}catch(e){el.textContent="Copy blocked here. Long-press the message to copy."}setTimeout(()=>el.textContent="",4000)};
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button");if(!t)return;
+  if(t.dataset.k!==undefined){const l=L.find(x=>x.id===t.dataset.id),k=+t.dataset.k;cur[l.id]=k;
+    t.parentElement.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b===t));
+    document.getElementById("m-"+l.id).textContent=text(l);
+    document.getElementById("s-"+l.id).innerHTML=k?"Reply in the same thread or chat":(l.subj?`Subject: <b>${esc(l.subj)}</b>`:"No subject (DM or form)")+(l.email?` · to ${esc(l.email)}`:"");refresh(l)}
+  if(t.dataset.copy){const l=L.find(x=>x.id===t.dataset.copy);copy(text(l),document.getElementById("ok-"+l.id))}
+  if(t.dataset.kit){copy(document.getElementById("k-"+t.dataset.kit).textContent,document.getElementById("kok-"+t.dataset.kit))}
+});
+document.addEventListener("change",e=>{const s=e.target.dataset.st;if(!s)return;st[s]=e.target.value;save();
+  document.getElementById("c-"+s).classList.toggle("done",["Closed","Won"].includes(e.target.value))});
+document.addEventListener("input",e=>{const id=e.target.dataset.wa;if(!id)return;st[id+"_wa"]=e.target.value;save();refresh(L.find(x=>x.id===id))});
+}
+</script>
+</body>
+</html>
