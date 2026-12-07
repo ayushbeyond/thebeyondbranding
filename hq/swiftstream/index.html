@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Beyond HQ — SwiftStream Studio Brand Audit</title>
+<meta name="description" content="Brand audit, positioning, identity directions and growth plan for SwiftStream Studio.">
+<meta name="theme-color" content="#070B1A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070B1A;--bg2:#0B1126;--card:#0F1630;--line:#1C2647;--ink:#F4F5F8;--muted:#8E98B8;--dim:#5A6488;
+  --blue:#2F5BFF;--ice:#D6E2FF;--violet:#7A5CFF;--glow:rgba(47,91,255,.35);
+  --sans:'Geist',system-ui,-apple-system,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--serif:'Instrument Serif',Georgia,serif;
+  --r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.serif{font-family:var(--serif);font-style:italic;font-weight:400}
+section{padding:88px 0;border-top:1px solid var(--line)}
+h1{font-size:clamp(44px,8.6vw,104px);line-height:.94;letter-spacing:-.045em;font-weight:700}
+h2{font-size:clamp(32px,5vw,56px);line-height:1;letter-spacing:-.035em;font-weight:650;margin:14px 0 16px}
+h3{font-size:20px;letter-spacing:-.02em;font-weight:600;line-height:1.2}
+.lead{font-size:18px;color:var(--muted);max-width:680px}
+.blue{color:var(--blue)} .ice{color:var(--ice)}
+
+nav{position:sticky;top:0;z-index:30;background:rgba(7,11,26,.78);backdrop-filter:saturate(160%) blur(18px);-webkit-backdrop-filter:saturate(160%) blur(18px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:54px;overflow-x:auto;scrollbar-width:none}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{font-size:13.5px;color:var(--muted);text-decoration:none;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+nav a.back{color:var(--ink);font-weight:600}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:96px 0 80px;border-top:0}
+.hero .beam{position:absolute;left:-10%;right:-10%;top:58%;height:2px;background:linear-gradient(90deg,transparent,var(--ice) 45%,#fff 55%,transparent);filter:blur(.5px);box-shadow:0 0 40px 6px var(--glow);transform:rotate(-6deg);opacity:.85;animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%,100%{transform:rotate(-6deg) translateX(-4%)}50%{transform:rotate(-6deg) translateX(4%)}}
+.hero .orb{position:absolute;right:-160px;top:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(47,91,255,.32),transparent 65%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--ice)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:52px}
+.kpi{background:rgba(15,22,48,.7);border:1px solid var(--line);border-radius:16px;padding:18px;backdrop-filter:blur(8px)}
+.kpi .n{font-size:28px;font-weight:650;letter-spacing:-.03em}
+.kpi .l{font-size:13px;color:var(--muted)}
+
+.callout{border:1px solid var(--line);border-radius:var(--r);padding:30px;background:linear-gradient(135deg,rgba(47,91,255,.16),rgba(122,92,255,.06) 60%,transparent);margin-top:28px}
+.callout .big{font-size:clamp(22px,3.2vw,32px);font-weight:600;letter-spacing:-.025em;line-height:1.18}
+
+/* tables */
+.tbl{width:100%;border-collapse:collapse;margin-top:28px;font-size:14.5px}
+.tbl th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);font-weight:500}
+.tbl td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top;color:#C9D0E6}
+.tbl td:first-child{color:var(--ink);font-weight:600}
+.tbl tr.me td{background:rgba(47,91,255,.1)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.scroll .tbl{min-width:720px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card p{color:var(--muted);font-size:14.5px;margin-top:8px}
+.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.tag.on{background:var(--blue);border-color:var(--blue);color:#fff}
+
+/* map */
+.map{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.map svg{width:100%;height:auto;display:block}
+
+/* method */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:28px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.step{padding:24px;border-right:1px solid var(--line);position:relative}
+.step:last-child{border-right:0}
+.step .k{font-family:var(--mono);color:var(--blue);font-size:12px}
+.step h3{margin:10px 0 6px}
+.step p{color:var(--muted);font-size:14px}
+
+/* directions */
+.dir{border:1px solid var(--line);border-radius:28px;overflow:hidden;margin-top:28px;background:var(--bg2)}
+.dir-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:28px 28px 0;flex-wrap:wrap}
+.dir-head h3{font-size:clamp(26px,3.6vw,38px);letter-spacing:-.03em;font-weight:650}
+.dir-body{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;padding:20px 28px 28px}
+.stage{border-radius:18px;min-height:260px;display:grid;place-items:center;padding:28px;position:relative;overflow:hidden}
+.stage svg{max-width:100%;height:auto}
+.minis{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.mini{border-radius:14px;height:120px;display:grid;place-items:center;overflow:hidden}
+.swatches{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.sw{flex:1;min-width:64px;border-radius:12px;height:64px;padding:8px;display:flex;align-items:flex-end;font-family:var(--mono);font-size:10px;letter-spacing:.04em}
+.info p{color:var(--muted);font-size:14.5px;margin-top:10px}
+.info ul{list-style:none;margin-top:14px}
+.info li{font-size:14px;color:#C9D0E6;padding:8px 0;border-top:1px solid var(--line)}
+.info li b{color:var(--ink);font-weight:600}
+.verdict{background:var(--blue);border-radius:22px;padding:28px;margin-top:28px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.verdict .big{font-size:clamp(20px,2.8vw,28px);font-weight:600;letter-spacing:-.02em;max-width:760px}
+
+/* founder */
+.founder{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border:1px solid var(--line);border-radius:28px;overflow:hidden;margin-top:28px;background:#050814}
+.founder .ph{position:relative;min-height:440px;background:#050814}
+.founder .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(.25) contrast(1.08) brightness(.82);mix-blend-mode:luminosity;opacity:.92}
+.founder .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(47,91,255,.5),transparent 45%),linear-gradient(0deg,#050814 0%,transparent 40%)}
+.founder .ph .cap{position:absolute;left:20px;bottom:18px;z-index:2}
+.founder .tx{padding:40px}
+.founder .tx h3{font-size:clamp(28px,3.6vw,42px);letter-spacing:-.035em;line-height:1.02;font-weight:650}
+.founder .tx p{color:var(--muted);margin-top:16px;font-size:15.5px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.stats div{border-top:1px solid var(--line);padding-top:12px}
+.stats b{font-size:26px;font-weight:650;letter-spacing:-.03em;display:block}
+.stats span{font-size:12.5px;color:var(--muted)}
+
+.prompt{background:#050814;border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:14px;position:relative}
+.prompt .t{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.prompt .t b{font-size:15px}
+.prompt pre{white-space:pre-wrap;font-family:var(--mono);font-size:12.8px;line-height:1.6;color:#C9D0E6}
+.copy{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:transparent;color:var(--ice);border:1px solid var(--line);border-radius:99px;padding:7px 12px;cursor:pointer}
+.copy:hover{border-color:var(--blue)}
+
+/* calendar */
+.cal{display:grid;grid-template-columns:70px repeat(4,1fr);gap:8px;margin-top:28px;font-size:13.5px}
+.cal .h{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);padding:6px 4px}
+.cal .c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;color:#C9D0E6}
+.cal .c i{font-style:normal;display:block;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.cal .w{display:grid;place-items:center;font-weight:650;color:var(--ink);background:transparent;border:0}
+
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:28px;position:relative}
+.road::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:linear-gradient(90deg,var(--blue),var(--violet));box-shadow:0 0 18px var(--glow)}
+.road .p{padding:0 16px 0 0;position:relative}
+.road .dot{width:32px;height:32px;border-radius:50%;background:var(--bg);border:2px solid var(--blue);display:grid;place-items:center;font-family:var(--mono);font-size:12px;position:relative;z-index:1}
+.road h3{margin:18px 0 4px}
+.road .wk{font-family:var(--mono);font-size:11px;color:var(--blue);letter-spacing:.08em}
+.road p{color:var(--muted);font-size:14px;margin-top:8px}
+.road .m{margin-top:12px;font-size:13px;color:var(--ice);border-top:1px solid var(--line);padding-top:10px}
+
+footer{padding:56px 0;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  .kpis,.grid4{grid-template-columns:1fr 1fr}
+  .grid2,.grid3,.dir-body,.founder{grid-template-columns:1fr}
+  .steps,.road{grid-template-columns:1fr 1fr}
+  .step:nth-child(2){border-right:0}
+  .step:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .road{row-gap:30px}.road::before{display:none}
+  .founder .ph{min-height:380px}
+  .founder .tx{padding:28px}
+  .cal{grid-template-columns:1fr 1fr}
+  .cal .h,.cal .w{display:none}
+  section{padding:68px 0}
+}
+@media (prefers-reduced-motion:reduce){.hero .beam{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="back" href="../">← Beyond HQ</a>
+  <a href="#idea">Big idea</a><a href="#persona">Persona</a><a href="#market">Competitors</a><a href="#position">Positioning</a><a href="#identity">Identity</a><a href="#founder">Founder</a><a href="#target">Targeting</a><a href="#content">Content</a><a href="#road">90 days</a>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero"><div class="beam"></div><div class="orb"></div><div class="wrap">
+  <span class="mono">Beyond HQ · Brand audit · 7 Dec 2026 · Prepared for Ratneshwar Bhushan</span>
+  <h1 style="margin:18px 0 24px">SwiftStream<br>Studio, <em>decoded.</em></h1>
+  <p class="lead">Positioning, competitor map, three identity directions, founder imagery and a 90-day growth plan for the launch studio for fintech, payments and Web3 products.</p>
+  <div class="kpis">
+    <div class="kpi reveal"><div class="n">5 yrs</div><div class="l">Product across Web3, DeFi, fintech</div></div>
+    <div class="kpi reveal"><div class="n">1 niche</div><div class="l">Money-moving products</div></div>
+    <div class="kpi reveal"><div class="n">3</div><div class="l">Identity directions</div></div>
+    <div class="kpi reveal"><div class="n">90 days</div><div class="l">To 3 clients + 1 retainer</div></div>
+  </div>
+</div></header>
+
+<!-- IDEA -->
+<section id="idea"><div class="wrap">
+  <span class="mono">01 — The big idea</span>
+  <h2>Not another design agency.<br><span class="serif ice">A launch studio.</span></h2>
+  <p class="lead">The fintech and Web3 design market is crowded with studios that sell screens and logos. Almost none are led by someone who owns roadmaps, pricing pages and launches inside a payments company. That operator lens is the moat. Beyond Branding supplies production, so the studio sells strategy-grade thinking with agency-grade output.</p>
+  <div class="callout reveal">
+    <span class="mono">Positioning line</span>
+    <div class="big" style="margin-top:10px">Product thinking. Launch velocity. Built for money-moving products.</div>
+    <p style="color:var(--muted);margin-top:14px">“We turn complex fintech and Web3 products into launches people understand, trust and adopt — positioning, brand, product UX and go-to-market, in one stream.”</p>
+  </div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card reveal"><span class="tag">Swift</span><h3 style="margin-top:12px">Speed to market</h3><p>Launch velocity. Sprints with fixed dates, not open-ended design rounds.</p></div>
+    <div class="card reveal"><span class="tag">Stream</span><h3 style="margin-top:12px">Flow of money, data and work</h3><p>The brand should feel like a payment rail: precise, calm, always moving.</p></div>
+  </div>
+</div></section>
+
+<!-- PERSONA -->
+<section id="persona"><div class="wrap">
+  <span class="mono">02 — Persona audit</span>
+  <h2>The operator who sits between<br>product, tech and design.</h2>
+  <p class="lead">His profile reads like a generalist today. The studio reframes the same facts as one sharp story.</p>
+  <div class="scroll"><table class="tbl">
+    <tr><th>What his profile shows</th><th>Why a client cares</th><th>How the brand uses it</th></tr>
+    <tr><td>Senior PMM at Worldwide Payments Group</td><td>Knows how payment products are positioned, priced and launched</td><td>Lead credential: “built by a payments PMM”</td></tr>
+    <tr><td>5 years across Web3, blockchain, DeFi, fintech (W Chain, Bandit Network)</td><td>Speaks the founder's language; no crypto 101 needed</td><td>Niche focus on money-moving products</td></tr>
+    <tr><td>Product Management certs (University of Alberta, 2024) + LinkedIn PM courses</td><td>Structured process, not vibes</td><td>A named method: The Stream Method</td></tr>
+    <tr><td>UI/UX, wireframing, graphic design, video editing</td><td>Can direct design, not just brief it</td><td>Output stays product-literate</td></tr>
+    <tr><td>Roadmaps, Postman API testing, Google Analytics, A/B testing</td><td>Understands the build and the metrics</td><td>Every deliverable tied to a launch KPI</td></tr>
+    <tr><td>BD pipelines, email marketing, customer support</td><td>Thinks in funnels and retention</td><td>Go-to-market packages, not one-off assets</td></tr>
+    <tr><td>Public speaking, technical writing</td><td>Can be the face of the studio</td><td>Founder-led content engine</td></tr>
+    <tr><td>Mumbai base; employer event in Singapore</td><td>Access to India, SEA and Gulf fintech</td><td>Markets: India → Singapore → UAE</td></tr>
+    <tr><td>Formula 1, Real Madrid, marathons, cooking</td><td>Human texture</td><td>F1 = speed and engineering metaphors</td></tr>
+  </table></div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card reveal"><span class="tag on">Brand persona</span><h3 style="margin-top:12px">The Launch Engineer</h3><p>Calm, analytical, quietly fast. Speaks in clear frameworks, not hype. Closer to an F1 race engineer than a hype-man.</p></div>
+    <div class="card reveal"><span class="tag">Watch-out</span><h3 style="margin-top:12px">Day job boundaries</h3><p>He is employed full-time in payments. Keep the studio clear of his employer's competitors and clients; Beyond Branding runs production so his hours go to strategy and selling.</p></div>
+  </div>
+</div></section>
+
+<!-- MARKET -->
+<section id="market"><div class="wrap">
+  <span class="mono">03 — Competitor landscape</span>
+  <h2>Everyone sells design craft.<br><span class="serif ice">Nobody sells the launch.</span></h2>
+  <p class="lead">Every serious fintech/Web3 studio competes on craft. None of these lead with product marketing — the space SwiftStream should take.</p>
+  <div class="map reveal">
+    <svg viewBox="0 0 760 500" role="img" aria-label="Competitor map: the specialist, product-led corner is nearly empty" font-family="Geist, sans-serif" font-size="12">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5A6488"/></marker>
+      <radialGradient id="g1"><stop offset="0" stop-color="#2F5BFF" stop-opacity=".6"/><stop offset="1" stop-color="#2F5BFF" stop-opacity="0"/></radialGradient></defs>
+      <rect x="96" y="30" width="616" height="400" rx="10" fill="none" stroke="#1C2647"/>
+      <rect x="404" y="30" width="308" height="200" fill="#2F5BFF" fill-opacity=".09"/>
+      <line x1="404" y1="30" x2="404" y2="430" stroke="#1C2647"/><line x1="96" y1="230" x2="712" y2="230" stroke="#1C2647"/>
+      <g font-size="11" font-family="Geist Mono, monospace" letter-spacing="1" fill="#5A6488">
+        <text x="112" y="52">SPECIALIST DESIGN STUDIOS</text>
+        <text x="696" y="52" text-anchor="end" fill="#D6E2FF">SPECIALIST LAUNCH PARTNERS</text>
+        <text x="112" y="418">GENERALIST UI/UX SHOPS</text>
+        <text x="696" y="418" text-anchor="end">MARKETING / FRACTIONAL PMMs</text>
+      </g>
+      <path d="M96 458H712" stroke="#5A6488" marker-end="url(#ar)"/><path d="M72 430V30" stroke="#5A6488" marker-end="url(#ar)"/>
+      <text x="96" y="480" fill="#8E98B8" font-size="11.5">Design-led</text><text x="712" y="480" text-anchor="end" fill="#8E98B8" font-size="11.5">Product &amp; go-to-market-led</text>
+      <text x="58" y="230" text-anchor="middle" fill="#8E98B8" font-size="11.5" transform="rotate(-90 58 230)">Generalist → fintech &amp; Web3 specialist</text>
+      <g fill="#8E98B8"><circle cx="300" cy="96" r="5"/><circle cx="160" cy="128" r="5"/><circle cx="330" cy="156" r="5"/><circle cx="210" cy="194" r="5"/><circle cx="520" cy="210" r="5"/><circle cx="300" cy="272" r="5"/><circle cx="160" cy="326" r="5"/><circle cx="250" cy="372" r="5"/><circle cx="540" cy="342" r="5"/></g>
+      <g fill="#C9D0E6"><text x="312" y="100">Properly (Warsaw)</text><text x="172" y="132">Ooble Studio</text><text x="342" y="160">Tabrooz (Pune)</text><text x="222" y="198">Phenomenon Studio</text><text x="532" y="214">Chainbull (crypto mktg)</text><text x="312" y="276">Lazarev.agency</text><text x="172" y="330">Tenet (India)</text><text x="262" y="376">Ungrammary</text><text x="552" y="346">Freelance PMMs</text></g>
+      <circle cx="636" cy="118" r="34" fill="url(#g1)"/><circle cx="636" cy="118" r="9" fill="#2F5BFF" stroke="#D6E2FF" stroke-width="2"/>
+      <text x="618" y="114" text-anchor="end" fill="#fff" font-weight="600" font-size="13">SwiftStream Studio</text><text x="618" y="130" text-anchor="end" fill="#8E98B8" font-size="11">target position</text>
+    </svg>
+  </div>
+  <div class="scroll"><table class="tbl">
+    <tr><th>Competitor</th><th>Base</th><th>What they sell</th><th>Gap SwiftStream exploits</th></tr>
+    <tr><td><a href="https://www.goodfirms.co/company/tabrooz-studio" target="_blank" rel="noopener">Tabrooz Studio</a></td><td>Pune</td><td>Founder-led brand + product design for financial products only</td><td>Closest rival; design-founder, not a launch operator</td></tr>
+    <tr><td><a href="https://www.designrush.com/agency/profile/properly" target="_blank" rel="noopener">Properly</a></td><td>Warsaw</td><td>Brand to live product for fintech, Web3, AI; min. budget $10–25K</td><td>No positioning/GTM layer; Europe pricing</td></tr>
+    <tr><td><a href="https://clutch.co/profile/ooble-studio" target="_blank" rel="noopener">Ooble Studio</a></td><td>Remote</td><td>Product design for Web3/fintech (Jupiter, Reflect, Huma Finance)</td><td>Pure design; Web3-heavy</td></tr>
+    <tr><td><a href="https://phenomenonstudio.com/article/top-fintech-ux-design-agencies-and-why-theyre-different/" target="_blank" rel="noopener">Phenomenon Studio</a></td><td>Remote</td><td>UX + marketing sites making DeFi flows simple</td><td>UX-led; no launch ownership</td></tr>
+    <tr><td><a href="https://lazarev.agency/articles/web3-design-agencies" target="_blank" rel="noopener">Lazarev.agency</a></td><td>Global</td><td>Research-heavy Web3 and enterprise UX</td><td>Enterprise pace and price</td></tr>
+    <tr><td><a href="https://www.wearetenet.com/in/fintech-design-agency-ui-ux" target="_blank" rel="noopener">Tenet</a></td><td>India</td><td>30+ designer fintech UI/UX shop; ~₹4–8.5L projects</td><td>Volume delivery, little strategy</td></tr>
+    <tr><td><a href="https://www.designrush.com/agency/ui-ux-design/in?industry=fintech" target="_blank" rel="noopener">Ungrammary</a></td><td>India</td><td>BFSI product design (Kotak, Adani)</td><td>Enterprise BFSI, not startups</td></tr>
+    <tr><td><a href="https://clutch.co/in/agencies/blockchain-marketing/crypto" target="_blank" rel="noopener">Chainbull</a></td><td>India</td><td>Crypto advertising and influencers</td><td>Promotion without product clarity</td></tr>
+    <tr><td>Freelance PMMs</td><td>Anywhere</td><td>Positioning and launch strategy</td><td>No design production to execute</td></tr>
+  </table></div>
+  <p class="mono" style="margin-top:14px;text-transform:none;letter-spacing:.02em">Positions are our read of each studio's public positioning (Dec 2026).</p>
+</div></section>
+
+<!-- POSITIONING -->
+<section id="position"><div class="wrap">
+  <span class="mono">04 — Positioning</span>
+  <h2>Own the category:<br><span class="serif ice">Product Launch Studio.</span></h2>
+  <p class="lead">Buyers compare design agencies on portfolio and price. They compare launch partners on outcomes.</p>
+  <div class="callout reveal">
+    <span class="mono">Positioning statement</span>
+    <p style="font-size:18px;margin-top:12px;color:#C9D0E6">For seed-to-Series B fintech, payments and Web3 teams with a working product but a confusing story, SwiftStream Studio is the product launch studio that turns complexity into adoption. Unlike design studios that start at the logo, SwiftStream starts at the product — positioning, pricing narrative and user flow — because it is led by a payments product marketer.</p>
+  </div>
+  <h3 style="margin-top:44px">The Stream Method</h3>
+  <div class="steps reveal">
+    <div class="step"><span class="k">01</span><h3>Decode</h3><p>Product, users, regulation, competitors. One week.</p></div>
+    <div class="step"><span class="k">02</span><h3>Define</h3><p>Positioning, messaging house, pricing story.</p></div>
+    <div class="step"><span class="k">03</span><h3>Design</h3><p>Identity, website, key product flows. Beyond Branding production.</p></div>
+    <div class="step"><span class="k">04</span><h3>Deploy</h3><p>Launch kit, content, A/B tests, 30-day review.</p></div>
+  </div>
+  <h3 style="margin-top:44px">Offer ladder <span class="mono" style="margin-left:8px">indicative · tune after 3 deals</span></h3>
+  <div class="grid4" style="margin-top:18px">
+    <div class="card reveal"><span class="tag on">Door-opener</span><h3 style="margin-top:12px">Launch Audit</h3><p>Positioning + website + onboarding teardown. 5 days.</p><div style="font-size:22px;font-weight:650;margin-top:14px">$750–1.5K</div></div>
+    <div class="card reveal"><span class="tag">Strategy</span><h3 style="margin-top:12px">Positioning Sprint</h3><p>Messaging house, ICP, pitch narrative, homepage copy. 2 weeks.</p><div style="font-size:22px;font-weight:650;margin-top:14px">$3–5K</div></div>
+    <div class="card reveal"><span class="tag">Build</span><h3 style="margin-top:12px">Brand + Launch Kit</h3><p>Identity, website, deck, launch assets. 4–6 weeks.</p><div style="font-size:22px;font-weight:650;margin-top:14px">$8–15K</div></div>
+    <div class="card reveal"><span class="tag">The business</span><h3 style="margin-top:12px">PMM Partner</h3><p>Fractional PMM + design retainer.</p><div style="font-size:22px;font-weight:650;margin-top:14px">$2.5–5K/mo</div></div>
+  </div>
+</div></section>
+
+<!-- IDENTITY -->
+<section id="identity"><div class="wrap">
+  <span class="mono">05 — Brand identity directions</span>
+  <h2>Three ways to<br><span class="serif ice">draw the stream.</span></h2>
+  <p class="lead">Each direction is a complete system: mark, wordmark, palette and type. Concept 01 “Forward Cut” evolves into Direction A; Concept 03 “Double Loom” is retired — interlocking monograms read as “bank”, not “speed”, and blur at 32 px.</p>
+
+  <!-- A -->
+  <div class="dir reveal">
+    <div class="dir-head"><div><span class="mono">Direction A · Recommended</span><h3>The Rail</h3></div><span class="tag on">Midnight Rail</span></div>
+    <div class="dir-body">
+      <div>
+        <div class="stage" style="background:radial-gradient(circle at 30% 20%,#14205A,#070B1A 70%)">
+          <svg viewBox="0 0 420 120" width="420" aria-label="SwiftStream Rail logo">
+            <g transform="translate(10,20)">
+              <rect width="80" height="80" rx="20" fill="#2F5BFF"/>
+              <path d="M58 22H33a9 9 0 0 0 0 18h14a9 9 0 0 1 0 18H22" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M58 22H33a9 9 0 0 0 0 18h14a9 9 0 0 1 0 18H22" fill="none" stroke="#2F5BFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M30 52L52 28" stroke="#2F5BFF" stroke-width="5"/>
+            </g>
+            <text x="112" y="76" font-family="Geist, sans-serif" font-weight="650" font-size="44" letter-spacing="-1.6" fill="#F4F5F8">SwiftStream</text>
+          </svg>
+        </div>
+        <div class="minis">
+          <div class="mini" style="background:#F4F5F8"><svg viewBox="0 0 80 80" width="64"><rect width="80" height="80" rx="20" fill="#070B1A"/><path d="M58 22H33a9 9 0 0 0 0 18h14a9 9 0 0 1 0 18H22" fill="none" stroke="#2F5BFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 22H33a9 9 0 0 0 0 18h14a9 9 0 0 1 0 18H22" fill="none" stroke="#070B1A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 52L52 28" stroke="#070B1A" stroke-width="5"/></svg></div>
+          <div class="mini" style="background:linear-gradient(135deg,#2F5BFF,#7A5CFF)"><svg viewBox="0 0 260 60" width="200"><text x="0" y="40" font-family="Geist, sans-serif" font-weight="650" font-size="34" letter-spacing="-1.2" fill="#fff">SwiftStream</text><text x="2" y="56" font-family="Geist Mono, monospace" font-size="9" letter-spacing="3" fill="#D6E2FF">PRODUCT LAUNCH STUDIO</text></svg></div>
+        </div>
+      </div>
+      <div class="info">
+        <p><b style="color:var(--ink)">Idea:</b> an S built from two parallel rails — money switching tracks — sliced once by a forward diagonal for speed. Calm, engineered, premium.</p>
+        <div class="swatches">
+          <div class="sw" style="background:#070B1A;border:1px solid #1C2647;color:#8E98B8">#070B1A</div>
+          <div class="sw" style="background:#2F5BFF;color:#fff">#2F5BFF</div>
+          <div class="sw" style="background:#D6E2FF;color:#070B1A">#D6E2FF</div>
+          <div class="sw" style="background:#7A5CFF;color:#fff">#7A5CFF</div>
+        </div>
+        <ul>
+          <li><b>Type:</b> Geist SemiBold / Geist Mono for data</li>
+          <li><b>Imagery:</b> light streams on black, glass S tile in hand, blue rim-lit founder</li>
+          <li><b>Motion:</b> the two rails slide in from opposite sides and lock (0.6 s)</li>
+          <li><b>Feels like:</b> Stripe meets an F1 pit wall</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- B -->
+  <div class="dir reveal">
+    <div class="dir-head"><div><span class="mono">Direction B</span><h3>The Signal</h3></div><span class="tag">Black Ice</span></div>
+    <div class="dir-body">
+      <div>
+        <div class="stage" style="background:#000">
+          <svg viewBox="0 0 420 120" width="420" aria-label="SwiftStream Signal logo">
+            <defs><filter id="glw" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#2F5BFF" stop-opacity="0"/><stop offset=".5" stop-color="#6FA0FF"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>
+            <g filter="url(#glw)"><path d="M10 84C40 84 44 36 74 36S96 20 104 20" fill="none" stroke="url(#lg)" stroke-width="5" stroke-linecap="round"/><circle cx="106" cy="20" r="6" fill="#fff"/></g>
+            <text x="128" y="74" font-family="Geist, sans-serif" font-weight="300" font-size="42" letter-spacing="-1.4" fill="#fff">swift<tspan font-weight="600">stream</tspan></text>
+          </svg>
+        </div>
+        <div class="minis">
+          <div class="mini" style="background:#0A0A0A;border:1px solid #1C2647"><svg viewBox="0 0 80 80" width="64"><rect width="80" height="80" rx="22" fill="#111"/><path d="M14 58C30 58 32 30 48 30S60 22 64 22" fill="none" stroke="#9DBBFF" stroke-width="5" stroke-linecap="round"/><circle cx="65" cy="22" r="5" fill="#fff"/></svg></div>
+          <div class="mini" style="background:#E9EEF8"><svg viewBox="0 0 260 60" width="200"><text x="0" y="40" font-family="Geist, sans-serif" font-weight="300" font-size="34" letter-spacing="-1.2" fill="#000">swift<tspan font-weight="600">stream</tspan></text><path d="M0 52H180" stroke="#2F5BFF" stroke-width="2"/><circle cx="182" cy="52" r="3" fill="#2F5BFF"/></svg></div>
+        </div>
+      </div>
+      <div class="info">
+        <p><b style="color:var(--ink)">Idea:</b> a single luminous stream that rises and ends in a dot — a transaction pinging through. Lowercase wordmark, light-to-bold weight shift. Most “tech-product”, most motion-friendly.</p>
+        <div class="swatches">
+          <div class="sw" style="background:#000;border:1px solid #1C2647;color:#8E98B8">#000000</div>
+          <div class="sw" style="background:#9DBBFF;color:#000">#9DBBFF</div>
+          <div class="sw" style="background:#2F5BFF;color:#fff">#2F5BFF</div>
+          <div class="sw" style="background:#E9EEF8;color:#000">#E9EEF8</div>
+        </div>
+        <ul>
+          <li><b>Type:</b> Geist Light + SemiBold wordmark</li>
+          <li><b>Imagery:</b> long-exposure light trails, dark product UI in depth</li>
+          <li><b>Motion:</b> the line draws itself and the dot pulses on load</li>
+          <li><b>Risk:</b> glow-heavy; needs discipline to avoid “crypto neon”</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- C -->
+  <div class="dir reveal">
+    <div class="dir-head"><div><span class="mono">Direction C</span><h3>The Ledger</h3></div><span class="tag">Paper &amp; Signal</span></div>
+    <div class="dir-body">
+      <div>
+        <div class="stage" style="background:#F2F1EC">
+          <svg viewBox="0 0 440 120" width="440" aria-label="SwiftStream Ledger logo">
+            <g transform="translate(8,18)" fill="#0B0F1A">
+              <rect x="0" y="0" width="56" height="16" rx="2"/>
+              <rect x="0" y="0" width="16" height="42" rx="2"/>
+              <rect x="0" y="34" width="56" height="16" rx="2"/>
+              <rect x="40" y="34" width="16" height="42" rx="2"/>
+              <rect x="0" y="68" width="56" height="16" rx="2"/>
+              <rect x="64" y="0" width="16" height="16" rx="2" fill="#FF5A1F"/>
+            </g>
+            <text x="112" y="62" font-family="Geist Mono, monospace" font-weight="500" font-size="30" letter-spacing="2" fill="#0B0F1A">SWIFTSTREAM</text>
+            <text x="114" y="88" font-family="Geist Mono, monospace" font-size="11" letter-spacing="5" fill="#6B6B66">STUDIO / LAUNCH SYSTEMS</text>
+          </svg>
+        </div>
+        <div class="minis">
+          <div class="mini" style="background:#0B0F1A"><svg viewBox="0 0 90 90" width="60"><g transform="translate(5,3)" fill="#F2F1EC"><rect width="56" height="16" rx="2"/><rect width="16" height="42" rx="2"/><rect y="34" width="56" height="16" rx="2"/><rect x="40" y="34" width="16" height="42" rx="2"/><rect y="68" width="56" height="16" rx="2"/><rect x="64" width="16" height="16" rx="2" fill="#FF5A1F"/></g></svg></div>
+          <div class="mini" style="background:#FF5A1F"><svg viewBox="0 0 260 60" width="210"><text x="0" y="34" font-family="Geist Mono, monospace" font-weight="500" font-size="24" letter-spacing="2" fill="#0B0F1A">SWIFTSTREAM</text><text x="1" y="52" font-family="Geist Mono, monospace" font-size="9" letter-spacing="4" fill="#0B0F1A">T+0 · SHIPPED</text></svg></div>
+        </div>
+      </div>
+      <div class="info">
+        <p><b style="color:var(--ink)">Idea:</b> an S assembled from ledger blocks, with one block already moved forward — the next transaction, the next release. Editorial, engineered, unlike any blue fintech studio.</p>
+        <div class="swatches">
+          <div class="sw" style="background:#F2F1EC;color:#0B0F1A">#F2F1EC</div>
+          <div class="sw" style="background:#0B0F1A;border:1px solid #1C2647;color:#8E98B8">#0B0F1A</div>
+          <div class="sw" style="background:#FF5A1F;color:#0B0F1A">#FF5A1F</div>
+          <div class="sw" style="background:#2F5BFF;color:#fff">#2F5BFF</div>
+        </div>
+        <ul>
+          <li><b>Type:</b> Geist Mono uppercase + Geist for body</li>
+          <li><b>Imagery:</b> grids, receipts, terminal output, monochrome founder shots</li>
+          <li><b>Motion:</b> blocks stack in like a commit log</li>
+          <li><b>Risk:</b> least “premium-luxe”; strongest stand-out in a blue market</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="verdict reveal">
+    <div><span class="mono" style="color:#D6E2FF">Recommendation</span><div class="big" style="margin-top:6px">Go with A — The Rail. It carries the name, upgrades the existing Forward Cut, and fits every reference board. Borrow B's light-stream as the motion layer.</div></div>
+  </div>
+</div></section>
+
+<!-- FOUNDER -->
+<section id="founder"><div class="wrap">
+  <span class="mono">06 — Founder section</span>
+  <h2>Put the operator<br><span class="serif ice">on the homepage.</span></h2>
+  <p class="lead">Founders buy from founders. This is how the “About” block should look on the SwiftStream site — placeholder photo below, replaced by the generated portraits.</p>
+
+  <div class="founder reveal">
+    <div class="ph"><img src="ratneshwar.jpg" alt="Ratneshwar Bhushan, founder of SwiftStream Studio" loading="lazy"><div class="cap"><span class="mono" style="color:#D6E2FF">Founder · Mumbai</span></div></div>
+    <div class="tx">
+      <span class="mono">Who runs the stream</span>
+      <h3 style="margin-top:12px">Ratneshwar Bhushan.<br><span class="serif" style="color:var(--ice)">The launch engineer.</span></h3>
+      <p>I've spent five years shipping fintech, payments and Web3 products — writing roadmaps, testing APIs and launching to real users. SwiftStream is the studio I wished my teams had: one partner who understands the product, the regulation and the story, and ships the brand to match.</p>
+      <div class="stats">
+        <div><b>5 yrs</b><span>Product &amp; PMM</span></div>
+        <div><b>3</b><span>Markets: IN · SG · UAE</span></div>
+        <div><b>1</b><span>Stream: roadmap → launch</span></div>
+      </div>
+      <span class="copy" style="display:inline-block;margin-top:26px">Talk to Ratneshwar →</span>
+    </div>
+  </div>
+
+  <h3 style="margin-top:52px">Prompts — use with his photo</h3>
+  <p style="color:var(--muted);margin-top:8px;max-width:720px">Attach his portrait as the face reference (ChatGPT image, Gemini, Midjourney --cref / Omni-reference, or Flux Kontext). Keep the reference clean and front-facing. Generate 4 each, pick for likeness first.</p>
+
+  <div class="prompt reveal"><div class="t"><b>1 · Website hero portrait</b><button class="copy">Copy</button></div><pre>Using the attached photo as the identity reference, keep his face, curly hair, rectangular black glasses and skin tone exactly the same. Create a premium founder portrait for a fintech studio website: waist-up, black crew-neck t-shirt, standing slightly angled in a dark midnight-navy studio (#070B1A). Cobalt-blue rim light from behind left, soft warm key light on his face, faint haze, a thin horizontal beam of blue-white light streaking across the background. Calm, confident, direct gaze, arms relaxed. Shot on 85mm, f/2, shallow depth of field, editorial, photorealistic, natural skin texture, no text. Leave empty space on the right for a headline. 16:9.</pre></div>
+
+  <div class="prompt reveal"><div class="t"><b>2 · Glass tile in hand (brand hero)</b><button class="copy">Copy</button></div><pre>Using the attached photo as the identity reference (same face, hair, glasses), show him chest-up in a dark navy studio, holding a frosted glass rounded-square tile between thumb and index finger at chest height, looking at camera. Inside the glass glows an S symbol made of two parallel blue lines. The tile refracts soft electric-blue light (#2F5BFF) onto his black t-shirt and hand. Moody, minimal, premium fintech campaign, cinematic contrast, photorealistic, no text. 4:5.</pre></div>
+
+  <div class="prompt reveal"><div class="t"><b>3 · At work (about / case study)</b><button class="copy">Copy</button></div><pre>Using the attached photo as the identity reference (same face, hair, glasses), show him seated at a minimal dark desk at night, side-lit by the blue glow of a large monitor displaying a clean payments dashboard and a product roadmap. He is mid-thought, one hand on a notebook with a sketched user flow. Deep navy and black environment, subtle reflections, candid documentary feel, 35mm, photorealistic, no readable text on screen. 3:2.</pre></div>
+
+  <div class="prompt reveal"><div class="t"><b>4 · Editorial duotone (LinkedIn + speaker kit)</b><button class="copy">Copy</button></div><pre>Using the attached photo as the identity reference (same face, hair, glasses), create a tight editorial head-and-shoulders portrait, black t-shirt, plain background. Render as a duotone: deep midnight navy shadows and ice-blue highlights (#070B1A to #D6E2FF), high contrast, fine film grain, magazine-cover lighting from the left. Serious, intelligent expression. Square 1:1 and 4:5, no text.</pre></div>
+</div></section>
+
+<!-- TARGET -->
+<section id="target"><div class="wrap">
+  <span class="mono">07 — Targeting</span>
+  <h2>Go narrow. Catch them<br><span class="serif ice">at the launch moment.</span></h2>
+  <p class="lead">Seed to Series A fintech and Web3 teams in India, Singapore and the UAE that are about to launch, raise or rebrand. Those moments create urgency and budget.</p>
+  <div class="scroll"><table class="tbl">
+    <tr><th>ICP</th><th>Trigger</th><th>Buyer</th><th>Lead offer</th><th>Where to find them</th></tr>
+    <tr><td>Payments &amp; B2B fintech (invoicing, cross-border, payouts, embedded finance)</td><td>Just raised; hiring first marketer/PM</td><td>Founder, first marketing hire</td><td>Audit → Sprint</td><td>LinkedIn funding posts, Inc42, Tracxn, YourStory, Singapore Fintech Festival</td></tr>
+    <tr><td>Web3 infra &amp; DeFi going mainstream</td><td>Mainnet, token launch, rebrand</td><td>Founder, Head of Growth</td><td>Brand + Launch Kit</td><td>X, Farcaster, ETHIndia, Token2049 speaker lists</td></tr>
+    <tr><td>SaaS adding payments or wallets</td><td>New feature page, pricing change</td><td>Head of Product / PMM</td><td>Positioning Sprint</td><td>Product Hunt, PMM job posts</td></tr>
+    <tr><td>Agencies serving fintech (white-label)</td><td>Fintech win, no PMM in-house</td><td>Agency founder</td><td>PMM Partner</td><td>LinkedIn, Clutch</td></tr>
+  </table></div>
+  <div class="grid2" style="margin-top:18px">
+    <div class="card reveal"><span class="tag">Pain to lead with</span>
+      <p style="color:#C9D0E6">“Investors get it; customers don't.”<br>“Our homepage explains the tech, not the outcome.”<br>“We launch features into silence.”<br>“We look like every other crypto site.”</p></div>
+    <div class="card reveal"><span class="tag on">Weekly outreach loop</span>
+      <p style="color:#C9D0E6">1. Shortlist 20 companies from triggers<br>2. 90-sec Loom teardown for the top 5<br>3. DM: “Spotted 3 things costing you sign-ups — free, no pitch.”<br>4. Comment on 10 founder posts before pitching<br>5. Convert replies into the paid Launch Audit</p></div>
+  </div>
+  <div class="callout reveal"><span class="mono">Singapore window</span><p style="color:#C9D0E6;margin-top:10px">Use the Jan/Feb 2027 event and December CEO meetings to collect names, not pitch. Follow up two weeks later with a teardown of their product — studio kept separate from the employer role.</p></div>
+</div></section>
+
+<!-- CONTENT -->
+<section id="content"><div class="wrap">
+  <span class="mono">08 — Content playbook</span>
+  <h2>His face. His desk.<br><span class="serif ice">Four posts a week.</span></h2>
+  <p class="lead">Grow through Ratneshwar's LinkedIn, with the SwiftStream page reposting. Founders buy from people; a payments PMM title makes every post credible.</p>
+  <div class="grid4" style="margin-top:28px">
+    <div class="card reveal"><span class="tag on">40%</span><h3 style="margin-top:12px">Launch Teardowns</h3><p>Before/after critiques of real fintech homepages, onboarding and pricing.</p></div>
+    <div class="card reveal"><span class="tag">25%</span><h3 style="margin-top:12px">The PMM Desk</h3><p>Frameworks from the day job: messaging houses, launch checklists.</p></div>
+    <div class="card reveal"><span class="tag">20%</span><h3 style="margin-top:12px">Built in the Stream</h3><p>Studio work in progress, case studies, client wins.</p></div>
+    <div class="card reveal"><span class="tag">15%</span><h3 style="margin-top:12px">Pit Wall</h3><p>F1, marathons, Real Madrid, cooking — always tied to a business lesson.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card reveal"><span class="tag">Formats</span><p style="color:#C9D0E6">Carousels (8–10 slides) · 45–60 s talking-head reels in blue rim light · public Loom teardowns · monthly newsletter “The Stream” · X threads for Web3</p></div>
+    <div class="card reveal"><span class="tag">Hooks</span><p style="color:#C9D0E6">“I'm a PMM at a payments company. Here's what I'd fix on your homepage.”<br>“Your product is ready. Your story isn't.”<br>“Founders explain the rail. Customers buy the destination.”</p></div>
+  </div>
+  <h3 style="margin-top:44px">30-day starter calendar</h3>
+  <div class="cal">
+    <div class="h"></div><div class="h">Mon</div><div class="h">Wed</div><div class="h">Fri</div><div class="h">Sat</div>
+    <div class="c w">W1</div><div class="c"><i>Founder</i>Why SwiftStream exists</div><div class="c"><i>Carousel</i>The Stream Method</div><div class="c"><i>Teardown #1</i>Indian payments startup</div><div class="c"><i>Pit Wall</i>F1 pit stop = launch day</div>
+    <div class="c w">W2</div><div class="c"><i>PMM Desk</i>Messaging house template</div><div class="c"><i>Reel</i>“Stop explaining the tech”</div><div class="c"><i>Teardown #2</i>Web3 wallet</div><div class="c"><i>Built</i>Rail S logo process</div>
+    <div class="c w">W3</div><div class="c"><i>Carousel</i>7 fintech homepage mistakes</div><div class="c"><i>Reel</i>Trust signals that convert</div><div class="c"><i>Teardown #3</i>Singapore fintech</div><div class="c"><i>Pit Wall</i>Marathon vs. roadmap pacing</div>
+    <div class="c w">W4</div><div class="c"><i>Newsletter</i>One launch, decoded</div><div class="c"><i>Case study</i>First audit client</div><div class="c"><i>Teardown #4</i>UAE fintech</div><div class="c"><i>Offer</i>5 free audit slots</div>
+  </div>
+  <p style="color:var(--muted);margin-top:16px;font-size:14px">Post 8:30–9:30 am IST · reply to every comment within an hour · every teardown ends “Want one for your product? DM AUDIT” · Beyond Branding batch-produces a month of templates in one sitting.</p>
+</div></section>
+
+<!-- ROAD -->
+<section id="road"><div class="wrap">
+  <span class="mono">09 — 90-day roadmap</span>
+  <h2>3 paying clients.<br><span class="serif ice">1 retainer.</span></h2>
+  <div class="road">
+    <div class="p reveal"><div class="dot">1</div><h3>Build the brand</h3><span class="wk">WEEKS 1–3</span><p>Rail S logo, kit, LinkedIn refresh, one-page site, credentials deck, templates.</p><div class="m">Brand live by week 3</div></div>
+    <div class="p reveal"><div class="dot">2</div><h3>Prove the thinking</h3><span class="wk">WEEKS 4–7</span><p>8 teardowns, Stream Method carousel, newsletter #1, 5 free audits.</p><div class="m">1,500 followers · 20 audit requests</div></div>
+    <div class="p reveal"><div class="dot">3</div><h3>Convert</h3><span class="wk">WEEKS 8–10</span><p>Paid audits, first Positioning Sprint, Singapore follow-ups.</p><div class="m">3 paid deals</div></div>
+    <div class="p reveal"><div class="dot">4</div><h3>Systemise</h3><span class="wk">WEEKS 11–13</span><p>2 case studies, retainer offer, referral loop with Beyond Branding.</p><div class="m">1 retainer at $2.5K+/mo</div></div>
+  </div>
+  <div class="callout reveal"><span class="mono">Weekly scoreboard · every Sunday in Beyond HQ</span><p style="color:#C9D0E6;margin-top:10px">Posts published · DMs sent · audits delivered · calls booked · revenue.</p></div>
+</div></section>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
+  <span>Beyond HQ · SwiftStream Studio audit · Prepared by Beyond Branding</span>
+  <a href="../" style="color:var(--muted)">← Back to HQ</a>
+</div></footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.prompt .copy').forEach(b=>b.addEventListener('click',()=>{
+  const t=b.closest('.prompt').querySelector('pre').innerText;
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1600)}).catch(()=>{const r=document.createRange();r.selectNodeContents(b.closest('.prompt').querySelector('pre'));const s=getSelection();s.removeAllRanges();s.addRange(r)});
+}));
+</script>
+</body>
+</html>
