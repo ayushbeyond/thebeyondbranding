@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuskay Brand Identity</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="A brand identity book for a skincare brand: logo lockups and colourways, an animated logo you can replay, a custom type system with licensed and free fonts, a day and dusk colour palette, photography rules and social post templates. Ivory editorial pages with lavender and gold, like a studio brand guidelines site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&family=Big+Shoulders+Display:wght@300;400&display=swap">
+<style>
+/* VOICE  calm, precise brand book from a studio: generous air, exact specimens
+   IDEA   a printed brand guidelines folio for Nuskay, each spread one decision
+   PICTURE the living logo, drawing itself on an ivory stage
+   COLOUR ivory ground, espresso ink, ritual gold, lavender mist, sky rinse
+   TYPE   Instrument Serif display + Hanken Grotesk text + Big Shoulders for the signature line
+   LAYOUT laptop: wide stage then two-column spreads; phone: one column, specimens stacked */
+:root{color-scheme:light;--bg:#F6F2EC;--paper:#FFFDF9;--ink:#221A14;--mut:#6B6158;--gold:#BB8B35;--goldd:#8A6422;--lav:#E6DCF1;--lavd:#6E5A98;--sky:#9FB3C0;--clay:#A2806A;--sand:#E1C6A3;--esp:#2B1D14;--line:#E3D9CC;--pad:max(5vw,18px);--r:24px}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(44px,5.6vw,92px)}
+h2 i,h1 i{color:var(--lavd)}
+.band{padding:clamp(64px,9vw,140px) var(--pad);max-width:1600px;margin-inline:auto}
+.lead{font-size:19px;color:var(--mut);max-width:620px;margin:20px 0 0}
+.k{font-size:13px;color:var(--mut);margin:0 0 14px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,2.4vw,32px)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,2.4vw,32px)}
+.ph{border-radius:var(--r);overflow:hidden;background:var(--line)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);font:500 15px "Hanken Grotesk",Arial,sans-serif;cursor:pointer}
+.btn.g{background:transparent;color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--lavd);outline-offset:3px}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px var(--pad);background:rgba(246,242,236,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .mini{width:110px}
+.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.toc a{flex:none;text-decoration:none;font-size:14px;padding:8px 14px;border-radius:99px}
+.toc a:hover{background:rgba(34,26,20,.07)}
+@media(max-width:760px){.toc{display:none}}
+</style>
+<div class="top"><div class="mini" id="miniLogo"></div><nav class="toc" aria-label="Sections"><a href="#idea">Idea</a><a href="#logo">Logo</a><a href="#motion">Motion</a><a href="#type">Type</a><a href="#colour">Colour</a><a href="#photo">Photography</a><a href="#social">Social</a></nav><span class="k" style="margin:0">Brand book · v1 · Dec 2026</span></div>
+
+<style>
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center;padding-top:clamp(40px,6vw,80px)}
+.stage h1{font-size:clamp(56px,7.6vw,128px);line-height:.92}
+.live{background:var(--paper);border:1px solid var(--line);border-radius:32px;aspect-ratio:5/4;display:grid;place-items:center;position:relative;padding:12%}
+.live .lg{width:100%}
+.live .ctl{position:absolute;left:16px;right:16px;bottom:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.swatchbtns{display:flex;gap:6px}
+.swatchbtns button{width:34px;height:34px;border-radius:50%;border:2px solid var(--paper);box-shadow:0 0 0 1px var(--line);cursor:pointer}
+@media(max-width:860px){.stage{grid-template-columns:1fr}}
+</style>
+<header class="band stage">
+  <div>
+    <p class="k">Nuskay Skincare · Brand identity by Beyond Branding</p>
+    <h1>Warm skin, <i>cool science.</i></h1>
+    <p class="lead">An identity built from what already works on Nuskay’s Instagram: golden-hour Indian skin and quiet lavender studio light. The logo stays exactly as it is. Everything around it gets a system.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:28px"><a class="btn" href="#motion">See the logo move</a><a class="btn g" href="#type">Type system</a></div>
+  </div>
+  <div class="live" id="stage1"><div class="lg" id="heroLogo"></div><div class="ctl"><button class="btn g" id="replay1" style="min-height:40px">↻ Replay</button><span class="k" style="margin:0">Live logo motion · 2.4s</span></div></div>
+</header>
+
+<style>
+.idea{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(32px,4vw,56px)}
+.mood{border-radius:28px;overflow:hidden;position:relative;min-height:520px;display:grid}
+.mood .imgs{display:grid;grid-template-columns:1.2fr 1fr;gap:6px;height:100%}
+.mood .imgs img{width:100%;height:100%;object-fit:cover}
+.mood .cap{position:absolute;left:16px;right:16px;bottom:16px;border-radius:20px;padding:18px 20px;background:rgba(255,253,249,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.8)}
+.mood .cap h3{font-size:34px}
+.mood .cap p{margin:6px 0 0;color:var(--mut);font-size:15px}
+.dots{display:flex;gap:6px;margin-top:12px}.dots i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.08)}
+@media(max-width:860px){.idea{grid-template-columns:1fr}.mood{min-height:440px}}
+</style>
+<section class="band" id="idea">
+  <p class="k">01 · The idea</p>
+  <h2>Two lights, <i>one ritual</i></h2>
+  <p class="lead">Nuskay’s best posts fall into two moods. We keep both and give each a job: <b>Dusk</b> for people and routine, <b>Day</b> for product and science. Gold ties them together.</p>
+  <div class="idea">
+    <div class="mood"><div class="imgs"><img src="../a/sink.jpg" alt="Woman rinsing her face at a warm-lit basin"><img src="../a/spf-face.jpg" alt="Sunscreen held to the cheek in warm light"></div><div class="cap"><h3>Dusk · the human side</h3><p>Golden hour, terracotta bathrooms, real Indian skin, foam and water. Used for routines, reels and community.</p><div class="dots"><i style="background:#2B1D14"></i><i style="background:#A2806A"></i><i style="background:#E1C6A3"></i><i style="background:#BB8B35"></i></div></div></div>
+    <div class="mood"><div class="imgs"><img src="../a/cleanser-duo.jpg" alt="Two cleanser bottles on white"><img src="../a/lilac.jpg" alt="Woman applying sunscreen on a lilac backdrop"></div><div class="cap"><h3>Day · the science side</h3><p>Lavender mist, sky-rinse blue, clean studio light. Used for packshots, ingredients, launches and the website.</p><div class="dots"><i style="background:#F6F2EC"></i><i style="background:#E6DCF1"></i><i style="background:#9FB3C0"></i><i style="background:#6E5A98"></i></div></div></div>
+  </div>
+</section>
+
+<style>
+.lockups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:clamp(32px,4vw,56px)}
+.lk{border-radius:22px;aspect-ratio:4/3;display:grid;place-items:center;padding:14%;position:relative;border:1px solid var(--line)}
+.lk .tag{position:absolute;left:16px;bottom:12px;font-size:13px}
+.lk>div{width:100%}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:20px}
+.rules h3{font-size:28px;margin-bottom:6px}
+.rules p{margin:0;color:var(--mut);font-size:15px}
+.clear{position:relative;padding:22px;border:1.5px dashed var(--lavd);border-radius:12px;margin:10px 0 16px}
+@media(max-width:860px){.lockups,.rules{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.lockups,.rules{grid-template-columns:1fr}}
+</style>
+<section class="band" id="logo">
+  <p class="k">02 · Logo</p>
+  <h2>The mark stays. <i>The system grows.</i></h2>
+  <p class="lead">We kept the original knot and wordmark untouched, and traced them into clean vectors so they stay sharp at any size and can move. Three lockups, three grounds.</p>
+  <div class="lockups">
+    <div class="lk" style="background:var(--paper)"><div data-logo="full" data-c="#BB8B35"></div><span class="tag" style="color:var(--mut)">Primary · gold on ivory</span></div>
+    <div class="lk" style="background:var(--esp);border-color:var(--esp)"><div data-logo="full" data-c="#E9D3A6"></div><span class="tag" style="color:#CDBFAE">Reverse · champagne on espresso</span></div>
+    <div class="lk" style="background:var(--lav);border-color:var(--lav)"><div data-logo="full" data-c="#3B2E52"></div><span class="tag" style="color:#4E4168">Day · aubergine on lavender</span></div>
+    <div class="lk" style="background:var(--paper)"><div data-logo="sym" data-c="#BB8B35" style="width:46%"></div><span class="tag" style="color:var(--mut)">Symbol · avatars, seals, loaders</span></div>
+    <div class="lk" style="background:#E1C6A3;border-color:#E1C6A3"><div data-logo="word" data-c="#2B1D14"></div><span class="tag" style="color:#5A4330">Wordmark · pack fronts, footers</span></div>
+    <div class="lk" style="background:var(--sky);border-color:var(--sky)"><div data-logo="sym" data-c="#FFFDF9" style="width:46%"></div><span class="tag" style="color:#22343F">Symbol · ivory on sky rinse</span></div>
+  </div>
+  <div class="rules">
+    <div class="card"><h3>Clear space</h3><div class="clear"><div data-logo="full" data-c="#BB8B35"></div></div><p>Keep one knot-loop width free on every side.</p></div>
+    <div class="card"><h3>Minimum size</h3><p style="margin-bottom:14px">Full lockup 110px wide on screen, 30 mm in print. Below that, use the symbol alone (24px / 8 mm).</p><div style="display:flex;gap:20px;align-items:end"><div data-logo="full" data-c="#BB8B35" style="width:110px"></div><div data-logo="sym" data-c="#BB8B35" style="width:24px"></div></div></div>
+    <div class="card"><h3>Don’t</h3><p>Redraw, stretch, outline or recolour the knot outside the palette. Don’t set it in gradients or metallic effects, or place it on busy photos without a glass panel behind it.</p></div>
+  </div>
+</section>
+
+<style>
+.mo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);margin-top:clamp(32px,4vw,56px);align-items:stretch}
+.mstage{background:var(--esp);border-radius:32px;display:grid;place-items:center;padding:12%;min-height:460px;position:relative}
+.mstage .lg{width:100%}
+.mstage .btn{position:absolute;left:18px;bottom:18px;background:var(--paper);color:var(--ink);border-color:var(--paper);min-height:42px}
+.beats{display:flex;flex-direction:column;gap:12px}
+.beat{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:16px 18px;background:var(--paper);border:1px solid var(--line);border-radius:18px}
+.beat b{font-size:14px;white-space:nowrap;color:var(--goldd)}
+.beat h3{font-size:26px}
+.beat p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.uses .card p{margin:4px 0 0;font-size:15px;color:var(--mut)}
+.uses .card h3{font-size:26px}
+@media(max-width:900px){.mo{grid-template-columns:1fr}.uses{grid-template-columns:1fr}}
+</style>
+<section class="band" id="motion">
+  <p class="k">03 · Logo motion</p>
+  <h2>The knot <i>unfolds</i></h2>
+  <p class="lead">Four loops turn in from a quarter rotation and draw themselves, like hands joining in a ritual. Letters rise and fill, the line settles last. Calm, never bouncy.</p>
+  <div class="mo">
+    <div class="mstage"><div class="lg" id="motionLogo"></div><button class="btn" id="replay2">↻ Replay</button></div>
+    <div class="beats">
+      <div class="beat"><b>0.0–1.5s</b><div><h3>Loops unfold</h3><p>Each loop rotates from −90° and scales from 55%, its outline drawing before the gold fills in. 110 ms apart.</p></div></div>
+      <div class="beat"><b>0.55–1.6s</b><div><h3>Letters rise</h3><p>N-U-S-K-A-Y trace and lift 14px into place, 85 ms apart.</p></div></div>
+      <div class="beat"><b>1.25–2.35s</b><div><h3>Line settles</h3><p>“Our rituals define us” eases from a wide, soft blur into its tracking.</p></div></div>
+      <div class="beat"><b>1.25–1.95s</b><div><h3>The seed</h3><p>The small centre leaf pops last, the full stop of the motion.</p></div></div>
+    </div>
+  </div>
+  <div class="uses">
+    <div class="card"><h3>Website intro</h3><p>Plays once per visit over ivory, then wipes up to the hero. Tap to skip.</p></div>
+    <div class="card"><h3>Reel end card</h3><p>Last 2.5 seconds of every Beyond Motion film, on espresso or lavender.</p></div>
+    <div class="card"><h3>Loader &amp; seal</h3><p>Symbol only, loops slowly at 24–64px for loading and order-confirmed states.</p></div>
+  </div>
+</section>
+
+<style>
+.tsys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:clamp(32px,4vw,56px)}
+.face{display:flex;flex-direction:column;gap:10px}
+.face .spec{font-size:clamp(72px,8vw,128px);line-height:1;margin:6px 0 4px}
+.face table{width:100%;border-collapse:collapse;font-size:14px;margin-top:auto}
+.face td{padding:8px 0;border-top:1px solid var(--line);vertical-align:top}
+.face td:first-child{color:var(--mut);width:42%}
+.sig{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:300;letter-spacing:.06em;text-transform:uppercase}
+.glyphs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:20px}
+.glyphs div{aspect-ratio:3/4;background:var(--paper);border:1px solid var(--line);border-radius:16px;display:grid;place-items:center;padding:22% 18%}
+.glyphs svg{width:100%;height:100%}
+.scale{margin-top:20px}
+.scale .row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line)}
+.scale .row span{font-size:13px;color:var(--mut);white-space:nowrap}
+.scale .row p{margin:0;overflow-wrap:anywhere}
+@media(max-width:900px){.tsys{grid-template-columns:1fr}.glyphs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="band" id="type">
+  <p class="k">04 · Typography</p>
+  <h2>A custom-feeling <i>type system</i></h2>
+  <p class="lead">Three voices: an editorial serif for feeling, a clean grotesk for clarity, and a signature line cut from the logo’s own letters. Each has a licensed premium choice for the final brand and a free stand-in we use in the website prototype today.</p>
+  <div class="tsys">
+    <div class="card face"><p class="k" style="margin:0">Display · feeling</p><p class="spec" style="font-family:'Instrument Serif',Georgia,serif">Aa <i style="color:var(--lavd)">Rr</i></p><h3 style="font-size:30px">Our rituals define us.</h3>
+      <table><tr><td>Licensed pick</td><td>Canela (Commercial Type) or Saol Display (Schick Toikka)</td></tr><tr><td>Free stand-in</td><td>Instrument Serif</td></tr><tr><td>Use</td><td>Headlines, pull quotes, italic for one emotional word</td></tr></table></div>
+    <div class="card face"><p class="k" style="margin:0">Text · clarity</p><p class="spec" style="font-family:'Hanken Grotesk',Arial,sans-serif;font-weight:500;letter-spacing:-.04em">Aa 50</p><p style="margin:0;font-size:17px">Encapsulated salicylic acid with Vitamin E for a fresh, clean feel.</p>
+      <table><tr><td>Licensed pick</td><td>Neue Montreal (Pangram Pangram) or Suisse Int’l (Swiss Typefaces)</td></tr><tr><td>Free stand-in</td><td>Hanken Grotesk</td></tr><tr><td>Use</td><td>Body, UI, prices, ingredient lists, legal</td></tr></table></div>
+    <div class="card face"><p class="k" style="margin:0">Signature · Nuskay Line</p><p class="spec sig" style="font-size:clamp(56px,6vw,100px)">NUSKAY</p><p class="sig" style="margin:0;font-size:24px">PA 50++++ · Pore refining</p>
+      <table><tr><td>Plan</td><td>Custom display caps drawn from the logo wordmark: monoline, tall, rounded ends, the S-seed</td></tr><tr><td>Free stand-in</td><td>Big Shoulders Display Light</td></tr><tr><td>Use</td><td>Product names on pack, badges, short labels only</td></tr></table></div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h3 style="font-size:30px">Nuskay Line · the seed alphabet</h3>
+    <p style="margin:6px 0 0;color:var(--mut)">The six letters already drawn in the logo set the rules for the full custom typeface: 1 : 4.2 width to height, single stroke weight, round terminals, a split S with its centre seed. We extend these to A–Z, numerals and ++++ for SPF badges (a 2–3 week custom type job).</p>
+    <div class="glyphs" id="glyphs"></div>
+  </div>
+  <div class="card scale">
+    <h3 style="font-size:30px">Type scale · web</h3>
+    <div class="row"><span>Display 120</span><p style="font:400 clamp(48px,7vw,120px)/1 'Instrument Serif',Georgia,serif;letter-spacing:-.03em">Real rituals.</p></div>
+    <div class="row"><span>H2 64</span><p style="font:400 clamp(36px,4.4vw,64px)/1.05 'Instrument Serif',Georgia,serif">A little foam, a lot of fresh</p></div>
+    <div class="row"><span>H3 32</span><p style="font:400 32px/1.1 'Instrument Serif',Georgia,serif">Supershield Sunscreen</p></div>
+    <div class="row"><span>Body 17</span><p style="font-size:17px">Make Supershield your final skincare step before makeup. Cloudy skies? Keep your sunscreen plans.</p></div>
+    <div class="row"><span>Label 13</span><p style="font-size:13px;color:var(--mut)">Morning ritual · 2 steps · ₹799</p></div>
+  </div>
+</section>
+
+<style>
+.pal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px)}
+.sw{border-radius:22px;min-height:230px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;border:1px solid rgba(0,0,0,.05)}
+.sw h3{font-size:28px}
+.sw p{margin:0;font-size:14px;opacity:.85}
+.sw code{font:600 14px "Hanken Grotesk",Arial,sans-serif}
+.ratio{display:flex;height:56px;border-radius:16px;overflow:hidden;margin-top:20px;border:1px solid var(--line)}
+.ratio div{display:grid;place-items:center;font-size:13px;font-weight:600}
+@media(max-width:900px){.pal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="colour">
+  <p class="k">05 · Colour</p>
+  <h2>Sampled from <i>their own feed</i></h2>
+  <p class="lead">Every colour comes from Nuskay’s photos and packaging: the logo gold, the lilac set, the tiled bathroom wall, sand and skin. Mostly ivory, a little lavender, gold as a signature only.</p>
+  <div class="pal">
+    <div class="sw" style="background:#F6F2EC"><code>#F6F2EC</code><h3>Ivory Ritual</h3><p>Grounds, pages, packaging white</p></div>
+    <div class="sw" style="background:#E6DCF1"><code>#E6DCF1</code><h3>Lavender Mist</h3><p>From the cleanser label and lilac set</p></div>
+    <div class="sw" style="background:#9FB3C0"><code>#9FB3C0</code><h3>Sky Rinse</h3><p>From the tiled wall in the foam post</p></div>
+    <div class="sw" style="background:#6E5A98;color:#FFFDF9"><code>#6E5A98</code><h3>Deep Lavender</h3><p>Accent text, links, italic words</p></div>
+    <div class="sw" style="background:#BB8B35;color:#221A14"><code>#BB8B35</code><h3>Ritual Gold</h3><p>Exact logo gold. Logo and seals only</p></div>
+    <div class="sw" style="background:#E1C6A3"><code>#E1C6A3</code><h3>Golden Sand</h3><p>Texture, stone, warm panels</p></div>
+    <div class="sw" style="background:#A2806A;color:#FFFDF9"><code>#A2806A</code><h3>Dusk Clay</h3><p>Skin tones, warm reels, backgrounds</p></div>
+    <div class="sw" style="background:#2B1D14;color:#F6F2EC"><code>#2B1D14</code><h3>Espresso</h3><p>Text, reverse grounds, end cards</p></div>
+  </div>
+  <div class="ratio" aria-label="Colour balance: ivory 55%, lavender 15%, sky 8%, sand 8%, espresso 10%, gold 4%"><div style="flex:55;background:#F6F2EC">Ivory 55%</div><div style="flex:15;background:#E6DCF1">Lavender 15%</div><div style="flex:8;background:#9FB3C0">8%</div><div style="flex:8;background:#E1C6A3">8%</div><div style="flex:10;background:#2B1D14;color:#F6F2EC">10%</div><div style="flex:4;background:#BB8B35"></div></div>
+</section>
+
+<style>
+.ptiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,56px)}
+.ptile .ph{aspect-ratio:4/5}
+.ptile h3{font-size:26px;margin-top:12px}
+.ptile p{margin:2px 0 0;font-size:15px;color:var(--mut)}
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.dd ul{margin:8px 0 0;padding-left:18px;color:var(--mut)}
+.dd li{margin-bottom:6px}
+@media(max-width:900px){.ptiles{grid-template-columns:repeat(2,minmax(0,1fr))}.dd{grid-template-columns:1fr}}
+</style>
+<section class="band" id="photo">
+  <p class="k">06 · Photography</p>
+  <h2>Real skin, <i>real light</i></h2>
+  <p class="lead">Four shot types cover the whole calendar. All from what Nuskay already shoots well, now with one set of rules.</p>
+  <div class="ptiles">
+    <div class="ptile"><div class="ph"><img src="../a/foam-face.jpg" alt="Foam cleanse close-up"></div><h3>The ritual</h3><p>Hands, foam, water. Mid-routine, never posed.</p></div>
+    <div class="ptile"><div class="ph"><img src="../a/cleanser-stone.jpg" alt="Cleanser on stone"></div><h3>The object</h3><p>Exact packshot on stone, sand or lavender. Real label, always.</p></div>
+    <div class="ptile"><div class="ph"><img src="../a/texture.jpg" alt="Golden texture"></div><h3>The texture</h3><p>Macro foam, drops and swatches for ingredient stories.</p></div>
+    <div class="ptile"><div class="ph"><img src="../a/lake-girl.jpg" alt="Woman by the lake"></div><h3>The day out</h3><p>Sun, travel, bag moments for Supershield.</p></div>
+  </div>
+  <div class="dd">
+    <div class="card"><h3 style="font-size:28px">Do</h3><ul><li>Natural skin texture, Indian skin tones, no heavy retouch</li><li>Soft window or golden-hour light</li><li>Keep 40% calm space for type</li><li>Show the product in use, in hand</li></ul></div>
+    <div class="card"><h3 style="font-size:28px">Don’t</h3><ul><li>Bake long text into photos; type lives in the layout</li><li>Neon yellow headlines or bold sticker graphics</li><li>Generated faces or redrawn packaging</li><li>More than one filter look per grid</li></ul></div>
+  </div>
+</section>
+
+<style>
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:clamp(32px,4vw,56px)}
+.post{aspect-ratio:4/5;border-radius:20px;overflow:hidden;position:relative;color:#FFFDF9}
+.post img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.post .sym{position:absolute;top:18px;left:18px;width:34px}
+.post .sh{position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(to top,rgba(30,20,14,.72),rgba(30,20,14,0))}
+.post .tx{position:absolute;left:22px;right:22px;bottom:22px}
+.post h3{font-size:clamp(30px,3vw,44px);line-height:1}
+.post .sig{font-size:22px}
+.post.ing{background:#E6DCF1;color:#2B1D14}
+.post.ing .pk{position:absolute;right:-6%;bottom:-4%;width:66%;border-radius:18px;transform:rotate(6deg);box-shadow:0 24px 50px rgba(60,40,80,.25)}
+.post.ing .tx{top:22px;bottom:auto;right:40%}
+.post .chip{position:absolute;left:18px;bottom:18px;right:18px;border-radius:16px;padding:12px 14px;background:rgba(255,253,249,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#2B1D14;font-size:14px}
+.ptag{font-size:14px;color:var(--mut);margin-top:10px}
+@media(max-width:900px){.posts{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.posts{grid-template-columns:1fr}}
+</style>
+<section class="band" id="social">
+  <p class="k">07 · Social system</p>
+  <h2>Three posts, <i>one grid</i></h2>
+  <p class="lead">A repeatable rhythm for @nuskay_skincare: Ritual, Ingredient, Real skin. Same type, same symbol corner, so the grid reads as one brand.</p>
+  <div class="posts">
+    <div><div class="post"><img class="bg" src="../a/sink.jpg" alt="Woman at a basin"><div class="sym" data-logo="sym" data-c="#FFFDF9"></div><div class="sh"></div><div class="tx"><p class="sig" style="margin:0 0 6px">Evening ritual</p><h3>Cleanse away <i style="color:#E6DCF1">the day.</i></h3></div></div><p class="ptag">Ritual · Dusk light · photo + one serif line</p></div>
+    <div><div class="post ing"><img class="pk" src="../a/cleanser-duo.jpg" alt="Cleanser bottles"><div class="sym" data-logo="sym" data-c="#6E5A98"></div><div class="tx" style="top:70px"><p class="sig" style="margin:0 0 10px;color:#6E5A98">Inside the cleanser</p><h3 style="color:#2B1D14">Salicylic acid, <i style="color:#6E5A98">encapsulated.</i></h3><p style="margin:10px 0 0;font-size:14px;color:#4A3E5E">Helps unclog pores and refine texture.</p></div></div><p class="ptag">Ingredient · Day palette · packshot + fact</p></div>
+    <div><div class="post"><img class="bg" src="../a/lake-face.jpg" alt="Woman with sunscreen by the lake"><div class="sym" data-logo="sym" data-c="#FFFDF9"></div><div class="chip"><b>Real skin</b> · Supershield by the lake · @nuskay_skincare</div></div><p class="ptag">Real skin · community repost with glass credit</p></div>
+  </div>
+</section>
+
+<style>
+.end{background:var(--esp);color:#F6F2EC;text-align:left}
+.end .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(24px,4vw,64px);align-items:center}
+.end h2 i{color:#E6DCF1}
+.end p{color:#CDBFAE}
+.end .lg{width:100%;max-width:440px;justify-self:end}
+.bbf{position:fixed;left:16px;bottom:16px;z-index:80;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;border-radius:999px;font-size:13px;color:#1A1A1A;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.9);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 16px 40px rgba(30,20,20,.14);transition:transform .4s}
+.bbf b{font-weight:700;letter-spacing:-.02em}.bbf b i{font-style:normal;color:#D7192A}
+.bbf a{background:#161616;color:#F8F7F7;border-radius:999px;padding:8px 14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.bbf button{width:28px;height:28px;border-radius:50%;border:0;background:rgba(0,0,0,.06);cursor:pointer}
+@media(max-width:520px){.bbf .t{display:none}}
+@media(max-width:860px){.end .in{grid-template-columns:1fr}.end .lg{justify-self:start}}
+</style>
+<footer class="end"><div class="band in">
+  <div><h2>Next: <i>roll it out.</i></h2><p class="lead" style="color:#CDBFAE">Website build on Shopify, a 12-post launch grid, pack-front refresh with Nuskay Line, and the logo end card on every reel.</p><p style="margin-top:28px;font-size:14px">Prepared by Beyond Branding · ayush@thebeyondbranding.com · WhatsApp +1 (910) 830-1588</p></div>
+  <div class="lg" id="endLogo"></div>
+</div></footer>
+
+<script src="../a/logo.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+if(window.NuskayLogo){
+  NuskayLogo($('#miniLogo'),{});
+  NuskayLogo($('#heroLogo'),{animate:true,delay:300});
+  NuskayLogo($('#motionLogo'),{color:'#E9D3A6'});
+  NuskayLogo($('#endLogo'),{color:'#E9D3A6'});
+  $('#replay1').addEventListener('click',()=>NuskayLogo.play($('#heroLogo'),{}));
+  $('#replay2').addEventListener('click',()=>NuskayLogo.play($('#motionLogo'),{}));
+  // play the motion stage when it scrolls into view
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){NuskayLogo.play($('#motionLogo'),{delay:200});io.unobserve(e.target);}}),{threshold:.5});
+  io.observe($('#motionLogo'));
+  // lockups: full / symbol / wordmark crops of the same vector
+  const VB={full:'0 0 336 104',sym:'0 0 102 102',word:'116 0 222 76'};
+  document.querySelectorAll('[data-logo]').forEach(el=>{
+    NuskayLogo(el,{color:el.dataset.c}).then(svg=>{const t=el.dataset.logo;svg.setAttribute('viewBox',VB[t]);
+      if(t==='sym'){svg.querySelector('.nk-word').remove();svg.querySelector('.nk-tag').remove();}
+      if(t==='word'){svg.querySelector('.nk-sym').remove();svg.querySelector('.nk-tag').remove();}
+      svg.setAttribute('aria-label',t==='sym'?'Nuskay symbol':t==='word'?'Nuskay wordmark':'Nuskay logo');});
+  });
+  // seed alphabet: each logo letter in its own cell
+  const tmp=document.createElement('div');NuskayLogo(tmp,{color:'#221A14'}).then(svg=>{document.body.appendChild(tmp);tmp.style.cssText='position:absolute;visibility:hidden;width:400px';
+    const g=$('#glyphs');svg.querySelectorAll('.nk-word path').forEach(p=>{const b=p.getBBox();const d=p.getAttribute('d');
+      const cell=document.createElement('div');cell.innerHTML=`<svg viewBox="${b.x-2} ${b.y-2} ${b.width+4} ${b.height+4}" aria-hidden="true"><path d="${d}" fill="#221A14" fill-rule="evenodd"/></svg>`;g.appendChild(cell);});
+    tmp.remove();});
+}
+}
+</script>
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Nuskay Skincare" data-offer="Nuskay brand identity, ready to roll out." data-note="Logo motion, type system, colour &amp; social · Ayush, Beyond Branding" data-sector="skincare" data-proposal="https://claude.ai/artifact/MCjnPgzM7cAyhSz2F3EtWi" data-logos="marriott,radisson,dubai-media-office,esperti,soul-av,aiolec,wazirx,wemasy"></script>
+</body>
+</html>

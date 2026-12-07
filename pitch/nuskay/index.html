@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuskay Ritual Edit</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="A premium concept homepage for a skincare brand, with smooth scrolling, a video hero, a giant serif wordmark and a sideways ritual scroller. Visitors browse a cleanser and a sunscreen, add them to a bag and see real community photos. Ivory and lavender editorial look in the style of a high-end studio template.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="a/hero-poster.jpg">
+<style>
+/* VOICE  calm, assured, caring: an editorial apothecary, not a pharmacy
+   IDEA   a printed ritual journal: ivory pages, oversized serif, real people from the feed
+   PICTURE the real Nuskay campaign film framed like a cover, then a giant cropped wordmark
+   COLOUR ivory ground, espresso ink, packaging lavender, champagne gold for small marks
+   TYPE   Instrument Serif display + Hanken Grotesk text (stand-ins for Canela + Neue Montreal)
+   LAYOUT laptop: type left, tall film right; phone: type, film, buttons */
+:root{color-scheme:light;--bg:#F6F2EC;--paper:#FFFDF9;--ink:#221E1A;--mut:#6B635B;--lav:#E6DCF1;--lavd:#6E5A98;--gold:#9C7A41;--line:#E2D9CD;--r:28px;--pad:max(4.5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;overflow-x:clip}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.wrap{padding-inline:var(--pad);max-width:1600px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);font-weight:500;font-size:15px;transition:background .3s,color .3s}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--lavd);outline-offset:3px}
+.glass{background:rgba(255,253,249,.62);border:1px solid rgba(255,255,255,.85);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 18px 50px rgba(40,30,20,.12)}
+.ph{border-radius:var(--r);overflow:hidden;position:relative;background:var(--line)}
+.ph img,.ph video{width:100%;height:100%;object-fit:cover}
+.lbl{font-size:13px;color:var(--mut);letter-spacing:.02em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.ann{background:var(--ink);color:#EFE8DD;font-size:13px;text-align:center;padding:9px 16px}
+.ann b{font-weight:500;color:#fff}
+header{position:sticky;top:0;z-index:50;padding:14px var(--pad);display:flex;align-items:center;justify-content:space-between;gap:16px;transition:transform .4s}
+header.hide{transform:translateY(-110%)}
+.logo img{height:44px;width:auto}
+nav.pill{display:flex;gap:4px;padding:6px;border-radius:999px}
+nav.pill a{padding:10px 18px;border-radius:999px;font-size:14px;transition:background .25s}
+nav.pill a:hover{background:rgba(34,30,26,.07)}
+.hright{display:flex;gap:10px;align-items:center}
+.bag{min-height:48px;padding:0 20px;border-radius:999px;border:0;background:var(--ink);color:var(--paper);font-size:14px;font-weight:500}
+.bag span{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:99px;background:var(--lav);color:var(--ink);margin-left:8px;font-size:12px}
+.menu{display:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--paper)}
+@media(max-width:900px){nav.pill{display:none}.menu{display:grid;place-items:center}#hlogo{width:124px!important}}
+.drawer{position:fixed;inset:0;z-index:60;background:var(--bg);padding:90px var(--pad) 40px;display:none;flex-direction:column;gap:6px}
+.drawer.open{display:flex}
+.drawer a{font-family:"Instrument Serif",Georgia,serif;font-size:48px;line-height:1.15;border-bottom:1px solid var(--line);padding:8px 0}
+.drawer .x{position:absolute;top:18px;right:var(--pad);width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--paper);font-size:22px}
+</style>
+<style>
+.intro{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:clip-path 1s cubic-bezier(.8,0,.2,1)}
+.intro.out{clip-path:inset(0 0 100% 0)}
+.intro{animation:introOut .01s 6s forwards}@keyframes introOut{to{visibility:hidden;pointer-events:none}}
+.intro .lg{width:min(70vw,520px)}
+.intro small{position:absolute;bottom:32px;left:0;right:0;text-align:center;font-size:13px;color:var(--mut)}
+.bbf{position:fixed;left:16px;bottom:16px;z-index:80;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;border-radius:999px;font-size:13px;color:#1A1A1A;font-family:"Hanken Grotesk",Arial,sans-serif;transition:transform .4s}
+.bbf b{font-weight:700;letter-spacing:-.02em}.bbf b i{font-style:normal;color:#D7192A}
+.bbf a{background:#161616;color:#F8F7F7;border-radius:999px;padding:8px 14px;font-weight:600;white-space:nowrap}
+.bbf button{width:28px;height:28px;border-radius:50%;border:0;background:rgba(0,0,0,.06);font-size:14px;line-height:1}
+@media(max-width:520px){.bbf .t{display:none}}
+</style>
+<noscript><style>.intro{display:none}</style></noscript><div class="intro" id="intro" aria-hidden="true"><div class="lg" id="introLogo"></div><small>Tap to skip</small></div>
+<div class="ann">Newly launched: <b>Pore Refining Cleanser</b> and <b>Supershield Sunscreen PA 50++++</b></div>
+<header id="hdr">
+  <a class="logo" href="#top" aria-label="Nuskay home"><span id="hlogo" style="display:block;width:150px"><img src="a/logo-gold.png" alt="Nuskay — Our rituals define us" width="150"></span></a>
+  <nav class="pill glass" aria-label="Main">
+    <a href="#shop">Shop</a><a href="#rituals">Rituals</a><a href="#story">Our story</a><a href="#community">Community</a>
+  </nav>
+  <div class="hright">
+    <button class="bag mag" id="bagBtn" aria-live="polite">Bag<span id="bagN">0</span></button>
+    <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+  </div>
+</header>
+<div class="drawer" id="drawer"><button class="x" id="menuX" aria-label="Close menu">×</button>
+  <a href="#shop">Shop</a><a href="#rituals">Rituals</a><a href="#story">Our story</a><a href="#community">Community</a></div>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:end;padding-top:clamp(20px,4vw,48px);padding-bottom:clamp(40px,6vw,90px)}
+.hero h1{font-size:clamp(64px,10.4vw,176px);line-height:.88;letter-spacing:-.035em}
+.hero h1 i{font-style:italic;color:var(--lavd)}
+.hero .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero .line>span{display:block}
+.sub{max-width:460px;font-size:18px;color:var(--mut);margin:28px 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.press{display:flex;align-items:center;gap:14px;margin-top:42px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--mut);max-width:520px}
+.press a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.film{aspect-ratio:4/5;max-height:82vh;width:100%;justify-self:end}
+.film video{transform:scale(1.08)}
+.chip{position:absolute;left:16px;right:16px;bottom:16px;border-radius:20px;padding:14px 16px;display:flex;align-items:center;gap:14px}
+.chip img{width:56px;height:56px;border-radius:12px;object-fit:cover}
+.chip b{display:block;font-weight:500;font-size:15px;line-height:1.3}
+.chip small{color:var(--mut);font-size:13px}
+.chip .go{margin-left:auto;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;border:0;flex:none}
+.float{position:absolute;width:clamp(120px,12vw,190px);aspect-ratio:3/4;left:calc(-1*clamp(60px,7vw,110px));top:12%;border:6px solid var(--paper);box-shadow:0 20px 50px rgba(40,30,20,.18);border-radius:22px}
+.filmwrap{position:relative}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.film{aspect-ratio:4/5;max-height:none}.float{display:none}.press{margin-top:28px}}
+</style>
+<main id="top">
+<section class="hero wrap">
+  <div>
+    <p class="lbl" style="margin:0 0 22px">Nuskay Skincare · Science-led, nature-made</p>
+    <h1 aria-label="Our rituals define us."><span class="line"><span>Our rituals</span></span><span class="line"><span><i>define</i> us.</span></span></h1>
+    <p class="sub">Thoughtful skincare for the rituals that make you, you. A cleanse you look forward to, protection you never skip.</p>
+    <div class="ctas"><a class="btn mag" href="#shop">Shop the rituals <span aria-hidden="true">→</span></a><a class="btn ghost mag" href="#story">Our story</a></div>
+    <div class="press">As featured in <a href="https://www.lifestyleasia.com/ind/beauty-grooming/skincare/lsa-discovery-nuskay-skincare/">Lifestyle Asia India</a></div>
+  </div>
+  <div class="filmwrap">
+    <div class="ph float" data-speed="-0.12"><img src="a/cleanser-hand.jpg" alt="Woman holding the Nuskay Pore Refining Cleanser near her face"></div>
+    <div class="ph film" id="film">
+      <video autoplay muted loop playsinline poster="a/hero-poster.jpg" aria-label="Nuskay Supershield Sunscreen campaign film by a lake"><source src="a/hero.mp4" type="video/mp4"></video>
+      <div class="chip glass"><img src="a/spf-shadow.jpg" alt=""><div><b>Supershield Sunscreen</b><small>PA 50++++ · ₹799</small></div><button class="go add" data-p="Supershield Sunscreen" aria-label="Add Supershield Sunscreen to bag">+</button></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.marq{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:var(--paper)}
+.mtrack{display:flex;width:max-content;animation:mq 36s linear infinite}
+.mtrack span{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(40px,6vw,92px);font-style:italic;font-weight:400;white-space:nowrap;padding-right:.5em;line-height:1.1}
+.mtrack em{font-style:normal;color:var(--gold);font-size:.5em;vertical-align:middle;padding-right:.9em}
+@keyframes mq{to{transform:translateX(-50%)}}
+.js .mtrack{animation:none}
+</style>
+<div class="marq" aria-hidden="true"><div class="mtrack" id="mq">
+  <span>Cleanse <em>✦</em> Protect <em>✦</em> Glow <em>✦</em> Repeat <em>✦</em></span><span>Cleanse <em>✦</em> Protect <em>✦</em> Glow <em>✦</em> Repeat <em>✦</em></span>
+</div></div>
+
+<style>
+.story{display:grid;grid-template-columns:minmax(0,.35fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);padding-block:clamp(80px,12vw,180px)}
+.story .say{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(34px,4.4vw,72px);line-height:1.08;letter-spacing:-.015em;margin:0;font-weight:400}
+.story .say .w{transition:none}
+.storyrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,3vw,40px);margin-top:clamp(48px,6vw,90px);align-items:end}
+.storyrow .ph{aspect-ratio:4/5}
+.storyrow .wide{aspect-ratio:16/10}
+.storyrow p{color:var(--mut);max-width:460px;margin:18px 0 0}
+@media(max-width:900px){.story{grid-template-columns:1fr}.storyrow{grid-template-columns:1fr}}
+</style>
+<section class="story wrap" id="story">
+  <p class="lbl">Our story</p>
+  <div>
+    <p class="say" id="say">Nuskay was born from a love of skincare and a simple belief: the best of nature and science belong in one ritual. Pure, effective and made to be repeated, every single day.</p>
+    <div class="storyrow">
+      <div class="ph"><img data-speed="0.08" src="a/mortar.jpg" alt="Botanical oil poured into a stone mortar" style="height:115%"></div>
+      <div><div class="ph wide"><img data-speed="0.08" src="a/sink.jpg" alt="Woman rinsing her face at a basin with the Nuskay cleanser beside her" style="height:115%"></div>
+      <p>Our founder set out to build a brand that stands for purity, efficacy and sustainability. Every formula starts with that promise, and every routine is a small moment that is entirely yours.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.shop{padding-bottom:clamp(80px,10vw,150px)}
+.shead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,56px)}
+.shead h2{font-size:clamp(44px,6vw,104px)}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.7fr);gap:clamp(14px,2vw,28px)}
+.card{display:flex;flex-direction:column;gap:16px}
+.card .ph{aspect-ratio:4/5;background:var(--paper)}
+.card .ph img{position:absolute;inset:0;transition:opacity .6s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card .ph .b{opacity:0}
+.card:hover .ph .b{opacity:1}
+.card:hover .ph img{transform:scale(1.04)}
+.tag{position:absolute;top:16px;left:16px;z-index:2;font-size:13px;padding:7px 14px;border-radius:99px}
+.crow{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.crow h3{font-size:clamp(28px,2.4vw,38px)}
+.crow p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.price{font-size:18px;font-weight:500;white-space:nowrap}
+.add.btn{width:100%;justify-content:center}
+.more{background:var(--lav);border-radius:var(--r);padding:clamp(22px,2.4vw,34px);display:flex;flex-direction:column;gap:6px}
+.more h3{font-size:34px;margin-bottom:12px}
+.more a{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid rgba(34,30,26,.14);font-size:15px}
+.more a span{white-space:nowrap;font-weight:500}
+.more a s{color:var(--mut);font-weight:400;margin-right:6px}
+.more .btn{margin-top:auto}
+.note{font-size:13px;color:var(--mut);margin-top:18px}
+@media(max-width:1000px){.pgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.more{grid-column:1/-1}}
+@media(max-width:600px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section class="shop wrap" id="shop">
+  <div class="shead"><h2>Newly <i>launched</i></h2><p class="lbl" style="max-width:340px;margin:0">Two essentials for an everyday ritual: a gentle foaming cleanse and a daily shield.</p></div>
+  <div class="pgrid">
+    <article class="card">
+      <div class="ph"><span class="tag glass">Cleanse</span><img class="a" src="a/cleanser-stone.jpg" alt="Nuskay Pore Refining Cleanser on warm stone"><img class="b" src="a/foam.jpg" alt=""></div>
+      <div class="crow"><div><h3>Pore Refining Cleanser</h3><p>Encapsulated salicylic acid + Vitamin E</p></div><span class="price">₹799</span></div>
+      <button class="btn add mag" data-p="Pore Refining Cleanser">Add to bag</button>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="tag glass">Protect</span><img class="a" src="a/spf-shadow.jpg" alt="Nuskay Supershield Sunscreen standing in soft light"><img class="b" src="a/spf-shoulder.jpg" alt=""></div>
+      <div class="crow"><div><h3>Supershield Sunscreen</h3><p>PA 50++++ · UVA/UVB · anti-pollution</p></div><span class="price">₹799</span></div>
+      <button class="btn add mag" data-p="Supershield Sunscreen">Add to bag</button>
+    </article>
+    <aside class="more">
+      <h3>The full collection</h3>
+      <a href="#shop">Illuminating Face Elixir <span>₹2,100</span></a>
+      <a href="#shop">Golden Dew Concentrate <span><s>₹2,500</s>₹1,875</span></a>
+      <a href="#shop">Starlight Glow Restorer <span>₹2,100</span></a>
+      <a href="#shop">Hampers by Nuskay <span>Gift</span></a>
+      <a class="btn" href="#shop" style="margin-top:22px;justify-content:center">View all products</a>
+    </aside>
+  </div>
+  <p class="note">Concept prototype. Prices shown as listed on nuskay.in; live prices come from Shopify at build.</p>
+</section>
+
+<style>
+.mark{position:relative;min-height:clamp(440px,52vw,960px);display:grid;align-items:center;padding-block:clamp(40px,6vw,90px);overflow:hidden;background:var(--paper);border-block:1px solid var(--line)}
+.word{display:flex;justify-content:space-between;font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(110px,27vw,520px);line-height:.8;letter-spacing:-.05em;padding-inline:var(--pad);color:var(--ink);user-select:none}
+.word span{display:block}
+.markimg{position:absolute;left:50%;top:50%;width:clamp(200px,24vw,380px);aspect-ratio:3/4;transform:translate(-50%,-50%);z-index:2;border:8px solid var(--paper);box-shadow:0 30px 70px rgba(40,30,20,.22)}
+.mchip{position:absolute;z-index:3;left:calc(50% + clamp(90px,10vw,170px));bottom:clamp(30px,6vw,90px);border-radius:20px;padding:16px 18px;width:min(300px,70vw)}
+.mchip b{display:block;font-weight:500}
+.mchip small{color:var(--mut);font-size:14px}
+@media(max-width:700px){.mark{min-height:560px;align-items:start;padding-top:48px}.mchip{left:16px;right:16px;bottom:20px;width:auto}.markimg{width:52vw;top:46%}}
+</style>
+<section class="mark" aria-label="Nuskay">
+  <div class="word" aria-hidden="true"><span id="wl">nus</span><span id="wr">kay</span></div>
+  <div class="ph markimg"><img src="a/foam-face.jpg" alt="Woman smiling with cleanser foam on her face"></div>
+  <div class="mchip glass"><b>A little foam. A lot of fresh.</b><small>Pump onto damp skin, massage, rinse. Foam. Cleanse. Refresh.</small></div>
+</section>
+
+<style>
+.rit{padding-block:clamp(80px,10vw,140px) clamp(60px,8vw,100px);overflow:hidden}
+.rhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.rhead h2{font-size:clamp(44px,6vw,104px)}
+.rnav{display:flex;gap:10px}
+.rnav button{width:52px;height:52px;border-radius:50%;border:1px solid var(--ink);background:transparent;font-size:18px}
+.rtrack{display:flex;gap:clamp(14px,2vw,28px);padding-inline:var(--pad);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.rtrack::-webkit-scrollbar{display:none}
+.panel{flex:0 0 clamp(280px,34vw,520px);scroll-snap-align:start;display:flex;flex-direction:column;gap:18px}
+.panel .ph{aspect-ratio:4/5}
+.panel .ph img{height:100%}
+.panel .t{display:flex;gap:14px;align-items:baseline}
+.panel .t span{font-size:13px;color:var(--gold);font-weight:600;white-space:nowrap}
+.panel h3{font-size:clamp(30px,2.6vw,42px)}
+.panel p{color:var(--mut);margin:0;max-width:420px}
+.endcard{flex:0 0 clamp(280px,30vw,440px);scroll-snap-align:start;background:var(--ink);color:var(--paper);border-radius:var(--r);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;min-height:420px}
+.endcard h3{font-size:clamp(36px,3.4vw,56px)}
+.endcard .btn{background:var(--paper);color:var(--ink);border-color:var(--paper);align-self:flex-start}
+.pinned .rtrack{overflow:visible;scroll-snap-type:none}
+.pinned .rnav{display:none}
+</style>
+<section class="rit" id="rituals">
+  <div class="rhead wrap"><h2>A ritual in <i>four moments</i></h2><div class="rnav"><button id="rPrev" aria-label="Previous">←</button><button id="rNext" aria-label="Next">→</button></div></div>
+  <div class="rtrack" id="rtrack">
+    <article class="panel"><div class="ph"><img src="a/foam-face.jpg" alt="Cleanser lather on a smiling face"></div><div class="t"><span>Morning</span><h3>Cleanse</h3></div><p>Hair tied back, tap running. A gentle foam lifts away dirt and excess oil for a fresh, clean feel.</p></article>
+    <article class="panel"><div class="ph"><img src="a/spf-face.jpg" alt="Supershield Sunscreen held against the cheek"></div><div class="t"><span>Morning</span><h3>Protect</h3></div><p>Make Supershield your final skincare step before makeup. Cloudy skies? Keep your sunscreen plans.</p></article>
+    <article class="panel"><div class="ph"><img src="a/lake-girl.jpg" alt="Woman in a pink dress by the lake"></div><div class="t"><span>Midday</span><h3>Carry</h3></div><p>A spot in your bag, a step in your routine. Nuskay, wherever the day takes you.</p></article>
+    <article class="panel"><div class="ph"><img src="a/candle.jpg" alt="Cleanser beside a lit candle and lavender scrunchie"></div><div class="t"><span>Evening</span><h3>Unwind</h3></div><p>Cleanse away the day. Some rituals are worth repeating, and this one is entirely yours.</p></article>
+    <div class="endcard"><h3>Build your ritual</h3><div><p style="color:#CFC6BA;margin:0 0 22px">Start with the two essentials and add as you go.</p><a class="btn mag" href="#shop">Shop the duo →</a></div></div>
+  </div>
+</section>
+
+<style>
+.inside{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);padding-bottom:clamp(80px,10vw,150px);align-items:stretch}
+.inside .ph{min-height:520px}
+.inside h2{font-size:clamp(44px,5vw,88px);margin-bottom:clamp(24px,3vw,40px)}
+.ing{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.ing div{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:24px}
+.ing small{font-size:13px;color:var(--lavd);font-weight:600}
+.ing h3{font-size:30px;margin:8px 0}
+.ing p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:900px){.inside{grid-template-columns:1fr}.inside .ph{min-height:360px}}
+@media(max-width:520px){.ing{grid-template-columns:1fr}}
+</style>
+<section class="inside wrap" id="inside">
+  <div class="ph"><img data-speed="0.1" src="a/texture.jpg" alt="Clear golden texture on sand-coloured stone" style="height:120%"></div>
+  <div>
+    <h2>What’s <i>inside</i></h2>
+    <div class="ing">
+      <div><small>Cleanser</small><h3>Encapsulated salicylic acid</h3><p>Helps unclog pores and refine skin texture, released gently as you cleanse.</p></div>
+      <div><small>Cleanser</small><h3>Vitamin E</h3><p>Known for its antioxidant properties; nourishes and supports the skin barrier.</p></div>
+      <div><small>Sunscreen</small><h3>PA 50++++ UVA/UVB</h3><p>Broad daily protection with anti-pollution care, made to wear every day.</p></div>
+      <div><small>Sunscreen</small><h3>Hyaluronic acid + licorice</h3><p>Added to the Supershield formula alongside its sun filters.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.comm{background:var(--ink);color:var(--paper);padding-block:clamp(80px,10vw,150px)}
+.comm h2{font-size:clamp(48px,7vw,124px);max-width:1200px}
+.comm h2 i{color:#C9B8E6}
+.comm .lbl{color:#B8AFA3}
+.cgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,20px);margin-top:clamp(36px,5vw,70px)}
+.cgrid .ph{aspect-ratio:9/14;background:#38322c}
+.cgrid .ph:nth-child(even){transform:translateY(clamp(20px,4vw,60px))}
+.cfoot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:clamp(60px,8vw,110px)}
+.cfoot .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.cfoot .btn:hover{background:transparent;color:var(--paper)}
+@media(max-width:800px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="comm" id="community">
+  <div class="wrap">
+    <p class="lbl">From our community</p>
+    <h2>Real skin. Real people. <i>Real rituals.</i></h2>
+    <div class="cgrid">
+      <div class="ph"><video autoplay muted loop playsinline aria-label="Applying Supershield Sunscreen"><source src="a/lilac.mp4" type="video/mp4"></video></div>
+      <div class="ph"><img src="a/lake-face.jpg" alt="Woman holding the sunscreen by the lake"></div>
+      <div class="ph"><video autoplay muted loop playsinline aria-label="Evening cleanse routine"><source src="a/cleanse.mp4" type="video/mp4"></video></div>
+      <div class="ph"><img src="a/pump.jpg" alt="Sunscreen pumped onto fingertips among leaves"></div>
+    </div>
+    <div class="cfoot"><p class="serif" style="font-size:clamp(26px,2.4vw,36px);margin:0;max-width:640px">Everyday rituals, real experiences, and a community that glows together.</p><a class="btn mag" href="https://www.instagram.com/nuskay_skincare/">Follow @nuskay_skincare →</a></div>
+  </div>
+</section>
+
+<style>
+.close{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);padding-block:clamp(80px,10vw,150px);align-items:center}
+.close h2{font-size:clamp(48px,6.4vw,112px)}
+.close form{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.close input{flex:1 1 240px;min-height:52px;border-radius:999px;border:1px solid var(--ink);background:var(--paper);padding:0 22px;font:16px "Hanken Grotesk",Arial,sans-serif;color:var(--ink)}
+.close .ph{aspect-ratio:16/11}
+#msg{font-size:14px;color:var(--lavd);min-height:22px;margin:12px 0 0}
+footer{border-top:1px solid var(--line);padding-block:48px 28px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
+.fgrid h4{font-size:13px;color:var(--mut);font-weight:500;margin:0 0 12px}
+.fgrid a,.fgrid p{display:block;font-size:15px;margin:0 0 8px;overflow-wrap:anywhere}
+.fbase{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:40px;font-size:13px;color:var(--mut)}
+@media(max-width:900px){.close{grid-template-columns:1fr}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="close wrap">
+  <div>
+    <h2>Join the <i>ritual</i></h2>
+    <p class="sub" style="margin-bottom:0">Early access to launches, gentle skincare notes and member-only offers. No noise, unsubscribe anytime.</p>
+    <form id="nl"><label for="em" class="lbl" style="position:absolute;left:-9999px">Email address</label><input id="em" type="email" required placeholder="Your email address"><button class="btn mag" type="submit">Subscribe</button></form>
+    <p id="msg" role="status"></p>
+  </div>
+  <div class="ph"><img data-speed="0.08" src="a/cleanser-duo.jpg" alt="Two Nuskay Pore Refining Cleanser bottles" style="height:115%"></div>
+</section>
+</main>
+
+<footer class="wrap">
+  <div class="fgrid">
+    <div><img src="a/logo-gold.png" alt="Nuskay" style="height:56px;width:auto;margin-bottom:16px"><p style="color:var(--mut);max-width:320px">Science-led, nature-made skincare for the rituals that define us.</p></div>
+    <div><h4>Shop</h4><a href="#shop">Cleansers</a><a href="#shop">Sun care</a><a href="#shop">Face oils</a><a href="#shop">Hampers</a></div>
+    <div><h4>Nuskay</h4><a href="#story">Our story</a><a href="#rituals">Rituals</a><a href="#community">Community</a><a href="https://www.lifestyleasia.com/ind/beauty-grooming/skincare/lsa-discovery-nuskay-skincare/">Press</a></div>
+    <div><h4>Care</h4><p>nuskayskincare@gmail.com</p><a href="https://www.instagram.com/nuskay_skincare/">Instagram</a><a href="#top">Privacy policy</a><a href="#top">Refund policy</a></div>
+  </div>
+  <div class="fbase"><span>© Nuskay Skincare</span><span>Website concept by Beyond Branding · thebeyondbranding.com</span></div>
+</footer>
+
+<style>
+.toast{visibility:hidden;position:fixed;left:50%;bottom:80px;transform:translate(-50%,140%);z-index:70;border-radius:999px;padding:12px 14px 12px 22px;display:flex;gap:14px;align-items:center;font-size:15px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+.toast a{background:var(--ink);color:var(--paper);border-radius:999px;padding:9px 16px;font-size:14px}
+</style>
+<div class="toast glass" id="toast" role="status"><span id="tmsg">Added to bag</span><a href="#shop">View bag</a></div>
+
+<script src="a/logo.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(pointer: fine)').matches;
+
+// bag + toast
+let n=0,tt;const bagN=$('#bagN'),toast=$('#toast'),tmsg=$('#tmsg');
+$$('.add').forEach(b=>b.addEventListener('click',()=>{n++;bagN.textContent=n;tmsg.textContent=(b.dataset.p||'Item')+' added to bag';toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2600);}));
+$('#bagBtn').addEventListener('click',()=>{tmsg.textContent=n?`${n} item${n>1?'s':''} in your bag`:'Your bag is empty';toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2200);});
+// newsletter
+$('#nl').addEventListener('submit',e=>{e.preventDefault();$('#msg').textContent='Thank you. This concept doesn’t send email yet; at build it connects to Shopify customer marketing.';e.target.reset();});
+// menu
+const dr=$('#drawer');$('#menuBtn').addEventListener('click',()=>dr.classList.add('open'));$('#menuX').addEventListener('click',()=>dr.classList.remove('open'));dr.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>dr.classList.remove('open')));
+// ritual arrows (native scroller)
+const rt=$('#rtrack');const step=d=>{const p=rt.querySelector('.panel');rt.scrollBy({left:d*(p.offsetWidth+24),behavior:'smooth'});};
+$('#rPrev').addEventListener('click',()=>step(-1));$('#rNext').addEventListener('click',()=>step(1));
+rt.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);});rt.tabIndex=0;
+
+
+// logo motion intro + header logo
+const intro=$('#intro');let seen=false;try{seen=sessionStorage.getItem('nkIntro')==='1'}catch(e){}
+if(window.NuskayLogo){NuskayLogo($('#hlogo'),{});}
+const endIntro=()=>{if(!intro||intro.classList.contains('out'))return;intro.classList.add('out');setTimeout(()=>intro.remove(),1100);try{sessionStorage.setItem('nkIntro','1')}catch(e){};window.dispatchEvent(new Event('nk:intro'));};
+if(intro){if(reduce||seen||!window.NuskayLogo){intro.remove();}else{intro.addEventListener('click',endIntro);NuskayLogo($('#introLogo'),{animate:true,delay:150}).then(()=>setTimeout(endIntro,450));setTimeout(endIntro,4200);}}
+
+// split manifesto into words
+const say=$('#say');say.innerHTML=say.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
+
+if(!reduce && window.gsap && window.ScrollTrigger){
+  document.documentElement.classList.add('js');
+  gsap.registerPlugin(ScrollTrigger);
+  let lenis=null;
+  if(window.Lenis){
+    lenis=new Lenis({duration:1.15,easing:t=>Math.min(1,1.001-Math.pow(2,-10*t)),smoothWheel:true});
+    lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+    $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');const el=id.length>1?$(id):document.body;if(el){e.preventDefault();lenis.scrollTo(el,{offset:-80});}}));
+  }
+  // header hide on scroll down
+  let last=0;const hdr=$('#hdr');
+  const onS=y=>{hdr.classList.toggle('hide',y>last&&y>200);last=y;};
+  lenis?lenis.on('scroll',e=>onS(e.scroll)):addEventListener('scroll',()=>onS(scrollY));
+
+  // hero intro (after logo intro if it runs)
+  const heroIn=()=>{gsap.from('.hero .line>span',{yPercent:110,duration:1.3,ease:'expo.out',stagger:.12,delay:.1});
+  gsap.from(['.hero .sub','.hero .ctas','.hero .press','.hero .lbl'],{y:24,opacity:0,duration:1,ease:'power3.out',stagger:.08,delay:.45});
+  gsap.from('#film',{clipPath:'inset(18% 12% 18% 12% round 28px)',duration:1.6,ease:'expo.out',delay:.2});};
+  document.getElementById('intro')?addEventListener('nk:intro',heroIn,{once:true}):heroIn();
+  gsap.to('#film video',{scale:1,yPercent:6,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+  // marquee driven by scroll velocity
+  const mq=gsap.to('#mq',{xPercent:-50,repeat:-1,duration:36,ease:'none'});
+  if(lenis)lenis.on('scroll',e=>{const v=e.velocity||0;gsap.to(mq,{timeScale:(v<0?-1:1)*(1+Math.min(Math.abs(v),40)/6),duration:.3,overwrite:true});gsap.to(mq,{timeScale:v<0?-1:1,duration:1.2,delay:.3});});
+
+  // manifesto word fill
+  gsap.fromTo('#say .w',{opacity:.16},{opacity:1,stagger:.06,ease:'none',scrollTrigger:{trigger:'#say',start:'top 78%',end:'bottom 40%',scrub:true}});
+
+  // parallax images
+  $$('[data-speed]').forEach(el=>{const s=parseFloat(el.dataset.speed);gsap.fromTo(el,{yPercent:-s*100},{yPercent:s*100,ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top bottom',end:'bottom top',scrub:true}});});
+
+  // wordmark split + image rise
+  gsap.fromTo('#wl',{x:'6vw'},{x:'-4vw',ease:'none',scrollTrigger:{trigger:'.mark',start:'top bottom',end:'bottom top',scrub:true}});
+  gsap.fromTo('#wr',{x:'-6vw'},{x:'4vw',ease:'none',scrollTrigger:{trigger:'.mark',start:'top bottom',end:'bottom top',scrub:true}});
+  gsap.fromTo('.markimg',{xPercent:-50,rotate:-4,yPercent:-38},{xPercent:-50,rotate:3,yPercent:-62,ease:'none',scrollTrigger:{trigger:'.mark',start:'top bottom',end:'bottom top',scrub:true}});
+
+  // reveals
+  $$('.shead,.card,.more,.rhead,.inside .ing>div,.cgrid .ph,.close>div,.storyrow>div').forEach(el=>gsap.from(el,{y:50,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}}));
+  gsap.from('.comm h2',{y:60,opacity:0,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:'.comm',start:'top 75%',once:true}});
+
+  // pinned horizontal ritual on desktop
+  ScrollTrigger.matchMedia({'(min-width: 1000px)':()=>{
+    const sec=$('#rituals');sec.classList.add('pinned');
+    const dist=()=>rt.scrollWidth-innerWidth;
+    const tw=gsap.to(rt,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:sec,start:'top top',end:()=>'+='+dist(),pin:true,scrub:1,invalidateOnRefresh:true}});
+    rt.querySelectorAll('.panel .ph img').forEach(img=>gsap.fromTo(img,{scale:1.18},{scale:1,ease:'none',scrollTrigger:{trigger:img,containerAnimation:tw,start:'left right',end:'right left',scrub:true}}));
+    return()=>sec.classList.remove('pinned');
+  }});
+
+  // magnetic buttons
+  if(fine)$$('.mag').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.22,y:(e.clientY-r.top-r.height/2)*.3,duration:.4,ease:'power3.out'});});b.addEventListener('mouseleave',()=>gsap.to(b,{x:0,y:0,duration:.7,ease:'elastic.out(1,.4)'}));});
+
+  addEventListener('load',()=>ScrollTrigger.refresh());
+}
+}
+</script>
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Nuskay Skincare" data-offer="Like this? Let’s make Nuskay’s new website real." data-note="Website, product visuals &amp; Beyond Motion film · Ayush, Beyond Branding" data-sector="skincare" data-proposal="https://claude.ai/artifact/MCjnPgzM7cAyhSz2F3EtWi" data-logos="marriott,radisson,dubai-media-office,esperti,soul-av,aiolec,wazirx,wemasy"></script>
+</body>
+</html>

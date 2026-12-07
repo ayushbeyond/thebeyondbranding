@@ -8,6 +8,7 @@
  *     data-note="For a limited number of hospitality projects · Enquire for details"
  *     data-sector="hospitality"></script>
  *
+ *   Optional: data-proposal="https://…" adds a "View proposal" button (kept on phones).
  * Every data-* attribute is optional. The bar is fixed to the bottom, adds matching
  * bottom padding to <body>, collapses to one line on phones, and can be minimised.
  */
@@ -25,6 +26,8 @@
   var work = BASE + '/portfolio.html?' + utm;
   var msg = 'Hi Ayush, I saw the concept you made' + (client ? ' for ' + client : '') + '. I would like to talk about it.';
   var talk = 'https://wa.me/' + wa + '?text=' + encodeURIComponent(msg);
+  var ASSETS = (d.assets || (BASE + '/assets/')).replace(/\/?$/, '/');
+  var proposal = d.proposal || '';
   var logos = (d.logos || 'marriott,radisson,dubai-media-office,esperti,soul-av,aiolec,wazirx,wemasy').split(',');
   var names = { 'marriott': 'Marriott', 'radisson': 'Radisson', 'dubai-media-office': 'Government of Dubai Media Office', 'esperti': 'ESPERTI', 'soul-av': 'Soul AV', 'aiolec': 'Aiolec', 'wazirx': 'WazirX', 'wemasy': 'Wemasy' };
 
@@ -55,9 +58,10 @@
     '.bbbar.min + .bbbar-tab{display:block}' +
     '@media(max-width:1100px){.bbbar-in{grid-template-columns:auto minmax(0,1fr) auto}.bbbar-logos{display:none}}' +
     '@media(max-width:680px){.bbbar{padding-top:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}.bbbar-in{grid-template-columns:minmax(0,1fr) auto;gap:10px}.bbbar-brand small,.bbbar-brand b,.bbbar-copy span,.bbbar-act .bbbar-a1{display:none}.bbbar-brand{display:none}.bbbar-copy b{font-size:14px;white-space:normal}.bbbar-act a{min-height:38px;padding:0 14px}}' +
+    '@media(max-width:680px){.bbbar .bbbar-act .bbbar-a1.p{display:inline-flex}}' +
     '@media(prefers-reduced-motion:reduce){.bbbar-trk{animation:none}.bbbar{transition:none}}';
 
-  function img(k) { var t = k === 'dubai-media-office' || k === 'radisson'; return '<img class="' + (t ? 't' : '') + '" src="' + BASE + '/assets/client-' + k + '.svg" alt="' + (names[k] || k) + '" loading="lazy">'; }
+  function img(k) { var t = k === 'dubai-media-office' || k === 'radisson'; return '<img class="' + (t ? 't' : '') + '" src="' + ASSETS + 'client-' + k + '.svg" alt="' + (names[k] || k) + '" loading="lazy">'; }
   var row = logos.map(img).join('');
 
   function mount() {
@@ -69,7 +73,7 @@
         '<a class="bbbar-brand" href="' + BASE + '/?' + utm + '" target="_blank" rel="noopener"><span class="bbbar-mark">BB</span><span><b>Beyond Branding</b><small>' + (client ? 'Concept for ' + client : 'Design concept') + '</small></span></a>' +
         '<div class="bbbar-copy"><b>' + offer + '</b><span>' + note + '</span></div>' +
         '<div class="bbbar-logos" aria-label="Selected clients"><span class="bbbar-lbl">Trusted by</span><div class="bbbar-trk">' + row + row + '</div></div>' +
-        '<div class="bbbar-act"><a class="bbbar-a1" href="' + work + '" target="_blank" rel="noopener">Explore our work</a><a class="bbbar-a2" href="' + talk + '" target="_blank" rel="noopener">Let’s talk</a><button class="bbbar-x" type="button" aria-label="Minimise">×</button></div>' +
+        '<div class="bbbar-act">' + (proposal ? '<a class="bbbar-a1 p" href="' + proposal + '" target="_blank" rel="noopener">View proposal</a>' : '<a class="bbbar-a1" href="' + work + '" target="_blank" rel="noopener">Explore our work</a>') + '<a class="bbbar-a2" href="' + talk + '" target="_blank" rel="noopener">Let’s talk</a><button class="bbbar-x" type="button" aria-label="Minimise">×</button></div>' +
       '</div>';
     var tab = document.createElement('button');
     tab.className = 'bbbar-tab'; tab.type = 'button'; tab.textContent = 'Beyond Branding';
