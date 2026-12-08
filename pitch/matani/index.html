@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matani Architects — Digital Strategy</title>
+<meta name="claude:search" content="A digital strategy proposal for an architecture practice, covering website redesign direction, real people-led Instagram content, a lead-generation system with Google Search, Meta ads and enquiry qualification, an in-house AI content workflow, a 90-day roadmap and indicative investment. Charcoal, warm stone and orange editorial layout, like an architect's project monograph.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, honest consultant — a studio talking to an architect.
+   IDEA: an architect's project monograph — drawing-sheet title blocks, plates, measured lines.
+   PICTURE: the concept direction board as hero plate; real Instagram work as a contact strip.
+   COLOUR+TYPE: Matani charcoal + warm stone, Matani orange on one thing per screen; Jost + Hanken Grotesk.
+   LAYOUT: full-width bands alternating charcoal / stone, content max 1180px, phone-first stacks. */
+:root{color-scheme:light dark;--bg:light-dark(#f3efe8,#151514);--paper:light-dark(#fbf9f5,#1d1d1b);--ink:light-dark(#1b1b1a,#ece7de);--mute:light-dark(#5f5b55,#a7a198);--line:light-dark(#d9d2c6,#34332f);--char:#1a1a19;--charink:#ece7de;--or:#ee6a24;--or2:light-dark(#c4531a,#f08a4f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Jost,sans-serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:20px;font-weight:600;line-height:1.25}
+p{margin:0 0 1em;max-width:66ch}a{color:var(--or2)}
+.band{padding:clamp(44px,6vw,92px) max(5vw,18px)}.w{max-width:1180px;margin:0 auto}
+.dk{background:var(--char);color:var(--charink);--mute:#a7a198;--line:#34332f;--paper:#222220}
+.lede{font-size:clamp(17px,1.6vw,19px);color:var(--mute)}
+.tag{display:inline-block;font-size:13px;color:var(--mute);border-top:1px solid var(--or);padding-top:8px;margin-bottom:18px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--char) 94%,transparent);backdrop-filter:blur(8px);color:var(--charink)}
+.nav .w{display:flex;align-items:center;gap:22px;padding:12px max(5vw,18px);max-width:none}
+.nav img{height:30px;flex:none}
+.nav .links{display:flex;gap:18px;overflow-x:auto;font-size:14px;scrollbar-width:none;margin-left:auto}
+.nav .links a{color:#cfc9bf;text-decoration:none;flex:none;padding:10px 0}
+.nav .links a:hover{color:#fff}
+@media(max-width:700px){.nav .w{gap:14px}.nav img{height:24px}.nav .links{margin-left:0}}
+</style>
+<nav class="nav"><div class="w">
+<img src="a/logo_dark.png" alt="Matani Architects">
+<div class="links">
+<a href="#audit">Audit</a><a href="#website">Website</a><a href="#content">Content</a><a href="#leads">Leads</a><a href="#ai">AI system</a><a href="#roadmap">90 days</a><a href="#investment">Investment</a><a href="#next">Next steps</a><a href="audit/">Full audit</a>
+</div></div></nav>
+
+<style>
+.hero{background:var(--char);color:var(--charink);padding:clamp(36px,5vw,72px) max(5vw,18px) 0}
+.hero .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end;max-width:1180px;margin:0 auto}
+.hero h1{font-size:clamp(36px,5vw,56px);margin:6px 0 18px}
+.hero .meta{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:14px;color:#a7a198;border-top:1px solid #3a3935;padding-top:16px;margin:26px 0 clamp(28px,4vw,56px)}
+.hero .meta b{color:#ece7de;font-weight:500}
+.plate{position:relative;margin:0}
+.plate img{display:block;width:100%;height:auto;border-radius:6px 6px 0 0;box-shadow:0 -20px 60px rgba(0,0,0,.35)}
+.plate figcaption{font-size:13px;color:#a7a198;padding:10px 0 14px}
+@media(max-width:860px){.hero .g{grid-template-columns:1fr}.hero .meta{margin-bottom:8px}}
+</style>
+<header class="hero"><div class="g">
+<div>
+<span class="tag">Digital strategy for Matani Architects</span>
+<h1>From beautiful architecture to a stronger digital business.</h1>
+<p class="lede" style="color:#bdb7ad">Your work already looks premium on Instagram. This plan makes the rest of your digital presence — website, search, content and enquiry handling — work as hard as the buildings do, and turns attention into qualified project enquiries.</p>
+<div class="meta"><span>Prepared for</span><b>Aarti Matani</b><span>Prepared by</span><b>Ayush · Beyond Branding</b><span>Date</span><b>8 December 2026</b><span>Status</span><b>Draft for discussion</b></div>
+</div>
+<figure class="plate"><img src="a/mockup.jpg" alt="Concept direction board showing a redesigned Matani website on laptop and phone, with three social post designs" width="1400" height="933">
+<figcaption>Concept direction only — an AI mood board to show the feel. The real build uses your actual logo files, your project photography and your team.</figcaption></figure>
+</div></header>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:34px}
+.col{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:clamp(20px,2.4vw,30px)}
+.col ul{margin:12px 0 0;padding-left:1.1em}.col li{margin:0 0 10px}
+.col h3 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:10px;vertical-align:2px}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:34px}
+.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:3px}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="band" id="audit"><div class="w">
+<span class="tag">Where you stand today</span>
+<h2>The work is strong. The website is undercutting it.</h2>
+<p class="lede" style="margin-top:16px">A first-impression review of your Instagram (@mataniarchitectss) and current website. I'll do a full live audit — speed, SEO, tracking — before we lock scope.</p>
+<div class="strip">
+<img src="a/ig1.jpg" alt="Contemporary villa facade with wood and grey cladding"><img src="a/ig2.jpg" alt="Classical white villa with arches"><img src="a/ig3.jpg" alt="Lit multi-storey residence at dusk"><img src="a/ig4.jpg" alt="Two-storey villa with landscaped lawn"><img src="a/ig5.jpg" alt="Living room with gold screen and sofa"><img src="a/ig6.jpg" alt="Entrance foyer with wooden door and lawn">
+</div>
+<div class="cap">From your current Instagram grid — this quality of work is the asset everything else should be built around.</div>
+<div class="two">
+<div class="col"><h3><span class="dot" style="background:#4f9a6a"></span>Keep and build on</h3><ul>
+<li>A clean, consistent grid of residential exteriors and interiors that already reads as premium.</li>
+<li>Useful highlight categories — Site Visits, Interiors, Details, Feedbacks — the start of a content system.</li>
+<li>A distinctive orange architectural monogram. It stays; we refine how it's used, never redraw it.</li>
+<li>A real legacy story (Nanak Matani's legacy) that most competitors can't claim.</li>
+</ul></div>
+<div class="col"><h3><span class="dot" style="background:var(--or)"></span>What's holding enquiries back</h3><ul>
+<li>The website feels template-like next to the Instagram: generic "Turning Architectural Excellence" headline, small service cards, large empty gaps on mobile.</li>
+<li>Projects aren't told as stories — no brief, site, concept, materials or outcome — which is what convinces a serious client.</li>
+<li>The people behind the work are mostly invisible. Clients hire architects, not renders.</li>
+<li>No qualifying enquiry path: one "Contact Us" button, so every lead arrives unfiltered and untracked.</li>
+</ul></div>
+</div>
+</div></section>
+
+<style>
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:34px}
+.four div{background:var(--paper);padding:24px 22px}
+.four b{display:block;font-family:Jost;font-weight:500;font-size:22px;margin-bottom:8px}
+.four p{font-size:15px;color:var(--mute);margin:0}
+.rules{margin-top:30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;font-size:15px}
+.rules div{border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}.rules{grid-template-columns:1fr}}
+@media(max-width:520px){.four{grid-template-columns:1fr}}
+</style>
+<section class="band dk"><div class="w">
+<span class="tag">The strategy</span>
+<h2>One connected system, not four separate jobs.</h2>
+<p class="lede" style="margin-top:16px">A new website alone, or more posts alone, won't move enquiries. The opportunity is linking brand, content, visibility and follow-up so each one feeds the next.</p>
+<div class="four">
+<div><b>Brand experience</b><p>Refine how the existing identity is used. Rebuild the website as an editorial portfolio with real project stories.</p></div>
+<div><b>Content</b><p>Real architects, real sites, completed homes, design decisions and client stories — produced to a higher standard.</p></div>
+<div><b>Visibility</b><p>Google search and Maps presence for people actively looking for an architect, plus smarter social distribution.</p></div>
+<div><b>Lead generation</b><p>A trackable path from discovery to enquiry, qualification, consultation, proposal and project won.</p></div>
+</div>
+<div class="rules">
+<div><b>No inflated promises.</b> I won't quote a fixed lead count or cost-per-lead before we have real campaign data.</div>
+<div><b>Real over generated.</b> AI helps us plan and edit faster; it never replaces your actual projects or people.</div>
+<div><b>Business metrics first.</b> Consultations, site visits and projects won matter more than followers and likes.</div>
+</div>
+</div></section>
+
+<style>
+.ia{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);margin-top:34px;align-items:start}
+.tree{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:22px 24px;font-size:15px}
+.tree ul{list-style:none;margin:0;padding:0}.tree>ul>li{padding:9px 0;border-bottom:1px solid var(--line)}.tree>ul>li:last-child{border:0}
+.tree li li{color:var(--mute);padding:3px 0 0 16px;position:relative}.tree li li::before{content:"";position:absolute;left:2px;top:14px;width:8px;border-top:1px solid var(--or)}
+.seq{counter-reset:s;list-style:none;margin:0;padding:0}
+.seq li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.seq li::before{content:counter(s);font-family:Jost;font-size:15px;color:var(--or2);border:1px solid var(--or);border-radius:50%;width:34px;height:34px;display:grid;place-items:center;grid-row:span 2}
+.seq b{font-weight:600}.seq span{color:var(--mute);font-size:15px}
+.copy{margin-top:30px;background:var(--char);color:var(--charink);border-radius:8px;padding:clamp(22px,3vw,36px)}
+.copy q{display:block;font-family:Jost;font-size:clamp(24px,3vw,34px);line-height:1.15;quotes:none;margin-bottom:8px}
+.copy small{color:#a7a198;font-size:13px}
+@media(max-width:860px){.ia{grid-template-columns:1fr}}
+</style>
+<section class="band" id="website"><div class="w">
+<span class="tag">Website</span>
+<h2>An editorial portfolio that qualifies enquiries.</h2>
+<p class="lede" style="margin-top:16px">The site should show design thinking and project quality before it lists services — closer to an architecture monograph than an agency template. Charcoal and warm stone sections, with orange kept for signature details and calls to action.</p>
+<div class="ia">
+<div class="tree"><h3 style="margin-bottom:10px">Proposed sitemap</h3><ul>
+<li>Home</li>
+<li>Projects<ul><li>Residential</li><li>Interiors</li><li>Landscape</li><li>Commercial (if confirmed)</li></ul></li>
+<li>Studio<ul><li>Legacy &amp; story</li><li>People</li><li>Approach</li></ul></li>
+<li>Services<ul><li>Architecture &amp; planning</li><li>Interior &amp; landscape</li><li>Construction &amp; PM (if offered)</li></ul></li>
+<li>Journal <span style="color:var(--mute)">(phase 2)</span></li>
+<li>Start a project</li>
+</ul></div>
+<div><h3 style="margin-bottom:4px">Homepage, top to bottom</h3><ol class="seq">
+<li><b>Hero</b><span>Full-bleed real completed project, one short positioning line, "Explore projects" and "Discuss your project".</span></li>
+<li><b>Selected work</b><span>Large editorial project cards with name, typology, location and status.</span></li>
+<li><b>Studio</b><span>The legacy story and real portraits of the people behind the practice.</span></li>
+<li><b>Services</b><span>Three or four clear groups instead of a carousel of equal small cards.</span></li>
+<li><b>Featured case study</b><span>One project told fully: brief, site, concept, materials, outcome.</span></li>
+<li><b>Process</b><span>Only the stages Matani actually delivers.</span></li>
+<li><b>Client voices</b><span>Genuine, attributed testimonials with permission.</span></li>
+<li><b>Start a project</b><span>A short qualifying form, with WhatsApp as a second option — tracked.</span></li>
+</ol></div>
+</div>
+<div class="copy"><q>Spaces that shape the way we live.</q><div style="color:#cfc9bf">Architecture shaped by context, craft and clarity.</div><small>Headline direction for discussion — alternative: "Rooted in legacy. Designed for contemporary living."</small></div>
+</div></section>
+
+<style>
+.pillars{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 6px}
+.pillars span{border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:15px;background:var(--paper)}
+.pillars b{color:var(--or);font-weight:600}
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.reel{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column}
+.reel .ph{aspect-ratio:9/12;border-radius:6px;background:linear-gradient(160deg,#2a2926,#121211);color:#ece7de;display:flex;align-items:flex-end;padding:16px;font-family:Jost;font-size:19px;line-height:1.2;margin-bottom:14px;position:relative}
+.reel .ph::after{content:"";position:absolute;top:14px;left:16px;width:26px;border-top:2px solid var(--or)}
+.reel p{font-size:15px;color:var(--mute);margin:6px 0 0}
+.cad{margin-top:30px;width:100%;border-collapse:collapse;font-size:15px;max-width:560px}
+.cad td{padding:10px 0;border-bottom:1px solid var(--line)}.cad td:last-child{text-align:right;font-weight:600;white-space:nowrap}
+@media(max-width:960px){.reels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.reels{grid-template-columns:1fr}.reel .ph{aspect-ratio:16/10}}
+</style>
+<section class="band dk" id="content"><div class="w">
+<span class="tag">Content</span>
+<h2>Keep it real. Make it better produced.</h2>
+<p class="lede" style="margin-top:16px">Your Instagram already works, so we don't replace its character. We raise production quality, hooks and storytelling — and put your architects on camera, in the people-led style you liked from the Arpit Khajuriya reels. (Please send me the exact profile link so I benchmark the right account.)</p>
+<div class="pillars"><span><b>People</b> · architects, team, clients</span><span><b>Projects</b> · reveals, walkthroughs</span><span><b>Process</b> · site visits, drawings, materials</span><span><b>Design education</b> · light, ventilation, planning</span><span><b>Trust</b> · testimonials, project facts</span></div>
+<div class="reels">
+<div class="reel"><div class="ph">"A beautiful home begins long before construction."</div><h3>The story behind a home</h3><p>Architect explains the brief, shows site and sketches, then the finished home.</p></div>
+<div class="reel"><div class="ph">"What you don't see in the final photograph."</div><h3>On site with the architect</h3><p>A real site walk explaining one specific design or execution decision.</p></div>
+<div class="reel"><div class="ph">"Why this room feels different at 4 PM."</div><h3>Designing with light</h3><p>Orientation and openings explained on a real project, filmed at the right hour.</p></div>
+<div class="reel"><div class="ph">"We wanted a home that felt like us."</div><h3>The client perspective</h3><p>A real client conversation, with consent: what they needed, what changed.</p></div>
+</div>
+<table class="cad"><tr><td>Edited reels</td><td>4 / month</td></tr><tr><td>Carousels</td><td>2 / month</td></tr><tr><td>Static project posts</td><td>2 / month</td></tr><tr><td>Story sequences</td><td>8–12 / month</td></tr><tr><td>Content calendar + performance review</td><td>Monthly</td></tr></table>
+<p class="cap" style="color:#a7a198">Starting cadence — we adjust to shoot access, footage and team time.</p>
+</div></section>
+
+<style>
+.fun{margin-top:34px;display:grid;gap:6px}
+.fun .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;align-items:center}
+.fun .bar{background:var(--char);color:#ece7de;border-radius:4px;padding:12px 16px;font-family:Jost;font-size:17px;margin:0 auto;text-align:center}
+.fun .r:nth-child(n+5) .bar{background:var(--or);color:#1a1a19}
+.fun .d{font-size:15px;color:var(--mute)}
+.chan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.chan .col p{font-size:15px;color:var(--mute);margin:8px 0 0}
+.form{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.form ol{margin:10px 0 0;padding-left:1.2em}.form li{margin-bottom:8px}
+.stages{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.stages span{font-size:13px;padding:6px 10px;border-radius:4px;background:var(--paper);border:1px solid var(--line)}
+@media(max-width:760px){.fun .r{grid-template-columns:1fr;gap:4px}.fun .bar{width:100%!important}.chan,.form{grid-template-columns:1fr}}
+</style>
+<section class="band" id="leads"><div class="w">
+<span class="tag">Lead generation</span>
+<h2>Followers aren't demand. Here's how we create enquiries.</h2>
+<p class="lede" style="margin-top:16px">Catch people already searching for an architect, reach people planning a home, let the website build trust, and make enquiring easy — then make sure every lead is followed up.</p>
+<div class="fun" id="fun"></div>
+<div class="chan">
+<div class="col"><h3>Google Search</h3><p>Tight campaigns on searches like "residential architects in Indore", "bungalow architect Indore" or "architects in Dewas", each sent to a matching landing page. Keywords validated with real search data first.</p></div>
+<div class="col"><h3>Instagram &amp; Facebook ads</h3><p>Project walkthroughs, an architect explaining a decision, client stories. We test click-to-WhatsApp against the website form and judge by qualified conversations, not cheap clicks.</p></div>
+<div class="col"><h3>Google Business Profile</h3><p>Consistent name, address and phone, accurate service areas, real project photos, and genuine client reviews — this is how you show up on Maps.</p></div>
+<div class="col"><h3>Referral partners</h3><p>A simple portfolio PDF and introduction pack for brokers, builders, consultants and past clients — often the highest-value leads for an architect.</p></div>
+</div>
+<div class="form">
+<div class="col"><h3>Qualifying enquiry form</h3><ol>
+<li>What are you planning? New home · Interiors · Renovation · Commercial · Other</li>
+<li>Where is the property?</li><li>Plot / built-up size</li><li>Approximate budget (bands set with you)</li><li>When do you want to start?</li><li>Name, phone, preferred contact</li></ol></div>
+<div class="col"><h3>Simple lead tracker</h3><p style="font-size:15px;color:var(--mute);margin:8px 0 0">A shared sheet or low-cost CRM recording source, project type, budget and next follow-up for every lead.</p>
+<div class="stages"><span>New</span><span>Contacted</span><span>Qualified</span><span>Consultation</span><span>Site visit</span><span>Proposal</span><span>Won</span><span>Lost / nurture</span></div>
+<p style="font-size:15px;margin:16px 0 0"><b>One thing only Matani can do:</b> name one person who owns follow-up, with an agreed response time. Ads can't fix unanswered calls.</p></div>
+</div>
+</div></section>
+
+<style>
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.tools .col p{font-size:15px;color:var(--mute);margin:8px 0 0}
+.wk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:28px}
+.wk div{background:var(--paper);padding:18px;font-size:15px}.wk b{display:block;font-family:Jost;font-weight:500;font-size:17px;color:var(--or2);margin-bottom:4px}
+.pr{margin-top:28px;display:grid;gap:14px}
+.pr details{background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.pr summary{cursor:pointer;padding:16px 20px;font-weight:600;min-height:44px;list-style-position:inside}
+.pr .in{padding:0 20px 18px}
+.pr pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:14px;font:14px/1.55 ui-monospace,Menlo,monospace;margin:0 0 10px}
+.cp{font:600 14px "Hanken Grotesk";background:var(--or);color:#1a1a19;border:0;border-radius:6px;padding:10px 16px;min-height:44px;cursor:pointer}
+.cp:focus-visible{outline:2px solid var(--charink);outline-offset:2px}
+.no{margin-top:26px;border-left:2px solid var(--or);padding-left:16px;font-size:15px}
+@media(max-width:860px){.tools{grid-template-columns:1fr}.wk{grid-template-columns:1fr}}
+</style>
+<section class="band dk" id="ai"><div class="w">
+<span class="tag">Your in-house AI system</span>
+<h2>Let your team produce more, without losing the real.</h2>
+<p class="lede" style="margin-top:16px">You mentioned an in-house team. I'll set them up with Claude and ChatGPT as everyday assistants for the slow parts — planning, scripting, writing, replying — so their time goes into filming real projects and talking to clients.</p>
+<div class="tools">
+<div class="col"><h3>Claude — the writer &amp; planner</h3><p>Monthly content calendars, reel scripts and hooks, captions in your brand voice, project case-study write-ups from site notes, and polite enquiry replies.</p></div>
+<div class="col"><h3>ChatGPT — the visual helper</h3><p>Storyboards, shot lists, thumbnail and cover ideas, quick mood boards and image clean-ups for presentations. Never used to fake project photos.</p></div>
+<div class="col"><h3>A shared brand file</h3><p>One document holding Matani's voice, approved claims, project facts and do-nots. Pasted into every chat, so outputs stay consistent and accurate.</p></div>
+</div>
+<div class="wk"><div><b>Monday</b>Plan the week's posts with Claude from the calendar.</div><div><b>Tuesday</b>Shot list per reel; brief the architect on camera.</div><div><b>Shoot day</b>Film on real sites and finished homes.</div><div><b>Edit day</b>Edit, add subtitles, write captions.</div><div><b>Friday</b>Review numbers and enquiries; adjust next week.</div></div>
+<div class="pr">
+<details><summary>Prompt: turn site notes into a reel script</summary><div class="in"><pre id="p1">You are the content writer for Matani Architects, an architecture and interiors practice. Voice: thoughtful, precise, warm, never salesy. Only use facts I give you.
+
+Project notes: [paste project name, location, client brief, one key design decision, materials]
+
+Write a 30–45 second reel script for our architect to say on camera:
+- a hook under 10 words for the first 2 seconds
+- 4–5 short spoken lines explaining the decision in plain language
+- a shot list matching each line (site, drawing, detail, finished space)
+- a closing line inviting people to discuss a similar project
+Then give 3 alternative hooks.</pre><button class="cp" data-t="p1">Copy prompt</button></div></details>
+<details><summary>Prompt: plan a month of content</summary><div class="in"><pre id="p2">Using the Matani brand file above, plan next month's Instagram: 4 reels, 2 carousels, 2 static posts and 10 story ideas.
+Spread them across five pillars: People, Projects, Process, Design education, Trust.
+Projects we can film this month: [list]. Team members available on camera: [list].
+Return a week-by-week table with format, pillar, working title, hook, and what footage we need.</pre><button class="cp" data-t="p2">Copy prompt</button></div></details>
+<details><summary>Prompt: reply to a new enquiry</summary><div class="in"><pre id="p3">Write a short, warm WhatsApp reply from Matani Architects to this new enquiry: [paste message].
+Thank them, ask the missing qualifying details (project type, location, plot or built-up size, rough budget, timeline), and offer two slots for a call.
+Under 80 words. No emojis. Do not quote fees.</pre><button class="cp" data-t="p3">Copy prompt</button></div></details>
+</div>
+<p class="no"><b>House rules:</b> never generate buildings and present them as your work, never ask AI to redraw the logo, and check every fact before posting.</p>
+</div></section>
+
+<style>
+.rm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:34px;border-top:2px solid var(--ink)}
+.rm div{padding:18px 18px 0 0;position:relative}
+.rm div::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--or)}
+.rm small{display:block;font-size:13px;color:var(--or2);font-weight:600;margin-top:8px}
+.rm h3{margin:2px 0 8px}.rm ul{margin:0;padding-left:1.1em;font-size:15px;color:var(--mute)}.rm li{margin-bottom:6px}
+@media(max-width:860px){.rm{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);padding-left:18px}.rm div{padding:0 0 22px}.rm div::before{top:4px;left:-26px}.rm small{margin-top:0}}
+</style>
+<section class="band" id="roadmap"><div class="w">
+<span class="tag">The first 90 days</span>
+<h2>Foundation first, paid ads once tracking is ready.</h2>
+<div class="rm">
+<div><small>Days 1–15</small><h3>Discovery</h3><ul><li>Interview you and the architects</li><li>Confirm priority services, cities, minimum project size</li><li>Pick 3–4 hero projects; collect logo files and photos</li></ul></div>
+<div><small>Days 16–30</small><h3>Foundation</h3><ul><li>Sitemap, design and project templates</li><li>Brand and social usage guide</li><li>Analytics, enquiry form and lead tracker</li><li>Plan the first shoot</li></ul></div>
+<div><small>Days 31–60</small><h3>Launch</h3><ul><li>Website live after your approval</li><li>First content series published</li><li>Controlled Google and Meta pilots</li><li>Weekly lead-quality review</li></ul></div>
+<div><small>Days 61–90</small><h3>Optimise</h3><ul><li>Double down on what brings real enquiries</li><li>Improve landing pages and form</li><li>Decide: scale, hold or pause ad spend</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.price .col{display:flex;flex-direction:column}
+.price .amt{font-family:Jost;font-size:clamp(26px,3vw,32px);margin:10px 0 2px;white-space:nowrap}
+.price .per{font-size:13px;color:var(--mute)}
+.price ul{font-size:15px;color:var(--mute);margin:14px 0 0;padding-left:1.1em}
+.price .col.hi{border-color:var(--or)}
+.media{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;background:var(--paper);border:1px dashed var(--line);border-radius:8px;padding:18px 22px;font-size:15px}
+.media b{font-family:Jost;font-size:22px;font-weight:500;white-space:nowrap}
+@media(max-width:860px){.price{grid-template-columns:1fr}}
+</style>
+<section class="band dk" id="investment"><div class="w">
+<span class="tag">Indicative investment</span>
+<h2>Start with the foundation. Add the rest as it proves itself.</h2>
+<p class="lede" style="margin-top:16px">Ranges to help you plan — the final quote depends on how many project pages, who shoots, and what you want to grow. Tell me a comfortable budget and I'll shape the best deliverables inside it.</p>
+<div class="price">
+<div class="col hi"><h3>Brand &amp; digital foundation</h3><div class="amt">₹55,000–85,000</div><div class="per">one-time</div><ul><li>Website strategy, design and build</li><li>Portfolio and selected project pages</li><li>Brand and social usage guide</li><li>Qualifying enquiry form</li><li>Google Business Profile clean-up</li><li>Analytics and conversion tracking</li></ul></div>
+<div class="col"><h3>Monthly content</h3><div class="amt">₹20,000–30,000</div><div class="per">per month · 60-day pilot to start</div><ul><li>4 reels, 2 carousels, 2 posts</li><li>8–12 story sequences</li><li>Calendar and monthly review</li><li>AI workflow set-up for your team</li></ul></div>
+<div class="col"><h3>Lead-generation management</h3><div class="amt">₹10,000–15,000</div><div class="per">per month · once tracking is live</div><ul><li>Google and Meta campaign management</li><li>Optimisation and testing</li><li>Lead quality reporting</li><li>Monthly performance review</li></ul></div>
+</div>
+<div class="media"><span>Suggested ad test budget, paid directly to Google / Meta</span><b>₹20,000–40,000 / month</b><span style="color:var(--mute)">A starting test, not a lead guarantee.</span></div>
+<p class="cap" style="color:#a7a198;margin-top:12px">Excludes photography/video shoot days and travel unless agreed, hosting, domain, paid plugins and taxes. All figures to be confirmed in the final proposal.</p>
+</div></section>
+
+<style>
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 36px;margin-top:30px;counter-reset:q;padding:0;list-style:none}
+.qs li{counter-increment:q;display:grid;grid-template-columns:30px minmax(0,1fr);padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.qs li::before{content:counter(q);color:var(--or2);font-family:Jost;font-weight:600}
+.cta{margin-top:44px;background:var(--char);color:var(--charink);border-radius:10px;padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}
+.cta h2{font-size:clamp(26px,3.4vw,38px)}
+.cta .c{display:grid;gap:10px;font-size:15px}
+.cta a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;background:var(--or);color:#1a1a19;text-decoration:none;font-weight:600;border-radius:6px}
+.cta a{color:#ece7de}
+@media(max-width:760px){.qs,.cta{grid-template-columns:1fr}}
+</style>
+<section class="band" id="next"><div class="w">
+<span class="tag">Next steps</span>
+<h2>What I need from you before the final proposal.</h2>
+<ol class="qs">
+<li>Which services bring the most revenue — and which do you want to grow?</li>
+<li>Typical project value, and the smallest project you'd want to take?</li>
+<li>Are Indore and Dewas the priority markets? Any other cities?</li>
+<li>Who on the team can appear on camera?</li>
+<li>Which sites and finished homes can we film and photograph?</li>
+<li>Can we approach past clients for testimonials?</li>
+<li>Have you run Google or Meta ads before — and what happened?</li>
+<li>Who replies to enquiries today, and how fast?</li>
+<li>Original logo files (ideally vector) and project photo originals.</li>
+<li>A comfortable monthly marketing budget.</li>
+</ol>
+<div class="cta">
+<div><h2>Let's take 30 minutes to lock the scope.</h2><p style="color:#bdb7ad;margin:12px 0 0">Answer what you can above, send the Arpit Khajuriya reel link, and I'll come back with a fixed proposal and a homepage design using your real projects.</p></div>
+<div class="c">
+<a class="btn" href="https://wa.me/19108301588">Message Ayush on WhatsApp</a>
+<span>WhatsApp: +1 (910) 830-1588</span>
+<span>Email: <a href="mailto:ayush@thebeyondbranding.com">ayush@thebeyondbranding.com</a></span>
+<span><a href="https://thebeyondbranding.com">thebeyondbranding.com</a></span>
+</div></div>
+</div></section>
+
+<style>
+.foot{background:var(--char);color:#a7a198;font-size:13px;padding:22px max(5vw,18px);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer class="foot"><span>Prepared by Beyond Branding for Matani Architects · Confidential draft</span><span>Project facts and claims to be verified with Matani before publication.</span></footer>
+
+<script>
+{
+const rows=[["Discovery","Google search, Instagram, referrals",100],["Consideration","Website, project stories, architect videos",88],["Enquiry","WhatsApp, form, phone — all tracked",74],["Qualification","Type, location, size, budget, timeline",60],["Consultation / site visit","With the right architect",48],["Proposal → Won","Source recorded for every project",36]];
+document.getElementById('fun').innerHTML=rows.map(r=>`<div class="r"><div class="bar" style="width:${r[2]}%">${r[0]}</div><div class="d">${r[1]}</div></div>`).join('');
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{
+  const t=document.getElementById(b.dataset.t).textContent;
+  try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){
+    const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.t));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected — copy it'}
+  setTimeout(()=>b.textContent='Copy prompt',1800);
+}));
+}
+</script>
+</body>
+</html>
