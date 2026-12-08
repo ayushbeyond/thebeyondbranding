@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Bench · Accessible holiday cottages in the New Forest (concept v2)</title>
+<meta name="claude:search" content="Concept homepage for a family-run accessible holiday cottage business in a national park. Visitors use a cottage finder to match guests and care needs to one of three cottages, browse listing-style cottage cards, read about equipment, the area, reviews and FAQs, and check availability.">
+<meta name="robots" content="noindex">
+<style>
+/* VOICE warm, reassuring, family-run; IDEA the bench under the autumn tree from their logo, a place to stop and rest;
+   PICTURE their own tree-and-bench drawing with leaves drifting across the hero; COLOUR their white, forest ink, Our Bench red, leaf gold/green;
+   TYPE Metropolis (their site font); LAYOUT holiday-listing patterns (search pill, listing cards, category chips) inside a proper website */
+@font-face{font-family:Metropolis;src:url(../a/m-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Metropolis;src:url(../a/m-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Metropolis;src:url(../a/m-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Metropolis;src:url(../a/m-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--ink:#0B1F16;--body:#34443c;--muted:#5d6b64;--hair:#dde4df;--hair2:#ebf0ec;--soft:#F7FAF8;--mint:#e8efe9;--cream:#fbf7f0;
+  --red:#b8240f;--red-h:#9e1f0c;--red-soft:#fbeeeb;--gold:#f6bb15;--leaf:#6ec344;--brown:#842f1b;
+  --r:20px;--lift:0 6px 20px rgba(11,31,22,.10);--lift2:0 18px 44px rgba(11,31,22,.16);--f:Metropolis,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+html.lg{font-size:118.75%}
+body{margin:0;font:1rem/1.6 var(--f);color:var(--body);background:#fff;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--red)}
+h1,h2,h3,h4{color:var(--ink);margin:0;line-height:1.12;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(1.75rem,3.4vw,2.5rem);letter-spacing:-.02em}
+p{margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+section{padding:96px 0}
+.k{display:inline-block;font-size:.8125rem;font-weight:700;color:var(--red);margin-bottom:12px}
+.lede{font-size:1.0625rem;max-width:40em;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.9375rem;border:0;cursor:pointer}
+.b1{background:var(--red);color:#fff}.b1:hover{background:var(--red-h)}
+.b2{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.b2:hover{background:var(--soft)}
+svg.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:99;text-decoration:none;font-weight:600}.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wheel" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.6"/><path d="M11 8v6h6l2 5M11 11h5M8.5 11.2a5.5 5.5 0 1 0 8 6.3"/></symbol>
+  <symbol id="hoist" viewBox="0 0 24 24"><path d="M3 4h18"/><rect x="9" y="4" width="6" height="4" rx="1"/><path d="M12 8v4M8 14l4-2 4 2M8 14v3a4 4 0 0 0 8 0v-3"/></symbol>
+  <symbol id="carer" viewBox="0 0 24 24"><circle cx="8" cy="6" r="2.5"/><circle cx="17" cy="8" r="2"/><path d="M3 21v-5a5 5 0 0 1 10 0v5M13 21v-3a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="dog" viewBox="0 0 24 24"><path d="M10 5.2C10 3.7 8.7 2 7 2S4 3.5 4 5c0 1 .5 2 1 2.6L4 10v6a3 3 0 0 0 3 3h1v3M10 5.2l4 .8 2-2 1.5 1.5L16 8l1 2h3l1 3-3 1v5h-3v3M10 13h6"/></symbol>
+  <symbol id="calm" viewBox="0 0 24 24"><path d="M12 21c-5-3-9-6.5-9-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 4.5-4 8-9 11z"/><path d="M9 12c1 1.2 5 1.2 6 0"/></symbol>
+  <symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="brain" viewBox="0 0 24 24"><path d="M9 3a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 2V5a2 2 0 0 0-3-2zM15 3a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 2"/></symbol>
+  <symbol id="bed" viewBox="0 0 24 24"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></symbol>
+  <symbol id="shower" viewBox="0 0 24 24"><path d="M5 21V8a4 4 0 0 1 8 0M10 9h6M11 13v.5M14 13v.5M17 13v.5M12 16.5v.5M15 16.5v.5M13 20v.5M16 20v.5"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10"/></symbol>
+  <symbol id="tool" viewBox="0 0 24 24"><path d="M14 7l3-3 3 3-3 3M17 4l-9 9M6 14l4 4-3 3-4-4z"/></symbol>
+  <symbol id="msg" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.2-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="pdf" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="text" viewBox="0 0 24 24"><path d="M4 7V5h10v2M9 5v14M7 19h4M14 11v-1h7v1M17.5 10v9M16 19h3"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="laurel" viewBox="0 0 26 44"><path d="M20 42C9 36 5 24 8 8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10c-4-1-6-4-6-7 4 0 6 3 6 7zM7 17c-4 0-6-3-7-6 4-1 7 2 7 6zM7 24c-4 1-7-2-7-5 4-1 7 1 7 5zM9 31c-3 2-7 0-8-3 3-2 7 0 8 3zM13 37c-2 3-6 2-8 0 2-3 6-3 8 0z" fill="currentColor"/></symbol>
+  <symbol id="leaf" viewBox="0 0 20 20"><path d="M3 17C3 8 9 3 17 3c0 8-5 14-14 14z"/><path d="M3 17L12 8" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="1"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to main content</a>
+
+<style>
+.hd{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.hd.s{border-color:var(--hair);box-shadow:0 2px 10px rgba(11,31,22,.05)}
+.hd .wrap{display:flex;align-items:center;gap:24px;height:84px}
+.hd .logo img{height:44px;width:auto}
+.nav{display:flex;gap:4px;margin:0 auto}
+.nav a,.tbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;font-size:.9375rem;background:none;border:0;cursor:pointer}
+.nav a:hover,.tbtn:hover{background:var(--soft)}
+.tbtn[aria-pressed=true]{background:var(--ink);color:#fff}
+.hd .btn{min-height:44px;padding:0 20px}
+@media(max-width:1060px){.nav{display:none}.hd .wrap{justify-content:space-between}}
+@media(max-width:600px){.hd .wrap{height:66px;gap:8px}.hd .logo img{height:32px}.tbtn span{display:none}.hd .btn{padding:0 16px;font-size:.875rem}}
+</style>
+<header class="hd" id="hd"><div class="wrap">
+  <a class="logo" href="#"><img src="../a/logo.webp" alt="Our Bench – New Forest Accessible Self Catering Holiday Cottages" width="700" height="136"></a>
+  <nav class="nav" aria-label="Main"><a href="#cottages">Cottages</a><a href="#access">Accessibility</a><a href="#explore">Explore</a><a href="#reviews">Reviews</a><a href="#book">Book</a></nav>
+  <button class="tbtn" id="tsize" aria-pressed="false"><svg class="i"><use href="#text"/></svg><span>Larger text</span></button>
+  <a class="btn b1" href="#book">Book now</a>
+</div></header>
+
+<main id="main">
+<!-- HERO -->
+<style>
+.hero{position:relative;padding:56px 0 0;background:linear-gradient(180deg,var(--cream) 0%,#fff 78%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.25rem,4.6vw,3.6rem);letter-spacing:-.03em;line-height:1.04}
+.hero .lede{font-size:1.125rem;color:var(--body)}
+.hero .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tags span{font-size:.8125rem;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--hair);padding:7px 12px;border-radius:999px}
+.art{position:relative;aspect-ratio:1/0.92}
+.art .tree{position:absolute;right:-4%;top:-4%;width:92%;mix-blend-mode:multiply}
+.art .ph{position:absolute;border-radius:22px;overflow:hidden;box-shadow:var(--lift2);border:5px solid #fff;background:var(--mint)}
+.art .ph img{width:100%;height:100%;object-fit:cover}
+.art .p1{left:0;bottom:6%;width:52%;aspect-ratio:4/3.1;transform:rotate(-3deg)}
+.art .p2{right:4%;bottom:0;width:44%;aspect-ratio:4/3;transform:rotate(2.5deg)}
+.badge{position:absolute;left:30%;top:12%;background:#fff;border-radius:16px;box-shadow:var(--lift2);padding:12px 16px;display:flex;align-items:center;gap:10px;color:var(--ink);font-size:.8125rem;line-height:1.25}
+.badge b{font-size:1.5rem;letter-spacing:-.03em;display:flex;align-items:center;gap:2px}
+.badge b svg{width:14px;height:24px}
+.leaves{position:absolute;inset:0;pointer-events:none;z-index:1}
+.leaves svg{position:absolute;width:18px;height:18px;opacity:.85;animation:fall linear infinite}
+@keyframes fall{0%{transform:translate(0,-40px) rotate(0)}100%{transform:translate(-160px,720px) rotate(420deg)}}
+@media(max-width:900px){.leaves{display:none}.hero .wrap{grid-template-columns:1fr}.art{max-width:560px;margin:0 auto;width:100%}}
+@media(max-width:600px){.wrap{padding:0 18px}.hero{padding-top:32px}.badge{left:auto;right:0;top:0}}
+</style>
+<section class="hero" aria-labelledby="h1">
+  <div class="leaves" aria-hidden="true" id="leaves"></div>
+  <div class="wrap">
+    <div>
+      <span class="k">Accessible self-catering in Lymington, New Forest</span>
+      <h1 id="h1">Accessible holidays designed for disabled guests, families and carers</h1>
+      <p class="lede">Our Bench is a place where you can arrive, settle in and relax, with accessibility thoughtfully built in from the moment you get in touch.</p>
+      <div class="acts"><a class="btn b1" href="#finder">Find your cottage</a><a class="btn b2" href="#cottages">See the three cottages</a></div>
+      <div class="tags"><span>Step-free access</span><span>Accessible wet rooms</span><span>Ceiling hoists</span><span>Profiling beds</span><span>Specialist equipment</span></div>
+    </div>
+    <div class="art">
+      <img class="tree" src="../a/tree.webp" alt="" width="700" height="620">
+      <div class="ph p1"><img src="../a/garden.webp" alt="Garden Bench: a white single-storey cottage with patio and a private lawn"></div>
+      <div class="ph p2"><img src="../a/bed.webp" alt="Little Bench bedroom with profiling bed and ceiling hoist"></div>
+      <div class="badge"><b><svg aria-hidden="true"><use href="#laurel"/></svg>4.93<svg aria-hidden="true" style="transform:scaleX(-1)"><use href="#laurel"/></svg></b><span>Rated by guests<br>on Euan's Guide</span></div>
+    </div>
+  </div>
+
+  <!-- FINDER -->
+  <style>
+  .finder{position:relative;z-index:3;margin:56px auto 0;max-width:1040px;background:#fff;border-radius:28px;box-shadow:var(--lift2);border:1px solid var(--hair);padding:10px;display:grid;grid-template-columns:.8fr 2fr auto;align-items:stretch}
+  .finder .f{padding:12px 22px;border-radius:20px}
+  .finder .f+.f{border-left:1px solid var(--hair)}
+  .finder .lbl{display:block;font-size:.75rem;font-weight:700;color:var(--ink);margin-bottom:6px}
+  .step{display:flex;align-items:center;gap:12px}
+  .step button{width:36px;height:36px;border-radius:50%;border:1px solid #b9c4be;background:#fff;cursor:pointer;display:grid;place-items:center}
+  .step button:disabled{opacity:.35;cursor:not-allowed}
+  .step button svg{width:16px;height:16px}
+  .step output{font-weight:700;color:var(--ink);font-size:1.125rem;min-width:5.5em;text-align:center}
+  .needs{display:flex;flex-wrap:wrap;gap:6px}
+  .needs button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--hair);background:#fff;cursor:pointer;font-size:.8125rem;font-weight:500;color:var(--ink)}
+  .needs button svg{width:17px;height:17px}
+  .needs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+  .finder .go{align-self:center;margin:0 8px;width:58px;height:58px;border-radius:50%;padding:0}
+  .finder .go svg{width:22px;height:22px;stroke-width:2.4}
+  .result{max-width:1040px;margin:14px auto 0;position:relative;z-index:3;min-height:24px}
+  .res{display:flex;align-items:center;gap:18px;background:var(--ink);color:#fff;border-radius:22px;padding:14px 16px 14px 14px}
+  .res img{width:84px;height:84px;border-radius:14px;object-fit:cover}
+  .res b{display:block;font-size:1.125rem}
+  .res span{color:#c9d3ce;font-size:.875rem}
+  .res a{margin-left:auto;background:#fff;color:var(--ink);white-space:nowrap}
+  @media(max-width:900px){.finder{grid-template-columns:1fr;border-radius:24px}.finder .f+.f{border-left:0;border-top:1px solid var(--hair)}.finder .go{width:100%;height:52px;border-radius:16px;margin:8px 0 0}.finder .go::after{content:"Find my cottage";font-weight:700;margin-left:8px}}
+  @media(max-width:600px){.res{flex-wrap:wrap}.res a{margin-left:0;width:100%}}
+  </style>
+  <div class="wrap" style="display:block;padding-bottom:72px">
+    <form class="finder" id="finder" aria-label="Find the right cottage" onsubmit="return false">
+      <div class="f"><span class="lbl" id="g-l">Who's coming</span>
+        <div class="step" role="group" aria-labelledby="g-l"><button type="button" id="gm" aria-label="Fewer guests"><svg class="i"><use href="#minus"/></svg></button><output id="gn" aria-live="polite">2 guests</output><button type="button" id="gp" aria-label="More guests"><svg class="i"><use href="#plus"/></svg></button></div></div>
+      <div class="f"><span class="lbl" id="n-l">What do you need?</span>
+        <div class="needs" role="group" aria-labelledby="n-l">
+          <button type="button" aria-pressed="false" data-n="hoist"><svg class="i"><use href="#hoist"/></svg>Ceiling hoist</button>
+          <button type="button" aria-pressed="false" data-n="change"><svg class="i"><use href="#shower"/></svg>Changing stretcher</button>
+          <button type="button" aria-pressed="false" data-n="dog"><svg class="i"><use href="#dog"/></svg>Bringing a dog</button>
+          <button type="button" aria-pressed="false" data-n="garden"><svg class="i"><use href="#home"/></svg>Private garden</button>
+          <button type="button" aria-pressed="false" data-n="recliner"><svg class="i"><use href="#bed"/></svg>Riser recliner</button>
+        </div></div>
+      <button class="btn b1 go" type="submit" aria-label="Find my cottage"><svg class="i"><use href="#search"/></svg></button>
+    </form>
+    <div class="result" id="result" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<style>
+.trust{padding:0}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.trust div.t{padding:26px 22px;display:flex;gap:14px;align-items:center}
+.trust div.t+div.t{border-left:1px solid var(--hair)}
+.trust b{display:block;color:var(--ink);font-size:.9375rem;line-height:1.3}
+.trust span{font-size:.8125rem;color:var(--muted)}
+.trust svg.l{width:18px;height:32px;color:var(--ink)}
+@media(max-width:900px){.trust .wrap{grid-template-columns:1fr 1fr}.trust div.t:nth-child(3){border-left:0}.trust div.t:nth-child(n+3){border-top:1px solid var(--hair)}}
+@media(max-width:560px){.trust .wrap{grid-template-columns:1fr}.trust div.t+div.t{border-left:0;border-top:1px solid var(--hair)}}
+</style>
+<section class="trust" aria-label="Awards and recognition"><div class="wrap">
+  <div class="t"><svg class="l" aria-hidden="true"><use href="#laurel"/></svg><p><b>Great British Holiday Legend</b><span>Winner, England 2026</span></p></div>
+  <div class="t"><svg class="l" aria-hidden="true"><use href="#laurel"/></svg><p><b>Knights Award for Outstanding Customer Care</b><span>Winner 2026</span></p></div>
+  <div class="t"><svg class="l" aria-hidden="true"><use href="#laurel"/></svg><p><b>New Forest Brilliance in Business</b><span>Winner 2026</span></p></div>
+  <div class="t"><svg class="i" style="color:var(--red)"><use href="#heart"/></svg><p><b>Family run since 2001</b><span>Some guests have stayed over 25 times</span></p></div>
+</div></section>
+
+<!-- COTTAGES -->
+<style>
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{position:relative;color:var(--ink);text-decoration:none;display:flex;flex-direction:column;border-radius:var(--r);transition:transform .25s}
+.card.hit{transform:translateY(-6px)}
+.card.hit .pic{box-shadow:0 0 0 3px var(--red),var(--lift2)}
+.card .pic{position:relative;aspect-ratio:1/0.95;border-radius:var(--r);overflow:hidden;background:var(--mint)}
+.card .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .pic img{transform:scale(1.04)}
+.card .fav{position:absolute;left:12px;top:12px;background:#fff;color:var(--ink);font-size:.75rem;font-weight:700;padding:6px 11px;border-radius:999px;box-shadow:var(--lift)}
+.card .ht{position:absolute;right:12px;top:10px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.0);cursor:pointer;display:grid;place-items:center}
+.card .ht svg{width:26px;height:26px;fill:rgba(0,0,0,.35);stroke:#fff;stroke-width:2}
+.card .ht[aria-pressed=true] svg{fill:var(--red)}
+.card .meta{padding:16px 4px 0;display:grid;gap:4px}
+.card h3{font-size:1.25rem;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.card h3 small{font-size:.875rem;font-weight:500;color:var(--ink);display:flex;align-items:center;gap:4px;white-space:nowrap}
+.card h3 small svg{width:13px;height:13px}
+.card .best{color:var(--muted);font-size:.9375rem}
+.card ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.card li{font-size:.75rem;font-weight:600;background:var(--soft);border:1px solid var(--hair2);padding:5px 10px;border-radius:999px}
+.card .pr{margin-top:12px;color:var(--ink)}
+.card .pr b{font-size:1.0625rem}
+.card .lk{display:flex;gap:16px;margin-top:12px;font-size:.875rem;font-weight:600}
+.card .lk a{color:var(--ink)}
+.compare{margin-top:44px;border:1px solid var(--hair);border-radius:var(--r);overflow:auto}
+.compare table{width:100%;border-collapse:collapse;font-size:.9375rem;min-width:620px}
+.compare th,.compare td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--hair2);color:var(--ink)}
+.compare thead th{background:var(--soft);font-size:.8125rem}
+.compare tbody th{font-weight:500;color:var(--muted)}
+.compare tr:last-child>*{border-bottom:0}
+.yes{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--mint);color:#2d6e14;align-items:center;justify-content:center;font-weight:700;font-size:.75rem}
+.no{color:#9aa7a1}
+@media(max-width:960px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.cards{grid-template-columns:1fr}section{padding:64px 0}}
+</style>
+<section id="cottages" aria-labelledby="c-t"><div class="wrap">
+  <div class="head"><div><span class="k">Three purpose-built cottages</span><h2 id="c-t">Choose the right cottage for you</h2><p class="lede">Each cottage is wheelchair accessible, with different layouts and equipment highlights to suit different needs. They sleep between 2 and 5 guests.</p></div></div>
+  <div class="cards" id="cards">
+    <article class="card" data-c="bench">
+      <div class="pic"><img src="../a/entrance.webp" alt="Bench Cottage: level shared entrance with garden seating" loading="lazy"><span class="fav">Most equipment</span><button class="ht" aria-pressed="false" aria-label="Save Bench Cottage"><svg><use href="#heart"/></svg></button></div>
+      <div class="meta">
+        <h3>Bench Cottage <small>Sleeps 4</small></h3>
+        <p class="best">Best for guests who need a wider range of equipment and a changing stretcher.</p>
+        <ul><li>Ceiling hoist</li><li>Changing Places-style wet room</li><li>H-track hoist</li><li>Large shared garden</li></ul>
+        <p class="pr"><b>From £1,060</b> a week</p>
+        <p class="lk"><a href="https://www.ourbench.co.uk/selfcatering/benchcottage.htm">View cottage</a><a href="https://www.ourbench.co.uk/Paperwork/Bench-Cottage-Access-Statement.pdf">Access statement</a></p>
+      </div>
+    </article>
+    <article class="card" data-c="little">
+      <div class="pic"><img src="../a/bed.webp" alt="Little Bench bedroom with profiling bed and ceiling hoist" loading="lazy"><span class="fav">Ideal for two</span><button class="ht" aria-pressed="false" aria-label="Save Little Bench"><svg><use href="#heart"/></svg></button></div>
+      <div class="meta">
+        <h3>Little Bench <small>Sleeps 2</small></h3>
+        <p class="best">Everything on one level and no unused rooms. Great value.</p>
+        <ul><li>Ceiling hoist</li><li>Profiling bed</li><li>Riser recliner</li><li>Courtyard view</li></ul>
+        <p class="pr"><b>From £775</b> a week</p>
+        <p class="lk"><a href="../">View cottage</a><a href="https://www.ourbench.co.uk/Paperwork/Little-Bench-Access-Statement.pdf">Access statement</a></p>
+      </div>
+    </article>
+    <article class="card" data-c="garden">
+      <div class="pic"><img src="../a/garden.webp" alt="Garden Bench with patio and private enclosed lawn" loading="lazy"><span class="fav">Families &amp; dogs</span><button class="ht" aria-pressed="false" aria-label="Save Garden Bench"><svg><use href="#heart"/></svg></button></div>
+      <div class="meta">
+        <h3>Garden Bench <small>Sleeps 5</small></h3>
+        <p class="best">Great for families who want space, privacy and a secure garden.</p>
+        <ul><li>Ceiling hoist</li><li>Private enclosed garden</li><li>Dogs by arrangement</li><li>Two bedrooms</li></ul>
+        <p class="pr"><b>From £1,125</b> a week</p>
+        <p class="lk"><a href="https://www.ourbench.co.uk/selfcatering/gardenbench.htm">View cottage</a><a href="https://www.ourbench.co.uk/Paperwork/Garden-Bench-Access-Statement.pdf">Access statement</a></p>
+      </div>
+    </article>
+  </div>
+  <div class="compare"><table>
+    <caption class="sr" style="position:absolute;left:-9999px">Compare the three cottages</caption>
+    <thead><tr><th scope="col">At a glance</th><th scope="col">Bench Cottage</th><th scope="col">Little Bench</th><th scope="col">Garden Bench</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Sleeps</th><td>4</td><td>2</td><td>Up to 5</td></tr>
+      <tr><th scope="row">Bedroom ceiling hoist</th><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+      <tr><th scope="row">Height-adjustable profiling bed</th><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+      <tr><th scope="row">Adult changing stretcher</th><td><span class="yes">✓</span></td><td><span class="no">–</span></td><td><span class="no">–</span></td></tr>
+      <tr><th scope="row">Garden</th><td>Large, shared</td><td>Shared, courtyard view</td><td>Private, enclosed</td></tr>
+      <tr><th scope="row">Pet dogs</th><td><span class="no">–</span></td><td><span class="no">Assistance dogs</span></td><td>By arrangement</td></tr>
+      <tr><th scope="row">From, per week</th><td>£1,060</td><td>£775</td><td>£1,125</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<!-- NEEDS -->
+<style>
+.needgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.need{border:1px solid var(--hair);border-radius:var(--r);padding:22px;color:var(--ink);text-decoration:none;background:#fff;transition:box-shadow .2s,transform .2s}
+.need:hover{box-shadow:var(--lift);transform:translateY(-2px)}
+.need .ic{width:48px;height:48px;border-radius:14px;background:var(--mint);display:grid;place-items:center;margin-bottom:16px}
+.need:nth-child(3n+2) .ic{background:#fff3d6}.need:nth-child(3n) .ic{background:var(--red-soft)}
+.need b{display:block;font-size:1.0625rem}
+.need span{font-size:.875rem;color:var(--muted)}
+@media(max-width:960px){.needgrid{grid-template-columns:1fr 1fr}}
+</style>
+<section id="access" style="background:var(--soft)" aria-labelledby="a-t"><div class="wrap">
+  <span class="k">Holidays for every need</span>
+  <h2 id="a-t">Not just wheelchair friendly. Set up for real-life care.</h2>
+  <p class="lede">We have a variety of equipment to make your stay easier, and can put you in touch with additional services, from carers to accessible taxis.</p>
+  <div class="needgrid">
+    <a class="need" href="#"><span class="ic"><svg class="i"><use href="#wheel"/></svg></span><b>Wheelchair &amp; powerchair</b><span>Level access from car to cottage, with space to move indoors</span></a>
+    <a class="need" href="#"><span class="ic"><svg class="i"><use href="#hoist"/></svg></span><b>Hoists &amp; transfers</b><span>Ceiling hoists, Sara Stedy, standing hoists and Rotundas</span></a>
+    <a class="need" href="#"><span class="ic"><svg class="i"><use href="#carer"/></svg></span><b>Carers</b><span>Information for carers, and help finding local care</span></a>
+    <a class="need" href="#"><span class="ic"><svg class="i"><use href="#dog"/></svg></span><b>Holidays with dogs</b><span>Pet dogs welcome at Garden Bench by arrangement</span></a>
+    <a class="need" href="#"><span class="ic"><svg class="i"><use href="#calm"/></svg></span><b>Autism-friendly</b><span>Calm, predictable stays and sensory information</span></a>
+    <a class="need" href="#"><span class="ic"><svg class="i"><use href="#eye"/></svg></span><b>Sight loss</b><span>Practical details for guests with sight loss</span></a>
+    <a class="need" href="#"><span class="ic"><svg class="i"><use href="#brain"/></svg></span><b>Dementia-friendly</b><span>Door alarms for carers and a homely, simple layout</span></a>
+    <a class="need" href="#faq"><span class="ic"><svg class="i"><use href="#msg"/></svg></span><b>Your questions</b><span>Answers to what guests ask us most</span></a>
+  </div>
+</div></section>
+
+<!-- EQUIPMENT -->
+<style>
+.eq{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.eqlist{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--hair)}
+.eqlist li{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--hair);color:var(--ink)}
+.eqlist li svg{color:var(--red)}
+.free{display:inline-block;margin-top:18px;font-size:.875rem;font-weight:700;color:#2d6e14;background:var(--mint);padding:8px 14px;border-radius:999px}
+.assure{display:grid;gap:16px}
+.as{border-radius:var(--r);padding:26px;background:var(--cream);border:1px solid #efe6d6}
+.as.dk{background:var(--ink);border:0;color:#c9d3ce}
+.as.dk h3{color:#fff}
+.as h3{font-size:1.25rem;margin-bottom:8px}
+.as a{font-weight:700;display:inline-flex;gap:6px;align-items:center;margin-top:12px}
+.as.dk a{color:#fff}
+.big{font-size:3rem;font-weight:700;color:var(--gold);letter-spacing:-.04em;line-height:1}
+@media(max-width:900px){.eq{grid-template-columns:1fr}}
+</style>
+<section aria-labelledby="e-t"><div class="wrap eq">
+  <div>
+    <span class="k">Specialist equipment</span>
+    <h2 id="e-t">Without the stress of bringing it all</h2>
+    <p class="lede">Each cottage has a bedroom ceiling hoist and a height-adjustable profiling bed. Our optional extras make your stay easier, but are stored off site if you don't need them.</p>
+    <ul class="eqlist">
+      <li><svg class="i"><use href="#bed"/></svg>Profiling beds and electric head and foot rising beds</li>
+      <li><svg class="i"><use href="#hoist"/></svg>Ceiling hoists, Sara Stedy, standing hoists and Rotundas</li>
+      <li><svg class="i"><use href="#home"/></svg>Riser recliner chairs and Porters chairs</li>
+      <li><svg class="i"><use href="#shower"/></svg>Self-propelled and Tilt'n'Space shower chairs, stools, commodes</li>
+    </ul>
+    <span class="free">All equipment is free to use · essential items held for 48 hours</span>
+  </div>
+  <div class="assure">
+    <div class="as"><h3>Reassurance for first-time guests</h3><p>If you are unsure what you will need, we can talk it through. Our aim is simple. You arrive, settle in, and relax.</p><a href="#contact">Contact us with questions <svg class="i" style="width:18px"><use href="#arrow"/></svg></a></div>
+    <div class="as dk"><div class="big">25+</div><h3 style="margin-top:10px">Our repeat guests are welcomed back</h3><p>As soon as you book, we check whether we have your chosen equipment available. Some guests have stayed over 25 times!</p></div>
+  </div>
+</div></section>
+
+<!-- STORY -->
+<style>
+.story{background:var(--cream);position:relative;overflow:hidden}
+.story .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.story .tree2{width:100%;max-width:520px;mix-blend-mode:multiply}
+.story blockquote{margin:26px 0 0;padding:24px 26px;background:#fff;border-radius:var(--r);box-shadow:var(--lift);color:var(--ink);font-size:1.0625rem}
+.story blockquote footer{margin-top:14px;display:flex;align-items:center;gap:12px;font-size:.875rem;color:var(--muted)}
+.story .av{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.8125rem}
+.story p+p{margin-top:12px}
+@media(max-width:900px){.story .wrap{grid-template-columns:1fr}.story .tree2{max-width:340px;margin:0 auto}}
+</style>
+<section class="story" aria-labelledby="s-t"><div class="wrap">
+  <img class="tree2" src="../a/tree.webp" alt="Our Bench's hand-drawn bench beneath an autumn tree" loading="lazy" width="700" height="620">
+  <div>
+    <span class="k">Why we created Our Bench</span>
+    <h2 id="s-t">Our family struggled to find accessible holidays that also felt homely</h2>
+    <p class="lede">As care needs changed, the cottages evolved with them. Today our aim is simple: comfortable, well-maintained accommodation where accessibility is built in without making your holiday feel clinical, and where everyone can feel at home.</p>
+    <p style="margin-top:12px">Founded in 2001 by Helen's late parents, Mary and Roger Lewis, Our Bench is now owned and run by Helen and Matt Renouf.</p>
+    <blockquote>“For us, accessible holidays are about people first. Reassurance, dignity, and being listened to are just as important as step-free access or specialist equipment.”
+      <footer><span class="av" aria-hidden="true">H&amp;M</span>Helen &amp; Matt Renouf</footer></blockquote>
+  </div>
+</div></section>
+
+<!-- EXPLORE -->
+<style>
+.ex{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.places{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.places span{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--hair);padding:8px 14px;border-radius:999px;font-size:.875rem;color:var(--ink);font-weight:500}
+.places svg{width:15px;height:15px;color:var(--red)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.facts div{background:var(--soft);border-radius:16px;padding:16px}
+.facts b{display:block;font-size:1.5rem;color:var(--ink);letter-spacing:-.02em}
+.facts span{font-size:.8125rem;color:var(--muted)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:200px 200px;gap:10px}
+.mosaic div{border-radius:var(--r);overflow:hidden;background:var(--mint)}
+.mosaic div:first-child{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.ex{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+</style>
+<section id="explore" aria-labelledby="x-t"><div class="wrap ex">
+  <div>
+    <span class="k">Explore the New Forest &amp; South Coast</span>
+    <h2 id="x-t">5 minutes one way and you're in the forest</h2>
+    <p class="lede">On the edge of the New Forest National Park, on a bus route that stops outside and goes into the town centre, backing onto open fields. A five-minute walk to a local shop for newspapers, fresh bread and milk.</p>
+    <div class="places"><span><svg class="i"><use href="#pin"/></svg>Isle of Wight</span><span><svg class="i"><use href="#pin"/></svg>Portsmouth</span><span><svg class="i"><use href="#pin"/></svg>Southampton</span><span><svg class="i"><use href="#pin"/></svg>Salisbury</span><span><svg class="i"><use href="#pin"/></svg>Bournemouth</span><span><svg class="i"><use href="#pin"/></svg>Winchester</span></div>
+    <div class="facts"><div><b>2 mi</b><span>to the nearest train station</span></div><div><b>5 min</b><span>walk to a local shop</span></div><div><b>2 wk</b><span>itinerary in our Explore guides</span></div></div>
+  </div>
+  <div class="mosaic">
+    <div><img src="../a/garden.webp" alt="Garden Bench lawn and patio in summer" loading="lazy"></div>
+    <div><img src="../a/walk.webp" alt="Walkers and a wheelchair user on a New Forest path in autumn" loading="lazy"></div>
+    <div><img src="../a/entrance.webp" alt="Garden seating outside the cottages" loading="lazy"></div>
+  </div>
+</div></section>
+
+<!-- REVIEWS -->
+<style>
+.rv{background:var(--ink);color:#c9d3ce}
+.rv h2{color:#fff}
+.rv .top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.score{display:flex;align-items:center;gap:6px;font-size:3.25rem;font-weight:700;color:#fff;letter-spacing:-.04em;line-height:1}
+.score svg{width:32px;height:56px;color:#fff}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.q{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
+.q .st{color:var(--gold);display:flex;gap:2px;margin-bottom:14px}
+.q .st svg{width:16px;height:16px}
+.q p{color:#fff;font-size:1.0625rem;flex:1}
+.q footer{margin-top:18px;font-size:.875rem}
+.q footer b{color:#fff;display:block}
+.rv .btn{background:#fff;color:var(--ink)}
+@media(max-width:900px){.quotes{grid-template-columns:1fr}}
+</style>
+<section class="rv" id="reviews" aria-labelledby="r-t"><div class="wrap">
+  <div class="top">
+    <div><span class="k" style="color:var(--gold)">What our guests say</span><h2 id="r-t">Genuinely accessible, and still feels like home</h2></div>
+    <div class="score"><svg aria-hidden="true"><use href="#laurel"/></svg>4.93<svg aria-hidden="true" style="transform:scaleX(-1)"><use href="#laurel"/></svg></div>
+  </div>
+  <div class="quotes">
+    <figure class="q" style="margin:0"><div class="st" aria-label="5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><p>“It was wonderful to be able to shower on holiday and move around freely in her wheelchair.”</p><footer><b>Steve Jeffery</b>Little Bench</footer></figure>
+    <figure class="q" style="margin:0"><div class="st" aria-label="5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><p>“We have stayed many times and would never consider staying elsewhere.”</p><footer><b>Irene Morris</b>Bench Cottage</footer></figure>
+    <figure class="q" style="margin:0"><div class="st" aria-label="5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><p>“5 minutes one way and you're in the New Forest, 5 minutes the other and overlooking the Needles.”</p><footer><b>Andy Booth</b>Garden Bench</footer></figure>
+  </div>
+  <p style="margin-top:30px"><a class="btn" href="https://www.euansguide.com/venues/our-bench-accessible-self-catering-cottages-lymington-2038">Read more reviews</a></p>
+</div></section>
+
+<!-- BOOK -->
+<style>
+.bk{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.cal{border:1px solid var(--hair);border-radius:24px;box-shadow:var(--lift2);padding:26px}
+.cal h3{font-size:1.25rem}
+.cal .rows{display:grid;gap:10px;margin:18px 0}
+.cal .row{display:flex;align-items:center;gap:14px;padding:12px;border:1px solid var(--hair);border-radius:16px;color:var(--ink);text-decoration:none}
+.cal .row:hover{border-color:var(--ink)}
+.cal .row img{width:56px;height:56px;border-radius:12px;object-fit:cover}
+.cal .row b{display:block}
+.cal .row span{font-size:.8125rem;color:var(--muted)}
+.cal .row em{margin-left:auto;font-style:normal;font-weight:700;font-size:.875rem;white-space:nowrap}
+.cal .note{font-size:.8125rem;color:var(--muted);text-align:center}
+.pdfs{display:grid;gap:10px;margin-top:22px}
+.pdfs a{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:var(--soft);color:var(--ink);text-decoration:none;font-weight:600}
+.pdfs a svg{color:var(--red)}
+.pdfs a small{margin-left:auto;font-weight:400;color:var(--muted)}
+.offers{margin-top:22px;padding:20px 22px;border-radius:var(--r);background:#fff3d6;color:var(--ink)}
+.offers b{display:block;margin-bottom:4px}
+@media(max-width:900px){.bk{grid-template-columns:1fr}}
+</style>
+<section id="book" style="background:var(--soft)" aria-labelledby="b-t"><div class="wrap bk">
+  <div>
+    <span class="k">Book direct for the best price</span>
+    <h2 id="b-t">Before you book, read the access statement for your cottage</h2>
+    <p class="lede">They are detailed, practical guides, not brochures. If you need to check equipment first, talk to us.</p>
+    <div class="pdfs">
+      <a href="https://www.ourbench.co.uk/Paperwork/Bench-Cottage-Access-Statement.pdf"><svg class="i"><use href="#pdf"/></svg>Bench Cottage access statement<small>PDF</small></a>
+      <a href="../"><svg class="i"><use href="#pdf"/></svg>Little Bench, access at a glance<small>Web page</small></a>
+      <a href="https://www.ourbench.co.uk/Paperwork/Garden-Bench-Access-Statement.pdf"><svg class="i"><use href="#pdf"/></svg>Garden Bench access statement<small>PDF</small></a>
+    </div>
+    <div class="offers"><b>We are open all year, with special offers</b>Short breaks, midweek breaks and weekends at selected times, often for last-minute availability. We hold a waiting list for cancellations.</div>
+  </div>
+  <div class="cal">
+    <h3>Check availability</h3>
+    <p style="font-size:.875rem;color:var(--muted);margin-top:4px">Live dates for all three cottages, managed by Bookalet.</p>
+    <div class="rows">
+      <a class="row" href="https://www.ourbench.co.uk/selfcatering/benchcottage.htm"><img src="../a/entrance.webp" alt=""><span><b>Bench Cottage</b><span>Sleeps 4 · from £1,060 / week</span></span><em>Check dates →</em></a>
+      <a class="row" href="https://www.ourbench.co.uk/selfcatering/littlebench.htm#calendar"><img src="../a/bed.webp" alt=""><span><b>Little Bench</b><span>Sleeps 2 · from £775 / week</span></span><em>Check dates →</em></a>
+      <a class="row" href="https://www.ourbench.co.uk/selfcatering/gardenbench.htm"><img src="../a/garden.webp" alt=""><span><b>Garden Bench</b><span>Sleeps 5 · from £1,125 / week</span></span><em>Check dates →</em></a>
+    </div>
+    <p class="note">All prices include VAT · equipment free to use</p>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<style>
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-bottom:1px solid var(--hair)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;font-weight:600;color:var(--ink);font-size:1.0625rem}
+summary::-webkit-details-marker{display:none}
+summary svg{transition:transform .25s}
+details[open] summary svg{transform:rotate(180deg)}
+details p{padding:0 0 20px;max-width:44em}
+@media(max-width:900px){.faq{grid-template-columns:1fr;gap:20px}}
+</style>
+<section id="faq" aria-labelledby="f-t"><div class="wrap faq">
+  <div><span class="k">Frequently asked questions</span><h2 id="f-t">Not sure it will work for you? Ask us before you book.</h2><p class="lede">Whether you prefer a phone call, an email, or an enquiry form, you'll always be speaking to one of us.</p></div>
+  <div>
+    <details open><summary>Are the cottages wheelchair accessible?<svg class="i"><use href="#chev"/></svg></summary><p>Our cottages are designed for accessible stays, including step-free access and accessible bathrooms. Exact features vary by cottage, so use the cottage finder or compare the three above.</p></details>
+    <details><summary>Do you provide hoists or profiling beds?<svg class="i"><use href="#chev"/></svg></summary><p>Yes. Each cottage has a bedroom ceiling hoist, a height-adjustable profiling bed and an electric head and foot rising bed. All our equipment is free to use. It is reserved on a first-reserved basis when you book, and essential items are held for you for 48 hours.</p></details>
+    <details><summary>Can I speak to someone before booking?<svg class="i"><use href="#chev"/></svg></summary><p>Yes, we encourage you to contact us with any access questions. We can talk through layout, entrances, bathroom set-up and practical details, or share our experience so you can book with confidence.</p></details>
+    <details><summary>Is there step-free access from parking?<svg class="i"><use href="#chev"/></svg></summary><p>We provide clear guidance on the route from parking to each cottage entrance. If you need confirmation about gradients or thresholds, ask us, or read our access statements.</p></details>
+    <details><summary>Is the New Forest area accessible?<svg class="i"><use href="#chev"/></svg></summary><p>There are many accessible places nearby. We can recommend suitable local walks, attractions and facilities based on your needs.</p></details>
+    <details><summary>How much do you charge?<svg class="i"><use href="#chev"/></svg></summary><p>Weekly stays start from £775. All our equipment is free to use.</p></details>
+    <details><summary>How do we book?<svg class="i"><use href="#chev"/></svg></summary><p>Choose your cottage, pick your dates on our calendar and book online instantly for the best prices.</p></details>
+  </div>
+</div></section>
+</main>
+
+<!-- CONCEPT NOTE + FOOTER -->
+<style>
+.cn{background:#fff;border-top:1px solid var(--hair);padding:40px 0}
+.cn .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cn .t{display:flex;gap:16px;align-items:center}
+.cn .m{width:44px;height:44px;border-radius:12px;background:#D91C2B;color:#fff;display:grid;place-items:center;font-weight:800;letter-spacing:-.04em;flex:none}
+.cn b{color:var(--ink);display:block}
+.cn span{font-size:.875rem;color:var(--muted)}
+.cn .acts{display:flex;gap:10px;flex-wrap:wrap}
+.ft{background:var(--ink);color:#c9d3ce;font-size:.9375rem}
+.ft .wrap{padding-top:56px;padding-bottom:28px}
+.ft .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.12)}
+.ft .lg{background:#fff;border-radius:14px;padding:12px 16px;display:inline-block}
+.ft .lg img{height:36px;width:auto}
+.ft h4{color:#fff;font-size:.9375rem;margin-bottom:12px}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ft a{color:#e9efec;text-decoration:none}.ft a:hover{text-decoration:underline}
+.ft .soc{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.ft .soc a{border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;font-size:.8125rem}
+.ft .base{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:20px;font-size:.8125rem;color:#93a39b}
+@media(max-width:900px){.ft .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.ft .cols{grid-template-columns:1fr}}
+</style>
+<section class="cn" aria-label="About this concept"><div class="wrap">
+  <div class="t"><span class="m">BB</span><p><b>Concept v2 by Beyond Branding, made for Helen &amp; Matt</b><span>Your content, photos, logo and colours, arranged as a calmer, easier-to-use website.</span></p></div>
+  <div class="acts"><a class="btn b2" href="../">See the Little Bench page</a><a class="btn b1" href="../proposal/">Proposal &amp; packages</a></div>
+</div></section>
+<footer class="ft" id="contact"><div class="wrap">
+  <div class="cols">
+    <div><span class="lg"><img src="../a/logo.webp" alt="Our Bench" width="700" height="136"></span>
+      <p style="margin-top:16px;max-width:340px">Wheelchair-accessible self-catering cottages in the New Forest. Designed to make holidays easier, with specialist equipment, step-free access, and thoughtful layouts for comfort and independence.</p>
+      <div class="soc"><a href="https://www.instagram.com/our.bench/">Instagram</a><a href="https://www.facebook.com/OurBenchSelfCatering">Facebook</a><a href="https://www.youtube.com/@OurBenchAccessible">YouTube</a><a href="https://www.tiktok.com/@our.bench.accessible">TikTok</a></div></div>
+    <div><h4>Our cottages</h4><ul><li><a href="https://www.ourbench.co.uk/selfcatering/benchcottage.htm">Bench Cottage</a></li><li><a href="../">Little Bench</a></li><li><a href="https://www.ourbench.co.uk/selfcatering/gardenbench.htm">Garden Bench</a></li><li><a href="https://www.ourbench.co.uk/Booking/AccessStatement.html">Access statements</a></li></ul></div>
+    <div><h4>Explore</h4><ul><li><a href="#cottages">Which cottage should I choose</a></li><li><a href="#book">How do I book?</a></li><li><a href="#explore">Walks and wheelchair routes</a></li><li><a href="#reviews">Reviews &amp; awards</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li>11 Lodge Road, Lymington, Hampshire, SO41 8HH</li><li><a href="tel:+447751064167">07751 064167</a></li><li><a href="mailto:cottages@ourbench.co.uk">cottages@ourbench.co.uk</a></li></ul></div>
+  </div>
+  <div class="base"><span>© 2026 Our Bench · Photography © Renouf Design · All prices include VAT</span><span>Concept © Beyond Branding · thebeyondbranding.com · for review only</span></div>
+</div></footer>
+
+<script>
+{
+  const root=document.documentElement,hd=document.getElementById('hd'),ts=document.getElementById('tsize');
+  ts.addEventListener('click',()=>{const on=root.classList.toggle('lg');ts.setAttribute('aria-pressed',on)});
+  addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>10),{passive:true});
+  // drifting leaves in logo colours
+  const L=document.getElementById('leaves'),cols=['#d62c18','#f6bb15','#6ec344','#842f1b','#e0752a'];
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    L.innerHTML=Array.from({length:11},(_,i)=>`<svg style="left:${8+i*8.5}%;top:${-5-(i%3)*4}%;fill:${cols[i%5]};animation-duration:${14+(i*7)%11}s;animation-delay:-${(i*3.7)%14}s;width:${12+(i%4)*4}px;height:${12+(i%4)*4}px"><use href="#leaf"/></svg>`).join('');
+  }
+  // saved hearts
+  document.querySelectorAll('.ht').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')}));
+  // finder
+  let g=2;const gn=document.getElementById('gn'),gm=document.getElementById('gm'),gp=document.getElementById('gp'),res=document.getElementById('result');
+  const needs=[...document.querySelectorAll('.needs button')];
+  const C={little:{n:'Little Bench',max:2,img:document.querySelector('[data-c=little] img').src,has:['hoist','recliner'],why:'Ideal for two, everything on one level. From £775 a week.',href:document.querySelector('[data-c=little] .lk a').href},
+           bench:{n:'Bench Cottage',max:4,img:document.querySelector('[data-c=bench] img').src,has:['hoist','change'],why:'The widest range of equipment, with a changing stretcher and H-track hoist. Sleeps 4, from £1,060 a week.',href:'https://www.ourbench.co.uk/selfcatering/benchcottage.htm'},
+           garden:{n:'Garden Bench',max:5,img:document.querySelector('[data-c=garden] img').src,has:['hoist','dog','garden'],why:'Space, privacy and a secure private garden. Dogs by arrangement. Sleeps 5, from £1,125 a week.',href:'https://www.ourbench.co.uk/selfcatering/gardenbench.htm'}};
+  function setG(v){g=Math.max(1,Math.min(5,v));gn.textContent=g+(g===1?' guest':' guests');gm.disabled=g===1;gp.disabled=g===5;match()}
+  function match(){
+    const sel=needs.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.dataset.n);
+    const ok=Object.entries(C).filter(([k,c])=>c.max>=g&&sel.every(s=>c.has.includes(s)));
+    // prefer the smallest cottage that fits
+    ok.sort((a,b)=>a[1].max-b[1].max);
+    document.querySelectorAll('.card').forEach(el=>el.classList.toggle('hit',ok.length>0&&el.dataset.c===ok[0]?.[0]));
+    if(!ok.length){res.innerHTML='<div class="res"><span><b>No single cottage has all of those</b><span>Tell us what is essential and Helen &amp; Matt will help you choose.</span></span><a class="btn" href="#faq">Ask us</a></div>';return}
+    const [k,c]=ok[0];
+    res.innerHTML=`<div class="res"><img src="${c.img}" alt=""><span><b>${c.n} looks right for you</b><span>${c.why}</span></span><a class="btn" href="${c.href}">View ${c.n}</a></div>`;
+  }
+  gm.addEventListener('click',()=>setG(g-1));gp.addEventListener('click',()=>setG(g+1));
+  needs.forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');match()}));
+  document.getElementById('finder').addEventListener('submit',e=>{e.preventDefault();match();document.getElementById('cottages').scrollIntoView({behavior:'smooth'})});
+  setG(2);
+}
+</script>
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Our Bench" data-offer="Like this? Your site, your brand, made easier to use." data-note="Concept v2 for Helen &amp; Matt · Ayush, Beyond Branding" data-sector="hospitality" data-proposal="https://thebeyondbranding.com/pitch/our-bench/proposal/"></script>
+</body>
+</html>
