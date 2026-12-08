@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Law Bridge Capital</title>
+<meta name="claude:search" content="A design proposal for a multi-page-style marketing website for Law Bridge Capital, an international legal process funding and consultancy firm based in Mumbai. Visitors read about its five services, see its network of countries across Asia, the Middle East, Europe and beyond on a route map, and submit a case through an enquiry form. Clean white and deep brand-blue studio design with a framed hero video, editorial typography and a dark services band.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Law Bridge Capital — international legal process funding, credit intelligence, case underwriting and compliance consultancy.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, assured, quiet — a firm that handles money and disputes.
+   IDEA: a bridge between capital and justice — Mumbai hub with routes reaching every jurisdiction.
+   PICTURE: framed cube-reveal hero film + a route map of arcs from Mumbai.
+   COLOUR/TYPE: brand blue #293684, electric #3447ff accent, white, ink navy; Inter Tight light display, Inter text.
+   LAYOUT: Denmar-style framed hero with overlapping blue card, centred statement, dark service grid, network map, form. */
+:root{color-scheme:light;--bg:#fff;--soft:#f1f2f7;--ink:#0d1233;--mute:#5a6080;--line:#dfe2ee;--brand:#293684;--blue:#3447ff;--navy:#0a0f2e;--r:22px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:400;letter-spacing:-.035em;line-height:1.04;margin:0;text-wrap:balance}
+a{color:inherit}.wrap{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:46px;padding:0 8px 0 20px;border-radius:999px;background:#fff;color:var(--brand);font:500 15px Inter;text-decoration:none;border:0;cursor:pointer;transition:transform .3s}
+.btn i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font-style:normal;transition:transform .3s}.btn:hover i{transform:rotate(-45deg)}
+.btn.dark{background:var(--blue);color:#fff}.btn.dark i{background:#fff;color:var(--blue)}
+.tag{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:10px}.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blue)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.intro{position:fixed;inset:0;z-index:200;background:var(--navy);display:grid;place-items:center;--m1:#fff;--m2:var(--navy)}.intro svg{width:64px;height:64px}.intro p{position:absolute;bottom:40px;left:0;right:0;text-align:center;color:#8f99d4;font-size:13px;margin:0}.js-off .intro{display:none}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}.w>span{display:inline-block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="51 51 410 410"><path fill="var(--m1,#fff)" d="M256 51.67c-112.82 0-204.37 91.45-204.37 204.28S143.18 460.33 256 460.33s204.38-91.46 204.38-204.38S368.83 51.67 256 51.67m111.15 293.96H307.7c3.55-9.6 5.23-21.18 5.23-34.71 0-19.23-4.76-34.16-14.37-44.61-9.61-10.55-25.57-15.78-47.78-15.78H235v94.82c0 12.97 1.59 21.46 4.85 25.29 3.27 3.92 10.27 5.79 21 5.79 14.65 0 26.14-3.73 34.44-11.29h54.12c-.65.38-1.21.84-1.77 1.21-18.38 12.51-43.68 18.76-75.87 18.76-6.07 0-14.75-.19-26.04-.56-11.38-.38-25.01-.57-40.69-.57-11.01 0-21.83.1-32.47.19-10.55.09-19.04.47-25.29.93v-7.47c8.02-.56 14-1.49 18.01-3.08 4.02-1.49 6.72-4.47 8.03-8.96 1.39-4.47 2.15-11.2 2.15-20.25v-185.9c0-4.94-.29-9.15-.66-12.69h60.85c-.47 3.64-.66 7.83-.66 12.69v84.74h16.15c11.76 0 20.72-2.79 26.97-8.49 6.25-5.6 10.64-13.06 13.15-22.49 2.43-9.34 3.74-19.42 3.74-30.14 0-18.48-2.89-32.38-8.68-41.81-5.6-9.15-14.74-13.82-27.34-14H147.28v-7.47c6.25.19 14.74.47 25.29.75 10.64.19 21.18.37 31.73.37 11.95 0 23.61-.18 34.81-.37 11.29-.28 19.23-.38 23.99-.38 30.98 0 54.21 5.42 69.53 16.42 15.39 11.02 23.05 25.1 23.05 42.37 0 8.77-2.61 17.64-7.83 26.6-5.23 9.06-13.35 16.98-24.36 23.98-11.02 7-25.29 12.14-42.74 15.4v.75c23.51 1.78 42.09 5.97 55.81 12.7 13.81 6.81 23.61 14.93 29.68 24.45 5.97 9.43 8.96 19.32 8.96 29.59 0 12.69-2.7 23.7-8.02 33.22Z"/><path fill="var(--m2,#293684)" d="M307.7 345.63c3.55-9.6 5.23-21.18 5.23-34.71 0-19.23-4.76-34.16-14.37-44.61-9.61-10.55-25.57-15.78-47.78-15.78H235v94.82c0 12.97 1.59 21.46 4.85 25.29 3.27 3.92 10.27 5.79 21 5.79 14.65 0 26.14-3.73 34.44-11.29h54.12c-.65.38-1.21.84-1.77 1.21-18.38 12.51-43.68 18.76-75.87 18.76-6.07 0-14.75-.19-26.04-.56-11.38-.38-25.01-.57-40.69-.57-11.01 0-21.83.1-32.47.19-10.55.09-19.04.47-25.29.93v-7.47c8.02-.56 14-1.49 18.01-3.08 4.02-1.49 6.72-4.47 8.03-8.96 1.39-4.47 2.15-11.2 2.15-20.25v-185.9c0-4.94-.29-9.15-.66-12.69h60.85c-.47 3.64-.66 7.83-.66 12.69v84.74h16.15c11.76 0 20.72-2.79 26.97-8.49 6.25-5.6 10.64-13.06 13.15-22.49 2.43-9.34 3.74-19.42 3.74-30.14 0-18.48-2.89-32.38-8.68-41.81-5.6-9.15-14.74-13.82-27.34-14H147.28v-7.47c6.25.19 14.74.47 25.29.75 10.64.19 21.18.37 31.73.37 11.95 0 23.61-.18 34.81-.37 11.29-.28 19.23-.38 23.99-.38 30.98 0 54.21 5.42 69.53 16.42 15.39 11.02 23.05 25.1 23.05 42.37 0 8.77-2.61 17.64-7.83 26.6-5.23 9.06-13.35 16.98-24.36 23.98-11.02 7-25.29 12.14-42.74 15.4v.75c23.51 1.78 42.09 5.97 55.81 12.7 13.81 6.81 23.61 14.93 29.68 24.45 5.97 9.43 8.96 19.32 8.96 29.59 0 12.69-2.7 23.7-8.02 33.22h-59.45Z"/></symbol></svg>
+
+<div class="intro" id="intro" aria-hidden="true"><svg><use href="#mark"/></svg><p>Law Bridge Capital</p></div>
+<!-- HEADER -->
+<style>
+.hd{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid transparent;transition:border-color .3s}
+.hd.s{border-color:var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;--m1:var(--brand);--m2:#fff}
+.logo svg{width:36px;height:36px}.logo b{font:600 15px/1 "Inter Tight",sans-serif;letter-spacing:.02em;display:block}.logo small{font:400 11px/1.4 Inter;letter-spacing:.28em;color:var(--mute)}
+.nav{display:flex;gap:4px;margin-left:auto;align-items:center}
+.nav>a,.dd>button{font:500 14px Inter;color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:999px;background:none;border:0;cursor:pointer;transition:background .2s}
+.nav>a:hover,.dd>button:hover{background:var(--soft)}
+.dd{position:relative}.dd ul{position:absolute;top:calc(100% + 8px);left:0;list-style:none;margin:0;padding:8px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 50px -20px rgba(13,18,51,.25);min-width:240px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:.25s}
+.dd:hover ul,.dd:focus-within ul{opacity:1;visibility:visible;transform:none}
+.dd li a{display:block;padding:11px 14px;border-radius:10px;text-decoration:none;font-size:14px}.dd li a:hover{background:var(--soft);color:var(--blue)}
+.hd .ph{font-size:13px;color:var(--mute);text-align:right;line-height:1.35;white-space:nowrap}.hd .ph a{color:var(--ink);text-decoration:none;font-weight:500}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer}
+.burger span{display:block;width:16px;height:1.5px;background:var(--ink);margin:4px auto;transition:.3s}
+.drawer{display:none}
+@media(max-width:1100px){.hd .ph{display:none}}
+@media(max-width:900px){.nav,.hd .cta{display:none}.burger{display:block}
+.drawer{display:block;position:fixed;inset:76px 0 0;background:#fff;z-index:49;padding:24px max(4vw,16px);transform:translateY(-8px);opacity:0;visibility:hidden;transition:.3s;overflow:auto}
+.drawer.o{opacity:1;visibility:visible;transform:none}.drawer a{display:block;font:400 30px/1.2 "Inter Tight",sans-serif;letter-spacing:-.03em;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line)}
+.drawer a.sub{font-size:19px;color:var(--mute);padding-left:18px}.drawer p{color:var(--mute);font-size:14px;margin-top:28px}
+.burger.o span:first-child{transform:translateY(2.75px) rotate(45deg)}.burger.o span:last-child{transform:translateY(-2.75px) rotate(-45deg)}}
+</style>
+<header class="hd" id="hd"><div class="wrap">
+  <a class="logo" href="#home" aria-label="Law Bridge Capital home"><svg><use href="#mark"/></svg><span><b>LAW BRIDGE</b><small>CAPITAL</small></span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#about">About us</a>
+    <div class="dd"><button aria-haspopup="true">Services ▾</button><ul>
+      <li><a href="#legal-funding">Legal Process Funding</a></li><li><a href="#credit-intelligence">Credit Intelligence</a></li>
+      <li><a href="#underwriting">Case Underwriting</a></li><li><a href="#compliance">Consultancy &amp; Compliance</a></li><li><a href="#bespoke">Bespoke Consulting</a></li></ul></div>
+    <a href="#network">Network</a><a href="#contact" data-type="Partnership">Partner with us</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="ph">Mon – Sat · 10.00 AM – 6.30 PM<br><a href="tel:+919324856472">+91 93248 56472</a></div>
+  <a class="btn dark cta" href="#contact">Submit your case <i>→</i></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</div></header>
+<div class="drawer" id="drawer">
+  <a href="#about">About us</a><a href="#services">Services</a><a class="sub" href="#legal-funding">Legal Funding</a><a class="sub" href="#credit-intelligence">Credit Intelligence</a>
+  <a href="#network">Network</a><a href="#contact" data-type="Partnership">Partner with us</a><a href="#contact">Submit your case</a>
+  <p>+91 93248 56472 · info@lawbridgecapital.com<br>Mon – Sat · 10.00 AM – 6.30 PM</p>
+</div>
+
+<!-- HERO -->
+<style>
+.hero{padding:14px 0 0}
+.frame{position:relative;border-radius:calc(var(--r) + 6px);overflow:hidden;background:#e9eaee;min-height:min(86vh,820px);display:flex}
+.frame video,.frame .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.25) 45%,rgba(255,255,255,0) 70%);pointer-events:none}
+.hero-in{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between;width:100%;padding:clamp(28px,4.5vw,64px)}
+.hero h1{font-size:clamp(44px,7.4vw,112px);font-weight:300;letter-spacing:-.05em;line-height:.96;color:var(--navy);max-width:11ch}
+.hero .kick{display:inline-flex;gap:10px;align-items:center;font-size:13px;font-weight:500;color:var(--brand);background:rgba(255,255,255,.7);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;margin-bottom:26px}
+.hero .kick::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px rgba(52,71,255,.18)}
+.scroll-d{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--brand);text-decoration:none;margin-top:40px}
+.scroll-d span{width:22px;height:34px;border:1.5px solid currentColor;border-radius:12px;position:relative}.scroll-d span::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:currentColor;animation:sd 1.8s infinite}
+@keyframes sd{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(10px)}}
+.card-b{position:absolute;right:0;bottom:0;z-index:3;width:min(470px,46%);background:var(--brand);color:#fff;padding:34px 36px 36px;border-top-left-radius:var(--r)}
+.card-b::before,.card-b::after{content:"";position:absolute;width:var(--r);height:var(--r);background:radial-gradient(circle at 0 0,transparent var(--r),var(--brand) calc(var(--r) + .5px))}
+.card-b::before{right:0;top:calc(var(--r) * -1)}.card-b::after{left:calc(var(--r) * -1);bottom:0}
+.card-b p{margin:0 0 26px;font-size:16px;line-height:1.55;color:#dfe3ff}.card-b small{display:block;font-size:13px;color:#aab3f0;margin-bottom:14px}
+@media(max-width:760px){.frame{min-height:auto;flex-direction:column}.frame::after{background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,.1) 60%)}.hero-in{min-height:62vh}.card-b{position:relative;width:auto;border-radius:0}.card-b::before,.card-b::after{display:none}}
+</style>
+<section class="hero" id="home"><div class="wrap">
+  <div class="frame">
+    <img class="poster" src="assets/hero-poster.jpg" alt="">
+    <video autoplay muted loop playsinline poster="assets/hero-poster.jpg" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video>
+    <div class="hero-in">
+      <div><span class="kick">International · Mumbai core base</span>
+      <h1>Legal process funding &amp; consultancy, worldwide</h1></div>
+      <a class="scroll-d" href="#about"><span></span>Scroll down</a>
+    </div>
+    <div class="card-b">
+      <small>Law Bridge Capital</small>
+      <p>An international legal process funding and consultancy organisation — combining deep legal insight with financial intelligence so individuals and enterprises can pursue complex disputes with certainty.</p>
+      <a class="btn" href="#contact">Submit your case <i>→</i></a>
+    </div>
+  </div>
+</div></section>
+
+<!-- ABOUT -->
+<style>
+.about{padding:clamp(80px,11vw,150px) 0 0;text-align:center}
+.about .tag{justify-content:center;margin-bottom:28px}
+.about h2{font-size:clamp(32px,4.6vw,64px);max-width:20ch;margin:0 auto;color:var(--navy)}
+.about h2 em{font-style:normal;color:var(--blue)}
+.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;margin-top:clamp(56px,7vw,96px);text-align:left;align-items:stretch}
+.stats{background:var(--brand);color:#fff;border-radius:var(--r) var(--r) 0 var(--r);padding:34px clamp(22px,3vw,40px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-content:space-between}.stats .sl{grid-column:1/-1;margin:0 0 60px;color:#dfe3ff;font-size:18px;max-width:30ch;line-height:1.45}
+.stats div small{display:block;font-size:13px;color:#b9c1ff;line-height:1.35;min-height:36px}
+.stats b{font:300 clamp(46px,5.5vw,76px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.05em}.stats b sup{font-size:14px;letter-spacing:0;margin-left:6px;vertical-align:baseline;color:#b9c1ff}
+.copy{padding:8px 0 8px clamp(24px,4vw,64px);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.copy p{margin:0 0 14px;color:var(--mute);max-width:56ch}.copy p:first-child{color:var(--ink);font-size:18px}
+@media(max-width:860px){.split{grid-template-columns:1fr}.copy{padding:32px 0 0}.stats{border-radius:var(--r)}}
+@media(max-width:480px){.stats{grid-template-columns:1fr 1fr}.stats div:last-child{grid-column:1/-1}}
+</style>
+<section class="about" id="about"><div class="wrap">
+  <p class="tag rv">About us</p>
+  <h2 class="rv">Redefining <em>legal finance</em> and strategic consultancy for <em>a global era</em></h2>
+  <div class="split">
+    <div class="stats rv"><p class="sl">Headquartered in Mumbai, operating across Asia, the Middle East, Europe and beyond.</p>
+      <div><small>Core service lines</small><b data-n="5">5</b></div>
+      <div><small>Countries in our network</small><b data-n="17">17</b></div>
+      <div><small>Regions served</small><b data-n="4">4</b></div>
+    </div>
+    <div class="copy rv">
+      <div>
+        <p>At Law Bridge Capital, we combine deep legal insight with financial intelligence to reshape how individuals and enterprises navigate complex disputes and corporate challenges.</p>
+        <p>Our goal is simple yet powerful — to make justice accessible, funding transparent, and corporate decisions sustainable. Through legal process funding and consultancy solutions, we empower clients to act confidently, balancing financial prudence with strategic foresight.</p>
+      </div>
+      <a class="btn dark" href="#services" style="align-self:flex-start">Explore services <i>→</i></a>
+    </div>
+  </div>
+</div></section>
+
+<!-- PILLARS -->
+<style>
+.pillars{padding:clamp(80px,10vw,140px) 0 clamp(60px,8vw,110px)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.pgrid article{padding:34px 34px 10px 0;border-right:1px solid var(--line)}.pgrid article+article{padding-left:34px}.pgrid article:last-child{border-right:0}
+.pgrid svg{width:44px;height:44px;color:var(--blue);margin-bottom:46px}
+.pgrid h3{font-size:clamp(24px,2.4vw,32px);margin-bottom:12px}.pgrid p{margin:0;color:var(--mute);max-width:36ch}
+@media(max-width:820px){.pgrid{grid-template-columns:1fr}.pgrid article,.pgrid article+article{padding:30px 0;border-right:0;border-bottom:1px solid var(--line)}.pgrid svg{margin-bottom:22px}}
+</style>
+<section class="pillars"><div class="wrap">
+  <div class="pgrid">
+    <article class="rv"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 6v32M10 38h24M8 14h28M8 14l-5 12h10zM36 14l-5 12h10zM3 26a5 3 0 0 0 10 0M31 26a5 3 0 0 0 10 0"/></svg>
+      <h3>Accessible justice</h3><p>Funding that sustains case progress and gives claimants access to qualified, independent representation.</p></article>
+    <article class="rv"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="32" height="32" rx="6"/><path d="M14 30V22M22 30V14M30 30v-11"/></svg>
+      <h3>Transparent funding</h3><p>Clear terms and financial certainty, delivered with integrity across complex, cross-jurisdictional disputes.</p></article>
+    <article class="rv"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="22" cy="22" r="16"/><path d="M6 22h32M22 6c6 5 6 27 0 32M22 6c-6 5-6 27 0 32"/></svg>
+      <h3>Sustainable decisions</h3><p>Data-driven insight and preventive frameworks that help organisations decide well before a dispute begins.</p></article>
+  </div>
+</div></section>
+
+<!-- MARQUEE -->
+<style>
+.mq{overflow:hidden;padding:26px 0;border-block:1px solid var(--line);margin-bottom:clamp(60px,8vw,110px)}
+.mq-t{display:flex;width:max-content;animation:mq 60s linear infinite}.mq:hover .mq-t{animation-play-state:paused}
+.mq span{font:300 clamp(28px,3.6vw,52px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.04em;color:var(--navy);white-space:nowrap;padding-right:.9em;display:flex;align-items:center;gap:.9em}
+.mq span::after{content:"";width:.28em;height:.28em;border-radius:50%;background:var(--blue)}
+.mq span.o{color:transparent;-webkit-text-stroke:1px var(--brand)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="mq-t" id="mqt"></div></div>
+
+<!-- SERVICES -->
+<style>
+.svc{background:var(--navy);color:#fff;padding:clamp(80px,10vw,140px) 0;border-radius:calc(var(--r) + 10px) calc(var(--r) + 10px) 0 0}
+.svc-h{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:56px}
+.svc-h h2{font-size:clamp(36px,5vw,68px);max-width:14ch}.svc-h p{color:#9aa3d6;max-width:42ch;margin:0}.svc .tag{color:#9aa3d6;margin-bottom:22px}
+.sg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.sc{position:relative;grid-column:span 2;background:linear-gradient(160deg,#151c4d,#0d1338 70%);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;overflow:hidden;transition:border-color .4s,transform .4s;min-height:380px}
+.sc:hover{border-color:rgba(110,125,255,.6);transform:translateY(-4px)}
+.sc::before{content:"";position:absolute;width:320px;height:320px;right:-120px;top:-140px;background:radial-gradient(circle,rgba(52,71,255,.55),transparent 65%);opacity:.5;transition:opacity .4s}.sc:hover::before{opacity:1}
+.sc.w{grid-column:span 3;min-height:420px}.sc.feat{background:linear-gradient(150deg,#3447ff,#293684 75%)}.sc.feat::before{opacity:.9;background:radial-gradient(circle,rgba(255,255,255,.35),transparent 65%)}
+.sc .ic{position:relative;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;margin-bottom:auto}
+.sc .ic svg{width:24px;height:24px}
+.sc h3{position:relative;font-size:clamp(24px,2.3vw,32px);margin:40px 0 12px}.sc .lead{position:relative;color:#c9cff5;margin:0 0 12px;font-size:16px}
+.sc .more{position:relative;color:#8f99d4;font-size:15px;margin:0}
+.sc a.go{position:relative;margin-top:24px;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;font-size:14px;color:#fff;text-decoration:none;font-weight:500}
+.sc a.go i{width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;font-style:normal;transition:.3s}.sc a.go:hover i{background:#fff;color:var(--navy);transform:rotate(-45deg)}
+@media(max-width:980px){.sg{grid-template-columns:1fr 1fr}.sc,.sc.w{grid-column:span 1;min-height:0}.sc.feat{grid-column:1/-1}}
+@media(max-width:620px){.sg{grid-template-columns:1fr}.sc.feat{grid-column:auto}}
+</style>
+<section class="svc" id="services"><div class="wrap">
+  <div class="svc-h"><div><p class="tag">Our services</p><h2 class="rv">Legal insight, financial intelligence</h2></div>
+    <p class="rv">Five specialist service lines spanning funding, risk and strategy — each delivered with discretion, rigour and global reach.</p></div>
+  <div class="sg" id="sg"></div>
+</div></section>
+
+<!-- NETWORK -->
+<style>
+.net{background:var(--navy);color:#fff;padding:0 0 clamp(80px,10vw,140px)}
+.net-in{background:linear-gradient(180deg,#121a4a,#0d1338);border:1px solid rgba(255,255,255,.07);border-radius:calc(var(--r) + 8px);padding:clamp(28px,4vw,56px);overflow:hidden}
+.net h2{font-size:clamp(34px,4.4vw,60px);max-width:15ch}.net .tag{color:#9aa3d6;margin-bottom:22px}
+.net-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}.net-top p{color:#a5aedf;margin:0;max-width:50ch}
+.map{position:relative;margin:40px -10px 30px;aspect-ratio:1000/470}.map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.arc{fill:none;stroke:url(#ag);stroke-width:1.2;stroke-dasharray:4 5;animation:flow 30s linear infinite}@keyframes flow{to{stroke-dashoffset:-400}}
+.pt{fill:#8e9bff}.hub{fill:#fff}.pulse{fill:none;stroke:#fff;animation:pl 2.6s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pl{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(4)}}
+.map text{fill:#c9cff5;font:500 12px Inter}.map .hl{fill:#fff;font-weight:600;font-size:13px}
+.regions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.regions div{border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+.regions h3{font-size:22px;display:flex;justify-content:space-between;margin-bottom:12px}.regions h3 span{font:400 13px Inter;color:#8f99d4;letter-spacing:0}
+.regions ul{list-style:none;padding:0;margin:0;color:#c9cff5;font-size:15px;line-height:1.9}.regions li b{font-weight:500;color:#fff}
+@media(max-width:860px){.net-top{grid-template-columns:1fr;gap:18px}.regions{grid-template-columns:1fr 1fr;row-gap:26px}}
+@media(max-width:560px){.map text{display:none}.map text{display:block;font-size:11px}.map .hl{font-size:13px}.map{margin:28px -14px 20px}}
+</style>
+<section class="net" id="network"><div class="wrap"><div class="net-in">
+  <div class="net-top"><div><p class="tag">Global network</p><h2 class="rv">Global operational &amp; strategic network</h2></div>
+    <p class="rv">Law Bridge Capital operates through a diverse, strategically positioned international network — facilitating seamless cross-border legal process funding, dispute resolution and financial consulting. Our presence ensures access, efficiency and compliance across multiple jurisdictions.</p></div>
+  <div class="map" aria-label="Route map from Mumbai to network countries"><svg id="map" viewBox="0 0 1000 470" preserveAspectRatio="xMidYMid meet"></svg></div>
+  <div class="regions" id="regions"></div>
+</div></div></section>
+
+<!-- NOTICE -->
+<style>
+.notice{padding:clamp(80px,10vw,140px) 0;background:var(--soft)}
+.ngrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px)}
+.notice h2{font-size:clamp(32px,4vw,54px);color:var(--navy);margin-top:22px}
+.notice .lede{color:var(--mute);margin:22px 0 0;max-width:46ch}
+.nlist{list-style:none;margin:0;padding:0}.nlist li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.nlist li:first-child{border-top:1px solid var(--line)}
+.nlist i{width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;color:var(--blue)}
+.nlist p{margin:0;align-self:center}
+@media(max-width:860px){.ngrid{grid-template-columns:1fr}}
+</style>
+<section class="notice" id="notice"><div class="wrap ngrid">
+  <div><p class="tag">Independence</p><h2 class="rv">A funding and consultancy organisation — not a law firm</h2>
+    <p class="lede">Law Bridge Capital operates independently. It is neither a law firm nor a provider of legal advice or representation. Any legal representation, where required, is carried out exclusively by independent advocates or law firms engaged directly by clients.</p></div>
+  <ul class="nlist rv">
+    <li><i>✓</i><p>No invitation or inducement is made to solicit work. The content of this website is for informational purposes only.</p></li>
+    <li><i>✓</i><p>Engagements are limited to consultancy, funding facilitation and coordination.</p></li>
+    <li><i>✓</i><p>Our services comply with the ethical and statutory boundaries applicable under Indian law.</p></li>
+  </ul>
+</div></section>
+
+<!-- CONTACT -->
+<style>
+.ct{padding:clamp(80px,10vw,140px) 0}
+.cgrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,90px)}
+.ct h2{font-size:clamp(40px,5.4vw,76px);color:var(--navy);margin:22px 0 28px}
+.info{display:grid;gap:22px;margin-top:40px}.info div{border-top:1px solid var(--line);padding-top:16px}.info small{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}.info a,.info span{font-size:17px;text-decoration:none}
+form{background:var(--soft);border-radius:var(--r);padding:clamp(22px,3.5vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
+.seg{grid-column:1/-1;display:flex;gap:6px;background:#fff;border-radius:999px;padding:5px;border:1px solid var(--line)}
+.seg label{flex:1;text-align:center;padding:11px 10px;border-radius:999px;font-size:14px;font-weight:500;cursor:pointer;transition:.25s}.seg input{position:absolute;opacity:0}
+.seg input:checked+span{color:#fff}.seg label:has(input:checked){background:var(--brand);color:#fff}.seg label:has(input:focus-visible){outline:2px solid var(--blue)}
+.f{display:flex;flex-direction:column;gap:7px}.f.full{grid-column:1/-1}
+.f label{font-size:13px;font-weight:500;color:var(--mute)}.f label b{color:var(--blue);font-weight:500}
+.f input,.f textarea{font:16px Inter;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 15px;min-height:50px;transition:border-color .2s,box-shadow .2s}
+.f input:focus,.f textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px rgba(52,71,255,.12)}
+.f textarea{resize:vertical;min-height:110px}.f .err{font-size:13px;color:#c42b3c;min-height:0}
+.fa{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:6px}.fa p{margin:0;font-size:13px;color:var(--mute);max-width:40ch}
+.done{grid-column:1/-1;display:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}.done.o{display:block}
+.done h3{font-size:24px;margin-bottom:8px}.done p{margin:0 0 16px;color:var(--mute)}.done .row{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+</style>
+<section class="ct" id="contact"><div class="wrap cgrid">
+  <div><p class="tag">Contact</p><h2 class="rv">Have a case? Let’s discuss.</h2>
+    <p style="color:var(--mute);max-width:40ch;margin:0">Share a few details and our team will assess how funding, underwriting or consultancy can support your matter.</p>
+    <div class="info">
+      <div><small>Phone</small><a href="tel:+919324856472">+91 93248 56472</a></div>
+      <div><small>Email</small><a href="mailto:info@lawbridgecapital.com">info@lawbridgecapital.com</a></div>
+      <div><small>Office</small><span>304, Ghanshyam Enclave Premises Co-Op. Society Ltd., near Laljipada Police Chowky, New Link Road, Kandivali West, Mumbai – 400067</span></div>
+      <div><small>Hours</small><span>Mon – Sat · 10.00 AM – 6.30 PM</span></div>
+    </div></div>
+  <form id="form" novalidate>
+    <div class="seg" role="radiogroup" aria-label="Enquiry type">
+      <label><input type="radio" name="type" value="Case submission" checked>Submit a case</label>
+      <label><input type="radio" name="type" value="Partnership">Partner with us</label>
+    </div>
+    <div class="f"><label for="name">Full name <b>*</b></label><input id="name" name="name" autocomplete="name" required><span class="err"></span></div>
+    <div class="f"><label for="org">Company / organisation</label><input id="org" name="org" autocomplete="organization"></div>
+    <div class="f"><label for="email">Email <b>*</b></label><input id="email" name="email" type="email" autocomplete="email" required><span class="err"></span></div>
+    <div class="f"><label for="phone">Phone <b>*</b></label><input id="phone" name="phone" type="tel" autocomplete="tel" required><span class="err"></span></div>
+    <div class="f"><label for="jur">Jurisdiction of dispute</label><input id="jur" name="jur"></div>
+    <div class="f"><label for="amt">Claim amount</label><input id="amt" name="amt" inputmode="decimal"></div>
+    <div class="f full"><label for="msg">Brief summary</label><textarea id="msg" name="msg"></textarea></div>
+    <div class="fa"><p>Submitting does not create a lawyer–client relationship. Your details are handled in confidence.</p><button class="btn dark" type="submit">Submit <i>→</i></button></div>
+    <div class="done" id="done" aria-live="polite"><h3>Your enquiry is ready to send</h3><p>Open it in your email app to send it to info@lawbridgecapital.com, or copy the details below.</p>
+      <div class="row"><a class="btn dark" id="mail" href="#">Open email <i>→</i></a><button class="btn" type="button" id="copy" style="border:1px solid var(--line)">Copy details <i>⧉</i></button></div></div>
+  </form>
+</div></section>
+
+<!-- FOOTER -->
+<style>
+.ft{background:var(--brand);color:#fff;padding:clamp(64px,8vw,110px) 0 30px;border-radius:calc(var(--r) + 10px) calc(var(--r) + 10px) 0 0}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:36px}
+.ft h4{font:500 13px Inter;color:#aab3f0;margin:0 0 16px}.ft ul{list-style:none;margin:0;padding:0;line-height:2.1;font-size:15px}.ft a{text-decoration:none}.ft a:hover{color:#c9cff5}
+.ft .big{font:300 clamp(56px,13vw,200px)/.85 "Inter Tight",Inter,sans-serif;letter-spacing:-.06em;margin:70px 0 28px;display:flex;align-items:center;gap:.18em;--m1:#fff;--m2:var(--brand)}.ft .big svg{width:.78em;height:.78em;flex:none}
+.ft .bar{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.18);padding-top:22px;font-size:13px;color:#aab3f0}
+.ft .bar>span:last-child{display:flex;gap:20px;flex-wrap:wrap}
+@media(max-width:860px){.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child{grid-column:1/-1}}
+</style>
+<footer class="ft"><div class="wrap">
+  <div class="fgrid">
+    <div><p style="font:300 clamp(24px,2.4vw,32px)/1.2 'Inter Tight',Inter,sans-serif;letter-spacing:-.03em;margin:0 0 26px;max-width:18ch">International legal process funding and consultancy.</p><a class="btn" href="#contact">Submit your case <i>→</i></a></div>
+    <div><h4>Company</h4><ul><li><a href="#about">About us</a></li><li><a href="#network">Network</a></li><li><a href="#notice">Independence</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="#legal-funding">Legal Funding</a></li><li><a href="#credit-intelligence">Credit Intelligence</a></li><li><a href="#underwriting">Underwriting</a></li><li><a href="#compliance">Compliance</a></li></ul></div>
+    <div><h4>Reach us</h4><ul><li><a href="tel:+919324856472">+91 93248 56472</a></li><li><a href="mailto:info@lawbridgecapital.com">info@lawbridgecapital.com</a></li><li><a href="https://www.instagram.com/lawbridgecapital/">Instagram</a></li><li>Kandivali West, Mumbai</li></ul></div>
+  </div>
+  <div class="big" aria-hidden="true"><svg><use href="#mark"/></svg>Law Bridge</div>
+  <div class="bar"><span>© <span id="yr"></span>&nbsp;Law Bridge Capital</span><span><a href="#notice">Privacy Policy</a><a href="#notice">Terms of Use</a><a href="#notice">Refund Policy</a><a href="#notice">Disclaimer</a></span></div>
+</div></footer>
+
+<!-- DISCLAIMER MODAL -->
+<style>
+.md{position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:16px;background:rgba(10,15,46,.55);backdrop-filter:blur(6px)}.md.o{display:grid}
+.md .box{background:#fff;border-radius:var(--r);max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:clamp(24px,4vw,40px);box-shadow:0 40px 90px -30px rgba(0,0,0,.5);animation:up .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes up{from{opacity:0;transform:translateY(20px)}}
+.md h2{font-size:30px;margin:14px 0 14px;color:var(--navy)}.md p,.md li{font-size:15px;color:var(--mute)}.md ul{padding-left:18px}.md .btn{margin-top:10px}
+</style>
+<div class="md" id="md" role="dialog" aria-modal="true" aria-labelledby="mdt"><div class="box">
+  <p class="tag">Important notice</p><h2 id="mdt">Disclaimer &amp; user acknowledgement</h2>
+  <p>Law Bridge Capital operates as an independent legal process funding and consultancy organisation. It is neither a law firm nor a provider of legal advice or representation. Users access this site voluntarily and understand that no solicitation or advertisement is intended.</p>
+  <p>By accessing this website, you acknowledge that:</p>
+  <ul><li>No invitation or inducement has been made to solicit work.</li><li>Engagements are limited to consultancy, funding facilitation and coordination.</li><li>Law Bridge Capital’s services comply with ethical and statutory boundaries applicable under Indian law.</li></ul>
+  <button class="btn dark" id="accept">Accept &amp; continue <i>→</i></button>
+</div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const S=[
+ {id:'legal-funding',w:1,f:1,t:'Legal Process Funding with Global Reach',l:'Empowering justice through innovative legal process finance — enabling your pursuit of fair outcomes with global outreach.',m:'Comprehensive funding solutions that ensure sustained case progress, enable access to qualified representation, and support complex, cross-jurisdictional disputes with financial certainty and integrity.',i:'<path d="M12 3v18M5 21h14M4 7h16M4 7l-3 6h6zM20 7l-3 6h6zM1 13a3 2 0 0 0 6 0M17 13a3 2 0 0 0 6 0"/>'},
+ {id:'credit-intelligence',w:1,t:'Global Credit Intelligence Report',l:'Make informed choices with advanced credit analysis services.',m:'Detailed financial and credit assessments for organisations operating domestically and internationally — empowering better lending, partnership and investment strategies through data-driven insight and risk evaluation.',i:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'},
+ {id:'underwriting',t:'Case Underwriting & Due Diligence',l:'Comprehensive legal underwriting and risk assessment for commercial cases.',m:'Evaluate case strengths and potential risks with expert due diligence — reducing uncertainty and supporting better legal and business outcomes.',i:'<circle cx="10" cy="10" r="6"/><path d="M14.5 14.5 21 21M7.5 10l2 2 3.5-4"/>'},
+ {id:'compliance',t:'Consultancy & Compliance Management',l:'Strategic guidance and bespoke preventive frameworks to reduce commercial disputes.',m:'In collaboration with experienced, independent legal professionals, we help clients anticipate contractual risks and implement robust policies for dispute prevention and timely resolution.',i:'<path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>'},
+ {id:'bespoke',t:'Bespoke Consulting Solutions',l:'For international trade, strategic business and financial excellence.',m:'Customised expertise in import-export operations, business strategy and comprehensive financial management — designed to maximise compliance, streamline processes and sharpen your operational edge.',i:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('sg').innerHTML=S.map(s=>`<article class="sc rv${s.w?' w':''}${s.f?' feat':''}" id="${s.id}"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${s.i}</svg></div><h3>${esc(s.t)}</h3><p class="lead">${esc(s.l)}</p><p class="more">${esc(s.m)}</p><a class="go" href="#contact">Discuss your matter <i>→</i></a></article>`).join('');
+
+const R=[
+ {n:'Asia',c:[['India','Core base · Mumbai',72.9,19.1],['Singapore','',103.8,1.35],['Malaysia','',101.7,3.1],['Thailand','',100.5,13.7],['Sri Lanka','',79.9,6.9]]},
+ {n:'Middle East',c:[['United Arab Emirates','Dubai',55.3,25.2],['Oman','',58.4,23.6],['Saudi Arabia','',46.7,24.7],['Iran','',51.4,35.7]]},
+ {n:'Europe',c:[['United Kingdom','London',-0.1,51.5],['Ireland','',-6.3,53.3],['Netherlands','',4.9,52.4],['Bulgaria','',23.3,42.7],['Russia','',37.6,55.8]]},
+ {n:'Other regions',c:[['Canada','',-79.4,43.7],['Africa','',22,-2],['Mauritius','',57.5,-20.2]]}];
+document.getElementById('regions').innerHTML=R.map(r=>`<div class="rv"><h3>${r.n}<span>${r.c.length}</span></h3><ul>${r.c.map(c=>`<li>${c[0]==='India'?'<b>India</b> · core base':esc(c[0])+(c[1]?' <span style="color:#8f99d4">· '+esc(c[1])+'</span>':'')}</li>`).join('')}</ul></div>`).join('');
+
+const P=(lon,lat)=>[(lon+100)/240*1000,(72-lat)/100*470];
+const [hx,hy]=P(72.9,19.1);let g='<defs><linearGradient id="ag" x1="0" x2="1"><stop offset="0" stop-color="#3447ff"/><stop offset="1" stop-color="#b8c0ff"/></linearGradient></defs>';
+for(let y=8;y<470;y+=17)for(let x=8;x<1000;x+=17)g+=`<circle cx="${x}" cy="${y}" r="1" fill="rgba(255,255,255,.07)"/>`;
+const lab={'United Kingdom':[-8,-10,'end'],'Russia':[8,-8,'start'],'Canada':[0,-14,'middle'],'Singapore':[10,14,'start'],'Mauritius':[10,4,'start'],'United Arab Emirates':[-8,16,'end'],'Africa':[0,18,'middle']};
+R.forEach(r=>r.c.forEach(c=>{if(c[0]==='India')return;const[x,y]=P(c[2],c[3]);const mx=(x+hx)/2,my=Math.min(y,hy)-Math.hypot(x-hx,y-hy)*.32;
+ g+=`<path class="arc" d="M${hx},${hy} Q${mx},${my} ${x},${y}"/><circle class="pt" cx="${x}" cy="${y}" r="3.2"/>`;
+ const L=lab[c[0]];if(L)g+=`<text x="${x+L[0]}" y="${y+L[1]}" text-anchor="${L[2]}">${esc(c[1]||c[0])}</text>`;}));
+g+=`<circle class="pulse" cx="${hx}" cy="${hy}" r="6" stroke-width="1"/><circle class="hub" cx="${hx}" cy="${hy}" r="6"/><text class="hl" x="${hx+12}" y="${hy+22}">Mumbai</text>`;
+document.getElementById('map').innerHTML=g;
+const mp=document.getElementById('map'),mq=matchMedia('(max-width:560px)');const fit=()=>{mp.setAttribute('viewBox',mq.matches?'370 110 530 300':'0 0 1000 470');mp.parentElement.style.aspectRatio=mq.matches?'530/300':'1000/470'};mq.addEventListener('change',fit);fit();
+
+const hd=document.getElementById('hd');const onS=()=>hd.classList.toggle('s',scrollY>10);addEventListener('scroll',onS,{passive:true});onS();
+const bg=document.getElementById('burger'),dr=document.getElementById('drawer');
+const tog=o=>{bg.classList.toggle('o',o);dr.classList.toggle('o',o);bg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''};
+bg.onclick=()=>tog(!dr.classList.contains('o'));dr.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>tog(false)));
+document.querySelectorAll('[data-type]').forEach(a=>a.addEventListener('click',()=>{const r=document.querySelector(`input[name=type][value="${a.dataset.type}"]`);if(r)r.checked=true}));
+
+const C=['India','Singapore','Dubai','London','Ireland','Netherlands','Moscow','Riyadh','Muscat','Tehran','Kuala Lumpur','Bangkok','Colombo','Sofia','Toronto','Mauritius','Africa'];
+const half=C.map((c,i)=>`<span${i%3===1?' class="o"':''}>${esc(c)}</span>`).join('');document.getElementById('mqt').innerHTML=half+half;
+const md=document.getElementById('md'),intro=document.getElementById('intro');let ok=false;try{ok=localStorage.getItem('lbc-ack')==='1'}catch(e){}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,G=window.gsap&&window.ScrollTrigger&&!RM;
+let lenis=null;const lockScroll=on=>{if(lenis)on?lenis.stop():lenis.start()};
+const showModal=()=>{if(!ok){md.classList.add('o');lockScroll(true)}};
+document.getElementById('accept').onclick=()=>{md.classList.remove('o');lockScroll(false);try{localStorage.setItem('lbc-ack','1')}catch(e){}};
+bg.addEventListener('click',()=>lockScroll(dr.classList.contains('o')));dr.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>lockScroll(false)));
+const h1=document.querySelector('.hero h1');h1.innerHTML=h1.textContent.trim().split(/\s+/).map(w=>`<span class="w"><span>${esc(w)}</span></span>`).join(' ');
+if(!G){intro.remove();document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));showModal()}else{
+ gsap.registerPlugin(ScrollTrigger);
+ if(window.Lenis){lenis=new Lenis({duration:1.2,easing:t=>Math.min(1,1.001-Math.pow(2,-10*t)),smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');const el=id.length>1&&document.querySelector(id);if(el&&lenis){e.preventDefault();lenis.scrollTo(el,{offset:-80,duration:1.4})}}));
+ document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));
+ gsap.set('.hero h1 .w>span',{yPercent:110});gsap.set('.frame',{clipPath:'inset(6% 6% 6% 6% round 40px)'});gsap.set('.card-b',{xPercent:30,autoAlpha:0});gsap.set('.hero .kick,.scroll-d',{autoAlpha:0,y:16});
+ lockScroll(true);
+ gsap.timeline({defaults:{ease:'expo.out'},onComplete:()=>{lockScroll(false);showModal()}})
+  .from('#intro svg',{scale:.6,autoAlpha:0,duration:.9})
+  .to('#intro',{yPercent:-100,duration:1.1,ease:'expo.inOut'},'+=.25').set('#intro',{display:'none'})
+  .to('.frame',{clipPath:'inset(0% 0% 0% 0% round 28px)',duration:1.6},'-=.55')
+  .from('.frame video,.frame .poster',{scale:1.18,duration:2.2},'<')
+  .to('.hero h1 .w>span',{yPercent:0,duration:1.2,stagger:.06},'<.15')
+  .to('.hero .kick,.scroll-d',{autoAlpha:1,y:0,duration:.9},'<.2')
+  .to('.card-b',{xPercent:0,autoAlpha:1,duration:1.2},'<.1');
+ gsap.to('.frame video,.frame .poster',{yPercent:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ gsap.to('.hero-in',{yPercent:-18,autoAlpha:.2,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ const up=(sel,o={})=>document.querySelectorAll(sel).forEach(el=>gsap.from(el,Object.assign({y:60,autoAlpha:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 88%'}},o)));
+ up('.about .tag');up('.about h2');up('.copy');up('.pgrid article',{y:40});up('.svc-h > *');up('.net-top > *');up('.notice h2');up('.nlist li',{y:30});up('.ct h2');up('form',{y:80});
+ gsap.from('.stats',{clipPath:'inset(100% 0 0 0 round 22px)',duration:1.4,ease:'expo.inOut',scrollTrigger:{trigger:'.stats',start:'top 85%'}});
+ document.querySelectorAll('.stats b[data-n]').forEach(b=>{const n=+b.dataset.n,o={v:0};gsap.to(o,{v:n,duration:2,ease:'power3.out',scrollTrigger:{trigger:b,start:'top 90%'},onUpdate:()=>b.textContent=Math.round(o.v)})});
+ ScrollTrigger.batch('.sc',{start:'top 90%',onEnter:els=>gsap.from(els,{y:90,autoAlpha:0,rotateX:-8,transformOrigin:'50% 100%',duration:1.3,ease:'expo.out',stagger:.1})});
+ gsap.from('.svc',{borderRadius:'120px 120px 0 0',ease:'none',scrollTrigger:{trigger:'.svc',start:'top bottom',end:'top 30%',scrub:true}});
+ gsap.from('#map .arc',{autoAlpha:0,duration:1.4,stagger:.05,ease:'power2.out',scrollTrigger:{trigger:'#map',start:'top 80%'}});
+ gsap.from('#map .pt,#map text',{autoAlpha:0,scale:0,transformOrigin:'center',transformBox:'fill-box',duration:.8,stagger:.03,delay:.4,ease:'back.out(2)',scrollTrigger:{trigger:'#map',start:'top 80%'}});
+ up('.regions > div',{y:30,stagger:.08});
+ gsap.from('.ft .big',{yPercent:60,autoAlpha:0,duration:1.6,ease:'expo.out',scrollTrigger:{trigger:'.ft .big',start:'top 95%'}});
+ gsap.to('.mq-t',{x:()=>-120,ease:'none',scrollTrigger:{trigger:'.mq',start:'top bottom',end:'bottom top',scrub:true}});
+ if(matchMedia('(hover:hover) and (pointer:fine)').matches)document.querySelectorAll('.btn').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.25,y:(e.clientY-r.top-r.height/2)*.35,duration:.4,ease:'power3.out'})});b.addEventListener('mouseleave',()=>gsap.to(b,{x:0,y:0,duration:.7,ease:'elastic.out(1,.4)'}))});
+ addEventListener('load',()=>ScrollTrigger.refresh());
+}
+const f=document.getElementById('form'),done=document.getElementById('done');let txt='';
+f.addEventListener('submit',e=>{e.preventDefault();let bad=null;
+ [['name',v=>v.trim().length>1,'Please enter your name'],['email',v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),'Enter a valid email'],['phone',v=>v.replace(/\D/g,'').length>=7,'Enter a valid phone number']].forEach(([id,t,m])=>{const el=f[id],er=el.nextElementSibling,good=t(el.value);er.textContent=good?'':m;el.setAttribute('aria-invalid',!good);if(!good&&!bad)bad=el});
+ if(bad){bad.focus();return}
+ const d=new FormData(f);txt=`Enquiry type: ${d.get('type')}\nName: ${d.get('name')}\nCompany: ${d.get('org')}\nEmail: ${d.get('email')}\nPhone: ${d.get('phone')}\nJurisdiction: ${d.get('jur')}\nClaim amount: ${d.get('amt')}\n\n${d.get('msg')}`;
+ document.getElementById('mail').href=`mailto:info@lawbridgecapital.com?subject=${encodeURIComponent(d.get('type')+' — '+d.get('name'))}&body=${encodeURIComponent(txt)}`;
+ done.classList.add('o');if(window.ScrollTrigger)ScrollTrigger.refresh();done.scrollIntoView({block:'nearest'});});
+document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText(txt);e.currentTarget.firstChild.textContent='Copied '}catch(err){e.currentTarget.firstChild.textContent='Copy unavailable '}};
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Law Bridge Capital" data-offer="Like this? We can build it for real in days." data-note="Website redesign concept · content from lawbridgecapital.com · Ayush, Beyond Branding" data-sector="legal-finance"></script>
+</body>
+</html>
