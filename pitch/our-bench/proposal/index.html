@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal for Our Bench · Beyond Branding</title>
+<meta name="claude:search" content="A short web proposal for a family-run accessible holiday cottage business. It shows a free page concept, what was found on the current site, three fixed-price packages with add-ons, and how the work would run by email.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Metropolis;src:url(../a/m-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Metropolis;src:url(../a/m-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Metropolis;src:url(../a/m-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Metropolis;src:url(../a/m-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--ink:#0B1F16;--body:#33433b;--muted:#5d6b64;--hair:#dde4df;--soft:#F7FAF8;--mint:#e8efe9;--red:#b8240f;--red-soft:#fbeeeb;--bb:#D91C2B;--brown:#842f1b;--r:18px;--lift:0 6px 18px rgba(11,31,22,.10);--f:Metropolis,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 var(--f);color:var(--body);background:#fff;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--red)}
+h1,h2,h3{color:var(--ink);margin:0;line-height:1.15;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(1.6rem,3.2vw,2.25rem);letter-spacing:-.015em}
+p{margin:0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:80px 0}
+.k{font-size:.8125rem;font-weight:600;color:var(--red);margin-bottom:10px;display:block}
+.lede{font-size:1.0625rem;max-width:40em;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;font-size:.9375rem}
+.b1{background:var(--red);color:#fff}.b1:hover{background:#9e1f0c}
+.b2{border:1px solid var(--ink);color:var(--ink);background:#fff}.b2:hover{background:var(--soft)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* top */
+.top{border-bottom:1px solid var(--hair)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.top img{height:36px;width:auto}
+.top .by{font-size:.8125rem;color:var(--muted);text-align:right}
+.top .by b{color:var(--ink);display:block}
+
+/* cover */
+.cover{padding:64px 0 72px;background:linear-gradient(180deg,#fff,var(--soft))}
+.cover .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.cover h1{font-size:clamp(2.1rem,4.6vw,3.25rem);letter-spacing:-.025em;line-height:1.05}
+.cover .meta{display:flex;flex-wrap:wrap;gap:12px 32px;margin:28px 0 30px;font-size:.8125rem;color:var(--muted)}
+.cover .meta b{display:block;color:var(--ink);font-size:.9375rem}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.shots{position:relative;padding-bottom:40px}
+.shots .d{border-radius:14px;box-shadow:0 24px 60px rgba(11,31,22,.20);border:1px solid var(--hair);overflow:hidden;background:#fff}
+.shots .d i{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--hair);background:#fff}
+.shots .d i::before,.shots .d i::after,.shots .d i span{content:"";width:9px;height:9px;border-radius:50%;background:#dde4df}
+.shots .m{position:absolute;right:-12px;bottom:0;width:30%;border-radius:22px;border:6px solid var(--ink);overflow:hidden;box-shadow:0 18px 40px rgba(11,31,22,.28);background:#fff}
+
+/* brief */
+.brief{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.brief div{border:1px solid var(--hair);border-radius:var(--r);padding:22px}
+.brief b{display:block;color:var(--ink);font-size:1.0625rem;margin:12px 0 4px}
+.brief span{font-size:.9375rem}
+.ic{width:42px;height:42px;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--ink)}
+.ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* findings */
+.find{margin-top:34px;border-top:1px solid var(--hair)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:26px 0;border-bottom:1px solid var(--hair)}
+.row h3{font-size:1.125rem}
+.row p{margin-top:6px;font-size:.9375rem;color:var(--muted)}
+.row .fix{border-left:3px solid var(--red);padding-left:18px;color:var(--ink);font-size:.9375rem}
+.row .fix b{display:block;font-size:.8125rem;color:var(--red);margin-bottom:2px}
+
+/* concept */
+.concept{background:var(--soft)}
+.cgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;margin-top:10px}
+.cgrid ul{margin:22px 0 28px;padding:0;list-style:none;display:grid;gap:12px}
+.cgrid li{display:flex;gap:12px;color:var(--ink)}
+.cgrid li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233f8f1f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.cgrid figure{margin:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--lift);border:1px solid var(--hair);background:#fff}
+
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px;align-items:stretch}
+.p{border:1px solid var(--hair);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;background:#fff;position:relative}
+.p.rec{border:2px solid var(--ink);box-shadow:0 18px 40px rgba(11,31,22,.12)}
+.p .tag{position:absolute;top:-13px;left:24px;background:var(--ink);color:#fff;font-size:.75rem;font-weight:700;padding:5px 12px;border-radius:999px}
+.p h3{font-size:1.25rem}
+.p .for{font-size:.875rem;color:var(--muted);margin-top:4px;min-height:2.8em}
+.p .pr{margin:18px 0 4px;color:var(--ink);font-size:2.5rem;font-weight:700;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.p .pr small{font-size:.875rem;font-weight:500;color:var(--muted);letter-spacing:0}
+.p .tm{font-size:.8125rem;color:var(--muted);padding-bottom:18px;border-bottom:1px solid var(--hair)}
+.p ul{list-style:none;margin:18px 0 24px;padding:0;display:grid;gap:10px;font-size:.9375rem;color:var(--ink);flex:1}
+.p li{display:flex;gap:10px}
+.p li::before{content:"";flex:none;width:16px;height:16px;margin-top:4px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1F16' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.p li.plus{font-weight:600}
+.p li.plus::before{background:none;content:"+";color:var(--red);font-weight:700;line-height:1;margin-top:2px;text-align:center}
+.p .btn{width:100%}
+.add{margin-top:28px;border:1px solid var(--hair);border-radius:var(--r);overflow:hidden}
+.add h3{font-size:1rem;padding:16px 22px;background:var(--soft);border-bottom:1px solid var(--hair)}
+.add div{display:grid;grid-template-columns:1fr auto;gap:16px;padding:14px 22px;border-bottom:1px solid var(--hair);align-items:center;color:var(--ink)}
+.add div:last-child{border-bottom:0}
+.add small{display:block;color:var(--muted);font-size:.8125rem}
+.add b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.fine{font-size:.8125rem;color:var(--muted);margin-top:14px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px;counter-reset:s}
+.steps div{counter-increment:s;padding-top:18px;border-top:3px solid var(--ink)}
+.steps div::before{content:counter(s);display:block;font-size:2rem;font-weight:700;color:var(--red);line-height:1;margin-bottom:10px}
+.steps b{display:block;color:var(--ink);margin-bottom:4px}
+.steps span{font-size:.9375rem}
+
+/* close */
+.close{background:var(--ink);color:#c9d3ce}
+.close .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.close h2{color:#fff}
+.close .lede{color:#c9d3ce}
+.card{background:#fff;border-radius:22px;padding:28px;color:var(--ink)}
+.card .who{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+.card .av{width:52px;height:52px;border-radius:14px;background:var(--bb);color:#fff;display:grid;place-items:center;font-weight:800;letter-spacing:-.04em}
+.card .who b{display:block}
+.card .who span{font-size:.8125rem;color:var(--muted)}
+.card .l{display:grid;gap:10px;margin-bottom:20px;font-size:.9375rem}
+.card .l a{color:var(--ink);font-weight:600}
+.card .btn{width:100%}
+.foot{padding:22px 0 30px;font-size:.75rem;color:var(--muted)}
+.foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .cover .wrap,.cgrid,.close .wrap{grid-template-columns:1fr}
+  .pk,.brief{grid-template-columns:1fr}
+  .p.rec{order:-1}
+  .steps{grid-template-columns:1fr 1fr}
+  .row{grid-template-columns:1fr;gap:12px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  section{padding:56px 0}
+  .top .by span{display:none}
+  .shots .m{right:-4px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="../a/logo.webp" alt="Our Bench" width="700" height="136">
+  <div class="by"><b>Beyond Branding</b><span>Proposal · 8 December 2026</span></div>
+</div></header>
+
+<main>
+<section class="cover"><div class="wrap">
+  <div>
+    <span class="k">For Helen &amp; Matt, Our Bench</span>
+    <h1>Your access information, as easy to read as your welcome</h1>
+    <p class="lede">Thank you for letting me make the Little Bench concept. Here it is, plus what it would take to put it live, for one cottage or all three. Your branding stays exactly as it is.</p>
+    <div class="meta">
+      <div><b>Prepared by</b>Ayush, Beyond Branding</div>
+      <div><b>Valid until</b>31 January 2027</div>
+      <div><b>Way of working</b>By email, no calls needed</div>
+    </div>
+    <div class="acts">
+      <a class="btn b1" href="https://thebeyondbranding.com/pitch/our-bench/">Open the Little Bench concept</a>
+      <a class="btn b2" href="#packages">See the packages</a>
+    </div>
+  </div>
+  <div class="shots">
+    <div class="d"><i><span></span></i><img src="../a/concept-desktop.webp" alt="Little Bench concept on a laptop: photo gallery, title and booking card" width="1360" height="835"></div>
+    <div class="m"><img src="../a/concept-mobile.webp" alt="Little Bench concept on a phone" width="390" height="780" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="k">What you asked for</span>
+  <h2>The brief, in your words</h2>
+  <div class="brief">
+    <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 22v-6M12 2l5 7h-3l4 6H6l4-6H7z"/></svg></span><b>Keep the branding</b><span>25 years of history. The logo, tree, colours and words stay. Nothing is rebranded.</span></div>
+    <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/></svg></span><b>Start with Little Bench</b><span>One cottage first, so you can judge the idea on something real.</span></div>
+    <div><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><b>No phone calls</b><span>Everything is shared by link and agreed by email, in your own time.</span></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <span class="k">What I noticed</span>
+  <h2>Great information, hard to read on a phone</h2>
+  <p class="lede">Your access statements are some of the most thorough I've seen. The opportunity is in how guests get to them.</p>
+  <div class="find">
+    <div class="row"><div><h3>The detail lives in PDFs</h3><p>Each statement has 17 sections. On a phone, that means pinching and scrolling to find one measurement.</p></div><div class="fix"><b>In the concept</b>The same content, room by room, with the key measurements up front. The PDF stays as a download.</div></div>
+    <div class="row"><div><h3>Every guest needs something different</h3><p>A powerchair user, a carer doing hoist transfers and a family member with dementia all look for different lines.</p></div><div class="fix"><b>In the concept</b>"What matters for your stay?" Guests tap their needs and the relevant details are highlighted.</div></div>
+    <div class="row"><div><h3>What's included isn't clear at a glance</h3><p>Included, on request, bring your own and "check when booking" items are mixed in one list.</p></div><div class="fix"><b>In the concept</b>Equipment grouped into four clear lists, so slings and alarms aren't forgotten.</div></div>
+    <div class="row"><div><h3>Your reputation sits away from the booking button</h3><p>4.93 on Euan's Guide and three awards in 2026 are strong reasons to book.</p></div><div class="fix"><b>In the concept</b>Rating and awards shown beside the price and dates, the way guests are used to seeing them.</div></div>
+  </div>
+</div></section>
+
+<section class="concept"><div class="wrap">
+  <div class="cgrid">
+    <div>
+      <span class="k">The free concept</span>
+      <h2>Little Bench, as one clear page</h2>
+      <ul>
+        <li>Built from your own photos, words and access statement (21 Nov 2026)</li>
+        <li>Laid out like the holiday listings guests already know how to use</li>
+        <li>Larger-text button, keyboard and screen-reader friendly</li>
+        <li>"Check availability" still goes to your own Bookalet calendar</li>
+      </ul>
+      <a class="btn b1" href="https://thebeyondbranding.com/pitch/our-bench/">Open the concept</a>
+    </div>
+    <figure><img src="../a/concept-access.webp" alt="Access at a glance section on a phone, with hoist transfer details highlighted" loading="lazy" width="780" height="1520"></figure>
+  </div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <span class="k">Packages</span>
+  <h2>Three ways to take it forward</h2>
+  <p class="lede">Fixed prices, agreed upfront. All built into your current website and brand, so nothing changes for returning guests except how easy it is to read.</p>
+  <div class="pk">
+    <div class="p">
+      <h3>Little Bench page</h3>
+      <p class="for">Put this concept live for one cottage.</p>
+      <div class="pr">£450</div>
+      <p class="tm">About 1 week</p>
+      <ul>
+        <li>The Little Bench page, made live on your site</li>
+        <li>Matched to your current header, footer and menus</li>
+        <li>Your full Little Bench photo tour and video</li>
+        <li>Access details checked against your statement</li>
+        <li>One round of changes by email</li>
+      </ul>
+      <a class="btn b2" href="mailto:ayush@thebeyondbranding.com?subject=Our%20Bench%20%E2%80%93%20Little%20Bench%20page">Choose this</a>
+    </div>
+    <div class="p rec">
+      <span class="tag">Recommended</span>
+      <h3>All three cottages</h3>
+      <p class="for">The same clear page for Little Bench, Bench Cottage and Garden Bench.</p>
+      <div class="pr">£1,150</div>
+      <p class="tm">2 to 3 weeks</p>
+      <ul>
+        <li class="plus">Everything in Little Bench page, for all three</li>
+        <li>Bed layout and floor plan diagrams from your plans</li>
+        <li>Photo tours grouped by room</li>
+        <li>Side-by-side "which cottage is right for me?" comparison</li>
+        <li>Accessibility check of the pages (WCAG 2.2 AA)</li>
+        <li>Two rounds of changes by email</li>
+      </ul>
+      <a class="btn b1" href="mailto:ayush@thebeyondbranding.com?subject=Our%20Bench%20%E2%80%93%20All%20three%20cottages">Choose this</a>
+    </div>
+    <div class="p">
+      <h3>Whole site, same brand</h3>
+      <p class="for">A full refresh of ourbench.co.uk, keeping your look and words.</p>
+      <div class="pr">£2,350</div>
+      <p class="tm">4 to 5 weeks</p>
+      <ul>
+        <li class="plus">Everything in All three cottages</li>
+        <li>Homepage, Accessibility and Explore pages refreshed</li>
+        <li>Reviews &amp; Awards, Stories and Book pages tidied</li>
+        <li>Faster pages and search basics (titles, descriptions, Google)</li>
+        <li>Google Business Profile tidy-up</li>
+        <li>30 days of aftercare once live</li>
+      </ul>
+      <a class="btn b2" href="mailto:ayush@thebeyondbranding.com?subject=Our%20Bench%20%E2%80%93%20Whole%20site">Choose this</a>
+    </div>
+  </div>
+  <div class="add">
+    <h3>Optional add-ons</h3>
+    <div><span>Short reels from your photos and video tours<small>6 vertical reels for Instagram, TikTok and Facebook, captioned</small></span><b>£300</b></div>
+    <div><span>Large-print access sheet per cottage<small>A4, print-ready, matching the web page. For guests who prefer paper</small></span><b>£120</b></div>
+    <div><span>Care plan<small>We update access details, equipment and prices whenever you change them</small></span><b>£45 / month</b></div>
+  </div>
+  <p class="fine">Prices in GBP. 50% to start, 50% when you're happy and it's live. Hosting and domain stay with you.</p>
+</div></section>
+
+<section style="background:var(--soft)"><div class="wrap">
+  <span class="k">How it works</span>
+  <h2>Four steps, all by email</h2>
+  <div class="steps">
+    <div><b>Reply with a package</b><span>Just say which one. Questions are welcome by email.</span></div>
+    <div><b>We start</b><span>50% deposit. We gather your photos, plans and statements.</span></div>
+    <div><b>You review by link</b><span>You see each page before anything goes live, and send changes by email.</span></div>
+    <div><b>It goes live</b><span>We publish to your site and you pay the balance.</span></div>
+  </div>
+</div></section>
+
+<section class="close"><div class="wrap">
+  <div>
+    <h2>Happy to go at your pace</h2>
+    <p class="lede">There's no obligation. The Little Bench concept is yours to keep either way. If you'd like any of this, a short reply is all it takes.</p>
+  </div>
+  <div class="card">
+    <div class="who"><span class="av">BB</span><span><b>Ayush</b><span>Founder, Beyond Branding</span></span></div>
+    <div class="l">
+      <span>Email: <a href="mailto:ayush@thebeyondbranding.com">ayush@thebeyondbranding.com</a></span>
+      <span>WhatsApp: <a href="https://wa.me/19108301588">+1 (910) 830-1588</a></span>
+      <span>Web: <a href="https://thebeyondbranding.com">thebeyondbranding.com</a></span>
+    </div>
+    <a class="btn b1" href="mailto:ayush@thebeyondbranding.com?subject=Our%20Bench%20proposal">Reply by email</a>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Proposal © Beyond Branding · shared with Our Bench for review only</span><span>Photography © Our Bench / Renouf Design</span></div></footer>
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Our Bench" data-offer="Questions about the packages? Just reply by email." data-note="Proposal for Helen &amp; Matt · Ayush, Beyond Branding" data-sector="hospitality"></script>
+</body>
+</html>
