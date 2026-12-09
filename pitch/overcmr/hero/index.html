@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>OVERCMR · Homepage Hero (animated)</title>
+<link rel="preload" href="m800.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:OcmM;src:url(m600.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:OcmM;src:url(m700.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:OcmM;src:url(m800.woff2) format('woff2');font-weight:800;font-display:swap}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:transparent;overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:root{--bg:#F4F1EE;--ink:#161414;--mute:#7a746f;--body:#4a4440;--rule:#d6d0cb;--red:#D2232A;--ghost:rgba(22,20,20,.045);--btn:#161414;--btnt:#F4F1EE;--ease:cubic-bezier(.7,0,.2,1);--out:cubic-bezier(.2,.8,.2,1)}
+body.dark{--bg:#161414;--ink:#F4F1EE;--mute:#9a948f;--body:#cfc9c4;--rule:#3a3636;--ghost:rgba(244,241,238,.04);--btn:#F4F1EE;--btnt:#161414}
+
+/* ================= DESKTOP (1920x800 design, 12:5) ================= */
+.hero{container-type:inline-size;position:relative;width:100%;aspect-ratio:12/5;background:var(--bg);color:var(--ink);font-family:OcmM,Montserrat,system-ui,sans-serif;overflow:hidden;user-select:none;-webkit-tap-highlight-color:transparent}
+.sl{position:absolute;inset:0;display:grid;grid-template-columns:31.25% 1fr;pointer-events:none}
+.sl.on{pointer-events:auto}
+.tx{position:relative;display:flex;flex-direction:column;justify-content:center;padding:0 0 5cqw 4.6cqw}
+.tl{display:grid;gap:.42cqw;margin-left:2.08cqw}
+.sl.g4 .tl{grid-template-columns:1fr 1fr 1fr;grid-template-rows:65fr 34fr;grid-template-areas:"a b c" "a d d"}
+.sl.g2 .tl{grid-template-columns:1fr 1fr;grid-template-areas:"a b"}
+.t{position:relative;overflow:hidden;background:#0d0d0d;clip-path:inset(100% 0 0 0)}
+.t.a{grid-area:a}.t.b{grid-area:b}.t.c{grid-area:c}.t.d{grid-area:d}
+.t .kb{position:absolute;inset:0;animation:kb 18s ease-in-out infinite alternate}
+.t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.18)}
+.t:before{content:'';position:absolute;top:0;bottom:0;left:-60%;width:40%;z-index:2;background:linear-gradient(100deg,transparent,rgba(255,255,255,.18),transparent);transform:skewX(-14deg);opacity:0;pointer-events:none}
+.t:hover:before{animation:sheen 1.1s var(--out)}
+.t:after{content:'';position:absolute;inset:0;background:rgba(16,14,14,0);transition:background .5s;z-index:1}
+.t:hover:after{background:rgba(16,14,14,.08)}
+
+/* text pieces */
+.ct{display:flex;align-items:center;gap:.8cqw;font-size:.78cqw;font-weight:700;letter-spacing:.22em;color:var(--mute);margin-bottom:1.6cqw}
+.ct i{display:block;width:2.1cqw;height:.16cqw;background:var(--red);transform:scaleX(0);transform-origin:left}
+.ct .n{display:inline-block;overflow:hidden;height:1.2em;line-height:1.2em}
+.ct .n span{display:inline-block;transform:translateY(110%)}
+.wd{font-weight:800;font-size:5.6cqw;letter-spacing:-.05em;line-height:.95;display:flex;overflow:hidden;padding:.04em 0 .1em;margin-bottom:-.06em}
+.wd span{display:inline-block;transform:translateY(115%)}
+.ds{font-size:1.02cqw;font-weight:600;line-height:1.55;color:var(--body);max-width:20cqw;margin-top:1.4cqw;opacity:0;transform:translateY(14px)}
+.cta{margin-top:2cqw;align-self:flex-start;display:inline-flex;align-items:center;gap:.8cqw;background:var(--btn);color:var(--btnt);font-size:.72cqw;font-weight:800;letter-spacing:.16em;padding:1cqw 1.4cqw;position:relative;overflow:hidden;opacity:0;transform:translateY(14px)}
+.cta:before{content:'';position:absolute;inset:0;background:var(--red);transform:translateX(-101%);transition:transform .5s var(--ease)}
+.cta:hover:before{transform:none}.cta:hover{color:#fff}
+.cta *{position:relative}
+.cta svg{width:1.1cqw;height:1.1cqw;stroke:currentColor;fill:none;stroke-width:2.2;transition:transform .4s var(--out)}
+.cta:hover svg{transform:translateX(.35cqw)}
+.gh{position:absolute;left:3.2cqw;bottom:-4.4cqw;font-weight:800;font-size:19cqw;letter-spacing:-.07em;line-height:1;color:transparent;-webkit-text-stroke:1px var(--ghost);pointer-events:none;opacity:0;transform:translateY(12%)}
+
+/* shared chrome: tabs + arrows */
+.tabs{position:absolute;left:4.6cqw;bottom:3.4cqw;width:21.5cqw;display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8cqw;z-index:5}
+.tabs button{position:relative;text-align:left;font-size:.62cqw;font-weight:700;letter-spacing:.2em;color:var(--mute);padding-top:.85cqw;transition:color .4s}
+.tabs button:before,.tabs button i{content:'';position:absolute;left:0;top:0;height:.13cqw;width:100%;background:var(--rule)}
+.tabs button i{background:var(--red);transform:scaleX(0);transform-origin:left}
+.tabs button.on{color:var(--ink)}
+.tabs button.done i{transform:scaleX(1);transition:transform .4s}
+.run .tabs button.on i{animation:fill var(--dur,7s) linear forwards}
+.hold .tabs button.on i,.paused .tabs button.on i{animation-play-state:paused}
+.arr{position:absolute;top:50%;z-index:6;width:3cqw;height:3cqw;min-width:38px;min-height:38px;margin-top:-1.5cqw;border-radius:50%;background:rgba(244,241,238,.78);border:1px solid rgba(22,20,20,.12);display:grid;place-items:center;opacity:0;transition:opacity .35s,transform .35s var(--out)}
+.arr svg{width:38%;height:38%;stroke:#161414;fill:none;stroke-width:2.4}
+.arr.p{left:calc(31.25% + 3.1cqw);transform:translateX(-8px)}.arr.n{right:1.2cqw;transform:translateX(8px)}
+.hero:hover .arr{opacity:1;transform:none}
+.arr:hover{background:#fff}
+
+/* ================= STATES ================= */
+.sl.on .t{clip-path:inset(0 0 0 0);transition:clip-path 1.05s var(--ease) calc(var(--d) * 1s)}
+.sl.on .t img{transform:scale(1);transition:transform 2s var(--out) calc(var(--d) * 1s)}
+.sl.out .t{clip-path:inset(0 0 100% 0);transition:clip-path .8s var(--ease) calc(var(--d) * .6s)}
+.sl.out .t img{transform:scale(1.06) translateY(-4%);transition:transform .9s var(--ease) calc(var(--d) * .6s)}
+
+.sl.on .ct i{transform:scaleX(1);transition:transform .7s var(--ease) .15s}
+.sl.on .ct .n span{transform:none;transition:transform .7s var(--out) .25s}
+.sl.on .wd span{transform:none;transition:transform .9s var(--out) calc(.3s + var(--i) * .045s)}
+.sl.on .ds{opacity:1;transform:none;transition:opacity .8s ease .75s,transform .8s var(--out) .75s}
+.sl.on .cta{opacity:1;transform:none;transition:opacity .7s ease .9s,transform .7s var(--out) .9s,color .3s}
+.sl.on .gh{opacity:1;transform:none;transition:opacity 1.2s ease .2s,transform 1.6s var(--out) .2s}
+.sl.out .ct i{transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.sl.out .ct .n span{transform:translateY(-110%);transition:transform .45s var(--ease)}
+.sl.out .wd span{transform:translateY(-115%);transition:transform .55s var(--ease) calc(var(--i) * .025s)}
+.sl.out .ds,.sl.out .cta{opacity:0;transform:translateY(-10px);transition:opacity .4s,transform .45s var(--ease)}
+.sl.out .gh{opacity:0;transform:translateY(-8%);transition:opacity .5s,transform .8s var(--ease)}
+
+.paused *,.paused *:before{animation-play-state:paused!important}
+
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.06) translate(-1.2%,-1.4%)}}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes sheen{0%{opacity:0;left:-60%}20%{opacity:1}100%{opacity:0;left:130%}}
+
+/* ================= MOBILE (1080x1520 design) ================= */
+@media (max-width:760px){
+  .hero{aspect-ratio:27/38}
+  .sl{grid-template-columns:1fr;grid-template-rows:60% 1fr}
+  .tl{grid-row:1;margin:0}
+  .tx{grid-row:2;padding:0 5.6cqw 13cqw;justify-content:center}
+  .sl.g4 .tl{grid-template-columns:1fr 1fr;grid-template-rows:56fr 44fr;grid-template-areas:"b c" "d d";gap:.8cqw}
+  .sl.g4 .t.a{display:none}
+  .sl.g2 .tl{gap:.8cqw}
+  .ct{font-size:1.9cqw;gap:1.6cqw;margin-bottom:1.6cqw}.ct i{width:4.4cqw;height:.35cqw}
+  .wd{font-size:15cqw}
+  .ds{font-size:3.2cqw;max-width:none;margin-top:2cqw}
+  .cta{align-self:stretch;justify-content:center;font-size:2.3cqw;padding:3.1cqw;margin-top:3.6cqw;gap:2cqw}.cta svg{width:3cqw;height:3cqw}
+  .gh{font-size:44cqw;left:auto;right:-4cqw;bottom:-12cqw}
+  .tabs{left:5.6cqw;right:5.6cqw;width:auto;bottom:4.6cqw;gap:2.2cqw}
+  .tabs button{font-size:1.75cqw;padding-top:2cqw}.tabs button:before,.tabs button i{height:.35cqw}
+  .arr{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*:before{transition-duration:.01s!important;transition-delay:0s!important;animation:none!important}}
+</style>
+</head>
+<body>
+<section class="hero" id="hero" aria-roledescription="carousel" aria-label="OVERCMR — Train, Play, Recover">
+
+  <div class="sl g4" data-href="https://overcmr.com/product-category/gym-essentials/">
+    <div class="tx">
+      <div class="gh" aria-hidden="true">01</div>
+      <div class="ct"><i></i><span class="n"><span>01 / 03</span></span></div>
+      <h2 class="wd" data-w="Train">Train</h2>
+      <p class="ds">Gear built for strength, balance, and endurance, wherever you train.</p>
+      <a class="cta" target="_top" href="https://overcmr.com/product-category/gym-essentials/"><span>SHOP TRAIN</span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="tl">
+      <a class="t a" style="--d:.05" target="_top" href="https://overcmr.com/product-category/gym-essentials/" aria-label="Gym gloves"><div class="kb"><img src="img/train-a.webp" alt="" decoding="async"></div></a>
+      <a class="t b" style="--d:.16" target="_top" href="https://overcmr.com/product-category/gym-essentials/" aria-label="Resistance bands"><div class="kb"><img src="img/train-b.webp" alt="" decoding="async"></div></a>
+      <a class="t c" style="--d:.27" target="_top" href="https://overcmr.com/product-category/gym-essentials/" aria-label="Gym gloves"><div class="kb"><img src="img/train-c.webp" alt="" decoding="async"></div></a>
+      <a class="t d" style="--d:.38" target="_top" href="https://overcmr.com/product-category/gym-essentials/" aria-label="Gloves, bands and yoga mat"><div class="kb"><img src="img/train-d.webp" alt="" decoding="async"></div></a>
+    </div>
+  </div>
+
+  <div class="sl g4" data-href="https://overcmr.com/product-category/sports-equipment/">
+    <div class="tx">
+      <div class="gh" aria-hidden="true">02</div>
+      <div class="ct"><i></i><span class="n"><span>02 / 03</span></span></div>
+      <h2 class="wd" data-w="Play">Play</h2>
+      <p class="ds">Court-ready equipment crafted for consistent performance and winning plays.</p>
+      <a class="cta" target="_top" href="https://overcmr.com/product-category/sports-equipment/"><span>SHOP PLAY</span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="tl">
+      <a class="t a" style="--d:.05" target="_top" href="https://overcmr.com/product-category/sports-equipment/" aria-label="Pickleball paddle"><div class="kb"><img src="img/play-a.webp" alt="" loading="lazy" decoding="async"></div></a>
+      <a class="t b" style="--d:.16" target="_top" href="https://overcmr.com/product-category/sports-equipment/" aria-label="Padel racket"><div class="kb"><img src="img/play-b.webp" alt="" loading="lazy" decoding="async"></div></a>
+      <a class="t c" style="--d:.27" target="_top" href="https://overcmr.com/product-category/sports-equipment/" aria-label="Pickleball"><div class="kb"><img src="img/play-c.webp" alt="" loading="lazy" decoding="async"></div></a>
+      <a class="t d" style="--d:.38" target="_top" href="https://overcmr.com/product-category/sports-equipment/" aria-label="Padel and pickleball sets"><div class="kb"><img src="img/play-d.webp" alt="" loading="lazy" decoding="async"></div></a>
+    </div>
+  </div>
+
+  <div class="sl g2" data-href="https://overcmr.com/product-category/recovery-and-support/">
+    <div class="tx">
+      <div class="gh" aria-hidden="true">03</div>
+      <div class="ct"><i></i><span class="n"><span>03 / 03</span></span></div>
+      <h2 class="wd" data-w="Recover">Recover</h2>
+      <p class="ds">Targeted support and recovery essentials built to keep you moving.</p>
+      <a class="cta" target="_top" href="https://overcmr.com/product-category/recovery-and-support/"><span>SHOP RECOVER</span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="tl">
+      <a class="t a" style="--d:.05" target="_top" href="https://overcmr.com/product-category/recovery-and-support/" aria-label="Knee support"><div class="kb"><img src="img/recover-a.webp" alt="" loading="lazy" decoding="async"></div></a>
+      <a class="t b" style="--d:.2" target="_top" href="https://overcmr.com/product-category/recovery-and-support/" aria-label="Elbow support"><div class="kb"><img src="img/recover-b.webp" alt="" loading="lazy" decoding="async"></div></a>
+    </div>
+  </div>
+
+  <div class="tabs" role="tablist"><button role="tab"><i></i>TRAIN</button><button role="tab"><i></i>PLAY</button><button role="tab"><i></i>RECOVER</button></div>
+  <button class="arr p" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="arr n" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</section>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search),h=document.getElementById('hero');
+  if(q.get('theme')==='dark')document.body.classList.add('dark');
+  var DUR=7000,sl=[].slice.call(h.querySelectorAll('.sl')),tb=[].slice.call(h.querySelectorAll('.tabs button')),i=-1,t=null,left=DUR,t0=0,busy=false;
+  h.style.setProperty('--dur',DUR+'ms');
+  // split the big word into letters for the staggered rise
+  [].forEach.call(h.querySelectorAll('.wd'),function(w){w.innerHTML=w.dataset.w.split('').map(function(c,k){return '<span style="--i:'+k+'">'+c+'</span>'}).join('')});
+  function preload(n){[].forEach.call(sl[n].querySelectorAll('img'),function(im){im.loading='eager'})}
+  function go(n,user){
+    n=(n+sl.length)%sl.length;if(n===i||busy)return;busy=true;setTimeout(function(){busy=false},650);
+    var prev=sl[i];if(prev){prev.classList.remove('on');prev.classList.add('out');setTimeout(function(){prev.classList.remove('out')},1300)}
+    i=n;preload(i);preload((i+1)%sl.length);sl[i].classList.add('on');
+    tb.forEach(function(b,k){b.classList.toggle('on',k===i);b.classList.toggle('done',k<i);b.setAttribute('aria-selected',k===i);var f=b.querySelector('i');f.style.animation='none';void f.offsetWidth;f.style.animation=''});
+    left=DUR;arm();
+  }
+  function arm(){clearTimeout(t);if(h.classList.contains('hold')||h.classList.contains('paused'))return;t0=Date.now();t=setTimeout(function(){go(i+1)},left)}
+  function hold(on){if(on){if(h.classList.contains('hold'))return;h.classList.add('hold');clearTimeout(t);left=Math.max(400,left-(Date.now()-t0))}else{h.classList.remove('hold');arm()}}
+  tb.forEach(function(b,k){b.onclick=function(){go(k,1)}});
+  h.querySelector('.arr.n').onclick=function(){go(i+1,1)};h.querySelector('.arr.p').onclick=function(){go(i-1,1)};
+  if(matchMedia('(hover:hover)').matches){h.addEventListener('mouseenter',function(){hold(true)});h.addEventListener('mouseleave',function(){hold(false)})}
+  var x0=null,y0=0;h.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  h.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))go(i+(dx<0?1:-1),1);x0=null});
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i+1,1);if(e.key==='ArrowLeft')go(i-1,1)});
+  function pause(p){if(p){if(h.classList.contains('paused'))return;h.classList.add('paused');clearTimeout(t);left=Math.max(400,left-(Date.now()-t0))}else if(h.classList.contains('paused')){h.classList.remove('paused');arm()}}
+  var started=false;
+  function start(){if(started)return;started=true;h.classList.add('run');go(0)}
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v)start();if(started)pause(!v)},{threshold:.2}).observe(h)}else start();
+  document.addEventListener('visibilitychange',function(){if(started)pause(document.hidden)});
+})();
+</script>
+</body></html>
