@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sukshna Website & Growth Proposal</title>
+<meta name="claude:search" content="A proposal page for a B2B corporate apparel and merchandise company: competitor research, a website plan built from the product catalogue, a design direction and a 90-day growth plan. Dark and ivory editorial layout with product photography, price tables and a timeline. Also called a pitch, website brief or growth roadmap.">
+<meta name="description" content="Website strategy and 90-day growth plan for Sukshna Clothing LLP, prepared by Beyond Branding.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo-s.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a B2B proposal: calm, confident, specific, scannable
+   IDEA   a corporate apparel lookbook crossed with a spec sheet: photo spreads, swatch rows, price tags
+   PICTURE the concept homepage in a browser frame, plus the team-in-polos hero photo
+   COLOUR ink #16181c and ivory #f4f1ea fields, navy #27354d support, bronze #a38a68 accent
+   TYPE   Manrope 800 display + Inter text
+   LAYOUT dark photo hero full bleed; ivory reading bands; dark band for the plan; stacks under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#121418);--card:light-dark(#fffdf8,#1a1d22);--ink:light-dark(#16181c,#efebe3);--mut:light-dark(#5d5f63,#a9a7a1);--line:light-dark(#dcd6ca,#2d3036);--navy:light-dark(#27354d,#9fb3d6);--br:light-dark(#8a6f4b,#c4a77f);--dk:#16181c;--iv:#f4f1ea}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 14px}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mut);max-width:62ch}
+.kick{font:600 14px/1.3 Inter,sans-serif;color:var(--br);margin-bottom:14px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mut);font-size:13px;border-bottom:1px solid var(--line);padding:10px 12px}
+td{border-bottom:1px solid var(--line);padding:12px;vertical-align:top}
+.nw{white-space:nowrap}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mut);font-size:13px}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--dk) 92%,transparent);backdrop-filter:blur(10px);color:var(--iv);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 15px/1.1 Manrope,sans-serif;white-space:nowrap}
+.brand img{height:26px;width:auto;filter:invert(1)}
+.brand small{display:block;font:500 11px Inter,sans-serif;opacity:.65}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;font-size:14px;padding:10px 12px;border-radius:999px;opacity:.8}
+.links a:hover{opacity:1;background:rgba(255,255,255,.08)}
+@media(max-width:820px){.links{display:none}}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/logo-s.png" alt=""><span>Sukshna Clothing LLP<small>Proposal by Beyond Branding</small></span></a>
+  <nav class="links" aria-label="Sections"><a href="#research">Research</a><a href="#website">Website plan</a><a href="#catalogue">Catalogue</a><a href="#design">Design</a><a href="#growth">Growth plan</a><a href="#ai">AI support</a><a href="#next">Next steps</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--dk);color:var(--iv);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 30%;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,24,28,.15) 0%,rgba(22,24,28,.55) 45%,rgba(22,24,28,.95) 75%)}
+.hero .in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;min-height:min(86svh,780px);align-items:end}
+.hero .txt{grid-column:2;padding-bottom:8px}
+.hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:800;margin-bottom:20px}
+.hero p{font-size:18px;opacity:.85;max-width:52ch}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-size:14px;opacity:.85}
+.meta b{display:block;font-size:12px;font-weight:500;opacity:.7}
+.stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:rgba(255,255,255,.12);margin-top:clamp(36px,5vw,64px);border-top:1px solid rgba(255,255,255,.12)}
+.stats div{background:var(--dk);padding:20px 18px}
+.stats b{display:block;font:800 clamp(26px,3vw,36px)/1 Manrope,sans-serif;margin-bottom:6px}
+.stats span{font-size:14px;opacity:.7}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr;min-height:auto;padding-top:38vh}.hero .txt{grid-column:1}.hero::after{background:linear-gradient(180deg,rgba(22,24,28,.1) 0%,rgba(22,24,28,.9) 45%,rgba(22,24,28,1) 70%)}.hero>img{height:60%;object-position:30% 20%}}
+</style>
+<section class="hero band" id="top">
+  <img src="assets/team-polos.webp" alt="A corporate team in navy polos and grey trousers" fetchpriority="high">
+  <div class="wrap">
+    <div class="in"><div class="txt">
+      <div class="kick" style="color:#c4a77f">Website strategy and growth proposal · December 2026</div>
+      <h1>Sukshna already serves Mahindra and IIT Bombay. Its website should look like it.</h1>
+      <p>A plan to rebuild sukshna.in as a premium B2B apparel and merchandise site, built from the 2026 catalogue, and a 90-day plan to turn it into a steady flow of corporate orders.</p>
+      <div class="meta"><div><b>Prepared for</b>Varun Ramani, Lavesh &amp; Himanshu Gayakwad</div><div><b>Prepared by</b>Ayush, Beyond Branding</div><div><b>Based in</b>Indore, Madhya Pradesh</div></div>
+    </div></div>
+    <div class="stats">
+      <div><b>12+</b><span>named corporate and campus clients</span></div>
+      <div><b>20</b><span>product categories in one catalogue</span></div>
+      <div><b>4.5★ · 5★</b><span>IndiaMART and Google ratings</span></div>
+      <div><b>12 pcs</b><span>lowest MOQ (team jerseys)</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sum{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px)}
+.asks{display:grid;gap:12px;counter-reset:a}
+.ask{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.ask::before{counter-increment:a;content:counter(a);width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--bg);display:grid;place-items:center;font:800 18px Manrope,sans-serif}
+.ask p{margin:4px 0 0;color:var(--mut);font-size:15px}
+@media(max-width:820px){.sum{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap sum">
+  <div>
+    <div class="kick">The short version</div>
+    <h2>The product is ready. The sales system isn't yet.</h2>
+    <p class="lead" style="margin-top:18px">Sukshna has the range, the prices, the clients and the reviews. What's missing is a website that sells to procurement and HR teams, and a routine that brings in leads every week instead of waiting for calls.</p>
+  </div>
+  <div class="asks">
+    <div class="ask"><div><h3>A premium B2B website</h3><p>Positioned as one partner for uniforms, merchandise and gifting, with industries, ready kits, real testimonials and a quote flow that captures every lead.</p></div></div>
+    <div class="ask"><div><h3>Regular emails to past clients</h3><p>One clean list of every past buyer, a monthly update, seasonal offers and reorder nudges.</p></div></div>
+    <div class="ask"><div><h3>An offer launch</h3><p>A January launch built around ready kits and a free 24-hour logo mockup, with emailers around it.</p></div></div>
+    <div class="ask"><div><h3>A lead-generation engine</h3><p>Researched leads every week, organised by what triggers a garment order (new offices, hiring drives, plants, events), with a fixed follow-up rhythm.</p></div></div>
+  </div>
+</div></section>
+
+<style>
+.ref{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:36px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.rc .tag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--navy);background:color-mix(in srgb,var(--navy) 12%,transparent);padding:4px 10px;border-radius:999px}
+.rc p{color:var(--mut);font-size:15px;margin:0}
+.rc .take{color:var(--ink);border-top:1px solid var(--line);padding-top:10px;margin-top:auto}
+.rc .take b{color:var(--br)}
+.edge{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.edge div{border-radius:16px;padding:24px;background:var(--dk);color:var(--iv)}
+.edge div:last-child{background:var(--navy);color:var(--bg)}
+.edge h3{margin-bottom:10px}
+.edge ul{margin:0;padding-left:18px;font-size:15px}
+.edge li{margin-bottom:6px}
+@media(max-width:720px){.edge{grid-template-columns:1fr}}
+</style>
+<section class="band" id="research" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="kick">Research: premium B2B apparel and merchandise brands</div>
+  <h2>The best sites sell one accountable partner, not a product list.</h2>
+  <p class="lead" style="margin-top:18px">Five Indian references, each strong at one thing Sukshna needs. None of them shows prices or minimum order quantities on the homepage. Sukshna's catalogue already has both, which is a real advantage.</p>
+  <div class="ref">
+    <article class="rc"><span class="tag">Closest business model</span><h3><a href="https://getkenz.com" target="_blank" rel="noopener">Kenz Merchandise</a></h3><p>Uniforms, gifting and in-house branding under one roof. The headline is plain and specific. Stats (6+ years, 200+ brands), a logo wall, a four-step process and a one-business-day reply promise.</p><p class="take"><b>Borrow:</b> three service cards, one account manager, WhatsApp as a main button, a quote form with product checkboxes.</p></article>
+    <article class="rc"><span class="tag">Best B2B positioning</span><h3><a href="https://procter.in" target="_blank" rel="noopener">Procter</a></h3><p>Sells programmes instead of items: new-hire kits, brand stores, special orders, festive gifting. Big trust numbers and named client quotes.</p><p class="take"><b>Borrow:</b> package Sukshna's gift sets as "New Joiner Kit", "Festive Kit" and "Event Kit" programmes.</p></article>
+    <article class="rc"><span class="tag">Product discovery</span><h3><a href="https://thecorpattire.com" target="_blank" rel="noopener">Corp Attire</a></h3><p>Clear category organisation, curated kits and a bulk-quote flow.</p><p class="take"><b>Borrow:</b> "add to quote" on every product, so a buyer builds one enquiry across categories.</p></article>
+    <article class="rc"><span class="tag">Industry architecture</span><h3><a href="https://brmode.com" target="_blank" rel="noopener">BR Mode</a></h3><p>Uniforms divided by profession, with separate bulk-enquiry journeys.</p><p class="take"><b>Borrow:</b> industry pages (Corporate &amp; IT, Manufacturing, Hospitality, Education, Healthcare, Events).</p></article>
+    <article class="rc"><span class="tag">Production credibility</span><h3><a href="https://topnotche.in" target="_blank" rel="noopener">Top Notche</a></h3><p>Production galleries and plain explanations of printing and embroidery.</p><p class="take"><b>Borrow:</b> a customisation page showing DTF, screen, puff, embroidery and sublimation side by side.</p></article>
+  </div>
+  <div class="edge">
+    <div><h3>Where Sukshna can win</h3><ul><li>Show "from ₹ / MOQ" on every category: competitors make buyers ask.</li><li>Low entry points: jerseys from 12 pieces, premium pens from 50.</li><li>One vendor for the full range: apparel, safety wear, gifting, trophies, print and electronics.</li><li>Founder-led service, which the testimonials already praise.</li></ul></div>
+    <div><h3>What to fix first</h3><ul><li>Two voices: the corporate catalogue is premium, the retail one uses street slang. Keep retail separate.</li><li>Catalogue typos ("Boildersuit", "Linyards", "Blazzer", "Vaccum").</li><li>No case studies or real delivery photos yet.</li><li>A Gmail address on the catalogue. Use a sukshna.in address.</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.wp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.browser{position:sticky;top:90px;border-radius:14px;overflow:hidden;background:#0d0f12;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);border:1px solid var(--line)}
+.browser .bar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#1d2026}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:#3a3e46}
+.browser .bar span{margin-left:10px;font-size:12px;color:#9ea2a9;background:#121418;padding:4px 12px;border-radius:999px}
+.browser img{width:100%;max-height:820px;object-fit:cover;object-position:top}
+.cap{font-size:13px;color:var(--mut);margin-top:10px}
+.secs{display:grid;gap:0;border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.sec b{font:700 15px/1.4 Manrope,sans-serif}
+.sec p{margin:0;color:var(--mut);font-size:15px}
+.sec q{color:var(--ink);font-weight:600;quotes:"“" "”"}
+.map{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
+.map span{font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+.map span.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:900px){.wp{grid-template-columns:1fr}.browser{position:static}}
+@media(max-width:520px){.sec{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band" id="website" style="background:var(--card);border-block:1px solid var(--line)"><div class="wrap">
+  <div class="kick">Website plan</div>
+  <h2>One B2B site with two divisions: Apparel and Merchandise.</h2>
+  <p class="lead" style="margin-top:18px">Not a fashion e-commerce store. The site speaks to procurement, HR and admin teams, and every page ends in a quote or a WhatsApp chat.</p>
+  <div class="map" aria-label="Sitemap"><span class="p">Home</span><span>Apparel</span><span>Merchandise &amp; gifting</span><span>Ready kits</span><span>Industries</span><span>Customisation</span><span>Our work</span><span>About</span><span class="p">Request a quote</span></div>
+  <div class="wp">
+    <figure style="margin:0">
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>sukshna.in</span></div><img src="assets/concept-home.webp" alt="Concept homepage for Sukshna with a dark hero, client logos, apparel and merchandise cards, industries, customisation and a four-step process" loading="lazy"></div>
+      <figcaption class="cap">Concept direction for the homepage. Photography is illustrative; the final site uses Sukshna's own product and delivery photos.</figcaption>
+    </figure>
+    <div class="secs">
+      <div class="sec"><b>Hero</b><p><q>Designed to represent.</q> Custom uniforms, premium apparel and branded merchandise for businesses that care how they show up. Buttons: Request a quote, WhatsApp us.</p></div>
+      <div class="sec"><b>Client strip</b><p>MAAN Aluminium, Force Motors, MAHLE, LiuGong, Mahindra Rise, IIT Bombay, IIT Kharagpur, ZF, Supreme and more, shown with permission.</p></div>
+      <div class="sec"><b>Two divisions</b><p>Apparel: uniforms, polos, shirts, blazers, safety wear, sportswear. Merchandise: welcome kits, gifts, bags, drinkware, stationery, trophies.</p></div>
+      <div class="sec"><b>Industries</b><p>Corporate &amp; IT, Manufacturing, Hospitality, Education, Healthcare, Events &amp; institutions. Each page shows what that sector buys and the right fabrics.</p></div>
+      <div class="sec"><b>Ready kits</b><p>2-in-1 to 5-in-1 gift sets as named programmes, with "from ₹290, MOQ 100".</p></div>
+      <div class="sec"><b>Customisation</b><p>Embroidery, screen and puff printing, DTF, sublimation, laser and UV engraving, leather tags, shown close-up.</p></div>
+      <div class="sec"><b>How it works</b><p>Share requirement → free digital mockup → sample and approval → production and delivery, with typical days for each step.</p></div>
+      <div class="sec"><b>Our work</b><p>Three case studies from real orders: client, brief, what was made, quantity, turnaround, photos.</p></div>
+      <div class="sec"><b>Testimonials</b><p>The existing Mahindra, Maan Aluminium and retailer quotes, attributed properly, plus links to the live Google and IndiaMART ratings.</p></div>
+      <div class="sec"><b>Quote form</b><p>Name, company, product interest, quantity, deadline, logo upload. Sends to email and WhatsApp; the catalogue PDF unlocks after submitting.</p></div>
+      <div class="sec"><b>Footer</b><p>Indore address, phone, sukshna.in email, LLP and GST details, category links.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:36px}
+.cat h3{margin-bottom:12px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.cat h3 small{font:500 13px Inter,sans-serif;color:var(--mut)}
+.cat td:nth-child(2),.cat td:nth-child(3),.cat th:nth-child(2),.cat th:nth-child(3){text-align:right;white-space:nowrap}
+.kits{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;margin-top:40px;border-radius:18px;overflow:hidden;background:var(--dk);color:var(--iv)}
+.kits img{width:100%;height:100%;object-fit:cover}
+.kits .k{padding:clamp(22px,3vw,40px)}
+.kits .k p{opacity:.8}
+.krow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.krow div{border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px}
+.krow b{display:block;font:800 24px/1 Manrope,sans-serif;color:#c4a77f;margin-bottom:6px}
+.krow span{font-size:14px;opacity:.85}
+@media(max-width:860px){.cat,.kits{grid-template-columns:1fr}.kits img{max-height:320px}}
+</style>
+<section class="band" id="catalogue"><div class="wrap">
+  <div class="kick">From the 2026 catalogue</div>
+  <h2>Every category gets a starting price and an MOQ.</h2>
+  <p class="lead" style="margin-top:18px">These are the catalogue's own figures, regrouped into the site's two divisions. Prices are per piece before customisation and depend on availability.</p>
+  <div class="cat">
+    <div><h3>Apparel <small>₹ per piece</small></h3>
+      <div class="scroll"><table class="stack"><thead><tr><th>Category</th><th>From</th><th>MOQ</th></tr></thead><tbody id="tApp"></tbody></table></div></div>
+    <div><h3>Merchandise &amp; gifting <small>₹ per piece</small></h3>
+      <div class="scroll"><table class="stack"><thead><tr><th>Category</th><th>From</th><th>MOQ</th></tr></thead><tbody id="tMer"></tbody></table></div></div>
+  </div>
+  <div class="kits">
+    <img src="assets/gift-kit.webp" alt="A black gift box with a diary, bottle, keychain, card holder and pen" loading="lazy">
+    <div class="k"><h3 style="font-size:28px;margin-bottom:12px">Ready kits become programmes</h3><p>The gift sets already exist. On the site they become named kits HR teams can order in one step, with the client's logo on every piece.</p>
+      <div class="krow"><div><b>₹290</b><span>2-in-1 · diary, pen</span></div><div><b>₹560</b><span>3-in-1 · + bottle</span></div><div><b>₹650</b><span>4-in-1 · + pendrive, keychain</span></div><div><b>₹990</b><span>5-in-1 · + card holder</span></div></div>
+      <p style="margin:16px 0 0;font-size:14px">All kits MOQ 100. Suggested names: New Joiner Kit, Festive Kit, Conference Kit.</p></div>
+  </div>
+</div></section>
+
+<style>
+.ds{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:stretch}
+.sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:22px 0}
+.sw div{aspect-ratio:3/4;border-radius:10px;border:1px solid var(--line);display:flex;align-items:flex-end;padding:8px;font-size:13px;font-weight:600}
+.rules{margin:0;padding-left:18px;color:var(--mut);font-size:15px}
+.rules li{margin-bottom:6px}
+.type{border-top:1px solid var(--line);padding-top:18px;margin-top:8px}
+.type .d{font:800 clamp(30px,4vw,44px)/1.05 Manrope,sans-serif;letter-spacing:-.02em}
+.type .t{font-size:16px;color:var(--mut);margin-top:8px}
+.ds figure{margin:0;border-radius:18px;overflow:hidden;position:relative;min-height:420px}
+.ds figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.logo-row{display:flex;gap:12px;align-items:center;margin-top:18px}
+.logo-row div{width:64px;height:64px;border-radius:14px;display:grid;place-items:center;border:1px solid var(--line)}
+.logo-row img{height:34px;width:auto}
+@media(max-width:860px){.ds{grid-template-columns:1fr}.ds figure{min-height:300px}}
+</style>
+<section class="band" id="design" style="background:var(--card);border-block:1px solid var(--line)"><div class="wrap ds">
+  <div>
+    <div class="kick">Design direction</div>
+    <h2>Quiet, exact and expensive-looking, like a well-made uniform.</h2>
+    <p class="lead" style="margin-top:18px">Procurement teams buy reliability. The site should feel calm and precise: editorial grid, lots of space, real product close-ups, one bronze accent for prices and calls to action.</p>
+    <div class="sw"><div style="background:#16181c;color:#f4f1ea">Ink</div><div style="background:#f4f1ea;color:#16181c">Ivory</div><div style="background:#a38a68;color:#16181c">Bronze</div><div style="background:#27354d;color:#f4f1ea">Navy</div><div style="background:#b9bab3;color:#16181c">Stone</div></div>
+    <div class="type"><div class="d">Manrope for headings</div><div class="t">Inter for body text, forms and tables. Sentence case throughout.</div></div>
+    <div class="logo-row"><div style="background:#fff"><img src="assets/logo-s.png" alt="Sukshna S monogram"></div><div style="background:#16181c"><img src="assets/logo-s.png" alt="" style="filter:invert(1)"></div><p style="margin:0;font-size:14px;color:var(--mut)">The S monogram stays exactly as it is: black, white and monochrome only. A vector master is needed for small embroidery.</p></div>
+    <ul class="rules" style="margin-top:18px"><li>Sticky "Request a quote" on mobile.</li><li>Subtle image reveals, no heavy glass or gradients.</li><li>Product cards with fabric, GSM, MOQ and "from ₹".</li></ul>
+  </div>
+  <figure><img src="assets/embroidery.webp" alt="An embroidery machine stitching a logo onto a navy polo" loading="lazy"></figure>
+</div></section>
+
+<style>
+.dark{background:var(--dk);color:var(--iv)}
+.dark .lead{color:#b9b6ae}
+.dark .kick{color:#c4a77f}
+.ws{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:36px}
+.w{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:22px;background:#1b1e23}
+.w h3{margin-bottom:10px}
+.w ul{margin:0;padding-left:18px;font-size:15px;color:#cfccc4}
+.w li{margin-bottom:6px}
+.w .own{margin-top:14px;font-size:13px;color:#c4a77f}
+.tl{margin-top:44px;border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:22px;background:#1b1e23}
+.tl h3{margin-bottom:16px}
+.tlg{display:grid;grid-template-columns:150px repeat(12,minmax(0,1fr));gap:6px 4px;align-items:center;font-size:13px}
+.tlg .h{color:#9ea2a9;text-align:center}
+.tlg .l{font-weight:600;font-size:14px}
+.tlg .b{height:30px;border-radius:8px;display:flex;align-items:center;padding:0 10px;font-size:12px;font-weight:600;color:#16181c;white-space:nowrap;overflow:hidden}
+.tlg .gate{grid-column:2/-1;border-top:1px dashed rgba(255,255,255,.25);margin-top:6px;padding-top:8px;color:#9ea2a9;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.cal{margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.dark table th{color:#9ea2a9;border-color:rgba(255,255,255,.14)}
+.dark table td{border-color:rgba(255,255,255,.14)}
+@media(max-width:760px){.tlg{grid-template-columns:86px repeat(12,minmax(0,1fr))}.tlg .b{font-size:0;padding:0}.cal{grid-template-columns:1fr}}
+@media(max-width:600px){.dark .stack tr{border-color:rgba(255,255,255,.14)}.dark .stack td::before{color:#9ea2a9}}
+</style>
+<section class="band dark" id="growth"><div class="wrap">
+  <div class="kick">Growth plan · next 90 days</div>
+  <h2>Four workstreams, one weekly rhythm: Beyond Branding finds and follows up, the founders pitch and close.</h2>
+  <div class="ws">
+    <div class="w"><h3>1 · Website and proof</h3><ul><li>Build and launch the B2B site in about 3 weeks.</li><li>Collect 5–10 new testimonials with photos, with permission.</li><li>Refresh the Google Business Profile, then post weekly.</li><li>4–6 SEO pages, e.g. corporate T-shirts in Indore.</li></ul><div class="own">Owner: Beyond Branding · input from founders</div></div>
+    <div class="w"><h3>2 · Past-client emails</h3><ul><li>One sheet of every buyer: Gmail, WhatsApp, IndiaMART, billing.</li><li>Domain email with SPF/DKIM, and a free-tier tool like Brevo or Zoho Campaigns.</li><li>Monthly update, seasonal push, reorder nudge after 10–11 months, referral ask after delivery.</li></ul><div class="own">Owner: Beyond Branding · contacts from founders</div></div>
+    <div class="w"><h3>3 · Offer launch</h3><ul><li>January launch: New Joiner Kit plus a free logo mockup in 24 hours.</li><li>Then one seasonal offer every 6–8 weeks.</li><li>Each emailer: one benefit, a mockup, "from ₹ / MOQ", a deadline, one button.</li></ul><div class="own">Owner: both · founders approve prices</div></div>
+    <div class="w"><h3>4 · Lead generation</h3><ul><li>20 researched leads a week, sorted by trigger.</li><li>First touch with a mockup of their logo.</li><li>Follow up on day 3, 7, 14 and 30, logged in one tracker.</li><li>When a lead replies, the founders take the call.</li></ul><div class="own">Owner: Beyond Branding · pitch by founders</div></div>
+  </div>
+
+  <div class="tl"><h3>Timeline, week by week from mid-December</h3>
+    <div class="tlg" id="tl"></div>
+  </div>
+
+  <div class="cal">
+    <div><h3 style="margin-bottom:14px">Who to target, and what triggers the order</h3>
+      <div class="scroll"><table class="stack"><thead><tr><th>Segment</th><th>Trigger</th><th>Pitch</th></tr></thead><tbody id="tSeg"></tbody></table></div></div>
+    <div><h3 style="margin-bottom:14px">When to email what</h3>
+      <div class="scroll"><table class="stack"><thead><tr><th>Send</th><th>Season</th><th>Push</th></tr></thead><tbody id="tCal"></tbody></table></div></div>
+  </div>
+</div></section>
+
+<style>
+.ai{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px)}
+.aig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ac{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.ac h3{font-size:17px;margin-bottom:6px}
+.ac p{margin:0;font-size:14px;color:var(--mut)}
+.ac.top{background:var(--navy);color:var(--bg);border-color:var(--navy)}
+.ac.top p{color:inherit;opacity:.85}
+@media(max-width:900px){.ai{grid-template-columns:1fr}}
+@media(max-width:520px){.aig{grid-template-columns:1fr}}
+</style>
+<section class="band" id="ai"><div class="wrap ai">
+  <div>
+    <div class="kick">How Beyond Branding runs it</div>
+    <h2>A small team's output, using AI for the heavy lifting.</h2>
+    <p class="lead" style="margin-top:18px">We use Claude and AI design tools for research, writing and mockups, and a person checks every message before it goes out. Three things matter most: a mockup for every prospect, researched leads every week, and follow-ups that never slip.</p>
+  </div>
+  <div class="aig" id="aig"></div>
+</div></section>
+
+<style>
+.nx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.ph{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--card);margin-bottom:12px}
+.ph h3{margin-bottom:6px}
+.ph p{margin:0;color:var(--mut);font-size:15px}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.chk li::before{content:"";width:20px;height:20px;border:1.5px solid var(--br);border-radius:6px;margin-top:2px}
+.chk b{font-weight:600}
+.cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--ink);color:var(--bg)}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn:focus-visible{outline:2px solid var(--br);outline-offset:3px}
+@media(max-width:860px){.nx{grid-template-columns:1fr}}
+</style>
+<section class="band" id="next" style="background:var(--card);border-top:1px solid var(--line)"><div class="wrap nx">
+  <div>
+    <div class="kick">Scope and next steps</div>
+    <h2>Start with the website, then switch on the growth engine.</h2>
+    <div style="margin-top:24px">
+      <div class="ph"><h3>Phase 1 · Website and foundations</h3><p>About 3 weeks. Site design and build, catalogue clean-up, domain email, lead tracker, email templates and the Google profile refresh.</p></div>
+      <div class="ph"><h3>Phase 2 · Monthly growth retainer</h3><p>Emailers, 20 leads a week with follow-ups, prospect mockups, social and Google posts, and a one-page monthly report.</p></div>
+      <div class="ph"><h3>Optional · Performance share</h3><p>A small share of orders closed from leads we sourced, so both sides grow together.</p></div>
+    </div>
+    <p style="font-size:14px;color:var(--mut)">Fees are discussed on a call once scope is agreed.</p>
+  </div>
+  <div>
+    <h3 style="margin-bottom:10px">This week</h3>
+    <ul class="chk">
+      <li><span><b>Founders:</b> share every past client contact in one place.</span></li>
+      <li><span><b>Founders:</b> send 10–15 happy clients a testimonial and Google review request.</span></li>
+      <li><span><b>Founders:</b> share real product and delivery photos; confirm which client logos can be shown.</span></li>
+      <li><span><b>Beyond Branding:</b> fix catalogue typos and start the homepage design.</span></li>
+      <li><span><b>Beyond Branding:</b> set up the lead tracker and research the first 20 leads.</span></li>
+      <li><span><b>Both:</b> pick the January offer and fix a 15-minute Monday review.</span></li>
+    </ul>
+    <h3 style="margin:26px 0 10px">Open questions</h3>
+    <ul class="rules"><li>Does retail (oversized tees, hoodies) stay under Sukshna or become its own brand?</li><li>What sample and bulk turnaround, in days, can Sukshna promise?</li><li>Who answers website enquiries, and how fast?</li></ul>
+    <div class="cta"><a class="btn" href="https://wa.me/19108301588?text=Hi%20Ayush%2C%20about%20the%20Sukshna%20proposal" target="_blank" rel="noopener">Discuss on WhatsApp</a><a class="btn o" href="https://thebeyondbranding.com/portfolio.html" target="_blank" rel="noopener">See our work</a></div>
+  </div>
+</div></section>
+
+<style>
+.ft{background:var(--dk);color:var(--iv);padding:48px max(5vw,16px) 40px}
+.ft .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:28px}
+.ft img{height:34px;width:auto;filter:invert(1);margin-bottom:12px}
+.ft p{font-size:14px;opacity:.75;margin:0 0 6px}
+.ft h3{font-size:14px;margin-bottom:10px;opacity:.6;font-weight:600}
+.ft .bot{max-width:1240px;margin:32px auto 0;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;font-size:13px;opacity:.6}
+@media(max-width:720px){.ft .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="ft">
+  <div class="wrap">
+    <div><img src="assets/logo-s.png" alt="Sukshna"><p><b>Sukshna Clothing LLP</b></p><p>Corporate apparel, merchandise and gifting. Indore, Madhya Pradesh.</p></div>
+    <div><h3>Sukshna</h3><p>+91 89624 26264</p><p>sukshnaclothing@gmail.com</p><p><a href="https://www.sukshna.in" target="_blank" rel="noopener">sukshna.in</a></p></div>
+    <div><h3>Prepared by</h3><p>Ayush, Beyond Branding</p><p><a href="https://thebeyondbranding.com" target="_blank" rel="noopener">thebeyondbranding.com</a></p></div>
+  </div>
+  <div class="bot">Confidential proposal for Sukshna Clothing LLP · December 2026. Prices and client names are from Sukshna's 2026 catalogue. Competitor details from their public websites.</div>
+</footer>
+
+<script>
+{
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const rows=(id,cols,data)=>{document.getElementById(id).innerHTML=data.map(r=>'<tr>'+r.map((v,i)=>'<td data-l="'+cols[i]+'"'+(i>0&&cols.length===3&&id[1]!=='S'&&id[1]!=='C'?' class="nw"':'')+'>'+esc(v)+'</td>').join('')+'</tr>').join('')};
+  rows('tApp',['Category','From','MOQ'],[
+    ['Polos · labour to premium','₹220','100'],['T-shirts · regular, oversized, raglan','₹250','100'],['Team jerseys · fully custom','₹335','12 / team'],['Office shirts','₹400','100'],['Office trousers','₹450','100'],['Blazers · slim to double-breasted','₹3,999','30'],['Safety jackets','₹315','200'],['Reflective polos','₹365','100'],['Boiler suits','₹950','100'],['FR jackets (IFR / TFR)','₹2,500','100'],['Caps','₹110','400']]);
+  rows('tMer',['Category','From','MOQ'],[
+    ['Gift sets · 2 to 5 in 1','₹290','100'],['Diaries','₹190','—'],['Premium pens','₹199','50'],['Bottles and mugs','₹259','100'],['Leather and office bags','₹699','100'],['Electronics · speakers, chargers','₹600','—'],['Trophies and mementos','₹550','—'],['Keychains and holders','₹15','—'],['ID cards and lanyards','₹3','1,000'],['Print · brochures to calendars','on enquiry','500']]);
+  rows('tSeg',['Segment','Trigger','Pitch'],[
+    ['New companies and offices','Launch, funding, office move','Welcome kits, polos, ID cards'],['IT and hiring-heavy firms','Onboarding batches','New Joiner Kit'],['Factories and plants','New plant, safety audit','Safety jackets, boiler suits'],['Hospitals, hotels, schools','Annual uniform cycle','Shirts, trousers, blazers'],['Events and conferences','Marathons, expos, offsites','Event tees, caps, medals'],['Colleges and sports teams','Fests, leagues','Jerseys, hoodies']]);
+  rows('tCal',['Send','Season','Push'],[
+    ['Early Jan','Jan–Mar','Welcome kits, fests, leagues'],['Late Feb','Year-end budgets','Gifting, uniforms'],['Late Mar','New FY','New joiners, annual contracts'],['Late Jul','Aug','Independence Day, anniversaries'],['Late Aug','Sep–Oct','Diwali gifting, the biggest season'],['Early Nov','Dec','Year-end events, winter wear']]);
+
+  const C={w:'#c4a77f',e:'#9fb3d6',o:'#e8e2d6',l:'#8fc1a9'};
+  const tl=[['Website',C.w,[[1,3,'Design and build'],[4,4,'Launch'],[5,12,'SEO pages, posts']]],['Client emails',C.e,[[1,2,'List + set-up'],[4,4,'Re-intro'],[6,6,'Update'],[10,10,'Update']]],['Offer',C.o,[[3,4,'Plan kits'],[5,7,'January launch'],[10,12,'Year-end push']]],['Lead gen',C.l,[[2,4,'Tracker, first 20'],[5,12,'20 leads a week + follow-ups']]]];
+  let h='<div></div>'+Array.from({length:12},(_,i)=>'<div class="h">W'+(i+1)+'</div>').join('');
+  tl.forEach((r,ri)=>{h+='<div class="l" style="grid-row:'+(ri+2)+'">'+r[0]+'</div>';r[2].forEach(b=>{h+='<div class="b" title="'+esc(b[2])+'" style="grid-row:'+(ri+2)+';grid-column:'+(b[0]+1)+'/'+(b[1]+2)+';background:'+r[1]+'">'+esc(b[2])+'</div>'})});
+  h+='<div class="gate" style="grid-row:6"><span>Mid-Dec: kick-off</span><span>Early Jan: site live</span><span>Mid-Jan: offer out</span><span>Mar: review the numbers</span></div>';
+  document.getElementById('tl').innerHTML=h;
+
+  const ai=[['Prospect mockups','Each prospect’s logo on polos, kits and bottles in the first message.',1],['Lead research','Weekly lists of new offices, hiring drives, plants and events, with the decision-maker.',1],['Follow-up engine','Tracker plus reminders on day 3, 7, 14 and 30.',1],['Personal outreach','One-to-one emails and LinkedIn notes naming each lead’s trigger.'],['Email and WhatsApp copy','Monthly updates, offers, reorder nudges, in English or Hindi.'],['Quote maker','Product, quantity, print method in; a branded quotation PDF out in minutes.'],['Price estimator','On the site: pick product and quantity, see a range, then request the exact quote.'],['Catalogue clean-up','Typos fixed, one voice, and short industry catalogues.'],['WhatsApp reply kit','Ready answers on MOQ, GSM, fabrics, sizes and timelines.'],['Monthly report','Leads, replies, quotes, orders and revenue by source on one page.']];
+  document.getElementById('aig').innerHTML=ai.map(a=>'<div class="ac'+(a[2]?' top':'')+'"><h3>'+esc(a[0])+'</h3><p>'+esc(a[1])+'</p></div>').join('');
+}
+</script>
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Sukshna Clothing LLP" data-offer="Like this? We can build it for real in days." data-note="Website and growth proposal · built from the Sukshna 2026 catalogue · Ayush, Beyond Branding" data-sector="b2b-apparel"></script>
+</body>
+</html>
