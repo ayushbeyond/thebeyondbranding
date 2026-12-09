@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sukshna Clothing LLP</title>
+<meta name="claude:search" content="A concept homepage for a B2B corporate apparel, merchandise and gifting company. Visitors browse uniforms, safety wear and gift kits with starting prices and minimum quantities, add items to a quote list and send it on WhatsApp. Dark premium hero, ivory sections, product cards and a quote form; a corporate uniform supplier website.">
+<meta name="description" content="Corporate uniforms, safety wear, branded merchandise and gift kits, made to your brand. Sukshna Clothing LLP, Indore.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo-s.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  premium B2B supplier: calm, exact, confident
+   IDEA   a well-made uniform: dark navy cloth, ivory label, bronze stitching for prices and actions
+   PICTURE full-bleed photo of a team in navy polos; product spec cards like garment tags
+   COLOUR ink #16181c, ivory #f4f1ea, navy #27354d, bronze #a38a68
+   TYPE   Manrope 800 display + Inter text
+   LAYOUT dark hero with text bottom-left over photo; ivory bands; sticky quote bar on phones */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#111317);--card:light-dark(#fffdf8,#191c21);--ink:light-dark(#16181c,#efebe3);--mut:light-dark(#5d5f63,#a9a7a1);--line:light-dark(#dcd6ca,#2b2e34);--navy:light-dark(#27354d,#9fb3d6);--br:light-dark(#8a6f4b,#c4a77f);--dk:#16181c;--iv:#f4f1ea;--gold:#c4a77f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 14px}
+a{color:inherit}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mut);max-width:60ch}
+.kick{font:600 14px/1.3 Inter,sans-serif;color:var(--br);margin-bottom:14px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--ink);color:var(--bg)}
+.btn.lt{background:var(--iv);color:var(--dk)}
+.btn.gh{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:60;color:var(--iv);transition:background .3s}
+.nav.on{background:rgba(22,24,28,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .in{display:flex;align-items:center;gap:20px;padding:14px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 16px/1.05 Manrope,sans-serif;white-space:nowrap}
+.logo img{height:30px;width:auto;filter:invert(1)}
+.logo small{display:block;font:500 11px Inter,sans-serif;opacity:.7}
+.menu{display:flex;gap:2px;margin-left:auto}
+.menu a{text-decoration:none;font-size:14px;padding:10px 12px;border-radius:999px;opacity:.85}
+.menu a:hover{opacity:1;background:rgba(255,255,255,.08)}
+.qbtn{position:relative;min-height:42px;padding:0 18px;font-size:14px}
+.qbtn b{display:none;position:absolute;top:-6px;right:-6px;min-width:22px;height:22px;border-radius:999px;background:var(--gold);color:var(--dk);font-size:12px;place-items:center;padding:0 6px}
+.qbtn b.on{display:grid}
+@media(max-width:960px){.menu{display:none}.nav .qbtn{margin-left:auto}}
+</style>
+<header class="nav" id="nav"><div class="in">
+  <a class="logo" href="#top"><img src="assets/logo-s.png" alt=""><span>SUKSHNA<small>Clothing LLP</small></span></a>
+  <nav class="menu" aria-label="Main"><a href="#range">Products</a><a href="#kits">Gift kits</a><a href="#industries">Industries</a><a href="#custom">Customisation</a><a href="#work">Clients</a><a href="#about">About</a></nav>
+  <a class="btn lt qbtn" href="#quote">Request a quote<b id="qn">0</b></a>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--dk);color:var(--iv);overflow:hidden;min-height:min(100svh,900px);display:flex;flex-direction:column;justify-content:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 25%;animation:zoom 14s ease-out both}
+@keyframes zoom{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,24,28,.55) 0%,rgba(22,24,28,.05) 30%,rgba(22,24,28,.55) 62%,rgba(22,24,28,.97) 100%),linear-gradient(90deg,rgba(22,24,28,.7),transparent 70%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero .txt{max-width:720px;padding-top:120px}
+.hero h1{font-size:clamp(46px,7.4vw,104px);font-weight:800;letter-spacing:-.035em;line-height:.98;margin-bottom:22px}
+.hero h1 span{display:block;color:var(--gold)}
+.hero p{font-size:clamp(17px,1.6vw,20px);opacity:.88;max-width:48ch;margin-bottom:28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:30px;font-size:14px;opacity:.85}
+.proof b{color:var(--gold)}
+.trust{position:relative;z-index:1;margin-top:clamp(40px,6vw,72px);border-top:1px solid rgba(255,255,255,.14);padding-top:22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.trust>span{font-size:13px;opacity:.65;white-space:nowrap}
+.marq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.trk{display:flex;gap:44px;width:max-content;animation:mq 40s linear infinite}
+.trk span{font:700 18px/1 Manrope,sans-serif;letter-spacing:-.01em;opacity:.85;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:600px){.hero .txt{padding-top:42vh}.trust{grid-template-columns:1fr;gap:12px}.hero>img{object-position:40% 10%}}
+</style>
+<section class="hero band" id="top" style="padding-bottom:32px">
+  <img src="assets/team-polos.webp" alt="A team wearing navy polos with grey trousers" fetchpriority="high">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Designed to represent.<span>Made to last.</span></h1>
+      <p>Custom uniforms, premium apparel and branded merchandise for businesses that care how their people show up. One partner, from sample to delivery.</p>
+      <div class="ctas"><a class="btn lt" href="#quote">Request a quote</a><a class="btn gh" href="https://wa.me/918962426264?text=Hi%20Sukshna%2C%20I%20would%20like%20a%20quote" target="_blank" rel="noopener">WhatsApp us</a></div>
+      <div class="proof"><span><b>4.5★</b> on IndiaMART</span><span><b>5★</b> on Google</span><span><b>Free</b> digital mockup</span><span>MOQ from <b>12 pieces</b></span></div>
+    </div>
+    <div class="trust"><span>Trusted by teams at</span><div class="marq"><div class="trk" id="trk"></div></div></div>
+  </div>
+</section>
+
+<style>
+.div2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.dv{position:relative;border-radius:22px;overflow:hidden;min-height:440px;color:var(--iv);display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(22px,3vw,36px);text-decoration:none;background:var(--dk)}
+.dv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.dv:hover img{transform:scale(1.04)}
+.dv::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,24,28,.05) 20%,rgba(22,24,28,.78) 55%,rgba(22,24,28,.96))}
+.dv>*:not(img){position:relative;z-index:1}
+.dv .k{font-size:13px;font-weight:600;color:var(--gold);margin-bottom:8px}
+.dv h3{font-size:clamp(28px,3vw,40px);font-weight:800;margin-bottom:10px}
+.dv p{opacity:.85;max-width:40ch;margin-bottom:14px}
+.dv .go{font-weight:600}
+@media(max-width:760px){.div2{grid-template-columns:1fr}.dv{min-height:360px}}
+</style>
+<section class="band"><div class="wrap">
+  <div class="head"><div><div class="kick">One partner, two divisions</div><h2>Everything your brand wears and gives.</h2></div><p class="lead" style="margin:0;max-width:42ch">From the uniform on your shop floor to the welcome kit on a new joiner's desk, made and branded to one standard.</p></div>
+  <div class="div2">
+    <a class="dv" href="#range" data-tab="app"><img src="assets/embroidery.webp" alt="Logo embroidered on a navy polo" loading="lazy" style="object-position:center 60%"><div class="k">Apparel</div><h3>Corporate apparel</h3><p>Polos, shirts, trousers, blazers, T-shirts, jerseys and certified safety wear.</p><span class="go">Explore apparel →</span></a>
+    <a class="dv" href="#range" data-tab="mer"><img src="assets/gift-kit.webp" alt="A black gift box with diary, bottle, keychain, card holder and pen" loading="lazy"><div class="k">Merchandise</div><h3>Brand merchandise</h3><p>Welcome kits, corporate gifts, bags, drinkware, stationery, trophies and print.</p><span class="go">Explore merchandise →</span></a>
+  </div>
+</div></section>
+
+<style>
+.tabs{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.tabs button{min-height:42px;padding:0 20px;border-radius:999px;border:0;background:transparent;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.pc{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px;transition:border-color .2s,transform .2s}
+.pc:hover{border-color:var(--br);transform:translateY(-2px)}
+.pc .tg{font-size:12px;font-weight:600;color:var(--mut)}
+.pc h3{font-size:19px}
+.pc p{font-size:14px;color:var(--mut);margin:0 0 6px}
+.pc .row{display:flex;align-items:end;justify-content:space-between;gap:10px;margin-top:auto;padding-top:14px;border-top:1px dashed var(--line)}
+.pc .pr{font:800 24px/1 Manrope,sans-serif;white-space:nowrap}
+.pc .pr small{display:block;font:500 12px Inter,sans-serif;color:var(--mut);margin-bottom:4px}
+.pc .mq{font-size:13px;color:var(--mut);white-space:nowrap}
+.add{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 13px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.add.in{background:var(--ink);color:var(--bg)}
+.note{font-size:13px;color:var(--mut);margin-top:18px}
+</style>
+<section class="band" id="range" style="background:var(--card);border-block:1px solid var(--line)"><div class="wrap">
+  <div class="head"><div><div class="kick">The range</div><h2>Transparent from the first click.</h2><p class="lead" style="margin-top:14px">Starting prices and minimum quantities on everything. Add what you need to your quote list and we reply with exact pricing and a free mockup.</p></div>
+    <div class="tabs" role="tablist" aria-label="Product division"><button role="tab" id="t-app" aria-selected="true" data-t="app">Apparel</button><button role="tab" id="t-mer" aria-selected="false" data-t="mer">Merchandise</button></div></div>
+  <div class="grid" id="grid" role="tabpanel"></div>
+  <p class="note">Per-piece prices before branding, from our 2026 catalogue. Colours and fabrics depend on availability.</p>
+</div></section>
+
+<style>
+.kits{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kits figure{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/3.4}
+.kits figure img{width:100%;height:100%;object-fit:cover}
+.kl{display:grid;gap:10px;margin-top:24px}
+.kt{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:16px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.kt h3{font-size:17px}
+.kt p{margin:2px 0 0;font-size:14px;color:var(--mut)}
+.kt .pr{font:800 22px/1 Manrope,sans-serif;white-space:nowrap}
+@media(max-width:860px){.kits{grid-template-columns:1fr}}
+@media(max-width:480px){.kt{grid-template-columns:minmax(0,1fr) auto}.kt .add{grid-column:1/-1}}
+</style>
+<section class="band" id="kits"><div class="wrap kits">
+  <figure><img src="assets/gift-kit.webp" alt="A premium gift kit in a black box" loading="lazy"></figure>
+  <div>
+    <div class="kick">Ready gift kits</div>
+    <h2>Kits that arrive ready to impress.</h2>
+    <p class="lead" style="margin-top:14px">Curated, branded with your logo and packed in one box. Ideal for onboarding, festivals, conferences and client gifting.</p>
+    <div class="kl" id="kl"></div>
+    <p class="note">MOQ 100 kits. Need something different? We build custom kits around your budget.</p>
+  </div>
+</div></section>
+
+<style>
+.ind{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12);border-radius:22px;overflow:hidden}
+.ic{background:var(--dk);padding:28px;display:flex;flex-direction:column;gap:10px;min-height:220px;transition:background .25s}
+.ic:hover{background:#1e2229}
+.ic svg{width:34px;height:34px;stroke:var(--gold);fill:none;stroke-width:1.6}
+.ic p{margin:0;font-size:15px;color:#bdbab2}
+.ic small{margin-top:auto;font-size:13px;color:var(--gold)}
+@media(max-width:860px){.ind{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ind{grid-template-columns:1fr}.ic{min-height:0}}
+</style>
+<section class="band" id="industries" style="background:var(--dk);color:var(--iv)"><div class="wrap">
+  <div class="head"><div><div class="kick" style="color:var(--gold)">Industry solutions</div><h2>Tailored for every working environment.</h2></div><p class="lead" style="margin:0;color:#bdbab2;max-width:42ch">Fabrics, fits and finishes chosen for how your people actually work.</p></div>
+  <div class="ind" id="ind"></div>
+</div></section>
+
+<style>
+.cu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.cu figure{margin:0;border-radius:22px;overflow:hidden;min-height:460px;position:relative}
+.cu figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ml{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
+.m{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--card)}
+.m h3{font-size:17px;margin-bottom:4px}
+.m p{margin:0;font-size:14px;color:var(--mut)}
+@media(max-width:860px){.cu{grid-template-columns:1fr}.cu figure{min-height:300px}}
+@media(max-width:480px){.ml{grid-template-columns:1fr}}
+</style>
+<section class="band" id="custom"><div class="wrap cu">
+  <div>
+    <div class="kick">Customisation</div>
+    <h2>Your identity, in every detail.</h2>
+    <p class="lead" style="margin-top:14px">We match your brand colours and recommend the right technique for each fabric and product, then show you a sample before bulk production.</p>
+    <div class="ml" id="ml"></div>
+  </div>
+  <figure><img src="assets/embroidery.webp" alt="An embroidery machine stitching a logo onto a navy polo" loading="lazy"></figure>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
+.st{border-top:2px solid var(--ink);padding-top:18px}
+.st::before{counter-increment:s;content:"Step " counter(s);display:block;font-size:13px;font-weight:600;color:var(--br);margin-bottom:10px}
+.st p{font-size:15px;color:var(--mut);margin:8px 0 0}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" style="background:var(--card);border-block:1px solid var(--line)"><div class="wrap">
+  <div class="head"><div><div class="kick">How it works</div><h2>From brief to delivery.</h2></div><a class="btn" href="#quote">Start your order</a></div>
+  <div class="steps">
+    <div class="st"><h3>Share your requirement</h3><p>Tell us the product, quantity, budget and deadline, and send your logo.</p></div>
+    <div class="st"><h3>Get a free mockup</h3><p>See your brand on the product, with fabric options and an exact quote.</p></div>
+    <div class="st"><h3>Approve a sample</h3><p>Check fit, colour and branding on a physical sample before bulk.</p></div>
+    <div class="st"><h3>Production and delivery</h3><p>We produce, quality-check every batch and deliver on the agreed date.</p></div>
+  </div>
+</div></section>
+
+<style>
+.tw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.t{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--card);display:flex;flex-direction:column;gap:14px;margin:0}
+.t blockquote{margin:0;font-size:17px;line-height:1.55}
+.t figcaption{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:14px}
+.t figcaption i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--bg);font:800 15px Manrope,sans-serif;font-style:normal}
+.t figcaption span{color:var(--mut)}
+.rt{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.rt div{flex:1 1 220px;border-radius:18px;padding:20px 22px;background:var(--navy);color:var(--bg)}
+.rt b{display:block;font:800 36px/1 Manrope,sans-serif;margin-bottom:6px}
+.clients{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.clients span{padding:10px 16px;border-radius:999px;border:1px solid var(--line);font:700 14px Manrope,sans-serif}
+@media(max-width:760px){.tw{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <div class="head"><div><div class="kick">Clients and reviews</div><h2>Made to represent leading brands.</h2></div><p class="lead" style="margin:0;max-width:42ch">From automotive and manufacturing to IITs and schools, teams across India wear and gift Sukshna.</p></div>
+  <div class="tw" id="tw"></div>
+  <div class="rt"><div><b>4.5★</b>Rated on IndiaMART</div><div><b>5★</b>Rated on Google reviews</div><div><b>20</b>Product categories, one partner</div></div>
+  <div class="clients" id="cl"></div>
+</div></section>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.team div{border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px}
+.team b{display:block;font:700 16px Manrope,sans-serif}
+.team span{font-size:13px;color:#bdbab2}
+.vm{display:grid;gap:12px}
+.vm div{border-radius:18px;padding:22px;background:#1e2229}
+.vm h3{font-size:16px;color:var(--gold);margin-bottom:8px}
+.vm p{margin:0;color:#d6d3cb}
+@media(max-width:860px){.ab{grid-template-columns:1fr}}
+@media(max-width:480px){.team{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about" style="background:var(--dk);color:var(--iv)"><div class="wrap ab">
+  <div>
+    <div class="kick" style="color:var(--gold)">About Sukshna</div>
+    <h2>Indore-made. Founder-led. Built for business.</h2>
+    <p class="lead" style="margin-top:14px;color:#bdbab2">Sukshna Clothing LLP delivers premium corporate apparel, customised merchandise and curated gifting, end to end. Our founders work on every order, from sampling to the day it reaches your team.</p>
+    <div class="team"><div><b>Varun Ramani</b><span>Co-founder</span></div><div><b>Lavesh Gayakwad</b><span>Co-founder</span></div><div><b>Himanshu Gayakwad</b><span>Chief Marketing Officer</span></div></div>
+  </div>
+  <div class="vm">
+    <div><h3>Mission</h3><p>To deliver customised, high-quality clothing, merchandise and gifting that help businesses express their identity and leave a lasting professional impression.</p></div>
+    <div><h3>Vision</h3><p>To be the most respected name in B2B corporate apparel, merchandise and gifting, setting new benchmarks in quality and brand experience.</p></div>
+  </div>
+</div></section>
+
+<style>
+.qf{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
+.ql{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.ql li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:15px}
+.ql li button{border:0;background:transparent;color:var(--mut);cursor:pointer;font-size:14px;min-height:36px;padding:0 6px}
+.ql .empty{color:var(--mut);justify-content:flex-start}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,32px)}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+label.w{grid-column:1/-1}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+form .btn{grid-column:1/-1;justify-content:center}
+.ok{grid-column:1/-1;font-size:14px;color:var(--mut);margin:0}
+.contact{margin-top:26px;display:grid;gap:6px;font-size:15px}
+.contact b{font-weight:600}
+@media(max-width:860px){.qf{grid-template-columns:1fr}}
+@media(max-width:480px){form{grid-template-columns:1fr}}
+</style>
+<section class="band" id="quote"><div class="wrap qf">
+  <div>
+    <div class="kick">Request a quote</div>
+    <h2>Let's create something for your brand.</h2>
+    <p class="lead" style="margin-top:14px">Send your requirement and we'll reply with exact pricing and a free digital mockup, usually within one working day.</p>
+    <h3 style="font-size:16px;margin-top:22px">Your quote list</h3>
+    <ul class="ql" id="ql"></ul>
+    <div class="contact"><span><b>WhatsApp / call:</b> +91 89624 26264</span><span><b>Email:</b> sukshnaclothing@gmail.com</span><span><b>Studio:</b> Indore, Madhya Pradesh</span></div>
+  </div>
+  <form id="f" novalidate>
+    <label>Your name<input id="fn" name="name" autocomplete="name" required></label>
+    <label>Company<input id="fc" name="company" autocomplete="organization" required></label>
+    <label>Work email<input id="fe" name="email" type="email" autocomplete="email"></label>
+    <label>Phone<input id="fp" name="phone" type="tel" autocomplete="tel"></label>
+    <label>Quantity<select id="fq"><option>Under 50</option><option selected>50–200</option><option>200–1,000</option><option>1,000+</option></select></label>
+    <label>Needed by<input id="fd" type="month"></label>
+    <label class="w">Tell us more<textarea id="fm" placeholder="Products, colours, logo placement, occasion…"></textarea></label>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+    <p class="ok" id="ok">Your quote list and details open as a WhatsApp message to our team.</p>
+  </form>
+</div></section>
+
+<style>
+.ft{background:var(--dk);color:var(--iv);padding:56px max(5vw,16px) 40px}
+.ft .g{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
+.ft img{height:36px;width:auto;filter:invert(1);margin-bottom:14px}
+.ft h3{font-size:14px;font-weight:600;opacity:.6;margin-bottom:12px}
+.ft a,.ft p{display:block;font-size:14px;opacity:.8;text-decoration:none;margin:0 0 8px}
+.ft a:hover{opacity:1}
+.ft .bot{max-width:1240px;margin:36px auto 0;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:13px;opacity:.55;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:760px){.ft .g{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .g>div:first-child{grid-column:1/-1}}
+</style>
+<footer class="ft">
+  <div class="wrap g">
+    <div><img src="assets/logo-s.png" alt="Sukshna"><p>Corporate apparel, brand merchandise and curated gifting, made to your brand. Your brand, our craft.</p></div>
+    <div><h3>Apparel</h3><a href="#range">Polos and T-shirts</a><a href="#range">Shirts and trousers</a><a href="#range">Blazers</a><a href="#range">Safety wear</a><a href="#range">Team jerseys</a></div>
+    <div><h3>Merchandise</h3><a href="#kits">Gift kits</a><a href="#range">Bags and drinkware</a><a href="#range">Diaries and pens</a><a href="#range">Trophies</a><a href="#range">Print</a></div>
+    <div><h3>Contact</h3><p>+91 89624 26264</p><p>sukshnaclothing@gmail.com</p><p>Indore, Madhya Pradesh</p><a href="#quote">Request a quote</a></div>
+  </div>
+  <div class="bot"><span>© 2026 Sukshna Clothing LLP</span><span>Concept website by Beyond Branding · imagery illustrative</span></div>
+</footer>
+
+<script>
+{
+  const $=id=>document.getElementById(id);
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const clients=['MAAN Aluminium','Force Motors','MAHLE','LiuGong','Mahindra Rise','IIT Bombay','IIT Kharagpur','ZF','Supreme','Arihant Plus','National Public School'];
+  $('trk').innerHTML=(clients.map(c=>'<span>'+esc(c)+'</span>').join('')).repeat(2);
+  $('cl').innerHTML=clients.map(c=>'<span>'+esc(c)+'</span>').join('')+'<span style="border-style:dashed;font-weight:500">and many more</span>';
+
+  const P={app:[
+    ['Polos','Everyday corporate polos','Honeycomb, dry-fit, rice knit and airjet. Collar and sleeve stripe customisation.',220,'100'],
+    ['Premium polos','For leadership and client-facing teams','Interlock, cotton matty, jacquard and Sukshna Premium.',325,'100'],
+    ['T-shirts','Events, launches, campaigns','Regular, oversized and raglan cuts in 180–260 GSM cotton.',250,'100'],
+    ['Office shirts','Unisex, tailored fit','Solids, stripes, checks, dots and micro-prints from branded mills.',400,'100'],
+    ['Office trousers','Unisex formal trousers','Branded suiting fabrics, matched to your shirts.',450,'100'],
+    ['Blazers','Slim, single and double-breasted','Made to measure for front desks, sales and leadership.',3999,'30'],
+    ['Team jerseys','Sports days and leagues','Stand, round or collar neck. Fully sublimated, any design.',335,'12 / team'],
+    ['Safety wear','Plants, sites and warehouses','Safety and reflective jackets, boiler suits, bib and brace, FR jackets and shoes.',315,'100–200'],
+    ['Caps','Cotton, sports and office caps','Embroidered or printed, with velcro or buckle backs.',110,'400'],
+    ['Hoodies and sweatshirts','Winter merch and college wear','100% combed cotton fleece, 300–500 GSM.',null,'40']
+  ],mer:[
+    ['Diaries','A5 executive diaries','PU, elastic, dual-tone and premium covers with logo debossing.',190,'on request'],
+    ['Premium pens','Metal and signature pens','Gift-boxed pens with laser or UV printed logo.',199,'50'],
+    ['Bottles and mugs','Vacuum flasks, steel and straw mugs','Temperature bottles and insulated mugs with laser or UV branding.',259,'100'],
+    ['Laptop and office bags','Leather, backpacks and totes','Including Eume and Uppercase backpacks, with engraving or leather tags.',699,'100'],
+    ['ID cards and lanyards','PVC, RFID and NFC cards','Polyester, satin, tubular and transparent lanyards with holders.',3,'1,000'],
+    ['Keychains and holders','Keychains, card and mobile holders','Metal and leather finishes with your logo.',15,'on request'],
+    ['Tech gifts','Speakers, chargers, power banks','Branded electronics from boAt, Portronics, Ambrane and more.',600,'on request'],
+    ['Trophies and medals','Awards, mementos and medals','Wooden, metal and crystal designs for every occasion.',550,'on request'],
+    ['Print solutions','Brochures to desk calendars','Letterheads, notepads, booklets, gift cards, sign boards and planners.',null,'500']
+  ]};
+  const kits=[['2-in-1 kit','Diary and pen',290],['3-in-1 kit','Diary, pen and bottle',560],['4-in-1 kit','Diary, pen, bottle, pendrive and keychain',650],['5-in-1 kit','Diary, pen, bottle, keychain and card holder',990]];
+  const ind=[['Corporate & IT','Polos, shirts, welcome kits and ID cards for growing teams.','New Joiner Kit','<rect x="7" y="4" width="20" height="26" rx="2"/><path d="M12 10h4M18 10h4M12 16h4M18 16h4M14 30v-6h6v6"/>'],['Manufacturing','Safety jackets, boiler suits and reflective polos built for the shop floor.','Safety wear range','<path d="M5 30V14l8 5v-5l8 5v-5l8 5v11z"/><path d="M24 9V4h4v11"/>'],['Hospitality','Front-desk blazers, shirts and trousers that look sharp all shift.','Blazers and shirts','<path d="M5 26h24M7 26a10 10 0 0 1 20 0M17 12V9M14 9h6"/>'],['Education','House T-shirts, sports jerseys, hoodies and medals for schools and campuses.','Jerseys from 12 pieces','<path d="M4 12l13-6 13 6-13 6z"/><path d="M9 15v8c5 4 11 4 16 0v-8"/>'],['Healthcare','Comfortable, easy-care uniforms for clinics and hospital staff.','Shirts and polos','<path d="M17 7v20M7 17h20"/><rect x="5" y="5" width="24" height="24" rx="6"/>'],['Events & institutions','Event tees, caps, bags and trophies delivered against your date.','Event kits','<path d="M6 28V8l22 10z"/><path d="M6 28h22"/>']];
+  const meth=[['Embroidery','Rich, durable logos on polos, caps and blazers.'],['Screen and puff printing','Sharp, raised or flat prints for bulk tees.'],['DTF printing','Full-colour designs, short runs, any fabric.'],['Sublimation','All-over prints for jerseys and sportswear.'],['Laser and UV engraving','Precise branding on bottles, pens and bags.'],['Leather tags and packaging','Finishing touches for premium kits.']];
+  const tst=[['They have consistently delivered high-quality corporate clothing and merchandise tailored to our brand standards and timelines. Their attention to detail and responsiveness make them a reliable partner.','Mahindra','Corporate client'],['They delivered customised shirts and pants that met our expectations in fit and finish, and understood our specific requirements.','Maan Aluminium','Corporate client'],['I ordered 100 customised T-shirts for an event and they delivered before the delivery date. Quality, delivery, coordination and behaviour were on point.','Nikhil Dogne','Event order'],['They will help you quantify even your hardest orders, and guide you on every aspect of the clothing business.','Ashvin Bhadviya','Retail partner']];
+
+  const fmt=n=>n==null?'On order':'₹'+n.toLocaleString('en-IN');
+  let q=[];try{q=JSON.parse(localStorage.getItem('sk-q')||'[]')}catch(e){}
+  const save=()=>{try{localStorage.setItem('sk-q',JSON.stringify(q))}catch(e){}};
+  const has=n=>q.includes(n);
+  const addBtn=n=>'<button class="add'+(has(n)?' in':'')+'" type="button" data-add="'+esc(n)+'" aria-pressed="'+has(n)+'">'+(has(n)?'Added ✓':'Add to quote')+'</button>';
+  let tab='app';
+  const renderGrid=()=>{$('grid').innerHTML=P[tab].map(p=>'<article class="pc"><span class="tg">'+esc(p[1])+'</span><h3>'+esc(p[0])+'</h3><p>'+esc(p[2])+'</p><div class="row"><div class="pr"><small>'+(p[3]==null?'Price':'From')+'</small>'+fmt(p[3])+'</div><div style="text-align:right"><div class="mq">MOQ '+esc(p[4])+'</div></div></div>'+addBtn(p[0])+'</article>').join('');$('grid').setAttribute('aria-labelledby','t-'+tab)};
+  const renderKits=()=>{$('kl').innerHTML=kits.map(k=>'<div class="kt"><div><h3>'+esc(k[0])+'</h3><p>'+esc(k[1])+'</p></div><div class="pr">'+fmt(k[2])+'</div>'+addBtn(k[0])+'</div>').join('')};
+  const renderQ=()=>{$('ql').innerHTML=q.length?q.map(n=>'<li>'+esc(n)+'<button type="button" data-rm="'+esc(n)+'" aria-label="Remove '+esc(n)+'">Remove</button></li>').join(''):'<li class="empty">Nothing added yet. Browse the range and tap "Add to quote".</li>';$('qn').textContent=q.length;$('qn').classList.toggle('on',q.length>0)};
+  const all=()=>{renderGrid();renderKits();renderQ()};
+  $('ind').innerHTML=ind.map(i=>'<div class="ic"><svg viewBox="0 0 34 34" aria-hidden="true">'+i[3]+'</svg><h3>'+esc(i[0])+'</h3><p>'+esc(i[1])+'</p><small>'+esc(i[2])+' →</small></div>').join('');
+  $('ml').innerHTML=meth.map(m=>'<div class="m"><h3>'+esc(m[0])+'</h3><p>'+esc(m[1])+'</p></div>').join('');
+  $('tw').innerHTML=tst.map(t=>'<figure class="t"><blockquote>“'+esc(t[0])+'”</blockquote><figcaption><i>'+esc(t[1][0])+'</i><div><b>'+esc(t[1])+'</b><br><span>'+esc(t[2])+'</span></div></figcaption></figure>').join('');
+  all();
+
+  const setTab=t=>{tab=t;document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));renderGrid()};
+  document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.t)));
+  document.querySelector('.tabs').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const t=tab==='app'?'mer':'app';setTab(t);$('t-'+t).focus()}});
+  document.querySelectorAll('[data-tab]').forEach(a=>a.addEventListener('click',()=>setTab(a.dataset.tab)));
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');const r=e.target.closest('[data-rm]');
+    if(a){const n=a.dataset.add;q=has(n)?q.filter(x=>x!==n):[...q,n];save();all()}
+    if(r){q=q.filter(x=>x!==r.dataset.rm);save();all()}});
+
+  $('f').addEventListener('submit',e=>{e.preventDefault();
+    const v=id=>$(id).value.trim();
+    if(!v('fn')||!v('fc')){$('ok').textContent='Please add your name and company.';(v('fn')?$('fc'):$('fn')).focus();return}
+    const msg=['Hi Sukshna, I would like a quote.','Name: '+v('fn'),'Company: '+v('fc'),v('fe')&&'Email: '+v('fe'),v('fp')&&'Phone: '+v('fp'),'Quantity: '+v('fq'),v('fd')&&'Needed by: '+v('fd'),q.length&&'Products: '+q.join(', '),v('fm')&&'Notes: '+v('fm')].filter(Boolean).join('\n');
+    const url='https://wa.me/918962426264?text='+encodeURIComponent(msg);
+    const w=window.open(url,'_blank','noopener');
+    $('ok').innerHTML=w?'WhatsApp opened with your request. Not sent yet? <a href="'+url+'" target="_blank" rel="noopener">Tap here</a>.':'<a href="'+url+'" target="_blank" rel="noopener">Open WhatsApp to send your request</a>, or call +91 89624 26264.';
+  });
+
+  const nav=$('nav');const onS=()=>nav.classList.toggle('on',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+}
+</script>
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Sukshna Clothing LLP" data-offer="Like this? We can build it for real in days." data-note="Website concept · built from the Sukshna 2026 catalogue · Ayush, Beyond Branding" data-sector="b2b-apparel" data-proposal="https://thebeyondbranding.com/pitch/sukshna/"></script>
+</body>
+</html>
