@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>OVERCMR · Train Banner (Gym &amp; Yoga)</title>
+<link rel="preload" href="m800.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:OcmM;src:url(m600.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:OcmM;src:url(m700.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:OcmM;src:url(m800.woff2) format('woff2');font-weight:800;font-display:swap}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:transparent;overflow:hidden}
+:root{--bg:#F4F1EE;--ink:#161414;--mute:#7a746f;--body:#4a4440;--rule:#d6d0cb;--red:#D2232A;--ghost:rgba(22,20,20,.035)}
+body.dark{--bg:#161414;--ink:#F4F1EE;--mute:#9a948f;--body:#cfc9c4;--rule:#3a3636;--ghost:rgba(244,241,238,.04)}
+
+/* ---------- layout (desktop 3:1, mirrors the 2172x724 static) ---------- */
+.ocb{container-type:inline-size;width:100%;aspect-ratio:3/1;background:var(--bg);color:var(--ink);font-family:OcmM,Montserrat,system-ui,sans-serif;position:relative;overflow:hidden;
+  display:grid;grid-template-columns:40.5% 1fr 1fr 1fr;gap:.37cqw}
+.tx{position:relative;display:flex;flex-direction:column;justify-content:center;padding-left:4.25cqw;overflow:hidden;z-index:2}
+.ghost{position:absolute;left:2cqw;bottom:-3.2cqw;font-weight:800;font-size:15cqw;letter-spacing:-.06em;line-height:1;color:transparent;-webkit-text-stroke:1px var(--ghost);white-space:nowrap;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+.lb{display:flex;align-items:center;gap:.85cqw;font-size:.87cqw;font-weight:700;letter-spacing:.3em;color:var(--mute);margin-bottom:1.4cqw}
+.lb i{display:block;width:2.4cqw;height:.19cqw;background:var(--red);transform-origin:left;transform:scaleX(0)}
+.lb span{opacity:0;letter-spacing:.6em}
+h1{font-weight:800;font-size:5.16cqw;letter-spacing:-.05em;line-height:.95}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+h1 .w{display:inline-block;transform:translateY(105%)}
+h1 .red{color:var(--red)}
+.sw{position:relative;display:inline-block}
+.sw:after{content:'';position:absolute;left:0;right:.25em;bottom:.02em;height:.07em;background:var(--red);transform-origin:left;transform:scaleX(0);opacity:.25}
+p{font-size:1.15cqw;font-weight:600;line-height:1.5;color:var(--body);margin-top:1.4cqw;max-width:28cqw;opacity:0;transform:translateY(12px)}
+.ft{display:flex;margin-top:1.85cqw}
+.ft span{position:relative;font-size:.78cqw;font-weight:700;letter-spacing:.2em;padding:0 1.2cqw;border-left:1px solid var(--rule);opacity:0;transition:color .5s}
+.ft span:first-child{padding-left:0;border:0}
+.ft span:after{content:'';position:absolute;left:1.2cqw;right:1.2cqw;bottom:-.6cqw;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ft span:first-child:after{left:0}
+.ft span.on{color:var(--red)}.ft span.on:after{transform:scaleX(1)}
+
+.im{position:relative;overflow:hidden;background:#0d0d0d;clip-path:inset(100% 0 0 0)}
+.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.14);will-change:transform}
+.im .kb{position:absolute;inset:0;animation:kb 16s ease-in-out infinite alternate}
+.im:nth-of-type(3) .kb{animation-delay:-5s}.im:nth-of-type(4) .kb{animation-delay:-10s}
+.im:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 62%,rgba(16,14,14,.78));z-index:1}
+.im:before{content:'';position:absolute;top:0;bottom:0;left:-60%;width:40%;z-index:2;background:linear-gradient(100deg,transparent,rgba(255,255,255,.16),transparent);transform:skewX(-14deg);opacity:0}
+.im.hl:before{animation:sheen 1.4s cubic-bezier(.3,.6,.2,1)}
+.im .dim{position:absolute;inset:0;background:rgba(16,14,14,.28);z-index:1;transition:opacity .8s;opacity:0}
+.cap{position:absolute;left:1.3cqw;bottom:1.25cqw;z-index:3;color:#F4F1EE;font-size:.74cqw;font-weight:700;letter-spacing:.24em;display:flex;align-items:center;gap:.6cqw;opacity:0;transform:translateY(10px)}
+.cap b{display:block;width:.42cqw;height:.42cqw;border-radius:50%;background:var(--red);transform:scale(0);transition:transform .5s}
+.im.hl .cap b{transform:scale(1)}
+.bar{position:absolute;left:0;bottom:0;height:.28cqw;width:40.5%;background:var(--red);z-index:4;transform:scaleX(0);transform-origin:left}
+.bar u{position:absolute;inset:0;background:rgba(255,255,255,.45);transform:scaleX(0);transform-origin:left}
+
+/* ---------- mobile (stacked, mirrors the 1080x1080 static) ---------- */
+@media (max-width:760px){
+  .ocb{aspect-ratio:1/1;grid-template-columns:1fr 1fr 1fr;grid-template-rows:51.8% 1fr;gap:.55cqw}
+  .tx{grid-column:1/-1;grid-row:2;padding:0 5.9cqw}
+  .im{grid-row:1}
+  .ghost{font-size:30cqw;bottom:-7cqw}
+  .lb{font-size:1.85cqw;gap:1.6cqw;margin-bottom:2cqw}.lb i{width:4.6cqw;height:.4cqw}
+  h1{font-size:9.6cqw}
+  p{font-size:2.4cqw;margin-top:2cqw;max-width:none}
+  .ft{margin-top:2.6cqw}.ft span{font-size:1.67cqw;padding:0 2.4cqw}
+  .ft span:after{left:2.4cqw;right:2.4cqw;bottom:-1.2cqw}
+  .cap{font-size:1.4cqw;left:1.9cqw;bottom:1.9cqw;letter-spacing:.16em}.cap b{width:.8cqw;height:.8cqw}
+  .bar{width:100%;height:.55cqw}
+}
+
+/* ---------- intro choreography (runs once when visible) ---------- */
+.go .im{animation:wipe 1.1s cubic-bezier(.7,0,.2,1) forwards}
+.go .im:nth-of-type(2){animation-delay:.15s}.go .im:nth-of-type(3){animation-delay:.3s}.go .im:nth-of-type(4){animation-delay:.45s}
+.go .im img{animation:settle 2.2s cubic-bezier(.2,.7,.2,1) forwards}
+.go .im:nth-of-type(2) img{animation-delay:.15s}.go .im:nth-of-type(3) img{animation-delay:.3s}.go .im:nth-of-type(4) img{animation-delay:.45s}
+.go .cap{animation:up .7s ease forwards}
+.go .im:nth-of-type(2) .cap{animation-delay:1.1s}.go .im:nth-of-type(3) .cap{animation-delay:1.25s}.go .im:nth-of-type(4) .cap{animation-delay:1.4s}
+.go .lb i{animation:grow .7s cubic-bezier(.7,0,.2,1) .2s forwards}
+.go .lb span{animation:track 1s cubic-bezier(.2,.7,.2,1) .4s forwards}
+.go h1 .w{animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.go h1 .w:nth-child(1){animation-delay:.45s}.go h1 .w:nth-child(2){animation-delay:.55s}
+.go h1 .ln:nth-child(2) .w:nth-child(1){animation-delay:.7s}.go h1 .ln:nth-child(2) .w:nth-child(2){animation-delay:.8s}
+.go .sw:after{animation:grow .8s cubic-bezier(.7,0,.2,1) 1.5s forwards}
+.go p{animation:up .8s ease 1s forwards}
+.go .ft span{animation:fade .6s ease forwards}
+.go .ft span:nth-child(1){animation-delay:1.3s}.go .ft span:nth-child(2){animation-delay:1.42s}.go .ft span:nth-child(3){animation-delay:1.54s}
+.go .bar{animation:grow 1.2s cubic-bezier(.7,0,.2,1) .3s forwards}
+.cyc .bar u{animation:pulse 3s linear infinite}
+.paused *,.paused *:before,.paused *:after{animation-play-state:paused!important}
+
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+@keyframes settle{to{transform:scale(1)}}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.07) translate(-1.2%,-1.5%)}}
+@keyframes rise{to{transform:none}}
+@keyframes up{to{opacity:1;transform:none}}
+@keyframes fade{to{opacity:1}}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes track{to{opacity:1;letter-spacing:.3em}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-8%)}}
+@keyframes sheen{0%{opacity:0;left:-60%}20%{opacity:1}100%{opacity:0;left:130%}}
+@keyframes pulse{0%{transform:scaleX(0);opacity:1}85%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+
+/* the kb wrapper carries the slow drift so it never fights the intro zoom */
+.im .kb img{position:absolute}
+
+@media (prefers-reduced-motion:reduce){
+  .im{clip-path:none}.im img{transform:none}.lb i,.bar,.sw:after{transform:none}
+  .lb span,p,.ft span,.cap{opacity:1;transform:none;letter-spacing:inherit}.lb span{letter-spacing:.3em}
+  h1 .w{transform:none}*{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div class="ocb" id="ocb" role="img" aria-label="OVERCMR Gym &amp; Yoga Essentials — Train hard. Stretch deep. Gloves, resistance bands and yoga mats.">
+  <div class="tx">
+    <div class="ghost" aria-hidden="true">TRAIN</div>
+    <div class="lb"><i></i><span>GYM &amp; YOGA ESSENTIALS</span></div>
+    <h1><span class="ln"><span class="w">Train&nbsp;</span><span class="w">hard.</span></span><span class="ln red"><span class="w">Stretch&nbsp;</span><span class="w sw">deep.</span></span></h1>
+    <p>Gloves, resistance bands and yoga mats built for strength, balance and endurance.</p>
+    <div class="ft"><span>GRIP</span><span>SUPPORT</span><span>BALANCE</span></div>
+  </div>
+  <div class="im"><div class="kb"><img src="img/gloves.webp" alt="" style="object-position:40% 50%" decoding="async"></div><div class="dim"></div><div class="cap"><b></b>GYM GLOVES</div></div>
+  <div class="im"><div class="kb"><img src="img/bands.webp" alt="" style="object-position:50% 40%" decoding="async"></div><div class="dim"></div><div class="cap"><b></b>RESISTANCE BANDS</div></div>
+  <div class="im"><div class="kb"><img src="img/yoga.webp" alt="" style="object-position:40% 30%" decoding="async"></div><div class="dim"></div><div class="cap"><b></b>YOGA MATS</div></div>
+  <div class="bar"><u></u></div>
+</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search),b=document.getElementById('ocb');
+  if(q.get('theme')==='dark')document.body.classList.add('dark');
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var ims=[].slice.call(b.querySelectorAll('.im')),ft=[].slice.call(b.querySelectorAll('.ft span')),k=0,timer=null,started=false;
+  // GRIP -> gloves, SUPPORT -> bands, BALANCE -> yoga mat: highlight cycles every 3s
+  function step(){ims.forEach(function(m,j){m.classList.remove('hl');m.querySelector('.dim').style.opacity=j===k?0:1});
+    ft.forEach(function(s,j){s.classList.toggle('on',j===k)});
+    void ims[k].offsetWidth;ims[k].classList.add('hl');k=(k+1)%ims.length}
+  function cycle(on){clearInterval(timer);if(on&&!reduce){timer=setInterval(step,3000)}}
+  function start(){if(started)return;started=true;b.classList.add('go');
+    if(reduce)return;setTimeout(function(){b.classList.add('cyc');step();cycle(true)},2300)}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v)start();
+      b.classList.toggle('paused',!v);if(started&&b.classList.contains('cyc'))cycle(v)},{threshold:.25}).observe(b);
+  }else start();
+  document.addEventListener('visibilitychange',function(){if(b.classList.contains('cyc'))cycle(!document.hidden)});
+})();
+</script>
+</body></html>
