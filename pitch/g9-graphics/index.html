@@ -4,251 +4,232 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>G9 Graphics — Printing, signage and branding in Indore &amp; Jaipur</title>
-<meta name="claude:search" content="A design proposal for the G9 Graphics website, a printing, signage and branding company in Indore and Jaipur. The hero headline prints itself in cyan, magenta and yellow plates that snap into register. Visitors browse twenty services grouped into four colour plates, follow the design-print-cut-finish-install process, see the HP Latex production floor, client logos, testimonials and FAQs, and send a quote request straight to WhatsApp.">
+<meta name="claude:search" content="A design proposal for the G9 Graphics website, a printing, signage and branding company in Indore and Jaipur. Clean, minimal layout close to their current site, with their CMYK side-stripe motif, real studio photos and logo. Covers who they are, mission and vision, twenty services by group, a five-step process, testimonials, client logos, FAQs and a quote form that sends to WhatsApp.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="G9 Graphics — flex, fabric, latex, UV and canopy printing, LED and glow sign boards, in-shop branding and display stands. 20+ years, 5000+ projects, Indore and Jaipur.">
-<link rel="icon" href="assets/cropped-Fav-icon-g9graphics-1-32x32.png" sizes="32x32">
-<link rel="icon" href="assets/cropped-Fav-icon-g9graphics-1-192x192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="assets/cropped-Fav-icon-g9graphics-1-180x180.png">
+<link rel="icon" href="/pitch/g9-graphics/assets/cropped-Fav-icon-g9graphics-1-32x32.png" sizes="32x32">
+<link rel="icon" href="/pitch/g9-graphics/assets/cropped-Fav-icon-g9graphics-1-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/pitch/g9-graphics/assets/cropped-Fav-icon-g9graphics-1-180x180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* IDEA: G9's own colours are literally C, M, Y and K. The site is set like a press sheet:
-   the hero headline prints in three plates that snap into register, services are four ink plates,
-   and colour bars / crop marks only appear where a printer would put them.
-   TYPE: one family, Archivo, used across its width axis — ultra-condensed black for display, normal width for text.
-   COLOUR: paper white, K ink #1A181D, cyan #54B9FD, magenta #FD4682, yellow #FDE642 (all from g9graphics.com). */
+/* Direction: stay as calm and white as today's g9graphics.com, but tighter and more premium.
+   Their own signature — the thin magenta/yellow/blue stripe beside every paragraph — becomes the one
+   recurring device. Blue (#54B9FD) stays the action colour; magenta and yellow appear only inside the stripe. */
 :root{
-  --paper:#fff;--sheet:#F3F4F6;--k:#1A181D;--k2:#4A4850;--mute:#6B6972;--line:#E2E2E7;
-  --c:#54B9FD;--m:#FD4682;--y:#FDE642;--r:18px;
-  --wrap:1320px;--pad:max(4.5vw,18px);
+  --bg:#fff;--soft:#F5F7FA;--k:#16151A;--k2:#4B4A52;--mute:#75747C;--line:#E6E8EC;
+  --b:#54B9FD;--bd:#1F7FC4;--m:#FD4682;--y:#FDE642;
+  --stripe:linear-gradient(var(--m) 0 33.3%,var(--y) 0 66.6%,var(--b) 0);
+  --stripe-h:linear-gradient(90deg,var(--m) 0 33.3%,var(--y) 0 66.6%,var(--b) 0);
+  --wrap:1240px;--pad:max(5vw,20px);--r:22px;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:88px;-webkit-text-size-adjust:100%}
-html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
-body{margin:0;background:var(--paper);color:var(--k);font:400 17px/1.6 Archivo,system-ui,sans-serif;font-stretch:100%;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--bg);color:var(--k);font:400 16.5px/1.7 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-h1,h2,h3{margin:0;font-weight:850;font-stretch:68%;line-height:.92;letter-spacing:-.01em;text-wrap:balance}
-h2{font-size:clamp(44px,6.4vw,96px)}
-h3{font-size:clamp(24px,2.2vw,30px);font-stretch:80%;font-weight:800;line-height:1.05}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(34px,4.2vw,56px)}
+h3{font-size:20px;letter-spacing:-.02em;line-height:1.25}
 p{margin:0}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
-.lede{font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:var(--k2);max-width:34em}
-:focus-visible{outline:3px solid var(--c);outline-offset:3px;border-radius:6px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lede{font-size:clamp(17px,1.35vw,19px);line-height:1.65;color:var(--k2);max-width:34em}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--bd);margin-bottom:16px}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px;border-radius:8px}
+.striped{position:relative;padding-left:26px}
+.striped::before{content:"";position:absolute;left:0;top:.35em;bottom:.35em;width:4px;border-radius:4px;background:var(--stripe)}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:0;font:700 16px/1 Archivo,sans-serif;font-stretch:100%;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:0;font:600 15.5px/1 "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+.btn-b{background:var(--b);color:var(--k)}.btn-b:hover{background:#3DAAF5}
 .btn-k{background:var(--k);color:#fff}.btn-k:hover{background:#000}
-.btn-line{box-shadow:inset 0 0 0 2px var(--k);color:var(--k);background:transparent}.btn-line:hover{background:var(--k);color:#fff}
+.btn-o{box-shadow:inset 0 0 0 1.5px #CFD3DA;color:var(--k);background:#fff}.btn-o:hover{box-shadow:inset 0 0 0 1.5px var(--k)}
 .btn-wa{background:#1FAF55;color:#fff}.btn-wa:hover{background:#178F45}
 .btn svg{width:18px;height:18px;flex:none}
 
 /* header */
-.hd{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
-.hd.on{border-color:var(--line)}
-.hd-in{display:flex;align-items:center;gap:28px;height:78px}
-.logo img{height:48px;width:auto}
-.nav{display:flex;gap:4px;margin-left:auto}
-.nav a{padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15.5px}
-.nav a:hover{background:var(--sheet)}
-.hd-call{font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
-.hd .btn{min-height:44px;padding:0 20px;font-size:15px}
-.burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:50%;border:0;background:var(--sheet);cursor:pointer;place-items:center}
+.hd{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.5) blur(16px);-webkit-backdrop-filter:saturate(1.5) blur(16px);transition:box-shadow .3s}
+.hd.on{box-shadow:0 1px 0 var(--line)}
+.hd-in{display:flex;align-items:center;gap:32px;height:80px}
+.logo img{height:46px;width:auto}
+.nav{display:flex;gap:2px;margin:0 auto}
+.nav a{padding:9px 15px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;color:var(--k2)}
+.nav a:hover{color:var(--k);background:var(--soft)}
+.call{display:flex;flex-direction:column;line-height:1.25;text-decoration:none;text-align:right}
+.call small{font-size:12.5px;color:var(--mute)}.call b{font-size:15px;font-weight:700}
+.hd .btn{min-height:44px;padding:0 20px;font-size:14.5px}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:0;background:var(--soft);cursor:pointer;place-items:center}
 .burger span{display:block;width:18px;height:2px;background:var(--k);box-shadow:0 -6px 0 var(--k),0 6px 0 var(--k)}
 .mnav{display:none}
-@media(max-width:1060px){.nav,.hd-call{display:none}.hd .btn{margin-left:auto}.burger{display:grid;margin-left:0}
-  .mnav{position:fixed;inset:78px 0 auto;z-index:49;background:#fff;border-bottom:1px solid var(--line);padding:10px var(--pad) 22px;flex-direction:column}
-  .mnav.open{display:flex}.mnav a{padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:800;font-stretch:75%;font-size:28px}
-  .mnav a:last-child{border:0;font:700 17px Archivo;font-stretch:100%}}
-@media(max-width:520px){.logo img{height:40px}.hd .btn{padding:0 16px}}
+@media(max-width:1080px){.nav,.call{display:none}.hd .btn{margin-left:auto}.burger{display:grid}
+  .mnav{position:fixed;inset:80px 0 auto;z-index:49;background:#fff;box-shadow:0 20px 40px rgba(22,21,26,.08);padding:8px var(--pad) 24px;flex-direction:column}
+  .mnav.open{display:flex}.mnav a{padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;font-size:20px}
+  .mnav a:last-child{border:0;color:var(--bd)}}
+@media(max-width:480px){.logo img{height:40px}.hd .btn{padding:0 16px}}
 
 /* hero */
-.hero{padding:clamp(36px,6vw,84px) 0 0}
-.hero-g{display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(28px,5vw,80px);align-items:start}
-.hero-copy{padding-top:26px}
-.kicker{font-weight:600;color:var(--k2);font-size:16px;margin-bottom:22px;display:flex;align-items:center;gap:12px}
-.reg-mark{width:22px;height:22px;flex:none}
-.reg{display:grid;font-size:clamp(56px,17.2vw,232px);margin:0 0 clamp(20px,3vw,40px);line-height:.88}
-@media(min-width:700px){.reg .pl{white-space:nowrap}}
-.reg .pl{grid-area:1/1;display:block}
-.reg .c{color:var(--c)}.reg .m{color:var(--m)}.reg .y{color:var(--y)}
-.reg .c,.reg .m,.reg .y{mix-blend-mode:multiply}
-.reg .k{color:var(--k)}
-.js .reg .c{transform:translate(-.09em,-.05em)}.js .reg .m{transform:translate(.08em,.03em)}.js .reg .y{transform:translate(-.03em,.08em)}.js .reg .k{opacity:0}
-.js .reg.go .c,.js .reg.go .m,.js .reg.go .y{transform:none;transition:transform 1.15s cubic-bezier(.7,0,.2,1)}
-.js .reg.go .m{transition-delay:.12s}.js .reg.go .y{transition-delay:.24s}
-.js .reg.go .k{opacity:1;transition:opacity .35s ease 1.25s}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero-pic{position:relative;padding:22px}
-.hero-pic img{width:100%;aspect-ratio:571/400;object-fit:cover;border-radius:6px}
-.crop{position:absolute;width:22px;height:22px;border-color:var(--k);border-style:solid;border-width:0}
-.crop.tl{top:0;left:0;border-right-width:1px;border-bottom-width:1px;transform:translate(-1px,-1px)}
-.crop.tr{top:0;right:0;border-left-width:1px;border-bottom-width:1px}
-.crop.bl{bottom:0;left:0;border-right-width:1px;border-top-width:1px}
-.crop.br{bottom:0;right:0;border-left-width:1px;border-top-width:1px}
-.hero-pic figcaption{position:absolute;left:22px;bottom:-4px;transform:translateY(100%);font-size:13px;color:var(--mute);padding-top:6px}
-@media(max-width:900px){.hero-g{grid-template-columns:1fr}.hero-copy{padding-top:0}}
+.hero{padding:clamp(28px,4vw,56px) 0 0}
+.hero-g{display:grid;grid-template-columns:1.3fr .9fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(42px,4.5vw,66px);font-weight:800;letter-spacing:-.045em;line-height:.98;margin-bottom:26px}
+.hero h1 span{display:block}
+@media(min-width:921px){.hero h1 span{white-space:nowrap}}
+.hero .lede{margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 34px;padding:0;list-style:none}
+.chips li{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:8px 14px 8px 10px;border-radius:999px;background:var(--soft)}
+.chips li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-pic{position:relative;margin:0}
+.hero-pic>img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:28px}
+.hero-pic::before{content:"";position:absolute;left:-14px;top:12%;bottom:12%;width:5px;border-radius:5px;background:var(--stripe);transform-origin:top;animation:draw 1.1s .3s cubic-bezier(.6,0,.2,1) both}
+@keyframes draw{from{transform:scaleY(0)}}
+.badge{position:absolute;right:18px;bottom:18px;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:18px;padding:12px 18px 12px 12px;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px rgba(22,21,26,.12)}
+.badge img{width:40px;height:40px;border-radius:10px}
+.badge b{display:block;font-size:15px;line-height:1.2}.badge span{font-size:13px;color:var(--mute)}
+@media(max-width:920px){.hero-g{grid-template-columns:1fr}.hero-pic::before{display:none}}
 
-/* colour bar facts */
-.bar{margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--k)}
-.bar div{padding:22px 22px 26px 0;position:relative}
-.bar div::before{content:"";position:absolute;left:0;top:-1px;width:42px;height:8px}
-.bar div:nth-child(1)::before{background:var(--c)}.bar div:nth-child(2)::before{background:var(--m)}.bar div:nth-child(3)::before{background:var(--y)}.bar div:nth-child(4)::before{background:var(--k)}
-.bar b{display:block;font-weight:850;font-stretch:68%;font-size:clamp(40px,4.6vw,64px);line-height:1;padding-top:18px;font-variant-numeric:tabular-nums}
-.bar span{color:var(--k2);font-size:15px;line-height:1.4;display:block}
-@media(max-width:720px){.bar{grid-template-columns:1fr 1fr}}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{padding:26px 24px 26px 0}
+.facts div+div{padding-left:24px;border-left:1px solid var(--line)}
+.facts b{display:block;font-size:clamp(30px,3vw,42px);font-weight:700;letter-spacing:-.04em;line-height:1.1}
+.facts span{font-size:14.5px;color:var(--mute);display:block;line-height:1.45}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.facts div{padding:20px 14px 20px 0}.facts div+div{padding-left:14px}.facts div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}.facts div:nth-child(4){border-top:1px solid var(--line)}}
 
-/* ticker */
-.tick{background:var(--k);color:#fff;overflow:hidden;margin-top:clamp(56px,7vw,96px)}
-.tick-t{display:flex;width:max-content;animation:tk 50s linear infinite}
-.tick-t span{font-weight:800;font-stretch:72%;font-size:clamp(26px,3vw,40px);padding:18px 0;white-space:nowrap}
-.tick-t span::after{content:"";display:inline-block;width:.42em;height:.42em;border-radius:50%;margin:0 .7em;vertical-align:.12em;background:var(--c)}
-.tick-t span:nth-child(3n+2)::after{background:var(--m)}.tick-t span:nth-child(3n)::after{background:var(--y)}
-@keyframes tk{to{transform:translateX(-50%)}}
+.sec{padding:clamp(84px,10vw,140px) 0}
+.soft{background:var(--soft)}
 
-/* section heads */
-.sec{padding:clamp(80px,10vw,150px) 0}
-.sh{display:grid;grid-template-columns:1.1fr .9fr;gap:24px 56px;align-items:end;margin-bottom:clamp(40px,5vw,72px)}
-@media(max-width:860px){.sh{grid-template-columns:1fr}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.about>img{border-radius:var(--r);width:100%;aspect-ratio:7/5;object-fit:cover}
+.about h2{margin-bottom:26px}
+.about .striped p+p{margin-top:14px}
+.about .striped{color:var(--k2);max-width:34em}
+.mv{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:20px}
+.mv article{background:#fff;border-radius:var(--r);padding:clamp(26px,3vw,40px)}
+.mv h3{font-size:24px;margin-bottom:16px}
+.mv .striped{color:var(--k2);font-size:15.5px}
+.mv figure{margin:0;border-radius:var(--r);overflow:hidden}
+.mv figure img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.about{grid-template-columns:1fr}.mv{grid-template-columns:1fr}.mv figure{aspect-ratio:7/5}}
 
-/* services: ink plates */
-.plates{display:grid;grid-template-columns:minmax(260px,.8fr) 1.6fr;gap:clamp(20px,3vw,40px);align-items:start}
-.tabs{display:flex;flex-direction:column;gap:10px;position:sticky;top:100px}
-.tab{all:unset;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:18px 20px;border-radius:14px;background:var(--sheet);transition:background .25s,color .25s}
-.tab .sw{width:34px;height:34px;border-radius:50%;background:var(--ink)}
-.tab b{font-weight:800;font-stretch:78%;font-size:24px;line-height:1.05}
-.tab small{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
-.tab:hover{background:#E9EAEE}
-.tab[aria-selected=true]{background:var(--ink);color:var(--on)}
-.tab[aria-selected=true] .sw{background:var(--on);box-shadow:inset 0 0 0 9px var(--ink)}
-.tab[aria-selected=true] small{color:inherit;opacity:.75}
-.tab:focus-visible{outline:3px solid var(--k);outline-offset:3px}
-.panel{border-radius:var(--r);background:var(--ink);color:var(--on);padding:clamp(26px,3.4vw,48px);min-height:100%}
-.panel[hidden]{display:none}
-.panel h3{font-size:clamp(40px,4.4vw,64px);font-stretch:68%;font-weight:850;line-height:.95;margin-bottom:14px}
-.panel>p{max-width:36em;font-size:18px;opacity:.88}
-.svc{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
-.svc li{border-top:1px solid color-mix(in srgb,var(--on) 25%,transparent)}
-.svc a{display:block;padding:18px 0 20px;text-decoration:none}
-.svc a b{display:flex;justify-content:space-between;gap:12px;font-size:19px;font-weight:700;line-height:1.25}
-.svc a b i{font-style:normal;transition:transform .2s}
-.svc a:hover b i{transform:translate(3px,-3px)}
-.svc a span{display:block;font-size:15px;line-height:1.45;opacity:.8;margin-top:4px}
-.p-c{--ink:var(--c);--on:var(--k)}.p-m{--ink:var(--m);--on:var(--k)}.p-y{--ink:var(--y);--on:var(--k)}.p-k{--ink:var(--k);--on:#fff}
-@media(max-width:900px){.plates{grid-template-columns:1fr}.tabs{position:static;flex-direction:row;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--pad)*-1);padding:0 var(--pad)}.tab{flex:none;grid-template-columns:auto auto;padding:12px 18px}.tab small{display:none}.tab b{font-size:20px}.svc{grid-template-columns:1fr}}
+/* services */
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px 48px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,64px)}
+.sh .lede{max-width:28em}
+.groups{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.grp{border-radius:var(--r);background:var(--soft);padding:28px 26px 18px;display:flex;flex-direction:column}
+.grp header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.grp header h3{font-size:19px}
+.grp header span{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.grp>p{font-size:14.5px;color:var(--mute);line-height:1.55;margin-bottom:16px;min-height:4.6em}
+.grp ul{list-style:none;margin:0;padding:0}
+.grp li{border-top:1px solid #E1E4E9}
+.grp a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;text-decoration:none;font-weight:600;font-size:15px}
+.grp a i{font-style:normal;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:#fff;opacity:0;transform:translateX(-4px);transition:opacity .2s,transform .2s,background .2s}
+.grp a:hover i,.grp a:focus-visible i{opacity:1;transform:none;background:var(--b)}
+.grp-icon{width:44px;height:44px;border-radius:14px;background:#fff;display:grid;place-items:center;margin-bottom:22px}
+.grp-icon svg{width:22px;height:22px}
+@media(max-width:1080px){.groups{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.groups{grid-template-columns:1fr}.grp>p{min-height:0}}
+@media(hover:none){.grp a i{opacity:1;transform:none}}
 
 /* process */
-.proc{background:var(--sheet)}
-.proc-g{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(30px,5vw,80px);align-items:start}
-.proc-pic{position:sticky;top:110px}
-.proc-pic img{border-radius:var(--r);width:100%;aspect-ratio:571/400;object-fit:cover}
-.proc-pic p{font-size:14px;color:var(--mute);margin-top:10px}
-.steps{list-style:none;margin:0;padding:0;counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:96px 1fr;gap:20px;padding:30px 0;border-top:1px solid #D5D6DC}
-.steps li:last-child{border-bottom:1px solid #D5D6DC}
-.steps li::before{content:counter(s,decimal-leading-zero);font-weight:850;font-stretch:62%;font-size:64px;line-height:.8;color:var(--sc)}
-.steps h3{font-size:clamp(34px,3.4vw,48px);font-stretch:68%;font-weight:850;margin-bottom:8px}
-.steps p{color:var(--k2);max-width:30em}
-.steps li:nth-child(1){--sc:var(--c)}.steps li:nth-child(2){--sc:var(--m)}.steps li:nth-child(3){--sc:#E3C800}.steps li:nth-child(4){--sc:var(--k)}.steps li:nth-child(5){--sc:var(--c)}
-@media(max-width:900px){.proc-g{grid-template-columns:1fr}.proc-pic{position:static}.steps li{grid-template-columns:64px 1fr}.steps li::before{font-size:46px}}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);counter-reset:s;border-top:1px solid #DDE0E5}
+.steps li{counter-increment:s;padding:28px 22px 0 0;position:relative}
+.steps li::before{content:"";position:absolute;top:-1px;left:0;width:36px;height:3px;background:var(--sc)}
+.steps li::after{content:counter(s,decimal-leading-zero);position:absolute;top:30px;right:22px;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.steps h3{font-size:22px;margin-bottom:10px}
+.steps p{font-size:15px;color:var(--k2);line-height:1.6}
+.steps li:nth-child(1){--sc:var(--m)}.steps li:nth-child(2){--sc:var(--y)}.steps li:nth-child(3){--sc:var(--b)}.steps li:nth-child(4){--sc:var(--k)}.steps li:nth-child(5){--sc:var(--m)}
+@media(max-width:980px){.steps{grid-template-columns:1fr 1fr}.steps li{padding-bottom:28px}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
 
-/* floor */
-.floor{background:var(--k);color:#fff}
-.floor-g{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,5vw,72px);align-items:center}
-.floor img{border-radius:var(--r);width:100%}
-.floor .lede{color:#C9C8CE}
-.floor ul{list-style:none;padding:0;margin:30px 0 0}
-.floor li{padding:16px 0;border-top:1px solid #3A3840;display:flex;gap:14px;align-items:baseline}
-.floor li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c);flex:none;transform:translateY(-1px)}
-.floor li:nth-child(2)::before{background:var(--m)}.floor li:nth-child(3)::before{background:var(--y)}
-@media(max-width:900px){.floor-g{grid-template-columns:1fr}}
+/* testimonials */
+.voice{position:relative;color:#fff;border-radius:32px;overflow:hidden;margin:0 var(--pad);background:#121116}
+.voice>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.voice::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#121116 20%,rgba(18,17,22,.15))}
+.voice-in{position:relative;z-index:1;padding:clamp(48px,7vw,110px) clamp(26px,6vw,96px);max-width:820px}
+.voice .tag{color:var(--y)}
+.quotes{display:grid}
+.q{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.q.on{opacity:1;visibility:visible}
+.q blockquote{margin:0 0 26px;font-size:clamp(26px,3.1vw,42px);font-weight:600;letter-spacing:-.03em;line-height:1.2}
+.q cite{font-style:normal;font-weight:600;font-size:15px;color:#D5D4DA}
+.qnav{display:flex;gap:10px;margin-top:36px;align-items:center}
+.qnav button{width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;cursor:pointer;font-size:18px;transition:background .2s,color .2s}
+.qnav button:hover{background:var(--y);color:var(--k)}
+.qdots{display:flex;gap:6px;align-items:center;margin-left:10px}
+.qdots i{width:18px;height:3px;border-radius:3px;background:rgba(255,255,255,.3);transition:background .3s,width .3s}
+.qdots i.on{background:#fff;width:32px}
 
 /* clients */
-.logos{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.logos li{list-style:none;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;place-items:center;padding:clamp(14px,2.4vw,30px)}
-.logos img{width:100%;max-width:150px;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.1);opacity:.72;transition:filter .3s,opacity .3s}
+.logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.logos li{border:1px solid var(--line);border-radius:18px;display:grid;place-items:center;padding:18px 22px;aspect-ratio:3/2;background:#fff}
+.logos img{width:100%;max-width:130px;mix-blend-mode:multiply;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
 .logos li:hover img{filter:none;opacity:1}
-.logos{padding:0;margin:0}
-@media(max-width:720px){.logos{grid-template-columns:repeat(2,1fr)}}
-
-/* words */
-.words{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px);margin-top:clamp(56px,7vw,96px)}
-.words figure{margin:0;padding:30px 28px 26px;border-radius:var(--r);background:var(--sheet);display:flex;flex-direction:column;gap:26px}
-.words blockquote{margin:0;font-weight:700;font-stretch:84%;font-size:clamp(22px,2vw,27px);line-height:1.2}
-.words figcaption{margin-top:auto;font-weight:600;font-size:15px;color:var(--k2);display:flex;align-items:center;gap:10px}
-.words figcaption::before{content:"";width:28px;height:4px;background:var(--c)}
-.words figure:nth-child(2) figcaption::before{background:var(--m)}.words figure:nth-child(3) figcaption::before{background:var(--y)}
-@media(max-width:860px){.words{grid-template-columns:1fr}}
+@media(max-width:760px){.logos{grid-template-columns:repeat(2,1fr)}}
 
 /* faq */
-.faq-g{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,80px)}
-.faq details{border-top:1px solid var(--line)}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font-weight:700;font-size:clamp(19px,1.6vw,22px);line-height:1.3}
+.faq-g{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-weight:600;font-size:clamp(17px,1.4vw,19px);line-height:1.4}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:var(--sheet) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M15 9v12M9 15h12' stroke='%231A181D' stroke-width='2'/%3E%3C/svg%3E") center/30px;transition:transform .25s,background-color .25s}
-.faq details[open] summary::after{transform:rotate(45deg);background-color:var(--y)}
-.faq details p{padding:0 50px 26px 0;color:var(--k2);max-width:40em}
-@media(max-width:860px){.faq-g{grid-template-columns:1fr}}
+.faq summary::after{content:"";flex:none;width:32px;height:32px;border-radius:50%;background:var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 10v12M10 16h12' stroke='%2316151A' stroke-width='1.8'/%3E%3C/svg%3E") center/32px;transition:transform .25s,background-color .25s}
+.faq details[open] summary::after{transform:rotate(45deg);background-color:var(--b)}
+.faq details p{padding:0 52px 24px 0;color:var(--k2)}
+@media(max-width:880px){.faq-g{grid-template-columns:1fr}}
 
 /* quote */
-.quote{background:var(--c);border-radius:clamp(20px,3vw,36px);margin:0 var(--pad);padding:clamp(34px,6vw,90px) 0;position:relative;overflow:hidden}
-.quote::after{content:"";position:absolute;right:-6%;top:-30%;width:46%;aspect-ratio:1;background:radial-gradient(circle,var(--m) 22%,transparent 23%) 0 0/16px 16px;opacity:.5;mask:radial-gradient(closest-side,#000,transparent);-webkit-mask:radial-gradient(closest-side,#000,transparent);pointer-events:none}
-.quote-g{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,72px);position:relative;z-index:1}
-.quote .lede{color:var(--k)}
-.qcontact{margin-top:34px;display:grid;gap:6px;font-size:17px}
-.qcontact a{font-weight:700;text-decoration:none}.qcontact a:hover{text-decoration:underline}
-form{background:#fff;border-radius:var(--r);padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.quote-g{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,88px);align-items:start}
+.contacts{margin-top:34px;display:grid;gap:12px}
+.contacts a,.contacts div{display:flex;gap:14px;align-items:center;text-decoration:none;font-weight:600;font-size:15.5px}
+.contacts span{width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.contacts svg{width:18px;height:18px}
+.contacts div{font-weight:500;color:var(--k2)}
+form{background:#fff;border-radius:26px;padding:clamp(22px,3vw,38px);display:grid;grid-template-columns:1fr 1fr;gap:16px;box-shadow:0 30px 60px -30px rgba(22,21,26,.18)}
 .f{display:grid;gap:6px}.f.w{grid-column:1/-1}
-label{font-size:14px;font-weight:700}
+label{font-size:13.5px;font-weight:600}
 label em{font-style:normal;color:var(--mute);font-weight:500}
-input,select,textarea{font:inherit;font-size:16px;color:var(--k);background:var(--sheet);border:2px solid transparent;border-radius:12px;padding:13px 14px;width:100%;transition:border-color .2s,background .2s}
-input:focus,select:focus,textarea:focus{outline:0;border-color:var(--k);background:#fff}
+input,select,textarea{font:inherit;font-size:15.5px;color:var(--k);background:var(--soft);border:1.5px solid transparent;border-radius:14px;padding:13px 15px;width:100%;transition:border-color .2s,background .2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--b);background:#fff}
 input[aria-invalid=true]{border-color:#D3123F}
 textarea{min-height:110px;resize:vertical}
-.fmsg{font-size:14px;color:#B30D35;min-height:1.2em}
 .fact{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
-.fact small{color:var(--mute);font-size:14px}
+.fact small{color:var(--mute);font-size:13.5px}
+.fmsg{grid-column:1/-1;font-size:14px;color:#B30D35}
+.fmsg:empty{display:none}
 @media(max-width:900px){.quote-g{grid-template-columns:1fr}}
 @media(max-width:560px){form{grid-template-columns:1fr}}
 
 /* footer */
-.ft{background:var(--k);color:#C9C8CE;margin-top:clamp(80px,10vw,140px);padding:0 0 40px;font-size:15.5px}
-.ft-bars{display:grid;grid-template-columns:repeat(8,1fr);height:10px}
-.ft-bars i:nth-child(1){background:var(--c)}.ft-bars i:nth-child(2){background:var(--m)}.ft-bars i:nth-child(3){background:var(--y)}.ft-bars i:nth-child(4){background:#fff}
-.ft-bars i:nth-child(5){background:color-mix(in srgb,var(--c) 50%,var(--k))}.ft-bars i:nth-child(6){background:color-mix(in srgb,var(--m) 50%,var(--k))}.ft-bars i:nth-child(7){background:color-mix(in srgb,var(--y) 50%,var(--k))}.ft-bars i:nth-child(8){background:#6B6972}
-.ft-g{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px;padding-top:64px}
-.ft-logo{height:54px;width:auto;filter:invert(1) brightness(2)}
-.ft h4{margin:0 0 14px;color:#fff;font-size:15px;font-weight:700}
-.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.ft a{text-decoration:none}.ft a:hover{color:#fff;text-decoration:underline}
-.ft-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:56px;padding-top:24px;border-top:1px solid #3A3840;font-size:14px;color:#8F8D96}
+.ft{background:var(--k);color:#B9B8C0;padding:72px 0 40px;font-size:15px;position:relative}
+.ft::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--stripe-h)}
+.ft-g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:40px}
+.ft-brand h4{color:#fff;font-size:26px;letter-spacing:-.03em;line-height:1.15;margin:22px 0 14px;font-weight:700}
+.ft-logo{height:50px;width:auto;filter:invert(1) brightness(1.8)}
+.ft h5{margin:0 0 16px;color:#fff;font-size:14.5px;font-weight:600}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.ft a{text-decoration:none}.ft a:hover{color:#fff}
+.ft-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:60px;padding-top:24px;border-top:1px solid #2E2D34;font-size:13.5px;color:#85848C}
 @media(max-width:900px){.ft-g{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.ft-g{grid-template-columns:1fr}}
 
-@media(prefers-reduced-motion:reduce){
-  .js .reg .c,.js .reg .m,.js .reg .y{transform:none!important;transition:none!important}.js .reg .k{opacity:1!important;transition:none!important}
-  .tick-t{animation:none}
-}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<script>document.documentElement.classList.add('js')</script>
 
 <header class="hd" id="top">
   <div class="wrap hd-in">
-    <a class="logo" href="#top" aria-label="G9 Graphics home"><img src="assets/g9graphics-logo.png" alt="G9 Graphics" width="187" height="70"></a>
+    <a class="logo" href="#top" aria-label="G9 Graphics home"><img src="/pitch/g9-graphics/assets/g9graphics-logo.png" alt="G9 Graphics" width="187" height="70"></a>
     <nav class="nav" aria-label="Main">
-      <a href="#services">Services</a><a href="#process">How we work</a><a href="#clients">Clients</a><a href="#faq">FAQ</a><a href="#quote">Contact</a>
+      <a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#clients">Clients</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
     </nav>
-    <a class="hd-call" href="tel:+919009462222">+91 90094 62222</a>
-    <a class="btn btn-k" href="#quote">Get a quote</a>
+    <a class="call" href="tel:+919009462222"><small>Call us</small><b>+91 90094 62222</b></a>
+    <a class="btn btn-k" href="#contact">Get a quote</a>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
   </div>
   <nav class="mnav" id="mnav" aria-label="Mobile">
-    <a href="#services">Services</a><a href="#process">How we work</a><a href="#clients">Clients</a><a href="#faq">FAQ</a><a href="#quote">Contact</a>
+    <a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#clients">Clients</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
     <a href="tel:+919009462222">Call +91 90094 62222</a>
   </nav>
 </header>
@@ -256,81 +237,93 @@ textarea{min-height:110px;resize:vertical}
 <main>
 <section class="hero">
   <div class="wrap">
-    <p class="kicker"><svg class="reg-mark" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="#1A181D" stroke-width="1.3"/><path d="M11 0v22M0 11h22" stroke="#1A181D" stroke-width="1.3"/></svg>Printing, signage and branding in Indore &amp; Jaipur</p>
-    <h1 class="reg" id="reg" aria-label="Ideas printed. Brands built.">
-          <span class="pl c" aria-hidden="true">Ideas printed.<br>Brands built.</span>
-          <span class="pl m" aria-hidden="true">Ideas printed.<br>Brands built.</span>
-          <span class="pl y" aria-hidden="true">Ideas printed.<br>Brands built.</span>
-          <span class="pl k" aria-hidden="true">Ideas printed.<br>Brands built.</span>
-        </h1>
     <div class="hero-g">
-      <div class="hero-copy">
-        <p class="lede">Flex and fabric, LED sign boards, canopies, in-shop branding and display stands — designed, printed, finished and installed by one team for over 20 years.</p>
-        <div class="hero-cta">
-          <a class="btn btn-k" href="#quote">Get a quote</a>
-          <a class="btn btn-line" href="#services">See all 20 services</a>
-        </div>
+      <div>
+        <span class="tag">Digital printing &amp; advertising in Indore and Jaipur</span>
+        <h1><span>Smart displays.</span><span>Stronger brands.</span></h1>
+        <p class="lede">Eye-catching displays that engage, promote and drive results — designed, printed and installed by one team for over 20 years.</p>
+        <ul class="chips">
+          <li style="--c:var(--m)">POSM displays</li><li style="--c:#E0C400">Custom solutions</li><li style="--c:var(--b)">Premium quality</li>
+        </ul>
+        <div class="cta"><a class="btn btn-b" href="#contact">Get a quote</a><a class="btn btn-o" href="#services">Explore services</a></div>
       </div>
-      <figure class="hero-pic" style="margin:0">
-        <i class="crop tl"></i><i class="crop tr"></i><i class="crop bl"></i><i class="crop br"></i>
-        <img src="assets/our-mission.jpg" alt="The G9 Graphics studio: lit signage, display stands, printed samples and a wide-format printer" width="571" height="400" fetchpriority="high">
-        <figcaption>The G9 studio: signage, POSM and wide-format under one roof</figcaption>
+      <figure class="hero-pic">
+        <img src="/pitch/g9-graphics/assets/our-mission.jpg" alt="The G9 Graphics studio with lit signage, display stands and printed samples" width="571" height="400" fetchpriority="high">
+        <div class="badge"><img src="/pitch/g9-graphics/assets/cropped-Fav-icon-g9graphics-1-192x192.png" alt="" width="40" height="40"><div><b>5000+ projects</b><span>Retail, events, offices</span></div></div>
       </figure>
     </div>
-    <div class="bar">
-      <div><b>20+</b><span>years in print and advertising</span></div>
-      <div><b>5000+</b><span>projects completed</span></div>
-      <div><b>20</b><span>print and signage services</span></div>
-      <div><b>2</b><span>cities — Indore and Jaipur</span></div>
+    <div class="facts">
+      <div><b>20+</b><span>Years of experience</span></div>
+      <div><b>5000+</b><span>Projects delivered</span></div>
+      <div><b>20</b><span>Print &amp; signage services</span></div>
+      <div><b>2</b><span>Cities: Indore, Jaipur</span></div>
     </div>
   </div>
-  <div class="tick" aria-hidden="true"><div class="tick-t" id="tick"></div></div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="about">
+      <img src="/pitch/g9-graphics/assets/hp-Latex-1500.jpg" alt="HP Latex 1500 printer printing a G9 Graphics banner" width="837" height="478" loading="lazy">
+      <div>
+        <span class="tag">Who we are</span>
+        <h2>Advertising people with our own press.</h2>
+        <div class="striped">
+          <p>We’re a team of advertising professionals in digital printing, based in Indore and Jaipur, with over 20 years of experience across national agencies and a wide portfolio of brands.</p>
+          <p>Our team stays current with advanced techniques and tools, and our customer-first approach gives you the best combination of price, quality and service.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec soft" style="padding:clamp(64px,8vw,110px) 0">
+  <div class="wrap">
+    <div class="mv">
+      <article><span class="tag">Our mission</span><h3>The premier printing and advertising partner of North India.</h3><div class="striped"><p>To lead the region in exceptional printing and marketing, while keeping uncompromising principles and excellent service. Trust and honesty are how we build long-term relationships with clients.</p></div></article>
+      <article><span class="tag">Our vision</span><h3>Great design, for everyone.</h3><div class="striped"><p>Design tells the story of who you are and what you stand for. We bring professional-quality design and the best promotional products within reach of every business.</p></div></article>
+      <figure><img src="/pitch/g9-graphics/assets/our-Vision.jpg" alt="G9 Graphics production floor with printers, signage samples and display units" width="571" height="400" loading="lazy"></figure>
+    </div>
+  </div>
 </section>
 
 <section class="sec" id="services">
   <div class="wrap">
     <div class="sh">
-      <h2>One press partner for everything your brand puts in the real world.</h2>
-      <p class="lede">Twenty services, sorted the way you buy them. Pick a plate to see what’s on it.</p>
+      <div><span class="tag">Our services</span><h2>Creative solutions<br>that stand out.</h2></div>
+      <p class="lede">Twenty services across printing, retail, signage and interiors, all produced in-house.</p>
     </div>
-    <div class="plates">
-      <div class="tabs" role="tablist" aria-label="Service groups" id="tabs"></div>
-      <div id="panels"></div>
-    </div>
+    <div class="groups" id="groups"></div>
   </div>
 </section>
 
-<section class="sec proc" id="process">
-  <div class="wrap proc-g">
-    <div class="proc-pic">
-      <img src="assets/our-Vision.jpg" alt="Production floor at G9 Graphics with team members at the printer and cutting tables" width="571" height="400" loading="lazy">
-      <p>Design, print, cut, finish, install — it’s written on our wall for a reason.</p>
+<section class="sec soft" id="process">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag">How we work</span><h2>From file to fitted,<br>under one roof.</h2></div>
+      <p class="lede">Every job moves through five stages with the same team, so nothing gets lost between vendors.</p>
     </div>
-    <div>
-      <h2 style="margin-bottom:28px">From file to fitted, without handing off.</h2>
-      <p class="lede" style="margin-bottom:36px">Most delays and quality gaps happen between vendors. We keep all five stages in-house, so one team owns your job until it’s up on the wall.</p>
-      <ol class="steps">
-        <li><div><h3>Design</h3><p>Share a brief or a finished file. Our designers size artwork for the material, check bleed and colour, and send a proof before anything prints.</p></div></li>
-        <li><div><h3>Print</h3><p>Large-format, latex, UV and fabric printing on our own machines, so turnaround is planned around your date, not a supplier’s queue.</p></div></li>
-        <li><div><h3>Cut</h3><p>Panels, standees, letters and display parts are cut to size in the same unit, ready for assembly.</p></div></li>
-        <li><div><h3>Finish</h3><p>Lamination, stitching, eyelets, framing and LED fitting — the details that decide how long a print lasts outdoors.</p></div></li>
-        <li><div><h3>Install</h3><p>Our team fits boards, branding and displays on site, from a single shopfront to a rollout across stores.</p></div></li>
-      </ol>
-    </div>
+    <ol class="steps">
+      <li><h3>Design</h3><p>Share a brief or a file. We size artwork for the material, check colour and send a proof.</p></li>
+      <li><h3>Print</h3><p>Large-format, latex, UV and fabric printing on our own machines.</p></li>
+      <li><h3>Cut</h3><p>Panels, standees, letters and display parts cut to size in the same unit.</p></li>
+      <li><h3>Finish</h3><p>Lamination, stitching, framing and LED fitting for a longer life outdoors.</p></li>
+      <li><h3>Install</h3><p>Our team fits it on site, from one shopfront to a rollout across stores.</p></li>
+    </ol>
   </div>
 </section>
 
-<section class="sec floor">
-  <div class="wrap floor-g">
-    <img src="assets/hp-Latex-1500.jpg" alt="HP Latex 1500 wide-format printer printing a G9 Graphics banner" width="837" height="478" loading="lazy">
-    <div>
-      <h2 style="margin-bottom:24px">Printed on our own floor.</h2>
-      <p class="lede">Wide-format jobs run on an HP Latex 1500 in our Indore unit. Water-based latex inks come off the machine dry and are suited to indoor spaces like stores, offices and schools.</p>
-      <ul>
-        <li>No outsourced printing on frames or panels — tighter fit, finish and timelines</li>
-        <li>One-off pieces and bulk rollouts for retail chains and events</li>
-        <li>Reprints and replacement panels for frames you already own</li>
-      </ul>
+<section class="sec" style="padding-bottom:0">
+  <div class="voice">
+    <img src="/pitch/g9-graphics/assets/gn_testimonial.jpg" alt="" width="1600" height="673" loading="lazy">
+    <div class="voice-in">
+      <span class="tag">What our customers say</span>
+      <div class="quotes" aria-live="polite">
+        <figure class="q on"><blockquote>“Excellent service! Quick response, great work! I will definitely use G9 Graphics services again and again!”</blockquote><cite>Bhushan Mehra</cite></figure>
+        <figure class="q"><blockquote>“Quick delivery, great quality and a better price! Couldn’t be happier. Highly recommended!”</blockquote><cite>Pradeep Gupta</cite></figure>
+        <figure class="q"><blockquote>“It has been a pleasure working with G9 Graphics. Great work as always!”</blockquote><cite>Sandeep Dubey</cite></figure>
+      </div>
+      <div class="qnav"><button type="button" id="qp" aria-label="Previous testimonial">←</button><button type="button" id="qn" aria-label="Next testimonial">→</button><div class="qdots" aria-hidden="true"><i class="on"></i><i></i><i></i></div></div>
     </div>
   </div>
 </section>
@@ -338,32 +331,27 @@ textarea{min-height:110px;resize:vertical}
 <section class="sec" id="clients">
   <div class="wrap">
     <div class="sh">
-      <h2>Brands we’ve printed for.</h2>
-      <p class="lede">From national electronics and banking brands to local dairies and schools in Madhya Pradesh.</p>
+      <div><span class="tag">Our clients</span><h2>Trusted by brands<br>big and local.</h2></div>
+      <p class="lede">National electronics and banking names alongside dairies, schools and manufacturers across Madhya Pradesh.</p>
     </div>
     <ul class="logos">
-      <li><img src="assets/clients/our-client-samsung.jpg" alt="Samsung" width="150" height="100" loading="lazy"></li>
-      <li><img src="assets/clients/Lg-Logo.jpg" alt="LG" width="150" height="100" loading="lazy"></li>
-      <li><img src="assets/clients/Our-client-MI.jpg" alt="Xiaomi Mi" width="150" height="100" loading="lazy"></li>
-      <li><img src="assets/clients/Nikon-logo.jpg" alt="Nikon" width="150" height="100" loading="lazy"></li>
-      <li><img src="assets/clients/pizza-hut.jpg" alt="Pizza Hut" width="150" height="100" loading="lazy"></li>
-      <li><img src="assets/clients/RBLBANK.jpg" alt="RBL Bank" width="150" height="100" loading="lazy"></li>
-      <li><img src="assets/clients/cri-pumps-logo.jpg" alt="C.R.I. Pumps" width="150" height="100" loading="lazy"></li>
-      <li><img src="assets/clients/our-client-madeeasy.jpg" alt="Made Easy" width="150" height="100" loading="lazy"></li>
-      <li><img src="assets/clients/our-client-shreedhidoodh.jpg" alt="Shreedhi Doodh" width="150" height="100" loading="lazy"></li>
-      <li><img src="assets/clients/mount-Index-school-logo.jpg" alt="Mount Index International School" width="150" height="100" loading="lazy"></li>
+      <li><img src="/pitch/g9-graphics/assets/clients/our-client-samsung.jpg" alt="Samsung" width="150" height="100" loading="lazy"></li>
+      <li><img src="/pitch/g9-graphics/assets/clients/Lg-Logo.jpg" alt="LG" width="150" height="100" loading="lazy"></li>
+      <li><img src="/pitch/g9-graphics/assets/clients/Our-client-MI.jpg" alt="Xiaomi Mi" width="150" height="100" loading="lazy"></li>
+      <li><img src="/pitch/g9-graphics/assets/clients/Nikon-logo.jpg" alt="Nikon" width="150" height="100" loading="lazy"></li>
+      <li><img src="/pitch/g9-graphics/assets/clients/pizza-hut.jpg" alt="Pizza Hut" width="150" height="100" loading="lazy"></li>
+      <li><img src="/pitch/g9-graphics/assets/clients/RBLBANK.jpg" alt="RBL Bank" width="150" height="100" loading="lazy"></li>
+      <li><img src="/pitch/g9-graphics/assets/clients/cri-pumps-logo.jpg" alt="C.R.I. Pumps" width="150" height="100" loading="lazy"></li>
+      <li><img src="/pitch/g9-graphics/assets/clients/our-client-madeeasy.jpg" alt="Made Easy" width="150" height="100" loading="lazy"></li>
+      <li><img src="/pitch/g9-graphics/assets/clients/our-client-shreedhidoodh.jpg" alt="Shreedhi Doodh" width="150" height="100" loading="lazy"></li>
+      <li><img src="/pitch/g9-graphics/assets/clients/mount-Index-school-logo.jpg" alt="Mount Index International School" width="150" height="100" loading="lazy"></li>
     </ul>
-    <div class="words">
-      <figure><blockquote>“Quick delivery, great quality and a better price! Couldn’t be happier. Highly recommended!”</blockquote><figcaption>Pradeep Gupta</figcaption></figure>
-      <figure><blockquote>“Excellent service! Quick response, great work! I will definitely use G9 Graphics services again and again!”</blockquote><figcaption>Bhushan Mehra</figcaption></figure>
-      <figure><blockquote>“It has been a pleasure working with G9 Graphics. Great work as always!”</blockquote><figcaption>Sandeep Dubey</figcaption></figure>
-    </div>
   </div>
 </section>
 
 <section class="sec" id="faq" style="padding-top:0">
   <div class="wrap faq-g">
-    <h2>Questions buyers ask us.</h2>
+    <div><span class="tag">FAQ</span><h2>Printing services, frequently asked.</h2></div>
     <div class="faq">
       <details open><summary>Who are the best canopy manufacturers in Indore?</summary><p>G9 Graphics manufactures and prints canopies in-house in Indore, with 20+ years of experience and 5000+ completed projects — avoiding the quality gaps common with outsourced frame-and-print vendors.</p></details>
       <details><summary>What’s the difference between a canopy manufacturer and a canopy printing service?</summary><p>A canopy printing service prints on a frame supplied by someone else. A canopy manufacturer, like G9 Graphics, builds the frame and prints the panels in-house, giving tighter control over fit, finish and turnaround.</p></details>
@@ -374,118 +362,98 @@ textarea{min-height:110px;resize:vertical}
   </div>
 </section>
 
-<section id="quote">
-  <div class="quote">
-    <div class="wrap quote-g">
-      <div>
-        <h2 style="margin-bottom:22px;font-size:clamp(44px,5.2vw,80px)">Got something to print? Tell us the size.</h2>
-        <p class="lede">Send the basics and our team replies on WhatsApp with options and a quotation. Rough numbers are fine.</p>
-        <div class="qcontact">
-          <a href="tel:+919009462222">+91 90094 62222</a>
-          <a href="tel:+919079462222">+91 90794 62222</a>
-          <a href="mailto:info@g9graphics.in">info@g9graphics.in</a>
-          <span>73/2, Pologround Industrial Estate, near Kohinoor Factory, Indore 452001</span>
-        </div>
+<section class="sec soft" id="contact">
+  <div class="wrap quote-g">
+    <div>
+      <span class="tag">Have a printing project?</span>
+      <h2 style="margin-bottom:22px">Tell us what you need. We’ll quote on WhatsApp.</h2>
+      <p class="lede">Share the basics — rough sizes and quantities are fine. Our team replies with options and a quotation.</p>
+      <div class="contacts">
+        <a href="tel:+919009462222"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>+91 90094 62222</a>
+        <a href="tel:+919079462222"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>+91 90794 62222</a>
+        <a href="mailto:info@g9graphics.in"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>info@g9graphics.in</a>
+        <div><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></span>73/2, Pologround Industrial Estate, near Kohinoor Factory, Indore 452001</div>
       </div>
-      <form id="qf" novalidate>
-        <div class="f"><label for="q-name">Your name</label><input id="q-name" name="name" autocomplete="name" required></div>
-        <div class="f"><label for="q-co">Company <em>optional</em></label><input id="q-co" name="company" autocomplete="organization"></div>
-        <div class="f"><label for="q-ph">Phone or WhatsApp</label><input id="q-ph" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
-        <div class="f"><label for="q-svc">What do you need?</label><select id="q-svc" name="service"></select></div>
-        <div class="f"><label for="q-qty">Quantity <em>optional</em></label><input id="q-qty" name="qty" inputmode="numeric" placeholder="e.g. 40 boards"></div>
-        <div class="f"><label for="q-size">Size <em>optional</em></label><input id="q-size" name="size" placeholder="e.g. 10 × 4 ft"></div>
-        <div class="f"><label for="q-city">Delivery city</label><input id="q-city" name="city" placeholder="Indore" autocomplete="address-level2"></div>
-        <div class="f"><label for="q-date">Needed by <em>optional</em></label><input id="q-date" name="date" type="date"></div>
-        <div class="f w"><label for="q-msg">Anything else? <em>optional</em></label><textarea id="q-msg" name="msg" placeholder="Material, finish, installation, number of locations…"></textarea></div>
-        <div class="fact">
-          <button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7 13.5 13.5 0 0 1-5.2-4.6c-.4-.5-1.1-1.6-1.1-3 0-1.4.7-2.1 1-2.4.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.1.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.2 1.6 2 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2.1 1c.3.1.5.2.5.3.1.2.1.8-.1 1.5Z"/></svg>Send on WhatsApp</button>
-          <small>Opens WhatsApp with your details filled in.</small>
-          <p class="fmsg" id="fmsg" role="alert"></p>
-        </div>
-      </form>
     </div>
+    <form id="qf" novalidate>
+      <div class="f"><label for="q-name">Your name</label><input id="q-name" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="q-co">Company <em>optional</em></label><input id="q-co" name="company" autocomplete="organization"></div>
+      <div class="f"><label for="q-ph">Phone or WhatsApp</label><input id="q-ph" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
+      <div class="f"><label for="q-svc">Service</label><select id="q-svc" name="service"></select></div>
+      <div class="f"><label for="q-qty">Quantity <em>optional</em></label><input id="q-qty" name="qty" placeholder="e.g. 40 boards"></div>
+      <div class="f"><label for="q-size">Size <em>optional</em></label><input id="q-size" name="size" placeholder="e.g. 10 × 4 ft"></div>
+      <div class="f"><label for="q-city">Delivery city</label><input id="q-city" name="city" placeholder="Indore" autocomplete="address-level2"></div>
+      <div class="f"><label for="q-date">Needed by <em>optional</em></label><input id="q-date" name="date" type="date"></div>
+      <div class="f w"><label for="q-msg">Details <em>optional</em></label><textarea id="q-msg" name="msg" placeholder="Material, finish, installation, number of locations…"></textarea></div>
+      <p class="fmsg" id="fmsg" role="alert"></p>
+      <div class="fact">
+        <button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7 13.5 13.5 0 0 1-5.2-4.6c-.4-.5-1.1-1.6-1.1-3 0-1.4.7-2.1 1-2.4.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.1.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.2 1.6 2 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2.1 1c.3.1.5.2.5.3.1.2.1.8-.1 1.5Z"/></svg>Send on WhatsApp</button>
+        <small>Opens WhatsApp with your details filled in.</small>
+      </div>
+    </form>
   </div>
 </section>
 </main>
 
 <footer class="ft">
-  <div class="ft-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="wrap">
     <div class="ft-g">
-      <div>
-        <img class="ft-logo" src="assets/g9graphics-logo.png" alt="G9 Graphics" width="187" height="70" loading="lazy">
-        <p style="margin-top:18px;max-width:26em">The complete solution for display, signage and branding — printing in Indore and Jaipur for over 20 years.</p>
+      <div class="ft-brand">
+        <img class="ft-logo" src="/pitch/g9-graphics/assets/g9graphics-logo.png" alt="G9 Graphics" width="187" height="70" loading="lazy">
+        <h4>Premium printing &amp; branding solutions.</h4>
+        <p style="max-width:26em">Fabric, canopy, gazebo and reflective printing, ACP and LED signage, exhibition displays and complete branding, from Indore and Jaipur.</p>
       </div>
-      <div><h4>Print</h4><ul>
-        <li><a href="https://g9graphics.com/fabric-printing-in-indore/">Fabric printing</a></li>
-        <li><a href="https://g9graphics.com/latex-printing-service-in-indore/">Latex printing</a></li>
+      <div><h5>Quick links</h5><ul><li><a href="#about">About us</a></li><li><a href="#services">Services</a></li><li><a href="#clients">Clients</a></li><li><a href="https://g9graphics.com/blog/">Blog</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h5>Our services</h5><ul>
         <li><a href="https://g9graphics.com/canopy-printing-in-indore/">Canopy printing</a></li>
-        <li><a href="https://g9graphics.com/uv-printing-in-indore/">UV printing</a></li>
-      </ul></div>
-      <div><h4>Signage &amp; retail</h4><ul>
+        <li><a href="https://g9graphics.com/fabric-printing-in-indore/">Fabric printing</a></li>
+        <li><a href="https://g9graphics.com/gazebo-printing-in-indore/">Gazebo printing</a></li>
+        <li><a href="https://g9graphics.com/reflective-printing-service-in-indore/">Reflective printing</a></li>
         <li><a href="https://g9graphics.com/led-sign-board-indore/">LED sign boards</a></li>
-        <li><a href="https://g9graphics.com/glow-sign-board-in-indore/">Glow sign boards</a></li>
-        <li><a href="https://g9graphics.com/in-shop-branding-in-indore/">In-shop branding</a></li>
-        <li><a href="https://g9graphics.com/product-display-stand-in-indore/">Display stands</a></li>
       </ul></div>
-      <div><h4>Contact</h4><ul>
+      <div><h5>Contact</h5><ul>
         <li><a href="tel:+919009462222">+91 90094 62222</a></li>
         <li><a href="tel:+919079462222">+91 90794 62222</a></li>
         <li><a href="mailto:info@g9graphics.in">info@g9graphics.in</a></li>
-        <li><a href="https://www.facebook.com/G9GraphicsIndore/" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/g9graphics/" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.instagram.com/g9graphics/" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.facebook.com/G9GraphicsIndore/" rel="noopener">Facebook</a></li>
       </ul></div>
     </div>
-    <div class="ft-base"><span>© G9 Graphics. 73/2, Pologround Industrial Estate, Indore 452001.</span><a href="https://g9graphics.com/blog/">Blog</a></div>
+    <div class="ft-base"><span>© G9 Graphics. 73/2, Pologround Industrial Estate, Indore 452001.</span><span>Indore and Jaipur</span></div>
   </div>
 </footer>
 
 <script>
 (function(){
   var G='https://g9graphics.com/';
+  var ic={
+    c:'<svg viewBox="0 0 24 24" fill="none" stroke="#FD4682" stroke-width="1.8"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/></svg>',
+    m:'<svg viewBox="0 0 24 24" fill="none" stroke="#C9A800" stroke-width="1.8"><path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6M4 12h16"/></svg>',
+    y:'<svg viewBox="0 0 24 24" fill="none" stroke="#1F7FC4" stroke-width="1.8"><rect x="3" y="4" width="18" height="11" rx="2"/><path d="M12 15v6M8 21h8M7 8h10M7 11h6"/></svg>',
+    k:'<svg viewBox="0 0 24 24" fill="none" stroke="#16151A" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="15.5" cy="8.5" r="1.5"/></svg>'};
   var groups=[
-    {id:'c',name:'Large-format & fabric',intro:'Banners, backdrops and fabric graphics printed wide and in full colour, indoors or out.',items:[
-      ['Digital printing','Eye-catching large-format prints for campaigns and stores','digital-printing-in-indore/'],
-      ['Latex printing','Vibrant, durable, low-odour graphics for indoor spaces','latex-printing-service-in-indore/'],
-      ['Fabric printing','Textile prints for backdrops, retail and events','fabric-printing-in-indore/'],
-      ['Flag printing','Branded flags for events, forecourts and launches','flag-printing-services-in-indore/'],
-      ['UV printing','Direct printing on rigid boards and materials','uv-printing-in-indore/'],
-      ['Reflective printing','High-visibility graphics that read at night','reflective-printing-service-in-indore/'],
-      ['One-way vision','Window graphics you can see out of, not into','one-way-vision-printing-in-indore/']]},
-    {id:'m',name:'Retail & events',intro:'Everything that sells at the shelf or stands up at an event — built, printed and set up by us.',items:[
-      ['In-shop branding','Store interiors and POSM that guide shoppers','in-shop-branding-in-indore/'],
-      ['Product display stands','Portable and in-store stands for launches','product-display-stand-in-indore/'],
-      ['Promotional tables','Branded counters for sampling and activations','promotional-table-in-indore/'],
-      ['Standy printing','Standees for stores, events and lobbies','standy-printing-indore/'],
-      ['Canopy printing','Frames and panels made and printed in-house','canopy-printing-in-indore/'],
-      ['Gazebo printing','Branded gazebos for outdoor events','gazebo-printing-in-indore/']]},
-    {id:'y',name:'Signage',intro:'Boards that work day and night, from a single shopfront to directional signs on the road.',items:[
-      ['LED sign boards','Bright signage that’s visible day and night','led-sign-board-indore/'],
-      ['Glow sign boards','Backlit boards for shopfronts and offices','glow-sign-board-in-indore/'],
-      ['Flex sign boards','Cost-effective boards for any frontage','flex-sign-board-in-indore/'],
-      ['Road signs','Directional and safety signage','road-signs-in-india/']]},
-    {id:'k',name:'Walls & interiors',intro:'Printed surfaces that turn offices, schools and stores into brand spaces.',items:[
-      ['Digital wall printing','Large printed murals for any interior','digital-wall-printing-in-indore/'],
-      ['Direct wall printing','Artwork printed straight onto the wall','direct-wall-printing-in-indore/'],
-      ['Customised wallpaper','Made-to-measure printed wallpaper','customized-wallpaper-printing-in-indore/'],
-      ['Customised roller blinds','Printed blinds for offices and homes','customised-roller-blinds-in-indore/']]}
+    {id:'c',name:'Printing',intro:'Large-format and fabric printing for campaigns, backdrops and stores.',items:[
+      ['Digital printing','digital-printing-in-indore/'],['Latex printing','latex-printing-service-in-indore/'],['Fabric printing','fabric-printing-in-indore/'],['Flag printing','flag-printing-services-in-indore/'],['UV printing','uv-printing-in-indore/'],['Reflective printing','reflective-printing-service-in-indore/'],['One-way vision','one-way-vision-printing-in-indore/']]},
+    {id:'m',name:'Retail & events',intro:'POSM, display stands and branded structures for stores and activations.',items:[
+      ['In-shop branding','in-shop-branding-in-indore/'],['Product display stands','product-display-stand-in-indore/'],['Promotional tables','promotional-table-in-indore/'],['Standy printing','standy-printing-indore/'],['Canopy printing','canopy-printing-in-indore/'],['Gazebo printing','gazebo-printing-in-indore/']]},
+    {id:'y',name:'Signage',intro:'Boards that work day and night, from shopfronts to roadsides.',items:[
+      ['LED sign boards','led-sign-board-indore/'],['Glow sign boards','glow-sign-board-in-indore/'],['Flex sign boards','flex-sign-board-in-indore/'],['Road signs','road-signs-in-india/']]},
+    {id:'k',name:'Walls & interiors',intro:'Printed walls, wallpaper and blinds for offices, schools and stores.',items:[
+      ['Digital wall printing','digital-wall-printing-in-indore/'],['Direct wall printing','direct-wall-printing-in-indore/'],['Custom wallpaper','customized-wallpaper-printing-in-indore/'],['Custom roller blinds','customised-roller-blinds-in-indore/']]}
   ];
-  var tabs=document.getElementById('tabs'),panels=document.getElementById('panels'),sel=document.getElementById('q-svc'),all=[];
+  var box=document.getElementById('groups'),sel=document.getElementById('q-svc');
   sel.innerHTML='<option value="">Not sure yet</option>';
-  groups.forEach(function(g,i){
-    var t=document.createElement('button');t.type='button';t.className='tab p-'+g.id;t.id='t-'+g.id;t.setAttribute('role','tab');t.setAttribute('aria-controls','p-'+g.id);t.setAttribute('aria-selected',i===0);t.tabIndex=i===0?0:-1;
-    t.innerHTML='<span class="sw" aria-hidden="true"></span><b>'+g.name+'</b><small>'+g.items.length+' services</small>';tabs.appendChild(t);
-    var p=document.createElement('div');p.className='panel p-'+g.id;p.id='p-'+g.id;p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby','t-'+g.id);if(i)p.hidden=true;
-    p.innerHTML='<h3>'+g.name+'</h3><p>'+g.intro+'</p><ul class="svc">'+g.items.map(function(s){return '<li><a href="'+G+s[2]+'"><b>'+s[0]+'<i aria-hidden="true">↗</i></b><span>'+s[1]+'</span></a></li>'}).join('')+'</ul>';
-    panels.appendChild(p);
-    var og=document.createElement('optgroup');og.label=g.name;g.items.forEach(function(s){var o=document.createElement('option');o.textContent=s[0];og.appendChild(o);all.push(s[0])});sel.appendChild(og);
+  groups.forEach(function(g){
+    var el=document.createElement('article');el.className='grp';
+    el.innerHTML='<div class="grp-icon" aria-hidden="true">'+ic[g.id]+'</div><header><h3>'+g.name+'</h3><span>'+g.items.length+'</span></header><p>'+g.intro+'</p><ul>'+g.items.map(function(s){return '<li><a href="'+G+s[1]+'">'+s[0]+'<i aria-hidden="true">↗</i></a></li>'}).join('')+'</ul>';
+    box.appendChild(el);
+    var og=document.createElement('optgroup');og.label=g.name;g.items.forEach(function(s){var o=document.createElement('option');o.textContent=s[0];og.appendChild(o)});sel.appendChild(og);
   });
-  var ts=[].slice.call(tabs.children);
-  function pick(t,focus){ts.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});if(focus)t.focus()}
-  ts.forEach(function(t,i){t.addEventListener('click',function(){pick(t)});t.addEventListener('keydown',function(e){var d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();pick(ts[(i+d+ts.length)%ts.length],true)}})});
 
-  var tk=document.getElementById('tick'),h=all.map(function(s){return '<span>'+s+'</span>'}).join('');tk.innerHTML=h+h;
-
-  var reg=document.getElementById('reg');requestAnimationFrame(function(){setTimeout(function(){reg.classList.add('go')},250)});
+  var qs=[].slice.call(document.querySelectorAll('.q')),ds=[].slice.call(document.querySelectorAll('.qdots i')),qi=0,timer;
+  function show(n){qi=(n+qs.length)%qs.length;qs.forEach(function(q,i){q.classList.toggle('on',i===qi)});ds.forEach(function(d,i){d.classList.toggle('on',i===qi)})}
+  function auto(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(function(){show(qi+1)},6500)}
+  document.getElementById('qp').onclick=function(){show(qi-1);auto()};document.getElementById('qn').onclick=function(){show(qi+1);auto()};auto();
 
   var hd=document.querySelector('.hd');addEventListener('scroll',function(){hd.classList.toggle('on',scrollY>8)},{passive:true});
   var bg=document.querySelector('.burger'),mn=document.getElementById('mnav');
