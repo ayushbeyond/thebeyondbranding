@@ -160,7 +160,7 @@ section{position:relative}
 .seg button{border:0;background:none;color:var(--bone2);font:600 14px/1 var(--body);padding:12px 10px;border-radius:999px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--bone);color:var(--ink)}
 .price{font:900 clamp(64px,7vw,92px)/.9 var(--disp);letter-spacing:-.01em}
-.price sup{font-size:.38em;vertical-align:.95em;margin-right:4px;color:var(--cu2)}
+.price sup{font-size:.3em;vertical-align:.95em;margin-right:4px;color:var(--cu2)}
 .save{display:inline-block;margin-top:10px;font:500 12px/1 var(--mono);letter-spacing:.06em;color:#160d06;background:var(--cu2);border-radius:999px;padding:7px 10px}
 .card ul{list-style:none;margin:22px 0;padding:0;font-size:15px;color:var(--bone2)}
 .card li{padding:9px 0 9px 26px;border-top:1px solid var(--line);position:relative}
@@ -221,6 +221,44 @@ section{position:relative}
 .stats span{font-size:13.5px;color:var(--mute)}
 @media(max-width:800px){.who{grid-template-columns:1fr}}
 
+/* intro */
+.intro{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line2);border-radius:999px;padding:9px 16px;font-size:13.5px;color:var(--bone2)}
+.pill:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cu2);box-shadow:0 0 12px var(--cu)}
+.intro h2{margin-top:24px;font-size:clamp(46px,6.4vw,96px)}
+.intro .lead{margin-top:24px}.intro .lead b{color:var(--bone);font-weight:600}
+.istats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.istats div{border:1px solid var(--line);background:var(--c1);border-radius:16px;padding:18px 20px}
+.istats b{display:block;font:900 52px/1 var(--disp)}
+.istats span{font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.sig{margin-top:28px}.sig b{display:block;font:800 30px/1 var(--disp);text-transform:uppercase;letter-spacing:.02em}
+.ifig{position:relative;margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--c2)}
+.ifig img{width:100%;height:100%;object-fit:cover;object-position:60% 30%;filter:grayscale(1) contrast(1.06)}
+.ifig:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(14,14,13,.7))}
+.ifig .tagc{position:absolute;right:16px;top:16px;z-index:1;background:rgba(14,14,13,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line2);border-radius:14px;padding:14px 18px;line-height:1.45}
+.ifig .tagc b{display:block;font-weight:600;font-size:15px}
+@media(max-width:860px){.intro{grid-template-columns:1fr}.ifig{aspect-ratio:1/1;order:-1}}
+@media(max-width:420px){.istats b{font-size:40px}}
+/* clients */
+.clients{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.clients div{display:grid;place-items:center;height:130px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,#1b1b19,#121211);transition:border-color .3s,background .3s}
+.clients div:hover{border-color:var(--cu3);background:linear-gradient(160deg,#211c18,#121211)}
+.clients img{max-height:34px;max-width:62%;width:auto;filter:brightness(0) invert(1);opacity:.82}
+.clients .t img{max-height:46px}
+.ccap{margin-top:20px;color:var(--mute);font-size:15px}
+@media(max-width:800px){.clients{grid-template-columns:1fr 1fr}.clients div{height:100px}}
+/* extras */
+.xtra{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.xtra a{display:block;text-decoration:none;border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;background:var(--c1);transition:border-color .3s}
+.xtra a:hover{border-color:var(--cu)}
+.xtra video,.xtra .lg{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.xtra .lg{display:grid;place-items:center;background:radial-gradient(70% 80% at 50% 40%,rgba(185,121,74,.25),transparent 70%),#111;font:900 clamp(60px,9vw,120px)/1 var(--disp);color:transparent;-webkit-text-stroke:1px var(--cu2)}
+.xtra .bd{padding:24px 26px 28px}
+.xtra h3{margin:10px 0 10px;font-size:30px}
+.xtra p{color:var(--bone2);font-size:15.5px}
+.xtra .go{margin-top:14px;font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cu2)}
+@media(max-width:800px){.xtra{grid-template-columns:1fr}}
+
 /* close */
 .close{padding:clamp(100px,14vw,190px) 0;text-align:center;border-top:1px solid var(--line);background:radial-gradient(60% 70% at 50% 100%,rgba(185,121,74,.18),transparent 70%)}
 .close h2{font-size:clamp(54px,10vw,150px)}
@@ -245,6 +283,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <a class="brandx" href="#top">Aurakiya <i>× Beyond Branding</i></a>
     <ul>
+      <li><a href="#studio">Studio</a></li>
       <li><a href="#brief">Brief</a></li>
       <li><a href="#scope">Scope</a></li>
       <li><a href="#timeline">Timeline</a></li>
@@ -294,11 +333,50 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   </div>
 </section>
 
+<!-- INTRO -->
+<section class="sec" id="studio">
+  <div class="wrap intro">
+    <div>
+      <span class="pill rv">Founder-led studio · UK · US · Global</span>
+      <h2 class="rv">Great design<br>shouldn't take<br><span class="metal">months.</span></h2>
+      <p class="lead rv"><b>Hi, I'm Ayush.</b> 8+ years across hospitality, startups, fintech and advertising: premium creative that arrives when promised. Every project is led by me, start to finish.</p>
+      <div class="istats">
+        <div class="rv"><b class="metal">8+</b><span>Years</span></div>
+        <div class="rv"><b class="metal">100+</b><span>Brands</span></div>
+        <div class="rv"><b class="metal">3</b><span>Studios</span></div>
+      </div>
+      <div class="sig rv"><b>Ayush Vyas</b><span class="mono">Founder &amp; Creative Director</span></div>
+    </div>
+    <figure class="ifig rv"><img src="/assets/founder-ayush-hi-1000.webp" alt="Ayush Vyas, founder and creative director of Beyond Branding"><div class="tagc"><span class="mono">Studio</span><b>Brand identity</b><b>Packaging</b><b>Websites</b><b>Launch films</b></div></figure>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="sec" id="clients">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">02 · Our clients</p>
+      <div><h2 class="rv">Trusted by<br><span class="metal">100+ global brands.</span></h2></div>
+    </div>
+    <div class="clients rv">
+      <div><img src="/assets/client-marriott.svg" alt="Marriott"></div>
+      <div><img src="/assets/client-radisson.svg" alt="Radisson"></div>
+      <div class="t"><img src="/assets/client-dubai-media-office.svg" alt="Government of Dubai Media Office"></div>
+      <div><img src="/assets/client-wazirx.svg" alt="WazirX"></div>
+      <div><img src="/assets/client-aiolec.svg" alt="Aiolec"></div>
+      <div><img src="/assets/client-esperti.svg" alt="ESPERTI"></div>
+      <div><img src="/assets/client-soul-av.svg" alt="Soul AV"></div>
+      <div><img src="/assets/client-wemasy.svg" alt="Wemasy"></div>
+    </div>
+    <p class="ccap rv">Global hotel groups, government media, fintech and growing brands across the UK, US, UAE and India.</p>
+  </div>
+</section>
+
 <!-- BRIEF -->
 <section class="sec" id="brief">
   <div class="wrap">
     <div class="sec-hd">
-      <p class="mono rv">01 · Our read</p>
+      <p class="mono rv">03 · Our read</p>
       <div>
         <h2 class="rv">The brief is a <span class="metal">tension.</span><br>We'll hold it, not soften it.</h2>
         <p class="lead rv">Your name, audience, positioning and visual direction are set, so we won't reopen strategy. Our job is to take the references you've shared and turn them into a system that can compete on a US shelf, on a Shopify hero and as a 200-pixel Amazon thumbnail.</p>
@@ -323,7 +401,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="sec" id="scope">
   <div class="wrap">
     <div class="sec-hd">
-      <p class="mono rv">02 · Scope</p>
+      <p class="mono rv">04 · Scope</p>
       <div>
         <h2 class="rv">Everything you listed.<br><span class="metal">One studio.</span></h2>
         <p class="lead rv">Eight deliverables, designed as one continuous system so the monogram on the cap, the texture on the carton and the hero on Shopify all come from the same hand.</p>
@@ -347,7 +425,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="sec" id="timeline">
   <div class="wrap">
     <div class="sec-hd">
-      <p class="mono rv">03 · Timeline</p>
+      <p class="mono rv">05 · Timeline</p>
       <div>
         <h2 class="rv">14 days.<br><span class="metal">Four checkpoints.</span></h2>
         <p class="lead rv">Each phase ends with a short review. Your sign-off moves us to the next phase, so nothing is rebuilt late.</p>
@@ -373,34 +451,34 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="sec" id="investment">
   <div class="wrap">
     <div class="sec-hd">
-      <p class="mono rv">04 · Investment</p>
+      <p class="mono rv">06 · Investment</p>
       <div>
         <h2 class="rv">One fixed price.<br><span class="metal">All-inclusive.</span></h2>
-        <p class="lead rv">Priced as a launch bundle. Bought separately, these deliverables come to $9,000 at our standard rates. Prices in USD, no hidden extras.</p>
+        <p class="lead rv">Priced as a launch bundle. Bought separately, these deliverables come to A$13,700 at our standard rates. All prices in Australian dollars (AUD), with no hidden extras.</p>
       </div>
     </div>
     <div class="inv">
       <div>
         <div class="tbl rv">
-          <div class="row"><span class="i">01</span><div><b>Logo &amp; monogram refinement</b><small>Primary, monogram, lockups, light and dark</small></div><span class="p">$1,100</span></div>
-          <div class="row"><span class="i">02</span><div><b>Visual identity system</b><small>Palette, typography, grid</small></div><span class="p">$1,300</span></div>
-          <div class="row"><span class="i">03</span><div><b>Bottle packaging · 3 SKUs</b><small>Labels, SKU logic, finish spec, textures applied</small></div><span class="p">$1,800</span></div>
-          <div class="row"><span class="i">04</span><div><b>Outer cartons + bundle box</b><small>3 cartons, 1 bundle, insert</small></div><span class="p">$1,100</span></div>
-          <div class="row"><span class="i">05</span><div><b>Print-ready artwork</b><small>On dielines, with finish layers and press handoff</small></div><span class="p">$600</span></div>
-          <div class="row"><span class="i">06</span><div><b>3D product renders × 12</b><small>4K, white background and styled</small></div><span class="p">$1,400</span></div>
-          <div class="row"><span class="i">07</span><div><b>Brand guidelines</b><small>Usage, packaging rules, digital rules</small></div><span class="p">$700</span></div>
-          <div class="row"><span class="i">08</span><div><b>Shopify &amp; Amazon visual direction</b><small>Storefront look, PDP, listing and A+ templates</small></div><span class="p">$1,000</span></div>
-          <div class="row sum"><span class="i">Σ</span><div><b>Bought separately</b></div><span class="p">$9,000</span></div>
+          <div class="row"><span class="i">01</span><div><b>Logo &amp; monogram refinement</b><small>Primary, monogram, lockups, light and dark</small></div><span class="p">A$1,700</span></div>
+          <div class="row"><span class="i">02</span><div><b>Visual identity system</b><small>Palette, typography, grid</small></div><span class="p">A$2,000</span></div>
+          <div class="row"><span class="i">03</span><div><b>Bottle packaging · 3 SKUs</b><small>Labels, SKU logic, finish spec, textures applied</small></div><span class="p">A$2,700</span></div>
+          <div class="row"><span class="i">04</span><div><b>Outer cartons + bundle box</b><small>3 cartons, 1 bundle, insert</small></div><span class="p">A$1,700</span></div>
+          <div class="row"><span class="i">05</span><div><b>Print-ready artwork</b><small>On dielines, with finish layers and press handoff</small></div><span class="p">A$900</span></div>
+          <div class="row"><span class="i">06</span><div><b>3D product renders × 12</b><small>4K, white background and styled</small></div><span class="p">A$2,100</span></div>
+          <div class="row"><span class="i">07</span><div><b>Brand guidelines</b><small>Usage, packaging rules, digital rules</small></div><span class="p">A$1,100</span></div>
+          <div class="row"><span class="i">08</span><div><b>Shopify &amp; Amazon visual direction</b><small>Storefront look, PDP, listing and A+ templates</small></div><span class="p">A$1,500</span></div>
+          <div class="row sum"><span class="i">Σ</span><div><b>Bought separately</b></div><span class="p">A$13,700</span></div>
         </div>
 
         <div class="addons rv">
           <h3>Optional add-ons</h3>
           <p class="mono" style="margin-bottom:6px">Tick to add to your total</p>
-          <label class="ad"><input type="checkbox" data-v="1200"><div><b>Amazon listing image set</b><small>7 production-ready images per SKU, 21 in total</small></div><span class="p">+$1,200</span></label>
-          <label class="ad"><input type="checkbox" data-v="700"><div><b>Amazon A+ premium content</b><small>Full A+ module design for the brand</small></div><span class="p">+$700</span></label>
-          <label class="ad"><input type="checkbox" data-v="1200"><div><b>Launch film · 15–20s</b><small>3D motion piece by our studio, Beyond Motion, for social and ads</small></div><span class="p">+$1,200</span></label>
-          <label class="ad"><input type="checkbox" data-v="2400"><div><b>Shopify store build</b><small>Theme set up and customized to the direction, from $2,400</small></div><span class="p">+$2,400</span></label>
-          <label class="ad"><input type="checkbox" data-v="650"><div><b>Additional SKU</b><small>Bottle and carton in the system, per SKU</small></div><span class="p">+$650</span></label>
+          <label class="ad"><input type="checkbox" data-v="1800"><div><b>Amazon listing image set</b><small>7 production-ready images per SKU, 21 in total</small></div><span class="p">+A$1,800</span></label>
+          <label class="ad"><input type="checkbox" data-v="1100"><div><b>Amazon A+ premium content</b><small>Full A+ module design for the brand</small></div><span class="p">+A$1,100</span></label>
+          <label class="ad"><input type="checkbox" data-v="1800"><div><b>Launch film · 15–20s</b><small>3D motion piece by our studio, Beyond Motion, for social and ads</small></div><span class="p">+A$1,800</span></label>
+          <label class="ad"><input type="checkbox" data-v="3600"><div><b>Shopify store build</b><small>Theme set up and customized to the direction, from A$3,600</small></div><span class="p">+A$3,600</span></label>
+          <label class="ad"><input type="checkbox" data-v="1000"><div><b>Additional SKU</b><small>Bottle and carton in the system, per SKU</small></div><span class="p">+A$1,000</span></label>
         </div>
       </div>
 
@@ -411,8 +489,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
             <button type="button" data-mode="std" aria-pressed="true">Standard · 14 days</button>
             <button type="button" data-mode="exp" aria-pressed="false">Express · 10 days</button>
           </div>
-          <div class="price"><sup>$</sup><span id="tot">6,900</span></div>
-          <span class="save" id="save">You save $2,100</span>
+          <div class="price"><sup>A$</sup><span id="tot">10,500</span></div>
+          <span class="save" id="save">You save A$3,200</span>
           <ul>
             <li>All 8 deliverables above</li>
             <li>2 revision rounds at every checkpoint</li>
@@ -427,7 +505,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     </div>
 
     <div class="terms">
-      <div class="rv"><span class="mono cu">Payment</span><b>50 / 50</b><p>50% advance to reserve the slot, 50% before final source files are released. Wire, Wise or card.</p></div>
+      <div class="rv"><span class="mono cu">Payment</span><b>50 / 50</b><p>50% advance to reserve the slot, 50% before final source files are released. Paid in AUD by bank transfer, Wise or card.</p></div>
       <div class="rv"><span class="mono cu">Revisions</span><b>2 rounds per checkpoint</b><p>Extra rounds or changes in direction after sign-off are quoted before any work begins.</p></div>
       <div class="rv"><span class="mono cu">Ownership</span><b>Yours, outright</b><p>Full rights to all final artwork on final payment. Editable AI, PDF, PNG and render files.</p></div>
       <div class="rv"><span class="mono cu">Validity</span><b>Until 18 Dec 2026</b><p>The quote and the 14 December slot are held for 7 days from issue.</p></div>
@@ -439,7 +517,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="sec" id="work">
   <div class="wrap">
     <div class="sec-hd">
-      <p class="mono rv">05 · Relevant work</p>
+      <p class="mono rv">07 · Relevant work</p>
       <div>
         <h2 class="rv">Premium products.<br><span class="metal">Menswear. Marketplaces.</span></h2>
         <p class="lead rv">Selected from our packaging, product and identity work, with the reason each piece matters for AURAKIYA.</p>
@@ -455,9 +533,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <a class="wk rv" href="/work/aiolec.html" target="_blank" rel="noopener"><figure><img src="/assets/aiolec-1.webp" alt="Aiolec product launch with 3D display models" loading="lazy"><figcaption><span class="tag">3D · Product launch</span><h3>Aiolec</h3><p>Interactive 3D product models and a twelve-post launch.</p><p class="why">3D renders and launch content</p></figcaption></figure></a>
       <a class="wk rv" href="/work/tara-and-tot.html" target="_blank" rel="noopener"><figure><img src="/assets/tara-and-tot-identity-1.webp" alt="Tara and tot brand identity system" loading="lazy"><figcaption><span class="tag">Identity · Guidelines</span><h3>Tara &amp; tot</h3><p>A mark rebuilt as a precise vector, with a full system, patterns, guidelines, bags and tags.</p><p class="why">Refinement of an existing mark into a full guideline system</p></figcaption></figure></a>
     </div>
-    <div class="logos rv" aria-label="Selected clients">
-      <img src="/assets/client-marriott.svg" alt="Marriott"><img src="/assets/client-radisson.svg" alt="Radisson"><img src="/assets/client-dubai-media-office.svg" alt="Government of Dubai Media Office"><img src="/assets/client-esperti.svg" alt="ESPERTI"><img src="/assets/client-soul-av.svg" alt="Soul AV"><img src="/assets/client-aiolec.svg" alt="Aiolec"><img src="/assets/client-wazirx.svg" alt="WazirX">
-    </div>
     <p style="text-align:center;margin-top:30px" class="rv"><a class="btn btn-gh" href="/portfolio.html" target="_blank" rel="noopener">Full portfolio</a></p>
   </div>
 </section>
@@ -466,7 +541,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="sec" id="need">
   <div class="wrap">
     <div class="sec-hd">
-      <p class="mono rv">06 · To start</p>
+      <p class="mono rv">08 · To start</p>
       <div>
         <h2 class="rv">What we need<br><span class="metal">from you.</span></h2>
         <p class="lead rv">Send what you have on day one. Items 4 and 5 can follow by day 8 without slowing the timeline.</p>
@@ -487,27 +562,31 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   </div>
 </section>
 
-<!-- WHO -->
-<section class="sec">
-  <div class="wrap who">
-    <figure class="rv"><img src="/assets/founder-ayush-hi-1000.webp" alt="Ayush, founder of Beyond Branding" loading="lazy"></figure>
-    <div>
-      <p class="mono rv">07 · Who you'd work with</p>
-      <h2 class="rv" style="margin-top:20px;font-size:clamp(44px,6vw,84px)">Ayush,<br><span class="metal">your lead.</span></h2>
-      <p class="lead rv" style="margin-top:22px">You'd work directly with me from kick-off to handover. Identity, packaging, 3D and digital stay in one studio, with launch films from our motion studio, Beyond Motion. One point of contact and one system.</p>
-      <div class="stats">
-        <div class="rv"><b class="metal">8</b><span>disciplines in scope, one team</span></div>
-        <div class="rv"><b class="metal">14</b><span>days to a launch-ready brand</span></div>
-        <div class="rv"><b class="metal">3</b><span>studios: London · Dubai · Mumbai</span></div>
-      </div>
+<!-- EXTRAS -->
+<section class="sec" id="more">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">09 · Also from the studio</p>
+      <div><h2 class="rv">Film, and<br><span class="metal">giving back.</span></h2></div>
+    </div>
+    <div class="xtra">
+      <a class="rv" href="https://thebeyondmotion.com" target="_blank" rel="noopener">
+        <video src="/assets/motion/aiolec-launch-p.mp4" poster="/assets/motion/aiolec-launch.webp" muted loop playsinline autoplay preload="none"></video>
+        <div class="bd"><span class="mono cu">Beyond Motion</span><h3>Our film studio</h3><p>Reels, launch films and ads: 12 films across 6 cities this year. The team behind the optional AURAKIYA launch film.</p><p class="go">thebeyondmotion.com →</p></div>
+      </a>
+      <a class="rv" href="/legends" target="_blank" rel="noopener">
+        <div class="lg">5%</div>
+        <div class="bd"><span class="mono cu">Local Legends · A Beyond Branding initiative</span><h3>5% funds a Local Legend</h3><p>Every month we give one local business, such as a street stall, a family shop or a maker with a story, a studio-grade brand, pro bono. AURAKIYA's project helps fund the next one.</p><p class="go">thebeyondbranding.com/legends →</p></div>
+      </a>
     </div>
   </div>
 </section>
 
+
 <!-- CLOSE -->
 <section class="close" id="start">
   <div class="wrap">
-    <p class="mono rv">08 · Next step</p>
+    <p class="mono rv">10 · Next step</p>
     <h2 class="rv" style="margin-top:20px">Let's build<br><span class="metal">AURAKIYA.</span></h2>
     <p class="lead rv">Reply to approve and we'll send the invoice for the 50% advance. Kick-off can be Monday 14 December, with a 30-minute call to walk through your references together.</p>
     <div class="hero-cta rv">
@@ -536,17 +615,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   io.observe(document.getElementById('tl'));
 
   // price calculator
-  var mode='std', base={std:6900,exp:8100};
+  var mode='std', base={std:10500,exp:12300};
   var tot=document.getElementById('tot'), save=document.getElementById('save'), ml=document.getElementById('mline');
   var boxes=[].slice.call(document.querySelectorAll('.ad input'));
   function fmt(n){return n.toLocaleString('en-US')}
   function update(){
     var add=boxes.reduce(function(s,b){return s+(b.checked?+b.dataset.v:0)},0);
     var t=base[mode]+add; tot.textContent=fmt(t);
-    save.textContent = mode==='std' ? 'You save $2,100' : 'Express · +$1,200 priority';
+    save.textContent = mode==='std' ? 'You save A$3,200' : 'Express · +A$1,800 priority';
     ml.textContent = mode==='std' ? 'Delivery by Mon 28 Dec' : 'Delivery by Thu 24 Dec';
     var picks=boxes.filter(function(b){return b.checked}).map(function(b){return b.closest('.ad').querySelector('b').textContent});
-    var msg='Hi Ayush, Daud here from AURAKIYA. I would like to approve the launch bundle ('+(mode==='std'?'Standard, 14 days':'Express, 10 days')+')'+(picks.length?' with: '+picks.join(', '):'')+'. Total $'+fmt(t)+'.';
+    var msg='Hi Ayush, Daud here from AURAKIYA. I would like to approve the launch bundle ('+(mode==='std'?'Standard, 14 days':'Express, 10 days')+')'+(picks.length?' with: '+picks.join(', '):'')+'. Total A$'+fmt(t)+' (AUD).';
     document.getElementById('wa').href='https://wa.me/19108301588?text='+encodeURIComponent(msg);
     document.getElementById('em').href='mailto:ayush@thebeyondbranding.com?subject='+encodeURIComponent('AURAKIYA: proposal approved')+'&body='+encodeURIComponent(msg);
   }
