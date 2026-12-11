@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AURAKIYA — Brand Identity &amp; Packaging Proposal · Beyond Branding</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Proposal for AURAKIYA, a premium men's skincare brand launching in the US: identity refinement, packaging system, print-ready artwork, 3D renders, guidelines and Shopify/Amazon direction.">
+<meta property="og:title" content="AURAKIYA × Beyond Branding — Proposal">
+<meta property="og:description" content="Identity, packaging, renders and launch direction for AURAKIYA. 14 days, one fixed price.">
+<meta property="og:image" content="https://thebeyondbranding.com/assets/og-beyond-branding.jpg">
+<meta name="theme-color" content="#0E0E0D">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Direction: the proposal wears the brief. Concrete-dark ground, grain, brushed copper as the one
+   accent, condensed industrial display type against a quiet grotesk. Raw outside, refined inside. */
+:root{
+  --ink:#0E0E0D;--c1:#151513;--c2:#1C1C1A;--c3:#262623;--line:rgba(236,231,222,.1);--line2:rgba(236,231,222,.18);
+  --bone:#ECE7DE;--bone2:#C9C3B8;--mute:#8C887F;
+  --cu:#B9794A;--cu2:#D9A276;--cu3:#7E4F2E;
+  --metal:linear-gradient(100deg,#7E4F2E 0%,#D9A276 38%,#F1D2B4 50%,#B9794A 64%,#6E4327 100%);
+  --wrap:1240px;--pad:max(5vw,20px);--r:18px;
+  --disp:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
+  --body:"Inter Tight",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--ink);color:var(--bone);font:400 16.5px/1.65 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+::selection{background:var(--cu);color:var(--ink)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.09;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:gr 1.2s steps(4) infinite}
+@keyframes gr{0%{background-position:0 0}25%{background-position:-40px 30px}50%{background-position:30px -50px}75%{background-position:-20px -15px}100%{background-position:0 0}}
+@media (prefers-reduced-motion:reduce){.grain{animation:none}}
+
+.mono{font:500 11.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.cu{color:var(--cu2)}
+.metal{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1,h2,h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;letter-spacing:.005em;line-height:.9;margin:0}
+h2{font-size:clamp(36px,7vw,104px)}
+h3{font-size:clamp(24px,2.4vw,32px);letter-spacing:.02em;line-height:1}
+p{margin:0}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:var(--bone2);max-width:62ch}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.s{background:rgba(14,14,13,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brandx{display:flex;align-items:center;gap:12px;text-decoration:none;font:700 13px/1 var(--body);letter-spacing:.08em;text-transform:uppercase}
+.brandx i{font-style:normal;color:var(--mute)}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:13.5px;color:var(--bone2)}
+.nav ul a:hover{color:var(--bone)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px/1 var(--body);text-decoration:none;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-cu{background:var(--metal);background-size:180% 100%;color:#160d06;box-shadow:0 10px 30px -10px rgba(185,121,74,.6)}
+.btn-cu:hover{transform:translateY(-1px);background-position:100% 0}
+.btn-gh{color:var(--bone);box-shadow:inset 0 0 0 1px var(--line2)}
+.btn-gh:hover{box-shadow:inset 0 0 0 1px var(--bone2)}
+.nav .btn{min-height:40px;padding:0 18px;font-size:13.5px}
+@media(max-width:900px){.nav ul{display:none}}
+@media(max-width:560px){.brandx i{display:none}.nav .btn{white-space:nowrap}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 130px;overflow:hidden;
+  background:radial-gradient(80% 60% at 78% 40%,rgba(185,121,74,.16),transparent 60%),radial-gradient(60% 50% at 10% 100%,rgba(236,231,222,.05),transparent 60%),var(--ink)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 119px,rgba(236,231,222,.035) 119px 120px);pointer-events:none}
+.hero .wrap{position:relative;width:100%;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(64px,11.5vw,184px);line-height:.82;letter-spacing:-.005em}
+.hero h1 span{display:block}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:34px 0 34px}
+.hero-meta div{border-left:1px solid var(--line2);padding-left:14px}
+.hero-meta b{display:block;font:600 15px/1.3 var(--body);color:var(--bone);margin-top:4px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.bottles{position:relative;height:min(64vh,560px);display:flex;align-items:flex-end;justify-content:center;gap:clamp(10px,2vw,22px)}
+.bottles svg{height:100%;width:auto;filter:drop-shadow(0 40px 40px rgba(0,0,0,.6));transform-origin:bottom center}
+.bottles svg:nth-child(1){height:78%}.bottles svg:nth-child(3){height:88%}
+.bottles .floor{position:absolute;left:0;right:0;bottom:-2px;height:1px;background:linear-gradient(90deg,transparent,var(--line2),transparent)}
+.cap{position:absolute;right:0;top:0;text-align:right}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.bottles{height:320px;order:-1}.cap{display:none}}
+
+/* sections */
+section{position:relative}
+.sec{padding:clamp(90px,12vw,160px) 0;border-top:1px solid var(--line)}
+.sec-hd{display:grid;grid-template-columns:200px 1fr;gap:30px;margin-bottom:clamp(44px,6vw,80px)}
+.sec-hd .lead{margin-top:26px}
+@media(max-width:800px){.sec-hd{grid-template-columns:1fr;gap:14px}}
+
+/* brief read */
+.tension{display:grid;grid-template-columns:1fr auto 1fr;gap:0;border:1px solid var(--line2);border-radius:var(--r);overflow:hidden}
+.tension>div{padding:clamp(26px,4vw,48px)}
+.tension .raw{background:linear-gradient(160deg,#20201d,#121211)}
+.tension .ref{background:linear-gradient(160deg,#1d1814,#121010)}
+.tension .x{display:grid;place-items:center;padding:0 10px;border-left:1px solid var(--line);border-right:1px solid var(--line);font:800 34px/1 var(--disp);color:var(--cu2)}
+.tension h3{font-size:clamp(34px,4vw,54px);margin:14px 0 18px}
+.tension ul{margin:0;padding:0;list-style:none;color:var(--bone2)}
+.tension li{padding:9px 0;border-top:1px solid var(--line)}
+@media(max-width:800px){.tension{grid-template-columns:1fr}.tension .x{padding:12px;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}}
+.princ{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.princ>div{border:1px solid var(--line);border-radius:var(--r);padding:26px;background:var(--c1)}
+.princ h3{margin:12px 0 10px;font-size:26px}
+.princ p{color:var(--bone2);font-size:15.5px}
+@media(max-width:900px){.princ{grid-template-columns:1fr}}
+
+/* scope */
+.scope{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.scope article{background:var(--ink);padding:clamp(24px,3vw,38px);display:grid;grid-template-columns:56px 1fr;gap:6px 18px;transition:background .3s}
+.scope article:hover{background:var(--c1)}
+.scope .n{font:800 40px/1 var(--disp);color:transparent;-webkit-text-stroke:1px var(--cu);grid-row:span 3}
+.scope h3{font-size:25px}
+.scope p{color:var(--bone2);font-size:15px}
+.scope ul{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.scope li{font:500 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--bone2);border:1px solid var(--line2);border-radius:999px;padding:7px 10px}
+@media(max-width:800px){.scope{grid-template-columns:1fr}}
+.notinc{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mute);font-size:14px}
+.notinc b{color:var(--bone2);font-weight:600}
+
+/* timeline */
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tl:before{content:"";position:absolute;left:0;right:0;top:20px;height:1px;background:var(--line2)}
+.tl .bar{position:absolute;left:0;top:20px;height:1px;width:0;background:var(--metal);transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.tl.in .bar{width:100%}
+.ph{position:relative;padding-top:52px}
+.ph:before{content:"";position:absolute;top:14px;left:0;width:13px;height:13px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 1px var(--cu),inset 0 0 0 3px var(--ink),inset 0 0 0 7px var(--cu)}
+.ph .d{font:800 30px/1 var(--disp);text-transform:uppercase}
+.ph h3{font-size:21px;margin:10px 0 12px;color:var(--cu2)}
+.ph ul{margin:0;padding:0 0 0 16px;color:var(--bone2);font-size:15px}
+.ph li{margin:5px 0}
+.ph .chk{margin-top:14px;font:500 11.5px/1.5 var(--mono);color:var(--mute);letter-spacing:.04em;border-top:1px dashed var(--line2);padding-top:10px}
+@media(max-width:900px){.tl{grid-template-columns:1fr 1fr;row-gap:40px}.tl:before,.tl .bar{display:none}}
+@media(max-width:560px){.tl{grid-template-columns:1fr}}
+.dates{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.dates>div{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--c1)}
+.dates b{display:block;font:800 30px/1.05 var(--disp);text-transform:uppercase;margin-top:8px}
+@media(max-width:700px){.dates{grid-template-columns:1fr}}
+.honest{margin-top:22px;border-left:2px solid var(--cu);padding:6px 0 6px 18px;color:var(--bone2);max-width:80ch;font-size:15.5px}
+
+/* investment */
+.inv{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start}
+@media(max-width:960px){.inv{grid-template-columns:1fr}}
+.tbl{border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;background:var(--c1)}
+.row{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:baseline;padding:16px 22px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .i{font:500 12px/1 var(--mono);color:var(--cu2)}
+.row b{font-weight:600}
+.row small{display:block;color:var(--mute);font-size:13.5px;margin-top:3px}
+.row .p{font:500 15px/1 var(--mono);color:var(--bone2);white-space:nowrap}
+.row.sum{background:var(--c2)}
+.row.sum .p{text-decoration:line-through;color:var(--mute)}
+.card{position:sticky;top:92px;border-radius:calc(var(--r) + 4px);padding:1px;background:var(--metal)}
+.card-in{border-radius:var(--r);background:linear-gradient(170deg,#1f1a16,#0f0e0d 60%);padding:clamp(24px,3vw,34px)}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--c3);border-radius:999px;padding:4px;margin:16px 0 22px}
+.seg button{border:0;background:none;color:var(--bone2);font:600 14px/1 var(--body);padding:12px 10px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--bone);color:var(--ink)}
+.price{font:900 clamp(64px,7vw,92px)/.9 var(--disp);letter-spacing:-.01em}
+.price sup{font-size:.38em;vertical-align:.95em;margin-right:4px;color:var(--cu2)}
+.save{display:inline-block;margin-top:10px;font:500 12px/1 var(--mono);letter-spacing:.06em;color:#160d06;background:var(--cu2);border-radius:999px;padding:7px 10px}
+.card ul{list-style:none;margin:22px 0;padding:0;font-size:15px;color:var(--bone2)}
+.card li{padding:9px 0 9px 26px;border-top:1px solid var(--line);position:relative}
+.card li:before{content:"";position:absolute;left:2px;top:15px;width:11px;height:6px;border-left:1.5px solid var(--cu2);border-bottom:1.5px solid var(--cu2);transform:rotate(-45deg)}
+.card .btn{width:100%}
+.card .fine{margin-top:14px;font-size:12.5px;color:var(--mute);text-align:center}
+.addons{margin-top:22px}
+.addons h3{font-size:24px;margin-bottom:12px}
+.ad{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 18px;border:1px solid var(--line);border-radius:14px;margin-top:8px;cursor:pointer;transition:border-color .2s,background .2s}
+.ad:hover{border-color:var(--line2)}
+.ad input{appearance:none;-webkit-appearance:none;width:20px;height:20px;border-radius:6px;border:1.5px solid var(--mute);margin:0;display:grid;place-items:center;cursor:pointer}
+.ad input:checked{background:var(--cu2);border-color:var(--cu2)}
+.ad input:checked:after{content:"";width:9px;height:5px;border-left:2px solid #160d06;border-bottom:2px solid #160d06;transform:rotate(-45deg) translate(1px,-1px)}
+.ad:has(input:checked){border-color:var(--cu);background:rgba(185,121,74,.07)}
+.ad b{font-weight:600;font-size:15px}.ad small{display:block;color:var(--mute);font-size:13px}
+.ad .p{font:500 14px/1 var(--mono);color:var(--bone2);white-space:nowrap}
+.terms{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.terms>div{border-top:1px solid var(--line2);padding-top:16px}
+.terms b{display:block;font-weight:600;margin:8px 0 6px}
+.terms p{font-size:14.5px;color:var(--bone2)}
+@media(max-width:900px){.terms{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.terms{grid-template-columns:1fr}}
+
+/* work */
+.work{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.wk{grid-column:span 4;text-decoration:none;display:block}
+.wk.w{grid-column:span 8}
+.wk figure{margin:0;border-radius:var(--r);overflow:hidden;background:var(--c2);aspect-ratio:4/5;position:relative}
+.wk.w figure{aspect-ratio:auto;height:100%}
+.wk img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.04);transition:transform 1s cubic-bezier(.2,.8,.2,1),filter .6s}
+.wk:hover img{transform:scale(1.04);filter:none}
+.wk figcaption{position:absolute;left:0;right:0;bottom:0;padding:130px 20px 18px;background:linear-gradient(rgba(10,10,9,0),rgba(10,10,9,.82) 45%,rgba(10,10,9,.97))}
+.wk .tag{font:500 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cu2)}
+.wk h3{font-size:30px;margin:8px 0 6px}
+.wk p{font-size:14px;color:var(--bone2);max-width:44ch}
+.wk .why{margin-top:10px;font-size:13px;color:var(--bone);display:flex;gap:8px}
+.wk .why:before{content:"→";color:var(--cu2)}
+@media(max-width:900px){.wk,.wk.w{grid-column:span 6}.wk.w figure{aspect-ratio:4/5}}
+@media(max-width:600px){.wk,.wk.w{grid-column:span 12}}
+.logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:26px 46px;margin-top:60px;padding-top:40px;border-top:1px solid var(--line)}
+.logos img{height:22px;width:auto;filter:brightness(0) invert(1);opacity:.55}
+
+/* need */
+.need{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.need ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.need li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;padding:16px 0;border-top:1px solid var(--line)}
+.need li:before{content:counter(n,decimal-leading-zero);font:500 12px/1.9 var(--mono);color:var(--cu2)}
+.need li b{display:block;font-weight:600}
+.need li span{color:var(--bone2);font-size:15px}
+@media(max-width:800px){.need{grid-template-columns:1fr}}
+
+/* founder */
+.who{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.who figure{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:1000/765;background:var(--c2)}
+.who img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.stats b{display:block;font:800 46px/1 var(--disp)}
+.stats span{font-size:13.5px;color:var(--mute)}
+@media(max-width:800px){.who{grid-template-columns:1fr}}
+
+/* close */
+.close{padding:clamp(100px,14vw,190px) 0;text-align:center;border-top:1px solid var(--line);background:radial-gradient(60% 70% at 50% 100%,rgba(185,121,74,.18),transparent 70%)}
+.close h2{font-size:clamp(54px,10vw,150px)}
+.close .lead{margin:26px auto 36px}
+.close .hero-cta{justify-content:center}
+.close .contact{margin-top:28px;color:var(--mute);font-size:14px}
+.close .contact a{color:var(--bone2)}
+footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+@media print{.grain,.nav,.bbbar,.bbbar-tab{display:none!important}.rv{opacity:1;transform:none}body{background:#0E0E0D;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{position:static}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brandx" href="#top">Aurakiya <i>× Beyond Branding</i></a>
+    <ul>
+      <li><a href="#brief">Brief</a></li>
+      <li><a href="#scope">Scope</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#investment">Investment</a></li>
+      <li><a href="#work">Work</a></li>
+    </ul>
+    <a class="btn btn-cu" href="#start">Approve &amp; start</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="mono rv">Proposal · Brand identity &amp; packaging · Ref BB-2612-AUR</p>
+      <h1 class="rv" style="margin-top:22px"><span>Raw</span><span>outside.</span><span class="metal">Refined</span><span>inside.</span></h1>
+      <div class="hero-meta rv">
+        <div><span class="mono">Prepared for</span><b>Daud, Founder · AURAKIYA</b></div>
+        <div><span class="mono">Market</span><b>United States · DTC + Amazon</b></div>
+        <div><span class="mono">Delivery</span><b>14 days · 10-day express</b></div>
+        <div><span class="mono">Issued</span><b>11 Dec 2026 · valid 7 days</b></div>
+      </div>
+      <div class="hero-cta rv">
+        <a class="btn btn-cu" href="#investment">See the investment</a>
+        <a class="btn btn-gh" href="#work">Relevant work</a>
+      </div>
+    </div>
+    <div class="bottles rv" aria-hidden="true">
+      <span class="cap mono">Packaging system · 3 SKUs<br>illustrative only</span>
+      <!-- three bottles drawn in code: matte black, copper band. Illustrative of the system, not a design. -->
+      <svg viewBox="0 0 120 330"><defs><linearGradient id="bk" x1="0" x2="1"><stop offset="0" stop-color="#0b0b0a"/><stop offset=".3" stop-color="#2b2a27"/><stop offset=".55" stop-color="#151513"/><stop offset="1" stop-color="#050505"/></linearGradient><linearGradient id="cuG" x1="0" x2="1"><stop offset="0" stop-color="#6E4327"/><stop offset=".4" stop-color="#D9A276"/><stop offset=".55" stop-color="#F1D2B4"/><stop offset="1" stop-color="#6E4327"/></linearGradient></defs>
+        <rect x="44" y="0" width="32" height="44" rx="3" fill="url(#cuG)"/><rect x="40" y="44" width="40" height="10" fill="#0b0b0a"/>
+        <rect x="8" y="54" width="104" height="276" rx="16" fill="url(#bk)"/><rect x="8" y="232" width="104" height="2" fill="url(#cuG)" opacity=".8"/>
+        <text x="60" y="150" text-anchor="middle" font-family="Big Shoulders Display,Arial Narrow,sans-serif" font-weight="800" font-size="15" letter-spacing="3" fill="#ECE7DE">AURAKIYA</text>
+        <text x="60" y="168" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="6.5" letter-spacing="2" fill="#8C887F">SKU · 01</text></svg>
+      <svg viewBox="0 0 120 330"><rect x="38" y="0" width="44" height="50" rx="4" fill="url(#cuG)"/><rect x="34" y="50" width="52" height="8" fill="#0b0b0a"/>
+        <rect x="4" y="58" width="112" height="272" rx="10" fill="url(#bk)"/><rect x="4" y="236" width="112" height="2" fill="url(#cuG)" opacity=".8"/>
+        <text x="60" y="152" text-anchor="middle" font-family="Big Shoulders Display,Arial Narrow,sans-serif" font-weight="800" font-size="17" letter-spacing="3" fill="#ECE7DE">AURAKIYA</text>
+        <text x="60" y="171" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="6.5" letter-spacing="2" fill="#8C887F">SKU · 02</text></svg>
+      <svg viewBox="0 0 120 330"><rect x="50" y="0" width="20" height="36" rx="2" fill="url(#cuG)"/><rect x="42" y="36" width="36" height="14" rx="2" fill="url(#cuG)"/>
+        <path d="M20 50h80l8 22v242a16 16 0 0 1-16 16H28a16 16 0 0 1-16-16V72z" fill="url(#bk)"/><rect x="12" y="236" width="96" height="2" fill="url(#cuG)" opacity=".8"/>
+        <text x="60" y="152" text-anchor="middle" font-family="Big Shoulders Display,Arial Narrow,sans-serif" font-weight="800" font-size="15" letter-spacing="3" fill="#ECE7DE">AURAKIYA</text>
+        <text x="60" y="170" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="6.5" letter-spacing="2" fill="#8C887F">SKU · 03</text></svg>
+      <span class="floor"></span>
+    </div>
+  </div>
+</section>
+
+<!-- BRIEF -->
+<section class="sec" id="brief">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">01 · Our read</p>
+      <div>
+        <h2 class="rv">The brief is a <span class="metal">tension.</span><br>We'll hold it, not soften it.</h2>
+        <p class="lead rv">Your name, audience, positioning and visual direction are set, so we won't reopen strategy. Our job is to take the references you've shared and turn them into a system that can compete on a US shelf, on a Shopify hero and as a 200-pixel Amazon thumbnail.</p>
+      </div>
+    </div>
+    <div class="tension rv">
+      <div class="raw"><p class="mono">Rugged masculinity</p><h3>Raw</h3>
+        <ul><li>Industrial texture: concrete, cast metal, brushed steel</li><li>Condensed, load-bearing type</li><li>Matte, tactile, weighty surfaces</li><li>A monogram that could be stamped into metal</li></ul></div>
+      <div class="x">×</div>
+      <div class="ref"><p class="mono">Premium skincare</p><h3 class="metal">Refined</h3>
+        <ul><li>Restraint: one accent, generous space</li><li>Precise hierarchy and clinical-grade legibility</li><li>Finishes that reward touch: foil, deboss, soft-touch</li><li>A price signal above the mass men's aisle</li></ul></div>
+    </div>
+    <div class="princ">
+      <div class="rv"><p class="mono cu">Principle 01</p><h3>Texture with a job</h3><p>Industrial textures become one signature system, used on cartons, inserts and digital backgrounds rather than scattered decoration.</p></div>
+      <div class="rv"><p class="mono cu">Principle 02</p><h3>The thumbnail test</h3><p>Every pack is checked at Amazon search-result size. If the brand and product type don't read at 200&nbsp;px, the design isn't finished.</p></div>
+      <div class="rv"><p class="mono cu">Principle 03</p><h3>Built to extend</h3><p>A bottle grid, naming lockup and color logic that make SKU 4, 5 and 12 a production task, not a redesign.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCOPE -->
+<section class="sec" id="scope">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">02 · Scope</p>
+      <div>
+        <h2 class="rv">Everything you listed.<br><span class="metal">One studio.</span></h2>
+        <p class="lead rv">Eight deliverables, designed as one continuous system so the monogram on the cap, the texture on the carton and the hero on Shopify all come from the same hand.</p>
+      </div>
+    </div>
+    <div class="scope">
+      <article class="rv"><span class="n">01</span><h3>Logo &amp; monogram</h3><p>Refinement of your existing mark: geometry, optical balance, spacing and a monogram built for embossing, caps and small-size use.</p><ul><li>Primary</li><li>Monogram</li><li>Lockups</li><li>Light / dark</li></ul></article>
+      <article class="rv"><span class="n">02</span><h3>Visual identity</h3><p>The core system: color palette with print and screen values, typography pairing and hierarchy, layout grid and tone of imagery.</p><ul><li>Palette CMYK · Pantone · HEX</li><li>Type system</li><li>Grid</li></ul></article>
+      <article class="rv"><span class="n">03</span><h3>Signature textures</h3><p>A set of ownable industrial textures and graphic elements, such as patterns, rules and badges, prepared for both print and digital use.</p><ul><li>Texture library</li><li>Graphic devices</li><li>Iconography</li></ul></article>
+      <article class="rv"><span class="n">04</span><h3>Bottle system · 3 SKUs</h3><p>Label and decoration design for three bottles as one family: SKU differentiation, front and back panels, and finish specification.</p><ul><li>3 labels</li><li>Finish spec</li><li>SKU color logic</li></ul></article>
+      <article class="rv"><span class="n">05</span><h3>Cartons &amp; bundle</h3><p>Outer cartons for each SKU, plus a bundle or gift box for the full regimen, designed for the unboxing moment.</p><ul><li>3 cartons</li><li>1 bundle box</li><li>Insert</li></ul></article>
+      <article class="rv"><span class="n">06</span><h3>Print-ready artwork</h3><p>Final artwork on your manufacturer's dielines: bleeds, varnish and foil layers, barcodes and the US label copy you supply, set out with care.</p><ul><li>Press PDFs</li><li>Separations</li><li>Printer handoff</li></ul></article>
+      <article class="rv"><span class="n">07</span><h3>3D product renders</h3><p>12 photoreal renders: hero shots, the full lineup, bundle and texture close-ups, ready for launch, ads and listings.</p><ul><li>12 renders</li><li>4K</li><li>White + styled</li></ul></article>
+      <article class="rv"><span class="n">08</span><h3>Guidelines + digital direction</h3><p>A brand guideline PDF, plus visual direction for Shopify (hero, collections, PDP) and Amazon (main image, listing templates, A+ style).</p><ul><li>Guidelines PDF</li><li>Shopify direction</li><li>Amazon templates</li></ul></article>
+    </div>
+    <p class="notinc rv"><b>Not included:</b><span>Naming and strategy (already set)</span><span>Printing and production costs</span><span>Product photography</span><span>Regulatory label copy (supplied by you, typeset by us)</span><span>Shopify development (add-on below)</span></p>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="sec" id="timeline">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">03 · Timeline</p>
+      <div>
+        <h2 class="rv">14 days.<br><span class="metal">Four checkpoints.</span></h2>
+        <p class="lead rv">Each phase ends with a short review. Your sign-off moves us to the next phase, so nothing is rebuilt late.</p>
+      </div>
+    </div>
+    <div class="tl" id="tl">
+      <span class="bar"></span>
+      <div class="ph rv"><span class="d">Days 1–3</span><h3>Identity core</h3><ul><li>Logo and monogram refinement</li><li>Palette and typography</li><li>First texture studies</li></ul><p class="chk">Checkpoint · identity sign-off</p></div>
+      <div class="ph rv"><span class="d">Days 4–7</span><h3>Packaging system</h3><ul><li>Bottle labels × 3</li><li>Cartons and bundle box</li><li>Finish specification</li></ul><p class="chk">Checkpoint · packaging sign-off</p></div>
+      <div class="ph rv"><span class="d">Days 8–11</span><h3>Renders + digital</h3><ul><li>12 photoreal 3D renders</li><li>Shopify visual direction</li><li>Amazon listing templates</li></ul><p class="chk">Checkpoint · render approval</p></div>
+      <div class="ph rv"><span class="d">Days 12–14</span><h3>Production + handover</h3><ul><li>Print-ready artwork on dielines</li><li>Brand guidelines PDF</li><li>Final files and source</li></ul><p class="chk">Delivery · full handover</p></div>
+    </div>
+    <div class="dates">
+      <div class="rv"><span class="mono">Earliest kick-off</span><b>Mon 14 Dec</b></div>
+      <div class="rv"><span class="mono">Standard delivery</span><b>Mon 28 Dec</b></div>
+      <div class="rv"><span class="mono">Express delivery</span><b>Thu 24 Dec</b></div>
+    </div>
+    <p class="honest rv">On 7 days: the design work can be completed in 7 days. Print-ready files depend on your manufacturer's dielines, so the final artwork lands within 2 working days of receiving them. We'd rather tell you that now than miss a date your printer is waiting on.</p>
+  </div>
+</section>
+
+<!-- INVESTMENT -->
+<section class="sec" id="investment">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">04 · Investment</p>
+      <div>
+        <h2 class="rv">One fixed price.<br><span class="metal">All-inclusive.</span></h2>
+        <p class="lead rv">Priced as a launch bundle. Bought separately, these deliverables come to $9,000 at our standard rates. Prices in USD, no hidden extras.</p>
+      </div>
+    </div>
+    <div class="inv">
+      <div>
+        <div class="tbl rv">
+          <div class="row"><span class="i">01</span><div><b>Logo &amp; monogram refinement</b><small>Primary, monogram, lockups, light and dark</small></div><span class="p">$1,100</span></div>
+          <div class="row"><span class="i">02</span><div><b>Visual identity system</b><small>Palette, typography, grid</small></div><span class="p">$1,300</span></div>
+          <div class="row"><span class="i">03</span><div><b>Bottle packaging · 3 SKUs</b><small>Labels, SKU logic, finish spec, textures applied</small></div><span class="p">$1,800</span></div>
+          <div class="row"><span class="i">04</span><div><b>Outer cartons + bundle box</b><small>3 cartons, 1 bundle, insert</small></div><span class="p">$1,100</span></div>
+          <div class="row"><span class="i">05</span><div><b>Print-ready artwork</b><small>On dielines, with finish layers and press handoff</small></div><span class="p">$600</span></div>
+          <div class="row"><span class="i">06</span><div><b>3D product renders × 12</b><small>4K, white background and styled</small></div><span class="p">$1,400</span></div>
+          <div class="row"><span class="i">07</span><div><b>Brand guidelines</b><small>Usage, packaging rules, digital rules</small></div><span class="p">$700</span></div>
+          <div class="row"><span class="i">08</span><div><b>Shopify &amp; Amazon visual direction</b><small>Storefront look, PDP, listing and A+ templates</small></div><span class="p">$1,000</span></div>
+          <div class="row sum"><span class="i">Σ</span><div><b>Bought separately</b></div><span class="p">$9,000</span></div>
+        </div>
+
+        <div class="addons rv">
+          <h3>Optional add-ons</h3>
+          <p class="mono" style="margin-bottom:6px">Tick to add to your total</p>
+          <label class="ad"><input type="checkbox" data-v="1200"><div><b>Amazon listing image set</b><small>7 production-ready images per SKU, 21 in total</small></div><span class="p">+$1,200</span></label>
+          <label class="ad"><input type="checkbox" data-v="700"><div><b>Amazon A+ premium content</b><small>Full A+ module design for the brand</small></div><span class="p">+$700</span></label>
+          <label class="ad"><input type="checkbox" data-v="1200"><div><b>Launch film · 15–20s</b><small>3D motion piece by our studio, Beyond Motion, for social and ads</small></div><span class="p">+$1,200</span></label>
+          <label class="ad"><input type="checkbox" data-v="2400"><div><b>Shopify store build</b><small>Theme set up and customized to the direction, from $2,400</small></div><span class="p">+$2,400</span></label>
+          <label class="ad"><input type="checkbox" data-v="650"><div><b>Additional SKU</b><small>Bottle and carton in the system, per SKU</small></div><span class="p">+$650</span></label>
+        </div>
+      </div>
+
+      <aside class="card rv" aria-live="polite">
+        <div class="card-in">
+          <p class="mono">AURAKIYA launch bundle</p>
+          <div class="seg" role="group" aria-label="Delivery speed">
+            <button type="button" data-mode="std" aria-pressed="true">Standard · 14 days</button>
+            <button type="button" data-mode="exp" aria-pressed="false">Express · 10 days</button>
+          </div>
+          <div class="price"><sup>$</sup><span id="tot">6,900</span></div>
+          <span class="save" id="save">You save $2,100</span>
+          <ul>
+            <li>All 8 deliverables above</li>
+            <li>2 revision rounds at every checkpoint</li>
+            <li>Full ownership of all final files and sources</li>
+            <li>Dedicated lead: Ayush, studio founder</li>
+            <li id="mline">Delivery by Mon 28 Dec</li>
+          </ul>
+          <a class="btn btn-cu" id="approve" href="#start">Approve &amp; start</a>
+          <p class="fine">50% to begin · 50% on final handover</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="terms">
+      <div class="rv"><span class="mono cu">Payment</span><b>50 / 50</b><p>50% advance to reserve the slot, 50% before final source files are released. Wire, Wise or card.</p></div>
+      <div class="rv"><span class="mono cu">Revisions</span><b>2 rounds per checkpoint</b><p>Extra rounds or changes in direction after sign-off are quoted before any work begins.</p></div>
+      <div class="rv"><span class="mono cu">Ownership</span><b>Yours, outright</b><p>Full rights to all final artwork on final payment. Editable AI, PDF, PNG and render files.</p></div>
+      <div class="rv"><span class="mono cu">Validity</span><b>Until 18 Dec 2026</b><p>The quote and the 14 December slot are held for 7 days from issue.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">05 · Relevant work</p>
+      <div>
+        <h2 class="rv">Premium products.<br><span class="metal">Menswear. Marketplaces.</span></h2>
+        <p class="lead rv">Selected from our packaging, product and identity work, with the reason each piece matters for AURAKIYA.</p>
+      </div>
+    </div>
+    <div class="work">
+      <a class="wk w rv" href="/work/overcmr.html" target="_blank" rel="noopener"><figure><img src="/assets/overcmr-magnetar-concepts.webp" alt="Overcmr Magnetar flagship paddle face concepts" loading="lazy"><figcaption><span class="tag">Product graphics · Fitness gear</span><h3>Overcmr</h3><p>A paddle range with three near-silent flagship faces: Raw, Signal and Forged.</p><p class="why">Raw, industrial and masculine for a brand selling on Amazon</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/indian-kawfee-co.html" target="_blank" rel="noopener"><figure><img src="/assets/indian-kawfee-jar.webp" alt="Indian Kawfee Co. packaging" loading="lazy"><figcaption><span class="tag">Identity · Packaging</span><h3>Indian Kawfee Co.</h3><p>Packaging people want to pick up.</p><p class="why">Identity carried onto a container</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/manek.html" target="_blank" rel="noopener"><figure><img src="/assets/manek-brochure-bag.webp" alt="Manek premium shirting packaging and brochure" loading="lazy"><figcaption><span class="tag">Luxury menswear</span><h3>Manek</h3><p>Packaging and collateral for premium shirting.</p><p class="why">Premium, for men</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/gowardhan-ghee.html" target="_blank" rel="noopener"><figure><img src="/assets/gowardhan-ghee-amazon.webp" alt="Gowardhan Ghee Amazon listing images" loading="lazy"><figcaption><span class="tag">Amazon listing design</span><h3>Gowardhan Ghee</h3><p>Listing images that answer buyer questions in order.</p><p class="why">Your Amazon channel</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/valdaria.html" target="_blank" rel="noopener"><figure><img src="/assets/valdaria-exhibition-booth.webp" alt="Valdaria luxury suiting brand at exhibition" loading="lazy"><figcaption><span class="tag">Luxury menswear identity</span><h3>Valdaria</h3><p>A new suiting brand that read as established from day one.</p><p class="why">New brand, premium price</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/marriott-indore.html" target="_blank" rel="noopener"><figure><img src="/assets/marriott-indore-hamper.webp" alt="Marriott Indore festive hamper packaging" loading="lazy"><figcaption><span class="tag">Premium packaging</span><h3>Marriott Indore</h3><p>Hampers and takeaway packaging carrying a luxury brand home.</p><p class="why">Bundle and unboxing</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/aiolec.html" target="_blank" rel="noopener"><figure><img src="/assets/aiolec-1.webp" alt="Aiolec product launch with 3D display models" loading="lazy"><figcaption><span class="tag">3D · Product launch</span><h3>Aiolec</h3><p>Interactive 3D product models and a twelve-post launch.</p><p class="why">3D renders and launch content</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/tara-and-tot.html" target="_blank" rel="noopener"><figure><img src="/assets/tara-and-tot-identity-1.webp" alt="Tara and tot brand identity system" loading="lazy"><figcaption><span class="tag">Identity · Guidelines</span><h3>Tara &amp; tot</h3><p>A mark rebuilt as a precise vector, with a full system, patterns, guidelines, bags and tags.</p><p class="why">Refinement of an existing mark into a full guideline system</p></figcaption></figure></a>
+    </div>
+    <div class="logos rv" aria-label="Selected clients">
+      <img src="/assets/client-marriott.svg" alt="Marriott"><img src="/assets/client-radisson.svg" alt="Radisson"><img src="/assets/client-dubai-media-office.svg" alt="Government of Dubai Media Office"><img src="/assets/client-esperti.svg" alt="ESPERTI"><img src="/assets/client-soul-av.svg" alt="Soul AV"><img src="/assets/client-aiolec.svg" alt="Aiolec"><img src="/assets/client-wazirx.svg" alt="WazirX">
+    </div>
+    <p style="text-align:center;margin-top:30px" class="rv"><a class="btn btn-gh" href="/portfolio.html" target="_blank" rel="noopener">Full portfolio</a></p>
+  </div>
+</section>
+
+<!-- NEED -->
+<section class="sec" id="need">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">06 · To start</p>
+      <div>
+        <h2 class="rv">What we need<br><span class="metal">from you.</span></h2>
+        <p class="lead rv">Send what you have on day one. Items 4 and 5 can follow by day 8 without slowing the timeline.</p>
+      </div>
+    </div>
+    <div class="need">
+      <ol class="rv">
+        <li><div><b>Logo and references</b><span>Original logo files (AI, SVG or PDF) and the packaging references you've already shared.</span></div></li>
+        <li><div><b>Product lineup</b><span>Product names, type and volume for each of the 3 SKUs, and what goes in the bundle.</span></div></li>
+        <li><div><b>Bottle choice</b><span>The stock bottle, pump and cap models, or links to them, if they're already selected.</span></div></li>
+      </ol>
+      <ol class="rv" style="counter-reset:n 3">
+        <li><div><b>Manufacturer dielines</b><span>Label and carton dielines plus print specs: material, print method and finishes available.</span></div></li>
+        <li><div><b>US label copy</b><span>Ingredient lists (INCI), net contents, directions, warnings, barcodes and your US business address.</span></div></li>
+        <li><div><b>One decision-maker</b><span>One person who signs off each checkpoint. That alone keeps 14 days on track.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section class="sec">
+  <div class="wrap who">
+    <figure class="rv"><img src="/assets/founder-ayush-hi-1000.webp" alt="Ayush, founder of Beyond Branding" loading="lazy"></figure>
+    <div>
+      <p class="mono rv">07 · Who you'd work with</p>
+      <h2 class="rv" style="margin-top:20px;font-size:clamp(44px,6vw,84px)">Ayush,<br><span class="metal">your lead.</span></h2>
+      <p class="lead rv" style="margin-top:22px">You'd work directly with me from kick-off to handover. Identity, packaging, 3D and digital stay in one studio, with launch films from our motion studio, Beyond Motion. One point of contact and one system.</p>
+      <div class="stats">
+        <div class="rv"><b class="metal">8</b><span>disciplines in scope, one team</span></div>
+        <div class="rv"><b class="metal">14</b><span>days to a launch-ready brand</span></div>
+        <div class="rv"><b class="metal">3</b><span>studios: London · Dubai · Mumbai</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="close" id="start">
+  <div class="wrap">
+    <p class="mono rv">08 · Next step</p>
+    <h2 class="rv" style="margin-top:20px">Let's build<br><span class="metal">AURAKIYA.</span></h2>
+    <p class="lead rv">Reply to approve and we'll send the invoice for the 50% advance. Kick-off can be Monday 14 December, with a 30-minute call to walk through your references together.</p>
+    <div class="hero-cta rv">
+      <a class="btn btn-cu" id="wa" href="https://wa.me/19108301588" target="_blank" rel="noopener">Approve on WhatsApp</a>
+      <a class="btn btn-gh" id="em" href="mailto:ayush@thebeyondbranding.com">Reply by email</a>
+    </div>
+    <p class="contact rv"><a href="mailto:ayush@thebeyondbranding.com">ayush@thebeyondbranding.com</a> · <a href="https://wa.me/19108301588">+1 (910) 830-1588</a> · <a href="https://thebeyondbranding.com">thebeyondbranding.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Beyond Branding · London · Dubai · Mumbai</span><span>Confidential proposal for AURAKIYA · Ref BB-2612-AUR</span></div></footer>
+
+<script src="/assets/js/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  try{ if(window.Lenis && !reduce){ var l=new Lenis({lerp:.09,smoothWheel:true}); (function r(t){l.raf(t);requestAnimationFrame(r)})(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length>1){var el=document.querySelector(id);if(el){e.preventDefault();l.scrollTo(el,{offset:-70});}}})}); } }catch(e){}
+
+  var nav=document.getElementById('nav');
+  addEventListener('scroll',function(){nav.classList.toggle('s',scrollY>30)},{passive:true});
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=((i%4)*70)+'ms';io.observe(el)});
+  io.observe(document.getElementById('tl'));
+
+  // price calculator
+  var mode='std', base={std:6900,exp:8100};
+  var tot=document.getElementById('tot'), save=document.getElementById('save'), ml=document.getElementById('mline');
+  var boxes=[].slice.call(document.querySelectorAll('.ad input'));
+  function fmt(n){return n.toLocaleString('en-US')}
+  function update(){
+    var add=boxes.reduce(function(s,b){return s+(b.checked?+b.dataset.v:0)},0);
+    var t=base[mode]+add; tot.textContent=fmt(t);
+    save.textContent = mode==='std' ? 'You save $2,100' : 'Express · +$1,200 priority';
+    ml.textContent = mode==='std' ? 'Delivery by Mon 28 Dec' : 'Delivery by Thu 24 Dec';
+    var picks=boxes.filter(function(b){return b.checked}).map(function(b){return b.closest('.ad').querySelector('b').textContent});
+    var msg='Hi Ayush, Daud here from AURAKIYA. I would like to approve the launch bundle ('+(mode==='std'?'Standard, 14 days':'Express, 10 days')+')'+(picks.length?' with: '+picks.join(', '):'')+'. Total $'+fmt(t)+'.';
+    document.getElementById('wa').href='https://wa.me/19108301588?text='+encodeURIComponent(msg);
+    document.getElementById('em').href='mailto:ayush@thebeyondbranding.com?subject='+encodeURIComponent('AURAKIYA: proposal approved')+'&body='+encodeURIComponent(msg);
+  }
+  document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});update()})});
+  boxes.forEach(function(b){b.addEventListener('change',update)});
+  update();
+})();
+</script>
+<script src="/pitch/bar.js" defer data-client="AURAKIYA" data-offer="Launch-ready brand &amp; packaging in 14 days" data-note="Proposal for AURAKIYA · Ayush, Beyond Branding" data-sector="mens-skincare" data-logos="marriott,radisson,dubai-media-office,esperti,soul-av,aiolec,wazirx,wemasy"></script>
+</body>
+</html>
