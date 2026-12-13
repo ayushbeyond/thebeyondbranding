@@ -32,11 +32,11 @@
 <div class="note">Concept mockup. Three sections: Train, Play, Recover. Priority: pickleball set, padel racket, gym gloves, knee support with gel. Section pages show the banner and product grid for now. Product grid uses the live listing images.</div>
 </div>
 <script>
-const P=[["pb-kit","Fibreglass Pickleball Set"],["sf-overhead","Starforge X Pro Padel Racket"],["gloves-pair","OVERCMR Gym Gloves"],["knee-gel-black-pair","Knee Support with Patella Gel"],["knee-red-pair","OVERCMR Knee Support"],["elbow-red-arm","OVERCMR Elbow Support"],["wraps-product","OVERCMR Wrist Wraps"],["power-bands","OVERCMR Power Bands"],["mini-loops","OVERCMR Mini Loop Bands"],["yoga-mat-purple-main","OVERCMR Yoga Mat"]];
+const P=[["pb-kit","Fibreglass Pickleball Set"],["sf-overhead","Starforge X Pro Padel Racket"],["gloves-pair","OVERCMR Gym Gloves"],["knee-gel-black-pair","Knee Support with Patella Gel · Black"],["knee-gel-grey-pair","Knee Support with Patella Gel · Grey"],["knee-red-pair","OVERCMR Knee Support"],["elbow-red-arm","OVERCMR Elbow Support"],["wraps-product","OVERCMR Wrist Wraps"],["power-bands","OVERCMR Power Bands"],["mini-loops","OVERCMR Mini Loop Bands"],["yoga-mat-purple-main","OVERCMR Yoga Mat"]];
 const h=P.map(([f,n])=>`<div class="pcard"><img src="img/pc-${f}.jpg"><p>${n}</p><span>View product</span></div>`).join('');
 grid.innerHTML=h;
 const card=i=>{const[f,n]=P[i];return `<div class="pcard"><img src="img/pc-${f}.jpg"><p>${n}</p><span>View product</span></div>`};
-const SEC={train:[2,6,7,8],play:[0,1],rec:[3,4,5]};
+const SEC={train:[2,7,8,9],play:[0,1],rec:[3,4,5,6]};
 for(const k in SEC)document.getElementById('g-'+k).innerHTML=SEC[k].map(card).join('');
 document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelectorAll('.nav a,.page').forEach(e=>e.classList.remove('on'));a.classList.add('on');document.getElementById('p-'+a.dataset.p).classList.add('on');scrollTo(0,0)});
 function setv(m){document.body.classList.toggle('ph',m);bd.classList.toggle('on',!m);bm.classList.toggle('on',m);document.querySelectorAll('img[data-d]').forEach(i=>i.src=m?i.dataset.m:i.dataset.d)}
