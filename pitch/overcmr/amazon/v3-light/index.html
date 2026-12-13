@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>OVERCMR · Amazon Brand Store · Homepage concept</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Montserrat,"Helvetica Neue",Arial,sans-serif;background:#fff;color:#0f1111}
+.top{background:#232f3e;color:#fff;font-size:13px;padding:10px 20px;display:flex;gap:18px;align-items:center}.top b{font-size:18px}.top span{opacity:.7}
+.wrap{max-width:1500px;margin:0 auto}.vb{background:none;border:1px solid #666;color:#fff;padding:4px 12px;border-radius:14px;font-size:12px;cursor:pointer;margin-left:6px}.vb.on{background:#fff;color:#000}body.ph{background:#ddd}body.ph .wrap{max-width:390px;box-shadow:0 0 0 10px #111,0 20px 60px rgba(0,0,0,.3);border-radius:28px;overflow:hidden;background:#fff;margin:24px auto}body.ph .pgrid{grid-template-columns:repeat(2,1fr)}body.ph .split,body.ph .two{grid-template-columns:1fr}body.ph .nav a{padding:12px 12px;font-size:13px}
+.hero{background:#161414}.hero img{display:block;width:100%}
+.brand{display:flex;align-items:center;gap:18px;padding:10px 20px;border-bottom:1px solid #ddd}.brand img{height:30px}
+.fl{margin-left:auto;border:1px solid #888;border-radius:20px;padding:5px 16px;font-size:13px;color:#333}
+.nav{display:flex;gap:6px;padding:0 14px;border-bottom:1px solid #ddd;overflow:auto;background:#fff}
+.nav a{padding:14px 16px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;color:#333;border-bottom:3px solid transparent}
+.nav a.on{border-color:#D2232A;color:#000}.nav a:hover{background:#f4f4f4}
+.page{display:none}.page.on{display:block}
+.sec{margin:0}.sec img{display:block;width:100%}
+.split img,.two img{display:block;width:100%;height:100%;object-fit:cover}.split>div{min-width:0}.split{display:grid;grid-template-columns:1fr 1fr}.split .stk{display:grid;grid-template-rows:1fr 1fr}
+.two{display:grid;grid-template-columns:1fr 1fr}
+.shop{position:relative}.dot{position:absolute;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.92);color:#161414;font-style:normal;font-weight:700;display:grid;place-items:center;box-shadow:0 0 0 6px rgba(255,255,255,.3);font-size:18px}
+.pgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:30px 20px}.pcard{border:1px solid #e3e3e3;padding:12px;text-align:center}.pcard img{width:100%;aspect-ratio:1;object-fit:contain}.pcard p{font-size:13px;margin:8px 0 4px;font-weight:600}.pcard span{font-size:12px;color:#007185}
+.h2{padding:34px 20px 8px;font-size:22px;font-weight:800;letter-spacing:-.02em}
+.note{background:#f5f2ee;padding:12px 20px;font-size:12px;color:#555}
+@media(max-width:800px){.pgrid{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<div class="top"><b>amazon</b><span>Brand Store preview · OVERCMR · concept mockup (not live)</span><span style="margin-left:auto"><button id="bd" class="vb on">Desktop</button><button id="bm" class="vb">Phone</button></span></div>
+<div class="wrap">
+<div class="hero"><img id="hero" data-d="store/S02.jpg" data-m="store/S02m.jpg" src="store/S02.jpg" alt="OVERCMR Train. Play. Recover."></div>
+<div class="brand"><img src="img/logo-black.svg" alt="OVERCMR"><span class="fl">Follow</span></div>
+<nav class="nav"><a data-p="home" class="on">Home</a><a data-p="train">Train</a><a data-p="play">Play</a><a data-p="rec">Recover</a></nav>
+<section class="page on" id="p-home"><div class="sec"><img src="store/VT.png"></div><div class="sec"><img src="store/VP.png"></div><div class="sec"><img src="store/VR.png"></div><div class="h2">Shop all</div><div class="pgrid" id="grid"></div></section>
+<section class="page" id="p-train"><div class="sec"><img data-d="store/T01.jpg" data-m="store/T01m.jpg" src="store/T01.jpg"></div><div class="pgrid" id="g-train"></div></section>
+<section class="page" id="p-play"><div class="sec"><img data-d="store/P01.jpg" data-m="store/P01m.jpg" src="store/P01.jpg"></div><div class="pgrid" id="g-play"></div></section>
+<section class="page" id="p-rec"><div class="sec"><img data-d="store/R01.jpg" data-m="store/R01m.jpg" src="store/R01.jpg"></div><div class="pgrid" id="g-rec"></div></section>
+<div class="note">Concept mockup v3 light (liquid glass). Home: banner, one hero per section with the key product, then the product grid. Section pages: banner and product grid. Product grid uses the live listing images.</div>
+</div>
+<script>
+const P=[["pb-kit","Fibreglass Pickleball Set"],["sf-overhead","Starforge X Pro Padel Racket"],["gloves-pair","OVERCMR Gym Gloves"],["knee-gel-black-pair","Knee Support with Patella Gel"],["knee-red-pair","OVERCMR Knee Support"],["elbow-red-arm","OVERCMR Elbow Support"],["wraps-product","OVERCMR Wrist Wraps"],["power-bands","OVERCMR Power Bands"],["mini-loops","OVERCMR Mini Loop Bands"],["yoga-mat-purple-main","OVERCMR Yoga Mat"]];
+const h=P.map(([f,n])=>`<div class="pcard"><img src="img/pc-${f}.jpg"><p>${n}</p><span>View product</span></div>`).join('');
+grid.innerHTML=h;
+const card=i=>{const[f,n]=P[i];return `<div class="pcard"><img src="img/pc-${f}.jpg"><p>${n}</p><span>View product</span></div>`};
+const SEC={train:[2,6,7,8],play:[0,1],rec:[3,4,5]};
+for(const k in SEC)document.getElementById('g-'+k).innerHTML=SEC[k].map(card).join('');
+document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelectorAll('.nav a,.page').forEach(e=>e.classList.remove('on'));a.classList.add('on');document.getElementById('p-'+a.dataset.p).classList.add('on');scrollTo(0,0)});
+function setv(m){document.body.classList.toggle('ph',m);bd.classList.toggle('on',!m);bm.classList.toggle('on',m);document.querySelectorAll('img[data-d]').forEach(i=>i.src=m?i.dataset.m:i.dataset.d)}
+bd.onclick=()=>setv(false);bm.onclick=()=>setv(true);</script></body></html>
