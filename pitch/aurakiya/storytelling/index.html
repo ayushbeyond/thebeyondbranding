@@ -1,0 +1,387 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>AURAKIYA · The storytelling plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&family=Inter:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--ob:#141311;--ob2:#1C1A17;--ob3:#25221E;--bone:#E6D8C0;--dune:#D9CAB0;--cu:#B56129;--cu2:#C46D32;--burnt:#8E4A1E;--stone:#8C8276;--soft:#BDB2A3;--line:#302B26}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--ob);color:var(--bone);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}.M{font-family:Montserrat,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eb{font:600 12px Montserrat;letter-spacing:.32em;text-transform:uppercase;color:var(--cu2)}
+sup.c a{display:inline-grid;place-items:center;min-width:17px;height:17px;padding:0 4px;margin-left:3px;border-radius:9px;border:1px solid rgba(196,109,50,.55);color:var(--cu2);font:600 10px Inter;text-decoration:none;vertical-align:4px}
+sup.c a:hover{background:var(--cu2);color:var(--ob)}
+.top{position:fixed;inset:0 0 auto;z-index:50;background:rgba(20,19,17,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:58px}.top img{height:15px}.top .t{color:var(--stone);font-size:13px}
+.top nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.top nav a{font-size:13px;color:var(--soft);text-decoration:none;padding:6px 10px;border-radius:20px;white-space:nowrap}.top nav a.on,.top nav a:hover{background:var(--ob3);color:var(--bone)}
+.bar{position:absolute;left:0;bottom:-1px;height:2px;background:var(--cu2);width:0}
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;padding:110px 0 70px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% -10%;height:80%;background:radial-gradient(closest-side,rgba(181,97,41,.35),transparent);pointer-events:none}
+.hero h1{font:800 clamp(44px,8vw,104px)/.98 Montserrat;letter-spacing:-.02em;margin:22px 0 24px}.hero h1 em{font-style:normal;color:var(--cu2)}
+.hero .lede{max-width:640px;color:var(--soft);font-size:clamp(17px,1.7vw,20px)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:56px}
+.kpis div{background:var(--ob2);padding:22px}.kpis b{display:block;font:800 clamp(28px,4vw,44px) Montserrat;color:var(--bone)}.kpis span{font-size:13px;color:var(--stone)}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.toc a{text-decoration:none;font-size:14px;border:1px solid var(--line);padding:9px 16px;border-radius:30px;color:var(--soft)}.toc a:hover{border-color:var(--cu2);color:var(--bone)}
+/* chapters */
+.ch{padding:110px 0;border-top:1px solid var(--line)}.ch.bone{background:var(--bone);color:#1b1916}.ch.bone .eb{color:var(--burnt)}.ch.bone sup.c a{color:var(--burnt);border-color:rgba(142,74,30,.5)}
+.ch h2{font:800 clamp(32px,5vw,62px)/1.02 Montserrat;letter-spacing:-.015em;margin:16px 0 18px;max-width:920px}
+.ch .intro{max-width:700px;color:var(--soft);font-size:18px}.bone .intro{color:#5A524B}
+.ans{display:inline-flex;gap:10px;align-items:center;margin-top:22px;background:var(--cu);color:#fff;font:700 14px Montserrat;padding:10px 18px;border-radius:30px}
+.g{display:grid;gap:18px;margin-top:44px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g21{grid-template-columns:1.35fr 1fr}
+.tile{background:var(--ob2);border:1px solid var(--line);border-radius:22px;padding:28px;position:relative;overflow:hidden}
+.bone .tile{background:#F3EBDD;border-color:rgba(20,19,17,.08)}
+.tile h3{font:700 19px/1.3 Montserrat;margin-bottom:6px}.tile .sub{font-size:14px;color:var(--stone)}.bone .tile .sub{color:#7A7065}
+.big{font:800 clamp(52px,7vw,92px)/1 Montserrat;color:var(--cu2);letter-spacing:-.02em}.bone .big{color:var(--cu)}
+.big small{font-size:.45em}
+.so{margin-top:auto;padding-top:16px;font-size:14px;color:var(--soft)}.bone .so{color:#5A524B}
+.take{margin-top:34px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;border-left:3px solid var(--cu2);padding:6px 0 6px 22px;max-width:900px}
+.take>b{font:700 12px Montserrat;letter-spacing:.24em;text-transform:uppercase;color:var(--cu2);padding-top:4px}.bone .take>b{color:var(--burnt)}.take p{font-size:19px;line-height:1.5}.take p b{color:var(--cu2)}.bone .take p b{color:var(--burnt)}
+/* charts */
+.area svg{width:100%;height:auto;display:block;margin-top:18px;overflow:visible}
+.area .ln{fill:none;stroke:var(--cu2);stroke-width:3;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 1.8s ease}
+.area .fl{fill:url(#gA);opacity:0;transition:opacity 1.2s .8s}.area .ln2{fill:none;stroke:var(--stone);stroke-width:2;stroke-dasharray:6 6;opacity:0;transition:opacity 1s 1s}
+.area.v .ln{stroke-dashoffset:0}.area.v .fl,.area.v .ln2{opacity:1}
+.area text{font:600 12px Inter;fill:var(--stone)}.area .lb{font:800 20px Montserrat;fill:var(--bone)}
+.hbar{margin-top:20px}.hbar .r{display:flex;justify-content:space-between;font-size:14px;margin-bottom:7px;gap:12px}.hbar .r b{font:800 15px Montserrat}
+.hbar .t{height:14px;border-radius:8px;background:var(--ob3);overflow:hidden}.bone .hbar .t{background:#E2D6C2}
+.hbar .f{height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#7E3A15,var(--cu2));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.hbar .f.gr{background:var(--stone)}.v .hbar .f{width:var(--w)}
+.hbar+.hbar{margin-top:16px}
+.donut{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;margin-top:16px}
+.donut svg{width:150px;height:150px;transform:rotate(-90deg)}.donut circle{fill:none;stroke-width:16}.donut .bg{stroke:var(--ob3)}.bone .donut .bg{stroke:#E2D6C2}
+.donut .fg{stroke:var(--cu2);stroke-linecap:round;stroke-dasharray:0 400;transition:stroke-dasharray 1.6s ease}.v .donut .fg{stroke-dasharray:var(--p) 400}
+.donut .ctr{position:relative}.dwrap{position:relative;width:150px}.dwrap span{position:absolute;inset:0;display:grid;place-items:center;font:800 28px Montserrat}
+/* pictogram */
+.picto{display:grid;grid-template-columns:repeat(20,1fr);gap:6px 4px;margin-top:22px}
+.picto i svg{width:100%;height:auto;display:block;fill:#CDBFA8;transition:fill .4s var(--d)}
+.v .picto i.on svg{fill:var(--cu)}
+.legend{display:flex;gap:22px;flex-wrap:wrap;margin-top:16px;font-size:14px;color:#5A524B}.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+/* slope */
+.slope svg{width:100%;height:auto;margin-top:14px;overflow:visible}.slope text{font:600 13px Inter;fill:#7A7065}.slope .v1{font:800 22px Montserrat;fill:#1b1916}
+.slope line.k{stroke-width:4;stroke-linecap:round;stroke-dasharray:400;stroke-dashoffset:400;transition:stroke-dashoffset 1.4s .2s}.slope.v line.k{stroke-dashoffset:0}
+/* week dots */
+.week{display:grid;gap:14px;margin-top:22px}.week .row{display:grid;grid-template-columns:150px repeat(7,1fr);gap:6px;align-items:center;font-size:14px}
+.week i{aspect-ratio:1;border-radius:50%;background:#E2D6C2;transition:background .3s var(--d)}.v .week i.on{background:var(--cu)}
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.case{background:var(--ob2);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;min-height:330px}
+.case .br{font:700 13px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.case .met{font:800 44px/1 Montserrat;color:var(--cu2);margin:20px 0 6px}.case .ml{font-size:14px;color:var(--soft)}
+.case .hw{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--bone)}
+.case .mini{margin-top:14px}.case .mini .t{height:8px}
+.warn{margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;border:1px solid rgba(196,109,50,.4);background:rgba(181,97,41,.08);border-radius:22px;padding:24px 28px}
+.warn .x{font:800 13px Montserrat;letter-spacing:.2em;background:var(--cu);color:#fff;padding:8px 14px;border-radius:30px}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}.rules div{border-top:2px solid var(--cu2);padding-top:14px}.rules b{display:block;font:700 16px Montserrat;margin-bottom:4px}.rules span{color:var(--soft);font-size:15px}
+/* columns */
+.cols{display:flex;align-items:flex-end;gap:20px;height:260px;margin-top:26px;padding-bottom:30px;position:relative}
+.cols .c1{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative}
+.cols .b{width:100%;max-width:120px;height:0;border-radius:12px 12px 4px 4px;background:linear-gradient(180deg,var(--cu2),#7E3A15);transition:height 1.5s cubic-bezier(.2,.8,.2,1)}
+.cols .b.gr{background:linear-gradient(180deg,#8C8276,#4d4640)}.v .cols .b{height:var(--h)}
+.cols .c1 b{font:800 26px Montserrat;margin-bottom:8px}.cols .c1 span{position:absolute;bottom:-28px;font-size:13px;color:var(--stone);text-align:center;width:140%}
+/* routine */
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.st{border-radius:22px;padding:26px;background:#F3EBDD;border:1px solid rgba(20,19,17,.08);position:relative}
+.st.hero2{background:#141311;color:var(--bone)}.st .n{font:800 13px Montserrat;letter-spacing:.2em;color:var(--cu)}
+.st h4{font:800 26px Montserrat;margin:10px 0 4px}.st p{font-size:14px;color:#6B6157}.st.hero2 p{color:var(--soft)}
+.st .tag{position:absolute;top:18px;right:18px;background:var(--cu);color:#fff;font:700 11px Montserrat;letter-spacing:.12em;padding:6px 10px;border-radius:20px}
+/* states */
+.states{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;margin-top:22px;max-width:420px}.states i{aspect-ratio:1;border-radius:6px;background:var(--ob3);transition:background .3s var(--d)}.v .states i.on{background:var(--cu2)}
+.check{display:grid;gap:12px;margin-top:20px;counter-reset:k}.check div{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
+.check div:before{counter-increment:k;content:counter(k);width:40px;height:40px;border-radius:50%;border:1.5px solid var(--cu2);display:grid;place-items:center;font:800 15px Montserrat;color:var(--cu2)}
+.check b{display:block;font:700 16px Montserrat}.check span{color:var(--soft);font-size:15px}
+.peers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}.peer{background:var(--ob2);border:1px solid var(--line);border-radius:18px;padding:22px}
+.peer b{display:block;font:800 30px Montserrat;color:var(--cu2)}.peer h4{font:700 15px Montserrat;margin:8px 0 4px}.peer p{font-size:14px;color:var(--soft)}
+/* calculator + decide */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+input[type=range]{width:100%;accent-color:var(--cu2);height:28px}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.opt{text-align:left;font:inherit;color:inherit;background:var(--ob2);border:1.5px solid var(--line);border-radius:22px;padding:26px;cursor:pointer;transition:border-color .2s,transform .2s;position:relative}
+.opt:hover{transform:translateY(-3px)}.opt.sel{border-color:var(--cu2);background:linear-gradient(180deg,rgba(181,97,41,.14),var(--ob2))}
+.opt .k{font:700 12px Montserrat;letter-spacing:.2em;color:var(--stone)}.opt h4{font:800 24px Montserrat;margin:10px 0 8px}.opt p{font-size:15px;color:var(--soft)}
+.opt .rec{position:absolute;top:-12px;left:22px;background:var(--cu);color:#fff;font:700 11px Montserrat;letter-spacing:.14em;padding:6px 12px;border-radius:20px}
+.meter{display:grid;gap:8px;margin-top:18px;font-size:13px;color:var(--soft)}.meter div{display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:center}.meter s{display:block;height:6px;border-radius:4px;background:var(--ob3);text-decoration:none;position:relative;overflow:hidden}.meter s:after{content:"";position:absolute;inset:0;width:var(--w);background:var(--cu2);border-radius:4px}
+.cta{align-items:center;display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{height:52px;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:700 15px Montserrat;padding:15px 24px;border-radius:40px;border:1.5px solid var(--cu2)}.btn.p{background:var(--cu2);color:#fff}.btn.g{color:var(--bone)}
+/* sources */
+.flt{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}.flt button{font:500 13px Inter;color:var(--soft);background:none;border:1px solid var(--line);padding:8px 14px;border-radius:20px;cursor:pointer}.flt button.on{background:var(--bone);color:var(--ob);border-color:var(--bone)}
+.src{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.src li{display:grid;grid-template-columns:34px 1fr;gap:12px;background:var(--ob2);border:1px solid var(--line);border-radius:16px;padding:16px;scroll-margin-top:90px;transition:border-color .3s}
+.src li:target{border-color:var(--cu2)}.src .no{width:30px;height:30px;border-radius:50%;background:var(--ob3);display:grid;place-items:center;font:700 12px Montserrat;color:var(--cu2)}
+.src b{display:block;font-size:14px}.src .ti{display:block;font-size:13px;color:var(--soft);margin:2px 0 6px}.src .us{display:block;font-size:13px;color:var(--stone)}.src a{display:inline-block;margin-top:8px;font-size:13px;color:var(--cu2);font-weight:600;text-decoration:none}
+.method{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}.method div{border-top:2px solid var(--line);padding-top:14px;font-size:14px;color:var(--soft)}.method b{display:block;color:var(--bone);font:700 15px Montserrat;margin-bottom:4px}
+footer{border-top:1px solid var(--line);padding:40px 0;font-size:14px;color:var(--stone)}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rv.v{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}*{transition:none!important}}
+@media(max-width:900px){.g2,.g3,.g21,.cases,.peers,.opts,.calc,.steps3,.rules,.method,.src{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.top .t{display:none}.cases .case{min-height:0}.ch{padding:80px 0}.week .row{grid-template-columns:110px repeat(7,1fr)}.donut{grid-template-columns:120px 1fr}.donut svg,.dwrap{width:120px;height:120px}.picto{gap:4px 3px}}
+
+.dir{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.dcard{background:var(--ob2);border:1px solid var(--line);border-radius:22px;padding:24px;position:relative}
+.dcard .k{font:700 11px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:var(--stone)}
+.dcard h3{font:800 22px/1.2 Montserrat;margin:10px 0 8px;color:var(--bone)}
+.dcard p{font-size:14px;color:var(--soft)}
+.dcard .why{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--stone)}
+.dcard .go{display:inline-block;margin-top:12px;font:700 13px Montserrat;color:var(--cu2);text-decoration:none}
+.dcard.hot{border-color:rgba(196,109,50,.6);background:linear-gradient(180deg,rgba(181,97,41,.14),var(--ob2))}
+.flag{display:inline-block;font:700 10px Montserrat;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px;border-radius:20px;margin-left:8px;vertical-align:2px}
+.flag.r{background:#A63A32;color:#fff}.flag.a{background:#B57614;color:#fff}.flag.g{background:#2F5D46;color:#fff}
+.legend2{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:13px;color:var(--stone)}
+.legend2 b{color:var(--bone)}
+.prow{display:grid;grid-template-columns:150px 1fr 64px;gap:12px;align-items:center;font-size:14px;margin-top:9px}
+.prow .t{height:12px;border-radius:7px;background:#E2D6C2;overflow:hidden}
+.prow .f{height:100%;width:0;border-radius:7px;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.v .prow .f{width:var(--w)}
+.prow b{font:800 14px Montserrat;text-align:right}
+.prow.me{background:#141311;color:var(--bone);border-radius:12px;padding:8px 10px;margin-left:-10px;margin-right:-10px}
+.prow.me .t{background:#2E2A26}
+.tm{background:#8C8276}.tp{background:#B9A48A}.tpr{background:#8E4A1E}.tl{background:#3D2E27}.tme{background:linear-gradient(90deg,#7E3A15,#C46D32)}
+.days{display:grid;gap:12px;margin-top:16px}
+.days .r{display:grid;grid-template-columns:170px 1fr 74px;gap:12px;align-items:center;font-size:14px}
+.days .t{height:16px;border-radius:9px;background:#E2D6C2;overflow:hidden}
+.days .f{height:100%;width:0;border-radius:9px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}.v .days .f{width:var(--w)}
+.days b{font:800 15px Montserrat;text-align:right}
+.bad{background:#A63A32}.ok{background:#2F5D46}.mid{background:#B57614}
+.swap{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.swap .tile h3{display:flex;align-items:center;gap:8px}
+.dmg{position:relative;margin-top:18px}
+.dmg .r{display:grid;grid-template-columns:150px 1fr 70px;gap:12px;align-items:center;font-size:14px;margin-top:10px}
+.dmg .t{height:16px;border-radius:9px;background:var(--ob3);overflow:hidden}
+.dmg .f{height:100%;width:0;border-radius:9px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}.v .dmg .f{width:var(--w)}
+.dmg .line{position:absolute;top:-6px;bottom:-6px;width:0;border-left:2px dashed #C46D32;left:calc(162px + (100% - 244px)*.55)}
+.dmg .line span{position:absolute;top:-22px;left:6px;font:700 11px Montserrat;color:#C46D32;white-space:nowrap}
+.names{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+.nm{border-radius:18px;padding:20px;background:#F3EBDD;border:1px solid rgba(20,19,17,.08)}
+.nm h4{font:800 20px Montserrat;margin:10px 0 6px;color:#1b1916}.nm p{font-size:13px;color:#5A524B}
+.nm .lv{font:700 10px Montserrat;letter-spacing:.16em;padding:4px 9px;border-radius:20px;color:#fff;display:inline-block}
+.idea{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.idea div{background:#141311;color:var(--bone);border-radius:14px;padding:16px}
+.idea b{display:block;font:800 16px Montserrat;letter-spacing:.06em}.idea span{font-size:13px;color:var(--soft)}
+.range4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.sk{border-radius:20px;padding:22px;background:#F3EBDD;border:1px solid rgba(20,19,17,.08);display:flex;flex-direction:column}
+.sk.h{background:#141311;color:var(--bone);border:0}
+.sk .tg{font:700 10px Montserrat;letter-spacing:.18em;color:var(--cu)}
+.sk h4{font:800 20px/1.2 Montserrat;margin:8px 0 4px}.sk .pr{font:800 40px Montserrat;color:var(--cu);margin:10px 0 2px}
+.sk p{font-size:13px;color:#6B6157}.sk.h p{color:var(--soft)}
+.sk ul{list-style:none;margin-top:auto;padding-top:14px;border-top:1px solid rgba(20,19,17,.1);font-size:13px;display:grid;gap:4px}
+.sk.h ul{border-color:#2E2A26}
+.road{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:44px;position:relative}
+.road:before{content:"";position:absolute;left:0;right:0;top:19px;height:2px;background:linear-gradient(90deg,var(--cu2),var(--line))}
+.stp{padding-right:18px;position:relative}
+.stp i{display:block;width:40px;height:40px;border-radius:50%;background:var(--ob);border:2px solid var(--cu2);position:relative;z-index:1;font:800 14px/36px Montserrat;font-style:normal;text-align:center;color:var(--cu2)}
+.stp .w{font:700 11px Montserrat;letter-spacing:.2em;text-transform:uppercase;color:var(--cu2);margin:16px 0 6px}
+.stp h4{font:800 18px Montserrat;margin-bottom:8px}
+.stp ul{list-style:none;display:grid;gap:6px;font-size:14px;color:var(--soft)}
+.stp li:before{content:"→ ";color:var(--cu2)}
+.board{display:grid;gap:14px;margin-top:40px}
+.dq{background:var(--ob2);border:1px solid var(--line);border-radius:22px;padding:22px 24px;display:grid;grid-template-columns:280px 1fr;gap:22px;align-items:center}
+.dq .q b{display:block;font:800 18px/1.3 Montserrat}.dq .q span{font-size:13px;color:var(--stone)}
+.ch3{display:flex;gap:10px;flex-wrap:wrap}
+.ch3 button{font:600 14px Inter;color:var(--soft);background:var(--ob3);border:1.5px solid var(--line);padding:12px 16px;border-radius:14px;cursor:pointer;text-align:left;flex:1;min-width:170px;position:relative}
+.ch3 button small{display:block;font-size:12px;color:var(--stone);font-weight:500;margin-top:3px}
+.ch3 button.sel{border-color:var(--cu2);color:var(--bone);background:rgba(181,97,41,.16)}
+.ch3 button em{position:absolute;top:-9px;right:12px;font:700 9px Montserrat;letter-spacing:.14em;font-style:normal;background:var(--cu);color:#fff;padding:3px 7px;border-radius:10px}
+.summary{margin-top:24px;background:var(--ob2);border:1px dashed var(--cu2);border-radius:18px;padding:18px 22px;font-size:15px;color:var(--soft)}
+.summary b{color:var(--bone)}
+@media(max-width:900px){.dir,.names,.idea,.range4,.swap,.road{grid-template-columns:1fr}.road:before{display:none}.stp{padding:0 0 22px}.dq{grid-template-columns:1fr}.prow{grid-template-columns:110px 1fr 54px}.days .r,.dmg .r{grid-template-columns:120px 1fr 60px}.dmg .line{left:calc(132px + (100% - 204px)*.55)}}
+</style><style>
+.pyr{display:grid;gap:10px;margin-top:44px;justify-items:center}
+.pyr div{border-radius:18px;padding:20px 26px;text-align:center;width:100%}
+.pyr .l1{max-width:440px;background:linear-gradient(135deg,#C46D32,#7E3A15);color:#fff}
+.pyr .l2{max-width:640px;background:#25221E;border:1px solid #3a342e}
+.pyr .l3{max-width:840px;background:#1C1A17;border:1px solid #302B26}
+.pyr .l4{max-width:1040px;background:#1C1A17;border:1px dashed #C46D32}
+.pyr small{display:block;font:700 11px Montserrat;letter-spacing:.24em;text-transform:uppercase;opacity:.75;margin-bottom:6px}
+.pyr b{font:800 clamp(20px,2.6vw,30px)/1.2 Montserrat}
+.pyr p{font-size:14px;color:var(--soft);margin-top:6px}.pyr .l1 p{color:#fde7d6}
+.pil{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.pl{background:var(--ob2);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.pl .sh{font:800 46px Montserrat;color:var(--cu2)}.pl .sh small{font-size:14px;color:var(--stone);font-weight:600;margin-left:6px}
+.pl h3{font:800 21px Montserrat;margin:6px 0 4px}.pl .ln{font:italic 500 15px Inter;color:var(--bone);margin:6px 0 12px}
+.pl p{font-size:14px;color:var(--soft)}.pl .pf{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--stone)}
+.pl .pf b{color:var(--cu2);font:800 20px Montserrat;display:block}
+.mixbar{display:flex;height:18px;border-radius:10px;overflow:hidden;margin-top:26px}
+.mixbar span{transition:flex 1.2s}.mixbar span:nth-child(1){background:#C46D32}.mixbar span:nth-child(2){background:#8E4A1E}.mixbar span:nth-child(3){background:#D9CAB0}
+.per{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.pe{background:#F3EBDD;border:1px solid rgba(20,19,17,.08);border-radius:22px;padding:24px}
+.pe .tg{font:700 11px Montserrat;letter-spacing:.2em;color:var(--burnt)}
+.pe h3{font:800 22px Montserrat;margin:8px 0 12px}
+.pe .st{display:flex;gap:12px;align-items:baseline;padding:10px 0;border-top:1px solid rgba(20,19,17,.08)}
+.pe .st b{font:800 30px Montserrat;color:var(--cu);min-width:86px}.pe .st span{font-size:13px;color:#5A524B}
+.pe .nd{margin-top:12px;background:#141311;color:var(--bone);border-radius:14px;padding:14px;font-size:14px}
+.pe .nd em{font-style:normal;color:var(--cu2);font:700 11px Montserrat;letter-spacing:.18em;display:block;margin-bottom:4px}
+.jr{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:44px;position:relative}
+.js{background:var(--ob2);border:1px solid var(--line);border-radius:20px;padding:20px;position:relative}
+.js:not(:last-child):after{content:"→";position:absolute;right:-12px;top:24px;color:var(--cu2);font:800 18px Montserrat;z-index:2}
+.js .n{font:700 11px Montserrat;letter-spacing:.2em;color:var(--cu2)}.js h4{font:800 18px Montserrat;margin:8px 0}
+.js q{display:block;font:italic 14px/1.5 Inter;color:var(--bone);quotes:"“" "”";margin:8px 0 10px}
+.js p{font-size:13px;color:var(--soft)}.js .m{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:12px;color:var(--stone)}
+.js .m b{display:block;color:var(--cu2);font:800 20px Montserrat}
+.arc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-radius:22px;overflow:hidden;border:1px solid rgba(20,19,17,.1)}
+.ar{padding:24px;background:#F3EBDD;border-right:1px solid rgba(20,19,17,.08)}.ar:nth-child(2){background:#EDE2CF}.ar:nth-child(3){background:#E6D8C0}.ar:nth-child(4){background:#DDCBAE}
+.ar .w{font:700 11px Montserrat;letter-spacing:.2em;color:var(--burnt)}.ar h4{font:800 22px Montserrat;margin:8px 0}
+.ar q{display:block;font:italic 15px/1.5 Inter;color:#1b1916;margin-bottom:10px;quotes:"“" "”"}
+.ar ul{list-style:none;display:grid;gap:5px;font-size:13px;color:#5A524B}.ar li:before{content:"• ";color:var(--cu)}
+.heat{height:10px;border-radius:6px;margin-top:16px;background:linear-gradient(90deg,#D9CAB0,#C46D32)}
+.rule{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
+.ru{background:var(--ob2);border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;grid-template-columns:56px 1fr;gap:16px}
+.ru .x{width:56px;height:56px;border-radius:16px;background:rgba(181,97,41,.15);display:grid;place-items:center;font:800 22px Montserrat;color:var(--cu2)}
+.ru h4{font:800 18px Montserrat;margin-bottom:6px}.ru p{font-size:14px;color:var(--soft)}
+.ru .dd{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;font-size:13px}
+.ru .dd span{padding:8px 10px;border-radius:10px}.ru .dd .no{background:rgba(166,58,50,.18);color:#e8b4ae}.ru .dd .ye{background:rgba(47,93,70,.25);color:#b6dcc6}
+.kp{width:100%;border-collapse:collapse;margin-top:36px;font-size:14px}
+.kp th{text-align:left;font:700 11px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:var(--burnt);padding:12px 10px;border-bottom:2px solid rgba(20,19,17,.15)}
+.kp td{padding:14px 10px;border-bottom:1px solid rgba(20,19,17,.08);vertical-align:top;color:#3a342e}
+.kp td:first-child{font:700 15px Montserrat;color:#1b1916;width:24%}
+.kp .bm{font:800 15px Montserrat;color:var(--cu)}
+.nx{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:40px;counter-reset:n}
+.nx div{background:var(--ob2);border:1px solid var(--line);border-radius:18px;padding:20px;font-size:14px;color:var(--soft)}
+.nx div:before{counter-increment:n;content:counter(n);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--cu2);color:#fff;font:800 14px Montserrat;margin-bottom:12px}
+.nx b{display:block;color:var(--bone);font:700 15px Montserrat;margin-bottom:4px}
+.lbl{display:inline-block;font:700 10px Montserrat;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px;border-radius:20px;border:1px solid var(--stone);color:var(--stone);margin-left:8px;vertical-align:3px}
+@media(max-width:900px){.pil,.per,.jr,.arc,.rule,.nx{grid-template-columns:1fr}.js:after{display:none}.ar{border-right:0;border-bottom:1px solid rgba(20,19,17,.08)}.kp{font-size:13px}.kp td:first-child{width:auto}.ru .dd{grid-template-columns:1fr}}
+</style></head><body>
+<header class="top"><div class="wrap"><a href="/pitch/aurakiya/"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="AURAKIYA"></a><span class="t">The storytelling plan</span>
+<nav><a href="#why">Why story</a><a href="#who">Who</a><a href="#system">The system</a><a href="#where">Where</a><a href="#arc">90 days</a><a href="#rules">Rules</a><a href="#measure">Measure</a><a href="#sources">Sources</a></nav></div><div class="bar" id="bar"></div></header>
+
+<section class="hero"><div class="wrap">
+<p class="eb rv">AURAKIYA · Storytelling plan · December 2026</p>
+<h1 class="rv">How the story<br><em>turns into sales.</em></h1>
+<p class="lede rv">One page for Daud and the Beyond Branding team: who we talk to, what we say, where we say it, and how we’ll know it’s working. Built on the same research, every number linked.</p>
+<div class="kpis rv"><div><b>1</b><span>truth the brand stands on</span></div><div><b>3</b><span>story pillars, one voice</span></div><div><b>5</b><span>moments where the story sells</span></div><div><b>90</b><span>day launch story arc</span></div></div>
+<div class="toc rv"><a href="#why">01 Why story</a><a href="#who">02 Who we talk to</a><a href="#system">03 The story system</a><a href="#where">04 Where it lives</a><a href="#arc">05 The 90-day arc</a><a href="#rules">06 The rules</a><a href="#measure">07 How we measure</a></div>
+</div></section>
+
+<section class="ch" id="why"><div class="wrap">
+<p class="eb rv">01 · Why story is the strategy</p>
+<h2 class="rv">In men’s skincare, the label doesn’t sell. The reason does.</h2>
+<div class="g g3">
+<div class="tile rv"><h3>“For men” isn’t enough</h3><p class="sub">Value growth, 57 countries<sup class="c"><a href="#s3" title="Source 3">3</a></sup></p>
+<div class="hbar"><div class="r"><span>All beauty</span><b>+7%</b></div><div class="t"><div class="f" style="--w:100%"></div></div></div>
+<div class="hbar"><div class="r"><span>Marketed to men</span><b>+3%</b></div><div class="t"><div class="f gr" style="--w:43%"></div></div></div></div>
+<div class="tile rv"><h3>Purpose brands grow faster</h3><p class="sub">Brand value growth over 12 years<sup class="c"><a href="#s28" title="Source 28">28</a></sup><sup class="c"><a href="#s29" title="Source 29">29</a></sup></p>
+<div class="hbar"><div class="r"><span>Strong purpose</span><b>+175%</b></div><div class="t"><div class="f" style="--w:100%"></div></div></div>
+<div class="hbar"><div class="r"><span>Weak purpose</span><b>+70%</b></div><div class="t"><div class="f gr" style="--w:40%"></div></div></div></div>
+<div class="tile rv"><div class="big">57%</div><p class="so">of men would pay more for a brand with a purpose<sup class="c"><a href="#s4" title="Source 4">4</a></sup>. And 93% of high-growth brands measure theirs<sup class="c"><a href="#s30" title="Source 30">30</a></sup>.</p></div>
+</div>
+<div class="take rv"><b>So what</b><p>The story isn’t decoration. It is <b>the reason a man pays $38</b> instead of $10, and the reason he comes back.</p></div>
+</div></section>
+
+<section class="ch bone" id="who"><div class="wrap">
+<p class="eb rv">02 · Who we talk to</p>
+<h2 class="rv">Three men, one brand. Each needs a different door in.</h2>
+<p class="intro rv">Profiles built from the research. Same story, different first line.</p>
+<div class="per">
+<div class="pe rv"><span class="tg">THE CARRIER · CORE</span><h3>He looks after everyone</h3>
+<div class="st"><b>82%</b><span>of US men put family needs above their own health<sup class="c"><a href="#s7" title="Source 7">7</a></sup></span></div>
+<div class="st"><b>59%</b><span>admit they neglect their own health<sup class="c"><a href="#s9" title="Source 9">9</a></sup></span></div>
+<div class="nd"><em>HE NEEDS TO HEAR</em>“For the men who carry more than they show.” Permission to take two minutes for himself.</div></div>
+<div class="pe rv"><span class="tg">THE UPGRADER · GROWTH</span><h3>He already has a routine</h3>
+<div class="st"><b>68%</b><span>of Gen Z US men use facial skincare<sup class="c"><a href="#s44" title="Source 44">44</a></sup></span></div>
+<div class="st"><b>42%</b><span>of men 18–34 buy premium moisturisers<sup class="c"><a href="#s44" title="Source 44">44</a></sup></span></div>
+<div class="nd"><em>HE NEEDS TO HEAR</em>“Good stuff for your face, champ.” Better product, sharper design, a brand worth showing.</div></div>
+<div class="pe rv"><span class="tg">THE SEARCHER · VOLUME</span><h3>He buys on Amazon</h3>
+<div class="st"><b>54%</b><span>of US men’s grooming spend goes to Amazon<sup class="c"><a href="#s45" title="Source 45">45</a></sup></span></div>
+<div class="st"><b>4×</b><span>more than at specialty stores like Sephora<sup class="c"><a href="#s45" title="Source 45">45</a></sup></span></div>
+<div class="nd"><em>HE NEEDS TO HEAR</em>What it does, in the first line. Then why it’s different: the 1% and the “Strength deserves care” promise.</div></div>
+</div>
+</div></section>
+
+<section class="ch" id="system"><div class="wrap">
+<p class="eb rv">03 · The story system</p>
+<h2 class="rv">One truth at the top. Everything else follows from it.</h2>
+<div class="pyr">
+<div class="l1 rv"><small>The truth</small><b>He carries more than he shows.</b><p>Backed by chapter 02 of the research<sup class="c"><a href="#s7" title="Source 7">7</a></sup><sup class="c"><a href="#s8" title="Source 8">8</a></sup></p></div>
+<div class="l2 rv"><small>The belief</small><b>Strength deserves care.</b><p>The permanent tagline. 9 in 10 men already agree care is strength<sup class="c"><a href="#s14" title="Source 14">14</a></sup></p></div>
+<div class="l3 rv"><small>The promise</small><b>Two minutes a day that are his.</b><p>A short routine he’ll actually keep: 60% of men have none today<sup class="c"><a href="#s35" title="Source 35">35</a></sup></p></div>
+<div class="l4 rv"><small>The proof</small><b>Products that work + 1% to men’s health</b><p>Purpose people can see and measure<sup class="c"><a href="#s29" title="Source 29">29</a></sup><sup class="c"><a href="#s30" title="Source 30">30</a></sup></p></div>
+</div>
+<h3 class="M rv" style="font-size:clamp(24px,3vw,34px);margin-top:64px">Three pillars, one voice</h3>
+<p class="intro rv">Every post, page and pack line belongs to one of these. The share of content is our recommendation to start with, and we’ll adjust it from the numbers.<span class="lbl">Our plan</span></p>
+<div class="pil">
+<div class="pl rv"><div class="sh">40%<small>of content</small></div><h3>Care is strength</h3><p class="ln">“For the men who carry more than they show.”</p><p>Emotional. Campaigns, the launch film, the charity story. Never sad, never preachy.</p><div class="pf"><b>2× its sales goal</b>Dove Men+Care in its first six months, by framing care as strength<sup class="c"><a href="#s15" title="Source 15">15</a></sup><sup class="c"><a href="#s17" title="Source 17">17</a></sup></div></div>
+<div class="pl rv"><div class="sh">35%<small>of content</small></div><h3>Built in silence</h3><p class="ln">“For those who build in silence.”</p><p>Aspirational. Real men, quiet work, discipline. Later: “The Quiet Ones” series.</p><div class="pf"><b>$10M+</b>given by Harry’s through 1% of sales, a purpose men can see<sup class="c"><a href="#s18" title="Source 18">18</a></sup><sup class="c"><a href="#s19" title="Source 19">19</a></sup></div></div>
+<div class="pl rv"><div class="sh">25%<small>of content</small></div><h3>Good stuff, champ</h3><p class="ln">“Good stuff for your face, champ.”</p><p>Witty. Packs, product pages, social replies, the box insert. Confident, never silly.</p><div class="pf"><b>+60%</b>Old Spice body wash sales against a +15% goal, from confident wit<sup class="c"><a href="#s23" title="Source 23">23</a></sup></div></div>
+</div>
+<div class="mixbar rv"><span style="flex:40"></span><span style="flex:35"></span><span style="flex:25"></span></div>
+</div></section>
+
+<section class="ch" id="where"><div class="wrap">
+<p class="eb rv">04 · Where the story lives</p>
+<h2 class="rv">Five moments where the story makes the sale.</h2>
+<div class="jr">
+<div class="js rv"><span class="n">01 · SEE</span><h4>Social and ads</h4><q>For the men who carry more than they show.</q><p>Emotional hook. Launch film and 12 creatives.</p><div class="m"><b>Pillar 1</b>Stops the scroll</div></div>
+<div class="js rv"><span class="n">02 · SEARCH</span><h4>Amazon results</h4><q>Daily matte moisturiser for men · 100 ml</q><p>Function first in the title; story in image 7 and the brand store.</p><div class="m"><b>54%</b>of men’s grooming spend<sup class="c"><a href="#s45" title="Source 45">45</a></sup></div></div>
+<div class="js rv"><span class="n">03 · DECIDE</span><h4>Product page</h4><q>Strength deserves care.</q><p>A+ brand story, the 1% promise, the 3-step routine.</p><div class="m"><b>+8% to +20%</b>sales lift reported for A+ content<sup class="c"><a href="#s51" title="Source 51">51</a></sup></div></div>
+<div class="js rv"><span class="n">04 · OPEN</span><h4>Unboxing</h4><q>Good stuff for your face, champ.</q><p>Witty insert, routine card, the charity named.</p><div class="m"><b>Pillar 3</b>Makes it shareable</div></div>
+<div class="js rv"><span class="n">05 · RETURN</span><h4>Refill</h4><q>Your two minutes are running low.</q><p>60-day refill reminder, matched to the new sizes.</p><div class="m"><b>1.8×</b>conversion reported for Subscribe &amp; Save<sup class="c"><a href="#s51" title="Source 51">51</a></sup></div></div>
+</div>
+</div></section>
+
+<section class="ch bone" id="arc"><div class="wrap">
+<p class="eb rv">05 · The 90-day launch arc</p>
+<h2 class="rv">Tell the story in order. Each phase earns the next.</h2>
+<p class="intro rv">Our plan for the first 90 days, in the order the research supports: emotion first, then proof, then purpose.<span class="lbl" style="border-color:#7A7065;color:#7A7065">Our plan</span></p>
+<div class="arc">
+<div class="ar rv"><span class="w">WEEKS −4 TO 0</span><h4>Tease</h4><q>For the men who carry more than they show.</q><ul><li>Manifesto teaser</li><li>Founder’s why</li><li>Waitlist with kit offer</li></ul></div>
+<div class="ar rv"><span class="w">WEEKS 0 TO 4</span><h4>Launch</h4><q>Strength deserves care.</q><ul><li>Launch film</li><li>Kit as the hero offer</li><li>Shopify live, story-led</li></ul></div>
+<div class="ar rv"><span class="w">WEEKS 4 TO 8</span><h4>Proof</h4><q>Good stuff for your face, champ.</q><ul><li>First reviews and results</li><li>Amazon goes live</li><li>Real men, real routines</li></ul></div>
+<div class="ar rv"><span class="w">WEEKS 8 TO 12</span><h4>Give</h4><q>For those who build in silence.</q><ul><li>First charity report</li><li>“The Quiet Ones” pilot</li><li>Refill reminders start</li></ul></div>
+</div>
+<div class="heat rv"></div>
+<p class="so rv" style="margin-top:10px">Story weight builds across the 90 days: from awareness to proof to loyalty.</p>
+</div></section>
+
+<section class="ch" id="rules"><div class="wrap">
+<p class="eb rv">06 · The rules</p>
+<h2 class="rv">Four rules that keep the story trusted.</h2>
+<div class="rule">
+<div class="ru rv"><div class="x">1</div><div><h4>Celebrate, never scold</h4><p>Gillette’s “The Best Men Can Be” lectured men and drew backlash and boycott calls<sup class="c"><a href="#s25" title="Source 25">25</a></sup>.</p><div class="dd"><span class="no">“Men should do better.”</span><span class="ye">“You’ve earned two minutes.”</span></div></div></div>
+<div class="ru rv"><div class="x">2</div><div><h4>Purpose needs proof</h4><p>Purpose alone often doesn’t come to mind at the moment of purchase<sup class="c"><a href="#s31" title="Source 31">31</a></sup>. Show the number.</p><div class="dd"><span class="no">“We care about men.”</span><span class="ye">“1% of sales to men’s health.”</span></div></div></div>
+<div class="ru rv"><div class="x">3</div><div><h4>Cosmetic claims only</h4><p>US rules treat “heals” or “treats” as drug claims<sup class="c"><a href="#s51" title="Source 51">51</a></sup>. Say how it looks and feels.</p><div class="dd"><span class="no">“Heals razor bumps.”</span><span class="ye">“Calms razor-stressed skin.”</span></div></div></div>
+<div class="ru rv"><div class="x">4</div><div><h4>Charity wording is regulated</h4><p>About 20 US states regulate “a purchase helps a charity” promotions<sup class="c"><a href="#s40" title="Source 40">40</a></sup>; the amount must be stated<sup class="c"><a href="#s43" title="Source 43">43</a></sup>.</p><div class="dd"><span class="no">“A portion goes to charity.”</span><span class="ye">“1% of every sale goes to [charity].”</span></div></div></div>
+</div>
+</div></section>
+
+<section class="ch bone" id="measure"><div class="wrap">
+<p class="eb rv">07 · How we’ll know it’s working</p>
+<h2 class="rv">Seven numbers we track from day one.</h2>
+<p class="intro rv">Where a benchmark exists, it’s shown. The rest become targets once the first 30 days of data are in.</p>
+<table class="kp rv"><thead><tr><th>Metric</th><th>Why it matters</th><th>Benchmark</th></tr></thead><tbody>
+<tr><td>Kit share of first orders</td><td>Shows the 3-step story is landing</td><td>Set after month 1</td></tr>
+<tr><td>Shopify conversion rate</td><td>Story + offer turning visits into buyers</td><td>Set after month 1</td></tr>
+<tr><td>Refill / subscription rate</td><td>“Two minutes a day” becoming a habit</td><td class="bm">1.8× conversion with Subscribe &amp; Save<sup class="c"><a href="#s51" title="Source 51">51</a></sup></td></tr>
+<tr><td>Amazon sales lift from A+</td><td>Brand story selling on the product page</td><td class="bm">+8% basic, +20% premium A+<sup class="c"><a href="#s51" title="Source 51">51</a></sup></td></tr>
+<tr><td>Return rate</td><td>Packs survive; promises match reality</td><td class="bm">Stay under 5.5%<sup class="c"><a href="#s52" title="Source 52">52</a></sup></td></tr>
+<tr><td>Review words</td><td>Do men repeat “care”, “routine”, “simple”?</td><td>Read monthly</td></tr>
+<tr><td>Charity total, shared</td><td>Proof of purpose men can see</td><td>Report every quarter</td></tr>
+</tbody></table>
+</div></section>
+
+<section class="ch" id="next" style="background:radial-gradient(ellipse at 50% 120%,rgba(181,97,41,.25),transparent 60%)"><div class="wrap">
+<p class="eb rv">What happens next</p>
+<h2 class="rv">From plan to launch, in five steps.</h2>
+<div class="nx">
+<div class="rv"><b>Daud decides</b>Five decisions on the research page, one tap.</div>
+<div class="rv"><b>Final names</b>New product names in the AURAKIYA voice, checked for trademarks.</div>
+<div class="rv"><b>Manifesto + film script</b>Written to pillar 1, ready for the launch film.</div>
+<div class="rv"><b>Copy system</b>Pack, Amazon, site and insert lines for all 3 pillars.</div>
+<div class="rv"><b>Measure, adjust</b>Track the seven numbers; shift the content mix after 30 days.</div>
+</div>
+<div class="cta rv"><a class="btn p" href="/pitch/aurakiya/research/#decide">Go to the decisions</a><a class="btn g" href="/pitch/aurakiya/research/">See the full research</a><a class="btn g" href="/pitch/aurakiya/story/">Read the brand story</a></div>
+</div></section>
+
+<section class="ch" id="sources"><div class="wrap">
+<p class="eb rv">Research basis</p>
+<h2 class="rv">53 sources, shared with the research page.</h2>
+<div class="flt rv" id="flt"><button class="on" data-f="all">All (53)</button><button data-f="Market research">Market research</button><button data-f="Consumer data">Consumer data</button><button data-f="Health survey">Health survey</button><button data-f="Government data">Government data</button><button data-f="Health reporting">Health reporting</button><button data-f="Non-profit data">Non-profit data</button><button data-f="Brand source">Brand source</button><button data-f="Award case study">Award case study</button><button data-f="Trade press">Trade press</button><button data-f="Press">Press</button><button data-f="Agency case study">Agency case study</button><button data-f="Academic">Academic</button><button data-f="Social research">Social research</button><button data-f="Legal guidance">Legal guidance</button><button data-f="Second-pass research">Second-pass research</button></div>
+<ol class="src"><li id="s1" data-ty="Market research"><span class="no">1</span><div><b>Mordor Intelligence</b><span class="ti">Men Skin Care Products Market: Size and Share · 2026</span><span class="us">US$15.54B in 2026 → US$23.37B by 2032 (7.18% CAGR); premium tier fastest at 9.1% CAGR; moisturisers the largest product type at 38.5%; sensitive-skin products fastest at 9.5% CAGR; online retail 42.3% of sales; North America 37.2% share</span><a href="https://www.mordorintelligence.com/industry-reports/men-skin-care-products-market" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s2" data-ty="Market research"><span class="no">2</span><div><b>Persistence Market Research</b><span class="ti">Men’s Skincare Products Market Size, Share and Growth Forecast 2026–2033 · 2026</span><span class="us">US$17.5B in 2026 → US$31.4B by 2033 (8.7% CAGR); growth driven by men reframing grooming as self-care</span><a href="https://www.persistencemarketresearch.com/market-research/mens-skincare-products-market.asp" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s3" data-ty="Consumer data"><span class="no">3</span><div><b>NielsenIQ, “The Permission Gap: The Global State of Male Beauty”, reported by Malay Mail</b><span class="ti">Men care more about looks but are skipping “for men” products · Oct 2026</span><span class="us">Brands marketed to men grew 3% vs 7% for beauty and personal care overall (57 countries); male-targeted skincare flat while all-gender skincare grew 7% (10 Western European markets)</span><a href="https://www.malaymail.com/amp/news/life/2026/10/31/men-care-more-about-looks-but-are-skipping-for-men-products-survey-finds/241354" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s4" data-ty="Consumer data"><span class="no">4</span><div><b>MRI-Simmons, cited by Sam Swartz (co-founder, Duke Cannon) in Drug Store News</b><span class="ti">3 keys to winning the booming premium men’s grooming segment · n.d.</span><span class="us">57% of men would pay more for a purpose-driven brand</span><a href="https://drugstorenews.com/3-keys-winning-booming-premium-mens-grooming-segment" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s5" data-ty="Consumer data"><span class="no">5</span><div><b>Just For Men survey, reported by BeautyMatter</b><span class="ti">The second youth market: men over forty · 2026</span><span class="us">68% of men care more about their appearance than five years ago</span><a href="https://www.beautymatter.com/articles/the-second-youth-market-men-over-forty" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s6" data-ty="Market research"><span class="no">6</span><div><b>Euromonitor International</b><span class="ti">The digital makeover of men’s advanced skin care in the US · 2023 survey</span><span class="us">About 20% of US men cite “skin care is an important priority for me”, rising steadily since 2020</span><a href="https://euromonitor.com/article/the-digital-makeover-of-mens-advanced-skin-care-in-the-us" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s7" data-ty="Health survey"><span class="no">7</span><div><b>Drug Topics (national survey of 900+ US men)</b><span class="ti">Six in 10 men put off medical care unless reminded by their loved ones · Jun 2026</span><span class="us">82% of men prioritise their family’s needs above their own health; 6 in 10 put off care unless pressured or reminded</span><a href="https://www.drugtopics.com/view/six-in-10-men-put-off-medical-care-unless-reminded-by-their-loves-ones" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s8" data-ty="Health survey"><span class="no">8</span><div><b>Benenden Health (UK)</b><span class="ti">Seven in 10 UK men ignore serious symptoms in favour of loved ones · n.d.</span><span class="us">76% of UK men prioritise the health of loved ones over their own; 7 in 10 have ignored worrying symptoms</span><a href="https://www.benenden.co.uk/newsroom/mens-health-campaign/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s9" data-ty="Health survey"><span class="no">9</span><div><b>YouGov Profiles</b><span class="ti">Men’s Health Week: 6 key insights on American men’s health habits and attitudes · n.d.</span><span class="us">59% of US men acknowledge neglecting their own health needs; 85% say talking openly about mental health is crucial</span><a href="https://yougov.com/en-us/articles/49703-mens-health-week-6-key-insights-on-american-mens-health-habits-and-attitudes" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s10" data-ty="Health survey"><span class="no">10</span><div><b>Medichecks (UK)</b><span class="ti">Are men less likely to seek healthcare? · n.d.</span><span class="us">92% of men would urge a friend to see their GP, yet almost half ignore their own symptoms</span><a href="https://www.medichecks.com/blogs/mens-health/men-seeking-healthcare" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s11" data-ty="Government data"><span class="no">11</span><div><b>Centers for Disease Control and Prevention, NCHS Data Brief 572</b><span class="ti">Changes in suicide rates in the United States from 2023 to 2024 · Sep 2026</span><span class="us">Male suicide rate 22.3 per 100,000 in 2024, unchanged in significance since 2018</span><a href="https://www.cdc.gov/nchs/data/databriefs/db572.pdf" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s12" data-ty="Health reporting"><span class="no">12</span><div><b>Stacker, published by KEYT</b><span class="ti">The silent struggle: why many men still avoid talking about mental health · Aug 2026</span><span class="us">Citing CDC: the male suicide rate was nearly four times the female rate in 2024; men less likely to receive counselling</span><a href="https://keyt.com/stacker-mens-health/2026/08/13/the-silent-struggle-why-many-men-still-avoid-talking-about-mental-health/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s13" data-ty="Non-profit data"><span class="no">13</span><div><b>Mental Health America</b><span class="ti">Let’s talk about men’s mental health · 2023 data</span><span class="us">Men were two times less likely than women to seek out help and take a mental health screen</span><a href="https://mhanational.org/harrys/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s14" data-ty="Brand source"><span class="no">14</span><div><b>Dove Men+Care (UK)</b><span class="ti">About Dove Men+Care · n.d.</span><span class="us">9 in 10 men globally believe masculinity has evolved and that showing care is a sign of real strength</span><a href="https://www.dove.com/uk/men-care/more-from-dove-men-care/about-dove-men-care.sm.html" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s15" data-ty="Award case study"><span class="no">15</span><div><b>Strategy magazine, CASSIES Bronze</b><span class="ti">Dove mans up · 2012 campaign</span><span class="us">First six months’ sales over double the goal; “truly understands the needs of men” +33%; social share of chatter from under 2% to 25%</span><a href="https://strategyonline.ca/?p=48213" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s16" data-ty="Award case study"><span class="no">16</span><div><b>Cannes Lions</b><span class="ti">Calls for Dad (Real Strength) · n.d.</span><span class="us">3.5 billion+ media impressions; Dove Men+Care described as the fastest-growing men’s grooming brand in the U.S.</span><a href="https://lovethework.com/work-awards/campaigns/calls-for-dad-real-strength-244637" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s17" data-ty="Market research"><span class="no">17</span><div><b>Mintel</b><span class="ti">What’s next for the men’s grooming industry · n.d.</span><span class="us">Dove Men+Care positions self-care as a selfless act that benefits the people around men</span><a href="https://www.mintel.com/insights/beauty-and-personal-care/whats-next-for-the-mens-grooming-industry/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s18" data-ty="Brand source"><span class="no">18</span><div><b>Harry’s</b><span class="ti">Mental health and Harry’s · n.d.</span><span class="us">Over $10 million given globally to organisations supporting men’s mental health</span><a href="https://www.harrys.com/en/gb/munya" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s19" data-ty="Trade press"><span class="no">19</span><div><b>Built In</b><span class="ti">Why Harry’s created a role dedicated to social impact and men’s mental health · n.d.</span><span class="us">Harry’s donates 1% of sales (not profits) and began within months of launch</span><a href="https://builtin.com/articles/harrys-mission-matters" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s20" data-ty="Press"><span class="no">20</span><div><b>Business Insider</b><span class="ti">Duke Cannon, a military-inspired grooming brand giving back to veterans · n.d.</span><span class="us">Duke Cannon donates 5% of net profits to causes benefiting veterans</span><a href="https://www.businessinsider.in/we-tried-mens-grooming-products-from-duke-cannon-a-military-inspired-body-care-brand-thats-giving-back-to-veterans-heres-what-its-like-to-use/articleshow/70917769.cms" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s21" data-ty="Press"><span class="no">21</span><div><b>Forbes (Dave Knox), via inkl</b><span class="ti">How Duke Cannon has changed the face of men’s grooming by being proudly unpolished · n.d.</span><span class="us">Duke Cannon described as one of the fastest-growing brands in men’s grooming</span><a href="https://www.inkl.com/news/how-duke-cannon-has-changed-the-face-of-men-s-grooming-by-being-proudly-unpolished" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s22" data-ty="Award case study"><span class="no">22</span><div><b>Effie Awards</b><span class="ti">Old Spice “Response” campaign, case NA 2011 · 2011</span><span class="us">Old Spice body wash sales doubled from the previous year</span><a href="https://effie.org/case_studies/case/NA_2011_5666" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s23" data-ty="Agency case study"><span class="no">23</span><div><b>Wieden+Kennedy</b><span class="ti">Old Spice: Smell Like A Man, Man · 2010</span><span class="us">Goal was +15% body wash sales; Red Zone body wash sales rose 60% year on year by May 2010</span><a href="https://www.wk.com/work/old-spice-smell-like-a-man-man/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s24" data-ty="Trade press"><span class="no">24</span><div><b>Marketing Week</b><span class="ti">Gillette brand takes a hit as “#metoo” ad backfires · Jan 2019</span><span class="us">UK consumer perceptions, including purchase consideration, fell after “The Best Men Can Be”</span><a href="https://www.marketingweek.com/gillette-brand-takes-hit-as-metoo-ad-backfires/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s25" data-ty="Press"><span class="no">25</span><div><b>NPR</b><span class="ti">Backlash erupts after Gillette launches a new #MeToo-inspired ad campaign · Jan 2019</span><span class="us">Accusations of talking down to men; calls for a boycott</span><a href="https://www.npr.org/2019/01/17/685976624/backlash-erupts-after-gillette-launches-a-new-metoo-inspired-ad-campaign" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s26" data-ty="Academic"><span class="no">26</span><div><b>Knowledge at Wharton</b><span class="ti">Gillette’s “toxic masculinity” ad · Jan 2019</span><span class="us">P&G said razor sales were at pre-ad levels; experts called the approach preachy and risky</span><a href="https://knowledge.wharton.upenn.edu/article/gillette-toxic-masculinity-ad/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s27" data-ty="Non-profit data"><span class="no">27</span><div><b>Movember</b><span class="ti">The Real Face of Men’s Health: 2025 United States executive summary · 2025</span><span class="us">Context on men’s health outcomes and the hidden role of the people who care for men</span><a href="https://movember.com/uploads/files/2025/Movember%20US%20Real%20Face%20of%20Men's%20Health%20-%20Executive.pdf" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s28" data-ty="Market research"><span class="no">28</span><div><b>Kantar (BrandZ analysis, 2006–2018)</b><span class="ti">The evolution of purpose · n.d.</span><span class="us">Brands with a strong purpose grew brand value 175% over 12 years, more than double brands with weaker purposeful positioning</span><a href="https://www.kantar.com/Inspiration/Brands/The-evolution-of-purpose" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s29" data-ty="Trade press"><span class="no">29</span><div><b>Marketing Dive, on Kantar Consulting’s “Purpose 2020” report</b><span class="ti">Study: brands with a purpose grow 2x faster than others · 2018</span><span class="us">20,000+ consumers surveyed; high-purpose brands +175% brand value vs 86% median and 70% for low-purpose brands; a cause must be relevant, unique, meaningful and measured</span><a href="https://www.marketingdive.com/news/study-brands-with-a-purpose-grow-2x-faster-than-others/521693/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s30" data-ty="Market research"><span class="no">30</span><div><b>Deloitte, Global Marketing Trends 2022</b><span class="ti">Purpose as a competitive advantage · 2022</span><span class="us">93% of high-growth brands set performance metrics for their purpose, vs 72% of negative-growth organisations (1,099 executives polled)</span><a href="https://www.deloitte.com/us/en/insights/topics/marketing-sales/global-marketing-trends/2022/brand-purpose-as-a-competitive-advantage.html" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s31" data-ty="Trade press"><span class="no">31</span><div><b>Marketing Week</b><span class="ti">Does having a brand purpose actually lead to growth? · n.d.</span><span class="us">Caution: purpose often doesn’t come to mind at the moment of purchase; the evidence for purpose alone driving sales is mixed</span><a href="https://www.marketingweek.com/purpose-brands-actually-grown/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s32" data-ty="Social research"><span class="no">32</span><div><b>Survey Center on American Life (American Perspectives Survey, 2,019 adults)</b><span class="ti">Men’s social circles are shrinking · Jun 2021</span><span class="us">US men with no close friends rose from 3% (1990) to 15% (2021); men with six or more close friends fell from 55% to 27%</span><a href="https://www.americansurveycenter.org/why-mens-social-circles-are-shrinking" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s33" data-ty="Consumer data"><span class="no">33</span><div><b>Circana, quoted by the U.S. Chamber of Commerce (CO—)</b><span class="ti">Men’s beauty retail growth · n.d.</span><span class="us">63% of men agree that taking care of their appearance is an integral part of their overall wellbeing; top goals: physical health, being presentable, feeling confident</span><a href="https://www.uschamber.com/co/good-company/launch-pad/mens-beauty-retail-growth" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s34" data-ty="Brand source"><span class="no">34</span><div><b>Dove Men+Care (US), Care Leads to Care</b><span class="ti">Why self-care is important for men and society · n.d.</span><span class="us">Men surveyed practise physical self-care about 4 times a week, emotional self-care 3 times and social connection only 2 times</span><a href="https://www.dove.com/us/en/men-care/campaigns/paternity-leave/care-leads-to-care.html" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s35" data-ty="Consumer data"><span class="no">35</span><div><b>YouGov UK</b><span class="ti">UK skincare trends 2025: routines, multi-use products and what drives purchase · 2025</span><span class="us">42% of men vs 78% of women follow a skincare routine; 60% of men say they don’t really follow one; most routines are one to three steps</span><a href="https://www.yougov.com/en-gb/articles/52964-uk-skincare-trends-2025-routines-multi-use-products-and-what-drives-purchase" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s36" data-ty="Trade press"><span class="no">36</span><div><b>BeautyMatter</b><span class="ti">Men’s beauty market: steady growth, different dynamics · Feb 2026</span><span class="us">Men buy fewer products, shop less often and favour multifunctional products; once trust is built they become open to adding moisturisers and serums</span><a href="https://beautymatter.com/articles/mens-beauty-market" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s37" data-ty="Non-profit data"><span class="no">37</span><div><b>Movember Australia</b><span class="ti">Partner offers · n.d.</span><span class="us">Men’s personal care brands already give per product sold, for example Brutal Truth (a portion of proceeds) and 50c per men’s personal care product at a partner retailer</span><a href="https://au.movember.com/australian-partner-offers" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s38" data-ty="Press"><span class="no">38</span><div><b>PR Newswire, Movember corporate partners</b><span class="ti">Leading men’s health charity Movember receives support from corporate partners · Oct 2020</span><span class="us">Men’s skincare brand SELF/ish gave $5 from every Facial Scrub and Facial Cleanser sold to Movember</span><a href="https://prnewswire.com/news-releases/leading-mens-health-charity-movember-receives-support-from-corporate-partners-in-raising-funds-and-awareness-for-mens-health-301156517.html" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s39" data-ty="Non-profit data"><span class="no">39</span><div><b>Movember</b><span class="ti">Partner with us · n.d.</span><span class="us">Movember says it helps commercial partners stand out, increase sales and build customer loyalty</span><a href="https://au.movember.com/get-involved/partner-with-us" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s40" data-ty="Legal guidance"><span class="no">40</span><div><b>ANA (Association of National Advertisers), legal briefing</b><span class="ti">Charitable fundraising · Nov 2024</span><span class="us">More than 40 US states have charitable solicitation laws; about 20 regulate “commercial co-venture” promotions, where a business says a purchase benefits a charity</span><a href="https://ana.net/mkcdelivery/show/id/ep-2024-11-baalaw-nov24-charitable-fundraising-a" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s41" data-ty="Legal guidance"><span class="no">41</span><div><b>Davis Wright Tremaine LLP</b><span class="ti">Commercial co-venturers (CCV): state laws · May 2020</span><span class="us">States that regulate co-ventures require a written agreement with any charity named in promotions; some require registration and disclosure</span><a href="https://www.dwt.com/insights/2020/05/commercial-co-venturers-ccv-state-laws" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s42" data-ty="Legal guidance"><span class="no">42</span><div><b>Venable LLP, Advertising Law Tool Kit (14th edition)</b><span class="ti">Charitable sales promotions · 2026</span><span class="us">A marketer may have to register as a commercial co-venturer in up to seven states, with a bond required in some</span><a href="https://books.venable.com/advertising-law-tool-kit/2026/22-23" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s43" data-ty="Government data"><span class="no">43</span><div><b>Louisiana Revised Statutes § 51:1901.2</b><span class="ti">Commercial co-venturers · —</span><span class="us">Example state rule: the charity’s written consent first; disclose the amount or percentage per unit in each advertisement; keep a final accounting for three years</span><a href="https://legis.la.gov/Legis/Law.aspx?d=104161" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s44" data-ty="Market research"><span class="no">44</span><div><b>Mintel (US Men’s Grooming Market Report 2024)</b><span class="ti">More than half of US men now use facial skincare · Jul 2024</span><span class="us">52% of US men use facial skincare, up from 31% in 2022; 68% of Gen Z men; 42% of men 18–34 buy premium facial moisturisers over mass brands</span><a href="https://www.mintel.com/press-centre/more-than-half-of-us-men-now-use-facial-skincare-a-68-increase-from-2022/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s45" data-ty="Trade press"><span class="no">45</span><div><b>Cosmetics Business, on Front Row research</b><span class="ti">How Amazon beat Sephora to become retail’s male beauty powerhouse · Apr 2025</span><span class="us">US men spend 54% of their skincare and grooming budget on Amazon vs 14% at specialty beauty stores like Sephora</span><a href="https://cosmeticsbusiness.com/how-amazon-beat-sephora-retail-male-beauty-powerhouse" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s46" data-ty="Legal guidance"><span class="no">46</span><div><b>Trademark Directory (USPTO records)</b><span class="ti">ATWATER, INC. trademark portfolio · n.d.</span><span class="us">Atwater holds registered US marks including HEAVY ARMOR, SKIN ARMOR, EYE ARMOR and LIP ARMOR, mostly in Class 3 (cosmetics)</span><a href="https://trademarkdir.com/owner/atwater-inc" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s47" data-ty="Brand source"><span class="no">47</span><div><b>Bluemercury</b><span class="ti">Atwater Heavy Armor Facial Moisturizer · n.d.</span><span class="us">A US men’s moisturiser sold as “Heavy Armor”, 3.4 oz, $37</span><a href="https://www.bluemercury.com/products/atwater-heavy-armor-facial-moisturizer" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s48" data-ty="Government data"><span class="no">48</span><div><b>Drugs.com (FDA announcement)</b><span class="ti">FDA expands sunscreen options for the first time in 20 years · Jun 2026</span><span class="us">FDA added bemotrizinol to the OTC sunscreen monograph on 9 June 2026; first new sunscreen active since the late 1990s</span><a href="https://www.drugs.com/news/fda-expands-sunscreen-options-first-time-20-years-130289.html" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s49" data-ty="Trade press"><span class="no">49</span><div><b>Dermatology Times</b><span class="ti">FDA accepts addition of bemotrizinol as first new sunscreen ingredient in 20 years · Jun 2026</span><span class="us">Permitted at concentrations up to 6%</span><a href="https://dermatologytimes.com/view/fda-accepts-addition-of-bemotrizinol-as-first-new-sunscreen-ingredient-in-20-years" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s50" data-ty="Legal guidance"><span class="no">50</span><div><b>FindLaw</b><span class="ti">Meet bemotrizinol: FDA approves first new sunscreen ingredient in 25 years · Jun 2026</span><span class="us">Sold first as DSM’s Parsol Shield; other manufacturers can supply it after an 18-month exclusivity period</span><a href="https://www.findlaw.com/legalblogs/consumer-protection/meet-bemotrizinol-fda-approves-first-new-sunscreen-ingredient-in-25-years/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s51" data-ty="Second-pass research"><span class="no">51</span><div><b>Second research pass: Gemini Deep Research (full data appendix)</b><span class="ti">AURAKIYA US market entry and product range strategy · Dec 2026</span><span class="us">16-brand, 42-SKU competitor price database; recommended prices and sizes; usage-days model; transit-damage rates; Amazon and compliance playbook. Sources listed inside; not independently re-checked by us</span><a href="/pitch/aurakiya/research/data/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s52" data-ty="Trade press"><span class="no">52</span><div><b>Sellerboard</b><span class="ti">Amazon FBA fees · 2026</span><span class="us">Amazon US beauty return-rate threshold of 5.5%, above which per-unit return fees apply (as reported in the second research pass)</span><a href="https://sellerboard.com/blog/amazon-fba-fees/" target="_blank" rel="noopener">Open source ↗</a></div></li><li id="s53" data-ty="Brand source"><span class="no">53</span><div><b>Harry’s</b><span class="ti">Social mission · n.d.</span><span class="us">Harry’s 1% giving has reached more than 2 million men (as reported in the second research pass)</span><a href="https://www.harrys.com/en/us/social-mission" target="_blank" rel="noopener">Open source ↗</a></div></li></ol>
+</div></section>
+<footer><div class="wrap"><span>Prepared by Beyond Branding for AURAKIYA · <a href="/pitch/aurakiya/">Project room</a></span><span><a href="mailto:ayush@thebeyondbranding.com">ayush@thebeyondbranding.com</a> · <a href="https://wa.me/19108301588">WhatsApp +1 (910) 830-1588</a></span></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{threshold:.18});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const bar=document.getElementById('bar'),links=[...document.querySelectorAll('.top nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';let k=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<120)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k))},{passive:true});
+const fb=document.querySelectorAll('#flt button'),li=document.querySelectorAll('.src li');
+fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.classList.remove('on'));b.classList.add('on');li.forEach(l=>l.style.display=(b.dataset.f==='all'||l.dataset.ty===b.dataset.f)?'':'none')}));
+document.querySelectorAll('sup.c a').forEach(a=>a.addEventListener('click',()=>fb[0].click()));
+</script></body></html>
