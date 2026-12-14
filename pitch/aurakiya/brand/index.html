@@ -1,0 +1,218 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>AURAKIYA · Brand guide</title>
+<link rel="icon" href="/assets/favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ob:#141311;--ob2:#1D1B18;--ob3:#26231F;--bone:#E6D8C0;--bone2:#D9CAB0;--ink:#111110;--cu:#B56129;--cu2:#C46D32;--burnt:#8E4A1E;--stone:#8C8276;--soft:#BDB2A3;--softd:#5A524B;--line:#2E2A26}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--ob);color:var(--bone);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{display:block;max-width:100%}
+.m{font-family:Montserrat,Inter,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.eb{font-family:Montserrat;font-weight:600;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--cu2)}
+.light .eb{color:var(--burnt)}
+h1,h2,h3{font-family:Montserrat;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.top{position:sticky;top:0;z-index:50;background:rgba(20,19,17,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:62px}
+.top img{height:20px;width:auto}
+.top .t{font-size:13px;color:var(--soft)}.top nav{margin-left:auto;display:flex;gap:18px;font-size:13px}
+.top nav a{text-decoration:none;color:var(--soft)}.top nav a:hover{color:var(--bone)}
+.bar{position:absolute;left:0;bottom:-1px;height:2px;background:var(--cu2);width:0}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+sup.c a{font:600 11px Inter;color:var(--cu2);text-decoration:none;margin-left:2px;padding:1px 4px;border:1px solid rgba(196,109,50,.45);border-radius:20px;vertical-align:3px}
+.light sup.c a{color:var(--burnt);border-color:rgba(142,74,30,.45)}
+sup.c a:hover{background:var(--cu2);color:var(--ob)}
+.light{background:var(--bone);color:var(--ink)}
+.foot{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--stone);font-size:14px}
+.foot .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media (max-width:760px){.top nav{display:none}body{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.hero{min-height:calc(100vh - 62px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 0}
+.hero img.lg{width:min(86vw,980px);height:auto}
+.hero .rule{width:80px;height:4px;background:var(--cu2);margin:46px auto 30px}
+.ch{padding:110px 0;border-top:1px solid var(--line)}.ch.light{border-top:0}
+.ch h2{font-size:clamp(32px,4.6vw,62px);margin:16px 0 20px;max-width:980px}
+.intro{font-size:18px;color:var(--soft);max-width:760px}.light .intro{color:var(--softd)}
+.stage{margin-top:50px;border-radius:26px;height:min(52vw,460px);display:flex;align-items:center;justify-content:center;transition:background .6s;border:1px solid var(--line)}
+.stage img{width:min(70%,760px);height:auto;transition:opacity .4s}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.pills button{font:600 14px Montserrat;padding:11px 18px;border-radius:40px;border:1px solid var(--line);background:transparent;color:var(--soft);cursor:pointer;display:flex;align-items:center;gap:10px}
+.pills button i{width:16px;height:16px;border-radius:50%;border:1px solid #555}
+.pills button.on{border-color:var(--cu2);color:var(--bone)}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.notes div{border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--soft)}
+.light .notes div{border-color:#C2B397;color:var(--softd)}
+.notes b{display:block;font:700 18px Montserrat;color:var(--bone);margin-bottom:6px}.light .notes b{color:var(--ink)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.tile{border-radius:22px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
+.tile img{width:34%;height:auto}.cap{font-size:14px;color:var(--stone);margin-top:10px}
+.space{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;margin-top:50px}
+.space .box{background:var(--ob2);border-radius:22px;padding:60px;display:flex;justify-content:center}
+.space .box div{border:2px dashed var(--cu2);padding:clamp(24px,4vw,56px)}
+.space .box img{width:min(46vw,480px);height:auto}
+.sw{display:grid;grid-template-columns:1.4fr 1.4fr 1fr 1fr 1fr 1fr;gap:14px;margin-top:50px}
+.s{border-radius:20px;height:340px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer;border:1px solid rgba(0,0,0,.08);transition:transform .3s;position:relative;text-align:left;font:inherit}
+.s:hover{transform:translateY(-6px)}
+.s b{font:800 22px Montserrat;margin-bottom:6px}.s span{font-size:13px;line-height:1.55;opacity:.9}
+.s em{position:absolute;top:18px;right:18px;font:600 11px Inter;letter-spacing:.1em;text-transform:uppercase;font-style:normal;opacity:.7}
+.ratio{display:flex;height:18px;border-radius:12px;overflow:hidden;margin-top:26px}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,30px);opacity:0;background:var(--bone);color:var(--ob);font:700 14px Montserrat;padding:12px 22px;border-radius:30px;transition:.35s;z-index:99}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.tones{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.tone{border-radius:20px;height:230px;display:flex;align-items:center;justify-content:center;position:relative}
+.tone img{width:62%;height:auto}
+.tone.rec{outline:3px solid var(--burnt);outline-offset:4px}
+.grads{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.grad{border-radius:22px;height:380px;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line)}
+.grad b{font:800 22px Montserrat}.grad span{font-size:13px;opacity:.85}
+.tester input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--bone);font:600 18px Inter;padding:12px 0;outline:none}
+.spec{margin-top:40px;display:grid;gap:34px}
+.spec .r{display:grid;grid-template-columns:220px 1fr;gap:30px;align-items:baseline;border-top:1px solid var(--line);padding-top:22px}
+.spec .k{font-size:13px;color:var(--stone)}.spec .k b{display:block;color:var(--bone);font:700 15px Montserrat;margin-bottom:4px}
+.d1{font:800 clamp(40px,6.5vw,96px)/1 Montserrat;text-transform:uppercase;word-break:break-word}
+.d2{font:500 clamp(14px,1.6vw,20px) Montserrat;letter-spacing:.42em;text-transform:uppercase}
+.d3{font:400 clamp(17px,1.8vw,22px)/1.55 Inter;max-width:760px}
+.traits{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+.trait{border-top:3px solid var(--cu2);padding-top:18px}
+.trait b{font:800 24px Montserrat;display:block}.trait p{font-size:15px;color:var(--soft);margin-top:8px}.trait i{display:block;margin-top:10px;color:var(--cu2);font-style:normal;font-size:14px}
+.lines{margin-top:50px}
+.lines .r{display:grid;grid-template-columns:260px 1fr;gap:24px;padding:22px 0;border-top:1px solid #C2B397;align-items:baseline}
+.lines .r:last-child{border-bottom:1px solid #C2B397}
+.lines .k{font:600 12px Montserrat;letter-spacing:.2em;text-transform:uppercase;color:var(--burnt)}
+.lines .v{font:800 clamp(22px,2.6vw,34px)/1.2 Montserrat;color:var(--ink)}
+.range{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.prod{background:var(--ob2);border:1px solid var(--line);border-radius:22px;padding:28px;min-height:260px;display:flex;flex-direction:column}
+.prod .nm{font:800 28px Montserrat}.prod .ty{font-size:13px;color:var(--stone);margin-top:4px}
+.prod p{margin-top:auto;font:700 17px/1.35 Montserrat;color:var(--bone)}
+.donts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:50px}
+.dn{border-radius:20px;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;background:var(--ob2);border:1px solid var(--line)}
+.dn img{width:66%;height:auto}
+.dn:after{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - 1.5px),#C0392B calc(50% - 1.5px),#C0392B calc(50% + 1.5px),transparent calc(50% + 1.5px))}
+.dl{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 15px Montserrat;padding:16px 26px;border-radius:50px;text-decoration:none}
+.btn.p{background:var(--cu2);color:var(--ob)}.btn.g{border:1px solid var(--line);color:var(--bone)}
+@media (max-width:900px){.sw{grid-template-columns:1fr 1fr}.tiles,.notes,.traits,.range,.donts,.tones,.grads{grid-template-columns:1fr 1fr}.space,.spec .r,.lines .r{grid-template-columns:1fr}}
+@media (max-width:560px){.tiles,.notes,.traits,.range,.donts,.tones,.grads{grid-template-columns:1fr}}
+
+</style></head><body>
+<header class="top"><div class="wrap"><a href="/pitch/aurakiya/"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="AURAKIYA"></a><span class="t">Brand guide</span>
+<nav><a href="#logo">Logo</a><a href="#colour">Colour</a><a href="#type">Type</a><a href="#voice">Voice</a><a href="#use">Usage</a><a href="#files">Files</a></nav></div><div class="bar"></div></header>
+<section class="hero"><div class="wrap">
+<img class="lg rv" src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="AURAKIYA wordmark">
+<div class="rule rv"></div><p class="eb rv">Brand guide · v1.0 · approved identity</p>
+<p class="rv" style="color:var(--stone);margin-top:14px">Beyond Branding × AURAKIYA · December 2026</p></div></section>
+
+<section class="ch" id="logo"><div class="wrap">
+<p class="eb rv">01 · The logo</p><h2 class="rv">A summit in the name.</h2>
+<p class="intro rv">Use the logo as supplied artwork, never retyped. Try it on each approved background.</p>
+<div class="stage rv" id="stage" style="background:#141311"><img id="slogo" src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="AURAKIYA logo on the selected background"></div>
+<div class="pills rv" id="bgp">
+<button class="on" data-bg="#141311" data-l="bone"><i style="background:#141311"></i>Bone on Obsidian</button>
+<button data-bg="#E6D8C0" data-l="ink"><i style="background:#E6D8C0"></i>Ink on Desert Bone</button>
+<button data-bg="#D9CAB0" data-l="copper"><i style="background:#D9CAB0"></i>Copper on Dune · large sizes</button>
+<button data-bg="linear-gradient(160deg,#2A1A10,#141311 70%)" data-l="bone"><i style="background:#2A1A10"></i>Bone on Night Summit</button></div>
+<div class="notes rv"><div><b>The mountain A</b>Open at the base and taller than the rest of the name, with a ridge climbing to one peak inside.</div><div><b>The cut</b>The R carries a thin parallel stroke beside its leg, the same clean line found inside the mountain.</div><div><b>The mark</b>Heavy, geometric, all caps. Rugged outside, precise in every angle.</div></div>
+<div class="tiles">
+<div class="rv"><div class="tile" style="background:#141311"><img src="/pitch/aurakiya/assets/AURAKIYA-mark-bone.svg" alt="Monogram in bone"></div><p class="cap">Monogram · Bone on Obsidian</p></div>
+<div class="rv"><div class="tile" style="background:#E6D8C0"><img src="/pitch/aurakiya/assets/AURAKIYA-mark-ink.svg" alt="Monogram in ink"></div><p class="cap">Monogram · Ink on Desert Bone</p></div>
+<div class="rv"><div class="tile" style="background:#B56129"><img src="/pitch/aurakiya/assets/AURAKIYA-mark-bone.svg" alt="Monogram in bone on copper"></div><p class="cap">Monogram · Bone on Copper</p></div></div>
+<p class="rv" style="color:var(--soft);margin-top:20px;font-size:15px">The mountain A on its own: caps and lids, app icon, favicon, social avatar, embossing, the gift-box seal, merchandise.</p>
+<div class="space rv"><div class="box"><div><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="Logo inside its clear-space boundary"></div></div>
+<div><h3 style="font-size:22px">Clear space</h3><p style="color:var(--soft);margin:8px 0 24px">Keep empty space on every side equal to the height of the U. Nothing goes inside the dashed line.</p>
+<h3 style="font-size:22px">Minimum size</h3><p style="color:var(--soft);margin-top:8px">Wordmark 30 mm in print, 140 px on screen. Monogram 6 mm in print, 24 px on screen.</p></div></div>
+</div></section>
+
+<section class="ch light" id="colour"><div class="wrap">
+<p class="eb rv">02 · Colour</p><h2 class="rv">Obsidian and bone. Copper is the spark.</h2>
+<p class="intro rv">Click any colour to copy its code. Matte always: no gold, chrome or metallic effects.</p>
+<div class="sw"><button class="s rv" data-hex="#141311" style="background:#141311;color:#E6D8C0"><em>Copy</em><b>Obsidian</b><span>#141311<br>RGB 20 19 17<br>CMYK 0 5 15 92<br>Primary · 50%</span></button><button class="s rv" data-hex="#E6D8C0" style="background:#E6D8C0;color:#111110"><em>Copy</em><b>Desert Bone</b><span>#E6D8C0<br>RGB 230 216 192<br>CMYK 0 6 17 10<br>Primary · 30%</span></button><button class="s rv" data-hex="#111110" style="background:#111110;color:#E6D8C0"><em>Copy</em><b>Ink</b><span>#111110<br>RGB 17 17 16<br>CMYK 0 0 6 93<br>Logo on bone</span></button><button class="s rv" data-hex="#B56129" style="background:#B56129;color:#111110"><em>Copy</em><b>Copper</b><span>#B56129<br>RGB 181 97 41<br>CMYK 0 46 77 29<br>Accent · 10%</span></button><button class="s rv" data-hex="#D9CAB0" style="background:#D9CAB0;color:#111110"><em>Copy</em><b>Dune</b><span>#D9CAB0<br>RGB 217 202 176<br>CMYK 0 7 19 15<br>Panels</span></button><button class="s rv" data-hex="#8C8276" style="background:#8C8276;color:#111110"><em>Copy</em><b>Stone</b><span>#8C8276<br>RGB 140 130 118<br>CMYK 0 7 16 45<br>Support</span></button></div>
+<div class="ratio rv"><span style="flex:50;background:#141311"></span><span style="flex:30;background:#F2EADB;box-shadow:inset 0 0 0 1px #BFAF93"></span><span style="flex:10;background:#B56129"></span><span style="flex:6;background:#D9CAB0"></span><span style="flex:4;background:#8C8276"></span></div>
+<p class="rv" style="font-size:14px;color:var(--softd);margin-top:10px">Roughly how much of each colour a layout uses. Small copper text on bone uses Burnt Copper #8E4A1E so it stays readable. Match CMYK to a printed proof.</p>
+<h3 class="rv" style="font-size:26px;margin-top:80px">Why Desert Bone, not cream</h3>
+<div class="tones">
+<div class="rv"><div class="tone" style="background:#FDF8F0;border:1px solid #CDBFA6"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-ink.svg" alt="Logo on old cream"></div><p class="cap" style="color:var(--softd)"><b style="color:var(--ink)">Cream #FDF8F0</b> · before: reads as white</p></div>
+<div class="rv"><div class="tone" style="background:#EDE3CF"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-ink.svg" alt="Logo on aged ivory"></div><p class="cap" style="color:var(--softd)"><b style="color:var(--ink)">Aged Ivory #EDE3CF</b> · soft, safest step warmer</p></div>
+<div class="rv"><div class="tone rec" style="background:#E6D8C0"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-ink.svg" alt="Logo on desert bone"></div><p class="cap" style="color:var(--softd)"><b style="color:var(--burnt)">Desert Bone #E6D8C0 · chosen</b> · sun-dried, clearly not white</p></div>
+<div class="rv"><div class="tone" style="background:#D9CCB6"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-ink.svg" alt="Logo on weathered bone"></div><p class="cap" style="color:var(--softd)"><b style="color:var(--ink)">Weathered Bone #D9CCB6</b> · greyer, utilitarian</p></div></div>
+</div></section>
+
+<section class="ch"><div class="wrap">
+<p class="eb rv">03 · Gradients</p><h2 class="rv">Light falling on rock.</h2>
+<p class="intro rv">Backgrounds only: soft, slow, one per layout. The logo always sits on them in flat Bone or Ink.</p>
+<div class="grads">
+<div class="grad rv" style="background:linear-gradient(160deg,#2A1A10,#141311 70%)"><b>Night Summit</b><span>#2A1A10 → #141311 · pack backgrounds, website hero</span></div>
+<div class="grad rv" style="background:linear-gradient(160deg,#C46D32,#7E3A15)"><b>Copper Ridge</b><span>#C46D32 → #7E3A15 · gift box, campaign panels</span></div>
+<div class="grad rv" style="background:linear-gradient(180deg,#141311 35%,#B56129 140%)"><b>Ember Dusk</b><span>#141311 → #B56129 · social posts, product shots</span></div>
+<div class="grad rv" style="background:linear-gradient(160deg,#EDE3CF,#D2C2A6);color:#111110;border-color:#CDBFA6"><b>Bone Mist</b><span>#EDE3CF → #D2C2A6 · print, labels, light pages</span></div></div>
+</div></section>
+
+<section class="ch" id="type"><div class="wrap">
+<p class="eb rv">04 · Typography</p><h2 class="rv">Two families. Free to use, packaging included.</h2>
+<div class="tester rv" style="margin-top:40px"><input id="tt" value="The Reset" aria-label="Type your own words to preview the typefaces" maxlength="40"></div>
+<div class="spec">
+<div class="r rv"><div class="k"><b>Montserrat ExtraBold</b>Headlines, product names, pack fronts</div><div class="d1 tx">The Reset</div></div>
+<div class="r rv"><div class="k"><b>Montserrat Medium, tracked +400</b>Labels, descriptors, small caps</div><div class="d2 tx">The Reset</div></div>
+<div class="r rv"><div class="k"><b>Inter Regular</b>Body copy, ingredients, website</div><div class="d3">Clean formula. Nothing you don’t need. Wash, rinse and get on with your day.</div></div>
+</div>
+<p class="rv" style="color:var(--stone);font-size:14px;margin-top:30px">Both are on Google Fonts under the Open Font License. Type scale: Display 120 · Headline 64 · Title 40 · Body 18–28 · Label 12–24.</p>
+</div></section>
+
+<section class="ch" id="voice"><div class="wrap">
+<p class="eb rv">05 · Voice</p><h2 class="rv">Dressed like a luxury watch. Talks like your best mate.</h2>
+<div class="traits">
+<div class="trait rv"><b>Confident</b><p>Says it once and means it.</p><i>Not loud.</i></div>
+<div class="trait rv"><b>Witty</b><p>A dry smirk, one per surface. Never at the customer’s expense.</p><i>Not jokey.</i></div>
+<div class="trait rv"><b>Relatable</b><p>A mate who has your back, about real mornings and real faces.</p><i>Not soft.</i></div>
+<div class="trait rv"><b>Straight</b><p>Plain words, honest claims. Cheeky, never crude.</p><i>Not crude.</i></div></div>
+</div></section>
+
+<section class="ch light"><div class="wrap">
+<p class="eb rv">06 · Brand language</p><h2 class="rv">One belief. Five ways to say it.</h2>
+<div class="lines">
+<div class="r rv"><span class="k">Permanent tagline</span><span class="v">Strength deserves care.</span></div>
+<div class="r rv"><span class="k">Emotional campaign</span><span class="v">For the men who carry more than they show.</span></div>
+<div class="r rv"><span class="k">Aspirational campaign</span><span class="v">For those who build in silence.</span></div>
+<div class="r rv"><span class="k">Packaging personality</span><span class="v">Good stuff for your face, champ.</span></div>
+<div class="r rv"><span class="k">Brand mission</span><span class="v">Taking care of the men who rarely put themselves first.</span></div></div>
+<p class="rv" style="margin-top:26px;color:var(--softd)">The research behind this language: <a href="/pitch/aurakiya/story/" style="color:var(--burnt);font-weight:600">Brand story research →</a></p>
+</div></section>
+
+<section class="ch" id="use"><div class="wrap">
+<p class="eb rv">07 · The range, as drafted</p><h2 class="rv">Named like gear. Explained like a mate.</h2>
+<p class="intro rv">Working names while the range is finalised with the manufacturer.</p>
+<div class="range">
+<div class="prod rv"><span class="nm">The Reset</span><span class="ty">Face wash</span><p>Washes off the day. Keeps the character.</p></div>
+<div class="prod rv"><span class="nm">The Grind</span><span class="ty">Exfoliating scrub</span><p>Takes the rough edges off. Leaves the edge.</p></div>
+<div class="prod rv"><span class="nm">The Armour</span><span class="ty">Moisturiser</span><p>Protection for the man who never asks for it.</p></div>
+<div class="prod rv"><span class="nm">The Kit</span><span class="ty">Bundle</span><p>Everything your face needs. Nothing it doesn’t.</p></div></div>
+<h3 class="rv" style="font-size:26px;margin-top:90px">Keep it as it is</h3>
+<div class="donts">
+<div class="rv"><div class="dn"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="Logo stretched" style="transform:scaleX(1.3)"></div><p class="cap">No stretching</p></div>
+<div class="rv"><div class="dn"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="Logo in gold" style="filter:sepia(1) saturate(5) brightness(.95)"></div><p class="cap">No gold or metallic</p></div>
+<div class="rv"><div class="dn"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="Logo rotated" style="transform:rotate(-8deg)"></div><p class="cap">No rotating</p></div>
+<div class="rv"><div class="dn"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="Logo with a glow" style="filter:drop-shadow(0 0 12px #C46D32)"></div><p class="cap">No glows or effects</p></div>
+<div class="rv"><div class="dn" style="background:#D9CAB0"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="Low-contrast logo"></div><p class="cap">No low contrast</p></div>
+<div class="rv"><div class="dn"><span class="m" style="font-weight:800;font-size:clamp(22px,3vw,38px);letter-spacing:.04em">AURAKIYA</span></div><p class="cap">No retyping in a font</p></div></div>
+</div></section>
+
+<section class="ch" id="files"><div class="wrap">
+<p class="eb rv">08 · Files</p><h2 class="rv">Everything you need to use the brand.</h2>
+<p class="intro rv">Logo and monogram in Bone, Ink and Copper, as SVG (print, web) and transparent PNG.</p>
+<div class="dl rv"><a class="btn p" href="/pitch/aurakiya/assets/AURAKIYA-Logo-Files.zip" download>Download logo files (.zip)</a><a class="btn g" href="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" download>Logo SVG · Bone</a><a class="btn g" href="/pitch/aurakiya/assets/AURAKIYA-logo-ink.svg" download>Logo SVG · Ink</a></div>
+</div></section>
+<div class="toast" id="toast">Copied</div>
+<footer class="foot"><div class="wrap"><span>Prepared for AURAKIYA by <b style="color:var(--bone)">Beyond Branding</b> · London · Dubai · Mumbai · Australia</span><span><a href="mailto:ayush@thebeyondbranding.com">ayush@thebeyondbranding.com</a> · <a href="https://wa.me/19108301588">WhatsApp +1 (910) 830-1588</a></span></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const bar=document.querySelector('.bar');addEventListener('scroll',()=>{if(bar){const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'}},{passive:true});
+
+const st=document.getElementById('stage'),sl=document.getElementById('slogo'),bp=document.querySelectorAll('#bgp button');
+bp.forEach(b=>b.addEventListener('click',()=>{bp.forEach(x=>x.classList.remove('on'));b.classList.add('on');st.style.background=b.dataset.bg;sl.style.opacity=0;setTimeout(()=>{sl.src='/pitch/aurakiya/assets/AURAKIYA-logo-'+b.dataset.l+'.svg';sl.style.opacity=1},200)}));
+const toast=document.getElementById('toast');let tt;
+document.querySelectorAll('.s').forEach(s=>s.addEventListener('click',()=>{const h=s.dataset.hex;(navigator.clipboard?navigator.clipboard.writeText(h):Promise.reject()).catch(()=>{}).finally(()=>{toast.textContent='Copied '+h;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),1600)})}));
+const ti=document.getElementById('tt');ti.addEventListener('input',()=>document.querySelectorAll('.tx').forEach(e=>e.textContent=ti.value||'The Reset'));
+
+</script></body></html>

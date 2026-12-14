@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>AURAKIYA · Brand story research</title>
+<link rel="icon" href="/assets/favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ob:#141311;--ob2:#1D1B18;--ob3:#26231F;--bone:#E6D8C0;--bone2:#D9CAB0;--ink:#111110;--cu:#B56129;--cu2:#C46D32;--burnt:#8E4A1E;--stone:#8C8276;--soft:#BDB2A3;--softd:#5A524B;--line:#2E2A26}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--ob);color:var(--bone);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{display:block;max-width:100%}
+.m{font-family:Montserrat,Inter,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.eb{font-family:Montserrat;font-weight:600;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--cu2)}
+.light .eb{color:var(--burnt)}
+h1,h2,h3{font-family:Montserrat;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.top{position:sticky;top:0;z-index:50;background:rgba(20,19,17,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:62px}
+.top img{height:20px;width:auto}
+.top .t{font-size:13px;color:var(--soft)}.top nav{margin-left:auto;display:flex;gap:18px;font-size:13px}
+.top nav a{text-decoration:none;color:var(--soft)}.top nav a:hover{color:var(--bone)}
+.bar{position:absolute;left:0;bottom:-1px;height:2px;background:var(--cu2);width:0}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+sup.c a{font:600 11px Inter;color:var(--cu2);text-decoration:none;margin-left:2px;padding:1px 4px;border:1px solid rgba(196,109,50,.45);border-radius:20px;vertical-align:3px}
+.light sup.c a{color:var(--burnt);border-color:rgba(142,74,30,.45)}
+sup.c a:hover{background:var(--cu2);color:var(--ob)}
+.light{background:var(--bone);color:var(--ink)}
+.foot{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--stone);font-size:14px}
+.foot .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media (max-width:760px){.top nav{display:none}body{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.hero{min-height:calc(100vh - 62px);display:flex;flex-direction:column;justify-content:center;padding:80px 0;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(48px,8vw,118px);margin:22px 0 26px}
+.hero p.lede{font-size:clamp(18px,2vw,23px);color:var(--soft);max-width:760px}
+.peak{position:absolute;right:-6vw;bottom:-4vw;width:min(62vw,760px);opacity:.06;pointer-events:none}
+.meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:46px}
+.meta div{border-top:1px solid var(--line);padding-top:12px;min-width:150px}
+.meta b{display:block;font:800 30px Montserrat;color:var(--bone)}.meta span{font-size:13px;color:var(--stone)}
+.ch{padding:120px 0;border-top:1px solid var(--line)}
+.ch.light{border-top:0}
+.ch h2{font-size:clamp(34px,5vw,68px);margin:18px 0 22px;max-width:1000px}
+.ch .intro{font-size:19px;color:var(--soft);max-width:760px}
+.light .intro{color:var(--softd)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:64px}
+.stat{border-top:3px solid var(--cu2);padding-top:22px}
+.light .stat{border-color:var(--cu)}
+.stat .n{font:800 clamp(42px,5vw,64px)/1 Montserrat;letter-spacing:-.02em}
+.stat p{margin-top:14px;font-size:15px;color:var(--soft)}
+.light .stat p{color:var(--softd)}
+.viz{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.card{background:var(--ob2);border:1px solid var(--line);border-radius:20px;padding:30px}
+.light .card{background:#EDE3D1;border-color:#CDBFA6}
+.card h3{font-size:20px;margin-bottom:6px}.card .sub{font-size:14px;color:var(--stone);margin-bottom:22px}
+.hb{margin:16px 0}.hb .l{display:flex;justify-content:space-between;font-size:14px;margin-bottom:7px}
+.hb .t{height:14px;background:var(--ob3);border-radius:10px;overflow:hidden}
+.hb .f{height:100%;width:0;border-radius:10px;background:linear-gradient(90deg,#7E3A15,var(--cu2));transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.in .hb .f{width:var(--w)}
+.cols{display:flex;align-items:flex-end;gap:26px;height:210px;padding-top:10px}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px;height:100%}
+.col .b{width:100%;max-width:120px;height:0;border-radius:12px 12px 4px 4px;background:linear-gradient(180deg,var(--cu2),#5A2C10);transition:height 1.6s cubic-bezier(.2,.7,.2,1)}
+.in .col .b{height:var(--h)}
+.col b{font:800 22px Montserrat}.col span{font-size:13px;color:var(--stone)}
+.quote{margin-top:70px;padding:44px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center}
+.light .quote{border-color:#CDBFA6}
+.quote .q{font:800 clamp(28px,3.4vw,46px)/1.15 Montserrat}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.mini{border-radius:16px;padding:22px;background:#EDE3D1}
+.mini b{font:800 34px Montserrat;display:block}.mini span{font-size:14px;color:var(--softd)}
+.cases{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:60px}
+.case{perspective:1200px;height:380px;cursor:pointer}
+.case .in2{position:relative;width:100%;height:100%;transition:transform .8s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.case.flip .in2{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;padding:26px;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--ob2)}
+.face.back{transform:rotateY(180deg);background:#24170F;border-color:#5A2C10}
+.face .brand{font:700 14px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:var(--cu2)}
+.face .big{font:800 30px/1.1 Montserrat;margin:18px 0 12px}
+.face p{font-size:15px;color:var(--soft)}
+.face .hint{margin-top:auto;font-size:12px;color:var(--stone);letter-spacing:.1em;text-transform:uppercase}
+.face h4{font:700 13px Montserrat;letter-spacing:.16em;text-transform:uppercase;color:var(--cu2);margin:14px 0 6px}
+.warn{margin-top:22px;border:1px solid #6B3A1C;border-radius:20px;padding:28px 30px;display:grid;grid-template-columns:200px 1fr;gap:26px;background:rgba(107,58,28,.12)}
+.warn .k{font:800 15px Montserrat;letter-spacing:.2em;color:var(--cu2)}
+.lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.lessons div{border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--soft)}
+.lessons b{display:block;color:var(--bone);font:700 18px Montserrat;margin-bottom:6px}
+.manif{max-width:980px;margin:60px auto 0}
+.manif p{font:800 clamp(28px,4.2vw,58px)/1.15 Montserrat;color:var(--ink);opacity:.14;transition:opacity 1s;margin:0 0 26px}
+.manif p.in{opacity:1}
+.manif p.sig{color:var(--burnt)}
+.regs{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:80px;border-top:1px solid #C2B397}
+.reg{padding:22px 18px 6px 0;border-right:1px solid #CDBFA6;margin-right:18px}
+.reg:last-child{border:0}
+.reg .k{font:600 11px Montserrat;letter-spacing:.2em;text-transform:uppercase;color:var(--burnt)}
+.reg .v{font:800 19px/1.25 Montserrat;margin-top:10px}
+.tabs{margin-top:80px}
+.tabbar{display:flex;gap:8px;flex-wrap:wrap}
+.tabbar button{font:600 14px Montserrat;letter-spacing:.06em;padding:12px 20px;border-radius:40px;border:1px solid #BFAF93;background:transparent;color:var(--ink);cursor:pointer}
+.tabbar button.on{background:var(--ink);color:var(--bone);border-color:var(--ink)}
+.pane{display:none;margin-top:24px;border-radius:22px;background:var(--ob);color:var(--bone);padding:50px;min-height:300px;position:relative;overflow:hidden}
+.pane.on{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.pane .say{font:800 clamp(26px,3.2vw,42px)/1.15 Montserrat}
+.pane .small{font-size:15px;color:var(--soft);margin-top:16px}
+.pane .mock{border:1px solid var(--line);border-radius:16px;padding:26px;background:var(--ob2)}
+.pane .mock .l{font:600 11px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:var(--cu2);margin-bottom:10px}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.opt{border:1px solid var(--line);border-radius:22px;padding:30px;background:var(--ob2);cursor:pointer;transition:border-color .3s,transform .3s,background .3s;position:relative;text-align:left;color:inherit;font:inherit}
+.opt:hover{transform:translateY(-4px)}
+.opt.sel{border-color:var(--cu2);background:#24170F;box-shadow:0 0 0 1px var(--cu2) inset}
+.opt .tag{font:700 12px Montserrat;letter-spacing:.2em;text-transform:uppercase;color:var(--cu2)}
+.opt .nm{font:800 26px/1.15 Montserrat;margin:12px 0 12px}
+.opt p{font-size:15px;color:var(--soft)}
+.opt dl{margin-top:18px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px}
+.opt dt{color:var(--stone)}.opt dd{color:var(--bone)}
+.rec{position:absolute;top:-12px;right:20px;background:var(--cu2);color:var(--ob);font:800 11px Montserrat;letter-spacing:.16em;padding:6px 12px;border-radius:20px}
+.calc{margin-top:22px;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+.calc input[type=range]{width:100%;accent-color:var(--cu2)}
+.calc .out{font:800 44px Montserrat;color:var(--bone)}
+.send{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;cursor:pointer}
+.chk input{accent-color:var(--cu2);width:18px;height:18px;margin-top:3px}
+textarea,input[type=text]{width:100%;background:var(--ob3);border:1px solid var(--line);border-radius:12px;color:var(--bone);font:15px Inter;padding:12px 14px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 15px Montserrat;letter-spacing:.04em;padding:16px 26px;border-radius:50px;border:0;cursor:pointer;text-decoration:none}
+.btn.p{background:var(--cu2);color:var(--ob)}.btn.g{background:transparent;color:var(--bone);border:1px solid var(--line)}
+.method{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+.method div{border-top:3px solid var(--cu2);padding-top:16px}
+.method b{font:800 38px Montserrat;display:block}.method span{font-size:14px;color:var(--soft)}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.rules div{background:var(--ob2);border:1px solid var(--line);border-radius:18px;padding:24px;font-size:15px;color:var(--soft)}
+.rules b{display:block;color:var(--bone);font:700 17px Montserrat;margin-bottom:8px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:50px 0 10px}
+.filters button{font:600 13px Inter;padding:9px 16px;border-radius:30px;border:1px solid var(--line);background:transparent;color:var(--soft);cursor:pointer}
+.filters button.on{background:var(--bone);color:var(--ob);border-color:var(--bone)}
+.src{list-style:none;counter-reset:none}
+.src li{display:grid;grid-template-columns:54px 1fr 150px;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);scroll-margin-top:90px;transition:background .6s}
+.src li:target{background:rgba(196,109,50,.12)}
+.src .no{font:800 22px Montserrat;color:var(--cu2)}
+.src .pub{font-weight:600;color:var(--bone)}.src .ti{font-size:15px;color:var(--soft)}
+.src .used{font-size:14px;color:var(--stone);margin-top:6px}
+.src .ty{font-size:12px;color:var(--stone);text-align:right}
+.src a.go{font-size:13px;color:var(--cu2);text-decoration:none;display:inline-block;margin-top:8px}
+@media (max-width:900px){.stats,.cases,.opts,.method{grid-template-columns:1fr 1fr}.viz,.quote,.pane.on,.calc,.send,.rules,.warn{grid-template-columns:1fr}.regs{grid-template-columns:1fr 1fr}.src li{grid-template-columns:40px 1fr}.src .ty{display:none}}
+@media (max-width:560px){.stats,.cases,.opts,.method{grid-template-columns:1fr}.case{height:340px}}
+
+</style></head><body>
+<header class="top"><div class="wrap"><a href="/pitch/aurakiya/"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="AURAKIYA"></a><span class="t">Brand story research</span>
+<nav><a href="#opportunity">Opportunity</a><a href="#man">The man</a><a href="#market">Market</a><a href="#story">Story</a><a href="#decide">Decision</a><a href="#research">Research basis</a></nav></div><div class="bar"></div></header>
+
+<section class="hero"><div class="wrap">
+<img class="peak" src="/pitch/aurakiya/assets/AURAKIYA-mark-bone.svg" alt="">
+<p class="eb rv">AURAKIYA · Brand story research · December 2026</p>
+<h1 class="rv">Strength<br>deserves care.</h1>
+<p class="lede rv">The research behind AURAKIYA’s emotional story: why it can win, who it stands for, what has worked for other men’s brands, and the one decision we need from you.</p>
+<div class="meta rv"><div><b>27</b><span>sources, every figure linked</span></div><div><b>6</b><span>source types, from CDC data to award case studies</span></div><div><b>5</b><span>brands studied, wins and failures</span></div><div><b>1</b><span>decision for the founder</span></div></div>
+</div></section>
+
+<section class="ch" id="opportunity"><div class="wrap">
+<p class="eb rv">01 · The opportunity</p>
+<h2 class="rv">Men are buying skincare. They’re not buying “for men” labels.</h2>
+<p class="intro rv">The category is growing and the premium end grows fastest. But brands that only say “for men” are growing at less than half the rate of beauty overall. Men buy benefits and meaning, not a darker bottle.</p>
+<div class="stats">
+<div class="stat rv"><div class="n m" data-count="23.4" data-pre="$" data-suf="B" data-dec="1">$23.4B</div><p>Men’s skincare by 2032, up from $15.5B in 2026<sup class="c"><a href="#s1" title="Source 1">1</a></sup></p></div>
+<div class="stat rv"><div class="n m" data-count="9.1" data-suf="%" data-dec="1">9.1%</div><p>Yearly growth of premium men’s skincare, the fastest tier<sup class="c"><a href="#s1" title="Source 1">1</a></sup></p></div>
+<div class="stat rv"><div class="n m" data-count="57" data-suf="%">57%</div><p>of men would pay more for a brand with a purpose<sup class="c"><a href="#s4" title="Source 4">4</a></sup></p></div>
+<div class="stat rv"><div class="n m" data-count="68" data-suf="%">68%</div><p>of men care more about their appearance than five years ago<sup class="c"><a href="#s5" title="Source 5">5</a></sup></p></div>
+</div>
+<div class="viz">
+<div class="card rv"><h3>The category is growing</h3><p class="sub">Global men’s skincare, US$ billions<sup class="c"><a href="#s1" title="Source 1">1</a></sup></p>
+<div class="cols"><div class="col"><b>$15.5B</b><div class="b" style="--h:66%"></div><span>2026</span></div><div class="col"><b>$23.4B</b><div class="b" style="--h:100%"></div><span>2032</span></div></div>
+<p class="sub" style="margin:18px 0 0">A second firm puts it at $17.5B in 2026, rising to $31.4B by 2033<sup class="c"><a href="#s2" title="Source 2">2</a></sup>. Estimates differ by firm, so we quote ranges, never one number.</p></div>
+<div class="card rv"><h3>“For men” alone is not a reason to buy</h3><p class="sub">Value growth, year on year, 57 countries<sup class="c"><a href="#s3" title="Source 3">3</a></sup></p>
+<div class="hb"><div class="l"><span>Beauty and personal care overall</span><b>+7%</b></div><div class="t"><div class="f" style="--w:100%"></div></div></div>
+<div class="hb"><div class="l"><span>Brands explicitly marketed to men</span><b>+3%</b></div><div class="t"><div class="f" style="--w:43%"></div></div></div>
+<p class="sub" style="margin:18px 0 0">In Western Europe, male-targeted skincare was flat while all-gender skincare grew 7%<sup class="c"><a href="#s3" title="Source 3">3</a></sup>. Online is already 42% of men’s skincare sales<sup class="c"><a href="#s1" title="Source 1">1</a></sup>: the brand has to sell itself on a screen.</p></div>
+</div>
+<div class="quote rv"><p class="q">A darker bottle is not a reason to buy. <span style="color:var(--cu2)">A reason is.</span></p><p style="color:var(--soft)">This is the gap a brand story fills. AURAKIYA already has the look. The story gives men a reason to choose it, and keeps choosing it, over the next “for men” bottle on the shelf.</p></div>
+</div></section>
+
+<section class="ch light" id="man"><div class="wrap">
+<p class="eb rv">02 · The man we stand for</p>
+<h2 class="rv">He looks after everyone. Nobody tells him to look after himself.</h2>
+<p class="intro rv">Your instinct about men who rarely put themselves first is not a hunch. It shows up in survey after survey, in the US and the UK.</p>
+<div class="stats">
+<div class="stat rv"><div class="n m" data-count="82" data-suf="%">82%</div><p>of US men put their family’s needs above their own health<sup class="c"><a href="#s7" title="Source 7">7</a></sup></p></div>
+<div class="stat rv"><div class="n m" data-count="76" data-suf="%">76%</div><p>of UK men put loved ones’ health before their own<sup class="c"><a href="#s8" title="Source 8">8</a></sup></p></div>
+<div class="stat rv"><div class="n m" data-count="59" data-suf="%">59%</div><p>of US men admit they neglect their own health<sup class="c"><a href="#s9" title="Source 9">9</a></sup></p></div>
+<div class="stat rv"><div class="n m" data-count="6" data-suf=" in 10">6 in 10</div><p>US men put off care unless family reminds them<sup class="c"><a href="#s7" title="Source 7">7</a></sup></p></div>
+</div>
+<div class="quote rv">
+<p class="q">“92% of men would tell a friend to see a doctor. Almost half ignore their own symptoms.”<sup class="c"><a href="#s10" title="Source 10">10</a></sup></p>
+<div class="split">
+<div class="mini"><b>~4×</b><span>US men die by suicide at nearly four times the rate of women<sup class="c"><a href="#s12" title="Source 12">12</a></sup><sup class="c"><a href="#s11" title="Source 11">11</a></sup></span></div>
+<div class="mini"><b>2×</b><span>Men are half as likely as women to seek a mental health screen<sup class="c"><a href="#s13" title="Source 13">13</a></sup></span></div>
+<div class="mini" style="grid-column:1/-1"><span>For our understanding, not for ads. If AURAKIYA ever speaks about mental health publicly, it should be alongside a recognised charity partner.</span></div>
+</div></div>
+<div class="quote rv" style="grid-template-columns:1fr">
+<p class="q" style="color:var(--burnt)">This is AURAKIYA’s man: the provider, the fixer, the one who builds in silence.</p>
+<p style="color:var(--softd);max-width:820px">And 9 in 10 men already believe that showing care is a sign of real strength<sup class="c"><a href="#s14" title="Source 14">14</a></sup>. So “Strength deserves care” isn’t a new idea we have to teach. It’s one he already agrees with and has never been told applies to him.</p>
+</div>
+</div></section>
+
+<section class="ch" id="market"><div class="wrap">
+<p class="eb rv">03 · What works in the market</p>
+<h2 class="rv">The winners treat care as strength, and prove it.</h2>
+<p class="intro rv">Four brands that built men’s loyalty with an emotional story, and one that got it wrong. Tap a card for what they did and the lesson for AURAKIYA.</p>
+<div class="cases">
+<div class="case rv" tabindex="0" role="button" aria-label="Dove Men+Care, tap for details"><div class="in2">
+<div class="face"><span class="brand">Dove Men+Care</span><p class="big">Sales 2× the goal</p><p>“Care makes a man stronger.”<sup class="c"><a href="#s15" title="Source 15">15</a></sup></p><span class="hint">Tap for the lesson ↻</span></div>
+<div class="face back"><span class="brand">Dove Men+Care</span><h4>What they did</h4><p>Framed care as part of male strength, starting with dads.<sup class="c"><a href="#s17" title="Source 17">17</a></sup></p><h4>Result</h4><p>First-six-month sales over double the goal; +33% “truly understands men”<sup class="c"><a href="#s15" title="Source 15">15</a></sup>; later called the fastest-growing men’s grooming brand in the U.S.<sup class="c"><a href="#s16" title="Source 16">16</a></sup></p><h4>For AURAKIYA</h4><p>Care, framed as strength.</p></div></div></div>
+<div class="case rv" tabindex="0" role="button" aria-label="Harry’s, tap for details"><div class="in2">
+<div class="face"><span class="brand">Harry’s</span><p class="big">$10M+ given</p><p>1% of sales to men’s mental health.<sup class="c"><a href="#s18" title="Source 18">18</a></sup><sup class="c"><a href="#s19" title="Source 19">19</a></sup></p><span class="hint">Tap for the lesson ↻</span></div>
+<div class="face back"><span class="brand">Harry’s</span><h4>What they did</h4><p>Set aside 1% of sales (not profits) for men’s mental health from its first months.<sup class="c"><a href="#s19" title="Source 19">19</a></sup></p><h4>Result</h4><p>Over $10M given worldwide, a cause that defines the brand.<sup class="c"><a href="#s18" title="Source 18">18</a></sup></p><h4>For AURAKIYA</h4><p>Purpose backed by real money earns trust.</p></div></div></div>
+<div class="case rv" tabindex="0" role="button" aria-label="Duke Cannon, tap for details"><div class="in2">
+<div class="face"><span class="brand">Duke Cannon</span><p class="big">Rugged, cheeky, giving</p><p>5% of profits to veterans.<sup class="c"><a href="#s20" title="Source 20">20</a></sup></p><span class="hint">Tap for the lesson ↻</span></div>
+<div class="face back"><span class="brand">Duke Cannon</span><h4>What they did</h4><p>A tongue-in-cheek, rugged voice, with 5% of net profits to veterans’ causes.<sup class="c"><a href="#s20" title="Source 20">20</a></sup></p><h4>Result</h4><p>Described as one of the fastest-growing brands in men’s grooming.<sup class="c"><a href="#s21" title="Source 21">21</a></sup></p><h4>For AURAKIYA</h4><p>Humour and purpose can share one voice. This is our closest model.</p></div></div></div>
+<div class="case rv" tabindex="0" role="button" aria-label="Old Spice, tap for details"><div class="in2">
+<div class="face"><span class="brand">Old Spice</span><p class="big">Body wash sales doubled</p><p>Confident, absurd wit.<sup class="c"><a href="#s22" title="Source 22">22</a></sup></p><span class="hint">Tap for the lesson ↻</span></div>
+<div class="face back"><span class="brand">Old Spice</span><h4>What they did</h4><p>“The Man Your Man Could Smell Like”: a cocky, funny character.<sup class="c"><a href="#s23" title="Source 23">23</a></sup></p><h4>Result</h4><p>Target was +15%. Sales rose 60% by May 2010<sup class="c"><a href="#s23" title="Source 23">23</a></sup> and doubled year on year<sup class="c"><a href="#s22" title="Source 22">22</a></sup>.</p><h4>For AURAKIYA</h4><p>Wit gets a brand talked about. It lives on our pack.</p></div></div></div>
+</div>
+<div class="warn rv"><span class="k">AVOID</span><div><p style="font:700 20px Montserrat;color:var(--bone);margin-bottom:8px">Gillette, “The Best Men Can Be” (2019)</p><p style="color:var(--soft)">It lectured men about their behaviour. The result was boycott calls<sup class="c"><a href="#s25" title="Source 25">25</a></sup> and a drop in UK purchase consideration<sup class="c"><a href="#s24" title="Source 24">24</a></sup>, while P&amp;G could only say sales held at pre-ad levels<sup class="c"><a href="#s26" title="Source 26">26</a></sup>. A brand for men can challenge the world for them. It can never scold them.</p></div></div>
+<div class="lessons rv"><div><b>Celebrate, never scold</b>Speak to the man’s best side, not his flaws.</div><div><b>Prove it</b>A promise needs something men can see: giving, actions, real stories.</div><div><b>Warm and witty together</b>Heart in campaigns, a grin on the pack.</div></div>
+</div></section>
+
+<section class="ch light" id="story"><div class="wrap">
+<p class="eb rv">04 · The AURAKIYA story</p>
+<h2 class="rv">One belief, told in three registers.</h2>
+<p class="intro rv">A first draft of the manifesto in your direction. It connects the five lines you approved, so every touchpoint says the same thing in a different voice.</p>
+<div class="manif">
+<p class="ml">He’s the first one up and the last to rest.</p>
+<p class="ml">He carries the bills, the worries and the people he loves, and says nothing about it.</p>
+<p class="ml">He builds in silence.</p>
+<p class="ml">AURAKIYA is the two minutes a day that are his.</p>
+<p class="ml">Rugged outside. Care within.</p>
+<p class="ml sig">Strength deserves care.</p>
+</div>
+<div class="regs rv">
+<div class="reg"><div class="k">Tagline</div><div class="v">Strength deserves care.</div></div>
+<div class="reg"><div class="k">Emotional</div><div class="v">For the men who carry more than they show.</div></div>
+<div class="reg"><div class="k">Aspirational</div><div class="v">For those who build in silence.</div></div>
+<div class="reg"><div class="k">On pack</div><div class="v">Good stuff for your face, champ.</div></div>
+<div class="reg"><div class="k">Mission</div><div class="v">Taking care of the men who rarely put themselves first.</div></div>
+</div>
+<div class="tabs rv"><div class="tabbar" role="tablist">
+<button class="on" data-t="0" role="tab">Website</button><button data-t="1" role="tab">Pack</button><button data-t="2" role="tab">Campaign</button><button data-t="3" role="tab">Box insert</button></div>
+<div class="pane on"><div><p class="eb">Homepage</p><p class="say" style="margin-top:14px">Strength deserves care.</p><p class="small">Premium skincare for the men who carry more than they show. Two minutes a day that are just yours.</p></div><div class="mock"><div class="l">Button</div><p class="m" style="font-weight:700;font-size:20px">Add to kit</p><div class="l" style="margin-top:20px">Empty basket</div><p class="m" style="font-weight:700;font-size:20px">Nothing in here yet. Bold move.</p></div></div>
+<div class="pane"><div><p class="eb">Back of pack</p><p class="say" style="margin-top:14px">Good stuff for your face, champ.</p><p class="small">The front stays quiet and premium. The wit lives on the back, the box flap and the cap.</p></div><div class="mock"><div class="l">How to use</div><p class="m" style="font-weight:700;font-size:19px">Wet face. Two pumps. Thirty seconds of honest effort. Rinse.</p><div class="l" style="margin-top:20px">Box flap</div><p class="m" style="font-weight:700;font-size:19px">You opened the box. That’s step one.</p></div></div>
+<div class="pane"><div><p class="eb">Launch film · social</p><p class="say" style="margin-top:14px">For the men who carry more than they show.</p><p class="small">Real moments: the early shift, the school run, the late invoice. Ends on two quiet minutes at the mirror.</p></div><div class="mock"><div class="l">Aspirational line</div><p class="m" style="font-weight:700;font-size:19px">For those who build in silence.</p><div class="l" style="margin-top:20px">Sign-off</div><p class="m" style="font-weight:700;font-size:19px">AURAKIYA. Strength deserves care.</p></div></div>
+<div class="pane"><div><p class="eb">Card inside the box</p><p class="say" style="margin-top:14px">You look after everyone. This one’s for you.</p><p class="small">A short note that turns the unboxing into the brand’s promise, and a reason to post it.</p></div><div class="mock"><div class="l">Mission</div><p class="m" style="font-weight:700;font-size:19px">Taking care of the men who rarely put themselves first.</p></div></div>
+</div>
+</div></section>
+
+<section class="ch" id="decide"><div class="wrap">
+<p class="eb rv">05 · The decision</p>
+<h2 class="rv">How far should the purpose go?</h2>
+<p class="intro rv">Choose one. You can change it later; this only decides how we build the launch.</p>
+<div class="opts">
+<button class="opt rv" data-o="A"><span class="tag">Option A</span><p class="nm">Story only</p><p>The purpose lives in the words: manifesto, website, box and campaigns.</p><dl><dt>Cost</dt><dd>Nothing extra</dd><dt>Gain</dt><dd>Clear, consistent brand</dd><dt>Risk</dt><dd>A promise with no proof</dd></dl></button>
+<button class="opt sel rv" data-o="B"><span class="rec">RECOMMENDED</span><span class="tag">Option B</span><p class="nm">Story + 1% give-back</p><p>1% of sales to a men’s health charity, named on pack and site, the model Harry’s and Duke Cannon use.<sup class="c"><a href="#s19" title="Source 19">19</a></sup><sup class="c"><a href="#s20" title="Source 20">20</a></sup></p><dl><dt>Cost</dt><dd>1% of sales</dd><dt>Gain</dt><dd>Proof, PR, loyalty</dd><dt>Needs</dt><dd>A written charity agreement</dd></dl></button>
+<button class="opt rv" data-o="C"><span class="tag">Option C · after launch</span><p class="nm">Story + “The Quiet Ones”</p><p>A content series of real men who build in silence, on social and the website.</p><dl><dt>Cost</dt><dd>Ongoing content</dd><dt>Gain</dt><dd>The deepest loyalty</dd><dt>Best</dt><dd>Once there are customers</dd></dl></button>
+</div>
+<div class="card rv" style="margin-top:22px"><div class="calc"><div><h3>What would 1% mean?</h3><p class="sub" style="margin:4px 0 18px">Drag to your expected monthly sales.</p><input type="range" id="rev" min="2000" max="200000" step="1000" value="25000" aria-label="Monthly sales in US dollars"><p style="font-size:14px;color:var(--stone);margin-top:10px">Monthly sales: <b id="revv" style="color:var(--bone)">$25,000</b></p></div><div><p class="eb">Given back per year</p><p class="out" id="give">$3,000</p><p style="font-size:14px;color:var(--stone)">A number you can print on the box and say in every interview.</p></div></div></div>
+<div class="card rv" style="margin-top:22px"><h3>Send your decision</h3><p class="sub">Three answers and we move straight into the launch story.</p>
+<div class="send"><div>
+<label class="chk"><input type="checkbox" id="k1" checked> <span>Purpose option: <b id="ch" style="color:var(--cu2)">B</b> (tap a card above to change)</span></label>
+<label class="chk"><input type="checkbox" id="k2"> <span>The manifesto direction is right</span></label>
+<label class="chk"><input type="checkbox" id="k3"> <span>Go ahead and shortlist charity partners</span></label>
+</div><div><textarea id="note" rows="4" placeholder="Anything to change? (optional)"></textarea>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:14px"><a class="btn p" id="wa" href="#" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn g" id="em" href="#">Send by email</a></div></div></div></div>
+</div></section>
+
+<section class="ch" id="research"><div class="wrap">
+<p class="eb rv">Research basis</p>
+<h2 class="rv">Every number on this page, and where it comes from.</h2>
+<p class="intro rv">We researched the men’s skincare market, men’s health behaviour and the brands that have built loyalty with an emotional story. Sources were reviewed on 14 December 2026.</p>
+<div class="method rv"><div><b>27</b><span>sources cited</span></div><div><b>14</b><span>data sources: government, research firms, surveys</span></div><div><b>4</b><span>award and agency case studies</span></div><div><b>US · UK · global</b><span>markets covered</span></div></div>
+<div class="rules rv">
+<div><b>How we chose sources</b>Government and official data first, then established research firms and named surveys, then award-verified case studies. Trade press only to report what those sources found.</div>
+<div><b>Where numbers disagree</b>Market-size firms use different methods, so we show more than one estimate and never present a single figure as fact.</div>
+<div><b>Brand results</b>Case results are as reported by the brands, their agencies or the award bodies that verified them (Effie, Cannes Lions, CASSIES).</div>
+<div><b>What we didn’t do</b>No figure here is our own estimate. Where a source doesn’t give a date, we say so. Before anything appears on pack or in ads, claims should be checked again.</div>
+</div>
+<div class="filters rv" id="flt"><button class="on" data-f="all">All</button><button data-f="Market research">Market research</button><button data-f="Consumer data">Consumer data</button><button data-f="Health survey">Health survey</button><button data-f="Government data">Government data</button><button data-f="Health reporting">Health reporting</button><button data-f="Non-profit data">Non-profit data</button><button data-f="Brand source">Brand source</button><button data-f="Award case study">Award case study</button><button data-f="Trade press">Trade press</button><button data-f="Press">Press</button><button data-f="Agency case study">Agency case study</button><button data-f="Academic">Academic</button></div>
+<ol class="src">
+<li id="s1" data-ty="Market research"><span class="no">1</span><div><div class="pub">Mordor Intelligence</div><div class="ti">Men Skin Care Products Market: Size and Share · 2026</div><div class="used">Used for: US$15.54B in 2026 → US$23.37B by 2032 (7.18% CAGR); premium tier fastest at 9.1% CAGR; online retail 42.3% of sales; North America 37.2% share</div><a class="go" href="https://www.mordorintelligence.com/industry-reports/men-skin-care-products-market" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Market research</span></li><li id="s2" data-ty="Market research"><span class="no">2</span><div><div class="pub">Persistence Market Research</div><div class="ti">Men’s Skincare Products Market Size, Share and Growth Forecast 2026–2033 · 2026</div><div class="used">Used for: US$17.5B in 2026 → US$31.4B by 2033 (8.7% CAGR); growth driven by men reframing grooming as self-care</div><a class="go" href="https://www.persistencemarketresearch.com/market-research/mens-skincare-products-market.asp" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Market research</span></li><li id="s3" data-ty="Consumer data"><span class="no">3</span><div><div class="pub">NielsenIQ, “The Permission Gap: The Global State of Male Beauty”, reported by Malay Mail</div><div class="ti">Men care more about looks but are skipping “for men” products · Oct 2026</div><div class="used">Used for: Brands marketed to men grew 3% vs 7% for beauty and personal care overall (57 countries); male-targeted skincare flat while all-gender skincare grew 7% (10 Western European markets)</div><a class="go" href="https://www.malaymail.com/amp/news/life/2026/10/31/men-care-more-about-looks-but-are-skipping-for-men-products-survey-finds/241354" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Consumer data</span></li><li id="s4" data-ty="Consumer data"><span class="no">4</span><div><div class="pub">MRI-Simmons, cited by Sam Swartz (co-founder, Duke Cannon) in Drug Store News</div><div class="ti">3 keys to winning the booming premium men’s grooming segment · n.d.</div><div class="used">Used for: 57% of men would pay more for a purpose-driven brand</div><a class="go" href="https://drugstorenews.com/3-keys-winning-booming-premium-mens-grooming-segment" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Consumer data</span></li><li id="s5" data-ty="Consumer data"><span class="no">5</span><div><div class="pub">Just For Men survey, reported by BeautyMatter</div><div class="ti">The second youth market: men over forty · 2026</div><div class="used">Used for: 68% of men care more about their appearance than five years ago</div><a class="go" href="https://www.beautymatter.com/articles/the-second-youth-market-men-over-forty" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Consumer data</span></li><li id="s6" data-ty="Market research"><span class="no">6</span><div><div class="pub">Euromonitor International</div><div class="ti">The digital makeover of men’s advanced skin care in the US · 2023 survey</div><div class="used">Used for: About 20% of US men cite “skin care is an important priority for me”, rising steadily since 2020</div><a class="go" href="https://euromonitor.com/article/the-digital-makeover-of-mens-advanced-skin-care-in-the-us" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Market research</span></li><li id="s7" data-ty="Health survey"><span class="no">7</span><div><div class="pub">Drug Topics (national survey of 900+ US men)</div><div class="ti">Six in 10 men put off medical care unless reminded by their loved ones · Jun 2026</div><div class="used">Used for: 82% of men prioritise their family’s needs above their own health; 6 in 10 put off care unless pressured or reminded</div><a class="go" href="https://www.drugtopics.com/view/six-in-10-men-put-off-medical-care-unless-reminded-by-their-loves-ones" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Health survey</span></li><li id="s8" data-ty="Health survey"><span class="no">8</span><div><div class="pub">Benenden Health (UK)</div><div class="ti">Seven in 10 UK men ignore serious symptoms in favour of loved ones · n.d.</div><div class="used">Used for: 76% of UK men prioritise the health of loved ones over their own; 7 in 10 have ignored worrying symptoms</div><a class="go" href="https://www.benenden.co.uk/newsroom/mens-health-campaign/" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Health survey</span></li><li id="s9" data-ty="Health survey"><span class="no">9</span><div><div class="pub">YouGov Profiles</div><div class="ti">Men’s Health Week: 6 key insights on American men’s health habits and attitudes · n.d.</div><div class="used">Used for: 59% of US men acknowledge neglecting their own health needs; 85% say talking openly about mental health is crucial</div><a class="go" href="https://yougov.com/en-us/articles/49703-mens-health-week-6-key-insights-on-american-mens-health-habits-and-attitudes" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Health survey</span></li><li id="s10" data-ty="Health survey"><span class="no">10</span><div><div class="pub">Medichecks (UK)</div><div class="ti">Are men less likely to seek healthcare? · n.d.</div><div class="used">Used for: 92% of men would urge a friend to see their GP, yet almost half ignore their own symptoms</div><a class="go" href="https://www.medichecks.com/blogs/mens-health/men-seeking-healthcare" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Health survey</span></li><li id="s11" data-ty="Government data"><span class="no">11</span><div><div class="pub">Centers for Disease Control and Prevention, NCHS Data Brief 572</div><div class="ti">Changes in suicide rates in the United States from 2023 to 2024 · Sep 2026</div><div class="used">Used for: Male suicide rate 22.3 per 100,000 in 2024, unchanged in significance since 2018</div><a class="go" href="https://www.cdc.gov/nchs/data/databriefs/db572.pdf" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Government data</span></li><li id="s12" data-ty="Health reporting"><span class="no">12</span><div><div class="pub">Stacker, published by KEYT</div><div class="ti">The silent struggle: why many men still avoid talking about mental health · Aug 2026</div><div class="used">Used for: Citing CDC: the male suicide rate was nearly four times the female rate in 2024; men less likely to receive counselling</div><a class="go" href="https://keyt.com/stacker-mens-health/2026/08/13/the-silent-struggle-why-many-men-still-avoid-talking-about-mental-health/" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Health reporting</span></li><li id="s13" data-ty="Non-profit data"><span class="no">13</span><div><div class="pub">Mental Health America</div><div class="ti">Let’s talk about men’s mental health · 2023 data</div><div class="used">Used for: Men were two times less likely than women to seek out help and take a mental health screen</div><a class="go" href="https://mhanational.org/harrys/" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Non-profit data</span></li><li id="s14" data-ty="Brand source"><span class="no">14</span><div><div class="pub">Dove Men+Care (UK)</div><div class="ti">About Dove Men+Care · n.d.</div><div class="used">Used for: 9 in 10 men globally believe masculinity has evolved and that showing care is a sign of real strength</div><a class="go" href="https://www.dove.com/uk/men-care/more-from-dove-men-care/about-dove-men-care.sm.html" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Brand source</span></li><li id="s15" data-ty="Award case study"><span class="no">15</span><div><div class="pub">Strategy magazine, CASSIES Bronze</div><div class="ti">Dove mans up · 2012 campaign</div><div class="used">Used for: First six months’ sales over double the goal; “truly understands the needs of men” +33%; social share of chatter from under 2% to 25%</div><a class="go" href="https://strategyonline.ca/?p=48213" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Award case study</span></li><li id="s16" data-ty="Award case study"><span class="no">16</span><div><div class="pub">Cannes Lions</div><div class="ti">Calls for Dad (Real Strength) · n.d.</div><div class="used">Used for: 3.5 billion+ media impressions; Dove Men+Care described as the fastest-growing men’s grooming brand in the U.S.</div><a class="go" href="https://lovethework.com/work-awards/campaigns/calls-for-dad-real-strength-244637" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Award case study</span></li><li id="s17" data-ty="Market research"><span class="no">17</span><div><div class="pub">Mintel</div><div class="ti">What’s next for the men’s grooming industry · n.d.</div><div class="used">Used for: Dove Men+Care positions self-care as a selfless act that benefits the people around men</div><a class="go" href="https://www.mintel.com/insights/beauty-and-personal-care/whats-next-for-the-mens-grooming-industry/" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Market research</span></li><li id="s18" data-ty="Brand source"><span class="no">18</span><div><div class="pub">Harry’s</div><div class="ti">Mental health and Harry’s · n.d.</div><div class="used">Used for: Over $10 million given globally to organisations supporting men’s mental health</div><a class="go" href="https://www.harrys.com/en/gb/munya" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Brand source</span></li><li id="s19" data-ty="Trade press"><span class="no">19</span><div><div class="pub">Built In</div><div class="ti">Why Harry’s created a role dedicated to social impact and men’s mental health · n.d.</div><div class="used">Used for: Harry’s donates 1% of sales (not profits) and began within months of launch</div><a class="go" href="https://builtin.com/articles/harrys-mission-matters" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Trade press</span></li><li id="s20" data-ty="Press"><span class="no">20</span><div><div class="pub">Business Insider</div><div class="ti">Duke Cannon, a military-inspired grooming brand giving back to veterans · n.d.</div><div class="used">Used for: Duke Cannon donates 5% of net profits to causes benefiting veterans</div><a class="go" href="https://www.businessinsider.in/we-tried-mens-grooming-products-from-duke-cannon-a-military-inspired-body-care-brand-thats-giving-back-to-veterans-heres-what-its-like-to-use/articleshow/70917769.cms" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Press</span></li><li id="s21" data-ty="Press"><span class="no">21</span><div><div class="pub">Forbes (Dave Knox), via inkl</div><div class="ti">How Duke Cannon has changed the face of men’s grooming by being proudly unpolished · n.d.</div><div class="used">Used for: Duke Cannon described as one of the fastest-growing brands in men’s grooming</div><a class="go" href="https://www.inkl.com/news/how-duke-cannon-has-changed-the-face-of-men-s-grooming-by-being-proudly-unpolished" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Press</span></li><li id="s22" data-ty="Award case study"><span class="no">22</span><div><div class="pub">Effie Awards</div><div class="ti">Old Spice “Response” campaign, case NA 2011 · 2011</div><div class="used">Used for: Old Spice body wash sales doubled from the previous year</div><a class="go" href="https://effie.org/case_studies/case/NA_2011_5666" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Award case study</span></li><li id="s23" data-ty="Agency case study"><span class="no">23</span><div><div class="pub">Wieden+Kennedy</div><div class="ti">Old Spice: Smell Like A Man, Man · 2010</div><div class="used">Used for: Goal was +15% body wash sales; Red Zone body wash sales rose 60% year on year by May 2010</div><a class="go" href="https://www.wk.com/work/old-spice-smell-like-a-man-man/" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Agency case study</span></li><li id="s24" data-ty="Trade press"><span class="no">24</span><div><div class="pub">Marketing Week</div><div class="ti">Gillette brand takes a hit as “#metoo” ad backfires · Jan 2019</div><div class="used">Used for: UK consumer perceptions, including purchase consideration, fell after “The Best Men Can Be”</div><a class="go" href="https://www.marketingweek.com/gillette-brand-takes-hit-as-metoo-ad-backfires/" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Trade press</span></li><li id="s25" data-ty="Press"><span class="no">25</span><div><div class="pub">NPR</div><div class="ti">Backlash erupts after Gillette launches a new #MeToo-inspired ad campaign · Jan 2019</div><div class="used">Used for: Accusations of talking down to men; calls for a boycott</div><a class="go" href="https://www.npr.org/2019/01/17/685976624/backlash-erupts-after-gillette-launches-a-new-metoo-inspired-ad-campaign" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Press</span></li><li id="s26" data-ty="Academic"><span class="no">26</span><div><div class="pub">Knowledge at Wharton</div><div class="ti">Gillette’s “toxic masculinity” ad · Jan 2019</div><div class="used">Used for: P&G said razor sales were at pre-ad levels; experts called the approach preachy and risky</div><a class="go" href="https://knowledge.wharton.upenn.edu/article/gillette-toxic-masculinity-ad/" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Academic</span></li><li id="s27" data-ty="Non-profit data"><span class="no">27</span><div><div class="pub">Movember</div><div class="ti">The Real Face of Men’s Health: 2025 United States executive summary · 2025</div><div class="used">Used for: Context on men’s health outcomes and the hidden role of the people who care for men</div><a class="go" href="https://movember.com/uploads/files/2025/Movember%20US%20Real%20Face%20of%20Men's%20Health%20-%20Executive.pdf" target="_blank" rel="noopener">Open source ↗</a></div><span class="ty">Non-profit data</span></li>
+</ol>
+</div></section>
+<footer class="foot"><div class="wrap"><span>Prepared for AURAKIYA by <b style="color:var(--bone)">Beyond Branding</b> · London · Dubai · Mumbai · Australia</span><span><a href="mailto:ayush@thebeyondbranding.com">ayush@thebeyondbranding.com</a> · <a href="https://wa.me/19108301588">WhatsApp +1 (910) 830-1588</a></span></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const bar=document.querySelector('.bar');addEventListener('scroll',()=>{if(bar){const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'}},{passive:true});
+
+document.querySelectorAll('.ml').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=el.dataset.suf||'';let t0=null;const f=t=>{t0??=t;const p=Math.min((t-t0)/1400,1),v=to*(1-Math.pow(1-p,3));el.textContent=pre+v.toFixed(dec)+suf;if(p<1)requestAnimationFrame(f)};if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(f);cio.unobserve(el)}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+document.querySelectorAll('.viz .card').forEach(el=>io.observe(el));
+document.querySelectorAll('.case').forEach(c=>{const t=()=>c.classList.toggle('flip');c.addEventListener('click',e=>{if(e.target.closest('sup'))return;t()});c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
+const tb=document.querySelectorAll('.tabbar button'),pn=document.querySelectorAll('.pane');
+tb.forEach(b=>b.addEventListener('click',()=>{tb.forEach(x=>x.classList.remove('on'));pn.forEach(x=>x.classList.remove('on'));b.classList.add('on');pn[+b.dataset.t].classList.add('on')}));
+let choice='B';const opts=document.querySelectorAll('.opt');
+opts.forEach(o=>o.addEventListener('click',e=>{if(e.target.closest('sup'))return;opts.forEach(x=>x.classList.remove('sel'));o.classList.add('sel');choice=o.dataset.o;document.getElementById('ch').textContent=choice;msg()}));
+const rev=document.getElementById('rev'),fmt=n=>'$'+Math.round(n).toLocaleString('en-US');
+const calc=()=>{document.getElementById('revv').textContent=fmt(rev.value);document.getElementById('give').textContent=fmt(rev.value*12*0.01)};rev.addEventListener('input',calc);calc();
+const names={A:'A — Story only',B:'B — Story + 1% give-back',C:'C — Story + The Quiet Ones'};
+function msg(){const k2=document.getElementById('k2').checked,k3=document.getElementById('k3').checked,n=document.getElementById('note').value.trim();
+const t=`Hi Ayush, my AURAKIYA brand story decision:\n• Purpose: Option ${names[choice]}\n• Manifesto direction: ${k2?'approved':'needs changes'}\n• Charity shortlist: ${k3?'go ahead':'not yet'}${n?'\n• Notes: '+n:''}`;
+document.getElementById('wa').href='https://wa.me/19108301588?text='+encodeURIComponent(t);
+document.getElementById('em').href='mailto:ayush@thebeyondbranding.com?subject='+encodeURIComponent('AURAKIYA brand story decision')+'&body='+encodeURIComponent(t)}
+['k2','k3','note'].forEach(i=>document.getElementById(i).addEventListener('input',msg));msg();
+const fb=document.querySelectorAll('#flt button'),li=document.querySelectorAll('.src li');
+fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.classList.remove('on'));b.classList.add('on');li.forEach(l=>l.style.display=(b.dataset.f==='all'||l.dataset.ty===b.dataset.f)?'':'none')}));
+document.querySelectorAll('sup.c a').forEach(a=>a.addEventListener('click',()=>{fb[0].click()}));
+
+</script></body></html>
