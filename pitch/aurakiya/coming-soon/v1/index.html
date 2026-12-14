@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AURAKIYA · Strength deserves care. Coming soon.</title>
+<meta name="description" content="Premium skincare for the men who carry more than they show. Join the founding list for first access.">
+<meta property="og:title" content="AURAKIYA · Strength deserves care.">
+<meta property="og:description" content="Premium men’s skincare. Coming soon. Join the founding list.">
+<meta property="og:image" content="https://thebeyondbranding.com/pitch/aurakiya/assets/aurakiya-hero-face-m.jpg">
+<meta name="theme-color" content="#0E0D0C">
+<link rel="icon" href="/pitch/aurakiya/assets/AURAKIYA-mark-copper.svg">
+<link rel="preload" as="image" href="/pitch/aurakiya/assets/aurakiya-hero-face.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0E0D0C;--iron:#1A1816;--ash:#6E665D;--bone:#E6D8C0;--bone2:#CFC1A8;--cu:#C46D32;--line:#2A2622;
+--disp:'Anton',Impact,sans-serif;--text:'Inter Tight',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--bone);font:16px/1.6 var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:95;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+.lbl{font:500 11px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--ash)}
+.lbl b{color:var(--cu);font-weight:500}
+.D{font-family:var(--disp);text-transform:uppercase;font-weight:400;line-height:.86;letter-spacing:.012em}
+
+/* ---------- logo + animation ---------- */
+.logo{display:block;width:100%;height:auto;overflow:visible}
+.logo .logo-ink{fill:var(--bone)}
+.logo .mt path{fill:transparent;stroke:var(--cu);stroke-width:3;stroke-dasharray:1400;stroke-dashoffset:1400}
+.logo .lt:not(.mt){opacity:0;transform:translateY(40px);transform-box:fill-box}
+.logo .rg{opacity:0}
+.play .logo .mt path{animation:draw 1.3s var(--ease) forwards,fillin .7s ease 1.05s forwards}
+.play .logo .mt path:nth-child(2){animation-delay:.35s,1.25s}
+.play .logo .lt:not(.mt){animation:rise .9s var(--ease) forwards;animation-delay:calc(1.1s + var(--i) * .08s)}
+.play .logo .rg{animation:fade .6s ease 2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fillin{to{fill:var(--bone);stroke-width:0}}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes fade{to{opacity:1}}
+.sheen{position:relative;overflow:hidden}
+.sheen:after{content:"";position:absolute;top:-20%;bottom:-20%;width:30%;left:-40%;background:linear-gradient(100deg,transparent,rgba(224,135,74,.55),transparent);mix-blend-mode:overlay;transform:skewX(-18deg)}
+.play .sheen:after{animation:sweep 1.6s ease 2.1s forwards}
+@keyframes sweep{to{left:120%}}
+
+/* intro */
+.intro{position:fixed;inset:0;z-index:90;background:var(--black);display:grid;place-items:center;transition:opacity .9s ease,visibility .9s}
+.intro .in{width:min(620px,78vw);text-align:center}
+.intro .bar{height:1px;background:var(--line);margin:34px auto 0;width:180px;overflow:hidden}
+.intro .bar i{display:block;height:100%;width:0;background:var(--cu);transition:width 2.4s linear}
+.intro.play .bar i{width:100%}
+.intro .lbl{margin-top:16px;opacity:0;transition:opacity .6s 1.6s}.intro.play .lbl{opacity:1}
+.intro.gone{opacity:0;visibility:hidden}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:60;padding:24px 0;transition:background .4s,padding .4s}
+.nav.s{background:rgba(14,13,12,.78);backdrop-filter:blur(12px);padding:14px 0;border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center}
+
+.nav a.j{font:500 11px var(--mono);letter-spacing:.18em;text-decoration:none;border:1px solid var(--cu);padding:11px 16px;border-radius:2px;transition:background .3s,color .3s}
+.nav a.j:hover{background:var(--cu);color:var(--black)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;overflow:hidden;display:flex;align-items:flex-end}
+.ph{position:absolute;inset:0;overflow:hidden}
+.ph img{position:absolute;right:0;top:0;height:100%;width:72%;object-fit:cover;object-position:52% 30%;
+  filter:grayscale(1) contrast(1.38) brightness(.6);transform:scale(1.14) translate(var(--mx,0),var(--my,0));transition:transform 1.2s var(--ease)}
+.loaded .ph img{animation:push 14s ease-out forwards}
+@keyframes push{from{transform:scale(1.14)}to{transform:scale(1.04)}}
+.ph:after{content:"";position:absolute;inset:0;background:
+ linear-gradient(90deg,#0E0D0C 0%,#0E0D0C 28%,rgba(14,13,12,.6) 44%,rgba(14,13,12,0) 66%),
+ linear-gradient(0deg,#0E0D0C 0%,rgba(14,13,12,0) 38%),
+ radial-gradient(ellipse at 72% 38%,rgba(196,109,50,.16),transparent 55%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:10vh;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:48px;align-items:end}
+.hero h1{font-size:clamp(76px,11.2vw,190px)}
+.hero h1 span{display:block;overflow:hidden}
+.hero h1 span i{display:block;font-style:normal;transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.hero h1 span:nth-child(2) i{color:var(--cu);transition-delay:.12s}
+.loaded .hero h1 span i{transform:none}
+.hero .sub{max-width:470px;font:300 clamp(16px,1.4vw,19px)/1.55 var(--text);color:var(--bone2);margin-top:26px;opacity:0;transform:translateY(16px);transition:all 1s var(--ease) .35s}
+.loaded .hero .sub{opacity:1;transform:none}
+.hero .eb{opacity:0;transition:opacity 1s .2s}.loaded .hero .eb{opacity:1}
+.side{position:absolute;right:32px;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:right center;z-index:2}
+/* form */
+.inl{margin-top:34px;max-width:520px;opacity:0;transform:translateY(16px);transition:all 1s var(--ease) .5s}
+.loaded .inl{opacity:1;transform:none}
+.inl .row{display:flex;border:1px solid rgba(230,216,192,.25);background:rgba(14,13,12,.55);backdrop-filter:blur(10px)}
+.inl input[type=email]{border:0;padding:18px 18px;flex:1;min-width:0}
+.inl .btn{width:auto;margin:0;padding:0 24px;white-space:nowrap}
+.inl .consent{margin-top:12px}
+.card.pop{display:none}.card.pop.on{display:block}
+.card{border:1px solid rgba(230,216,192,.14);background:rgba(14,13,12,.62);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);padding:30px;border-radius:4px;opacity:0;transform:translateY(24px);transition:all 1.1s var(--ease) .5s}
+.loaded .card{opacity:1;transform:none}
+.card h2{font:400 34px/.95 var(--disp);text-transform:uppercase;letter-spacing:.015em}
+.card .sub2{color:var(--bone2);font:300 15px var(--text);margin:10px 0 18px}
+.perk{display:grid;gap:7px;margin-bottom:18px}
+.perk div{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--bone2)}
+.perk div:before{content:"[+] ";color:var(--cu)}
+label.f{display:block;font:500 10px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--ash);margin:14px 0 6px}
+input[type=text],input[type=email],select{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(230,216,192,.22);padding:11px 0;font:400 17px var(--text);outline:none;border-radius:0;transition:border-color .3s}
+select option{background:#1A1816}
+input:focus,select:focus{border-color:var(--cu)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.consent{display:flex;gap:10px;align-items:flex-start;font:300 13px var(--text);color:var(--bone2);margin-top:16px;cursor:pointer}
+.consent input{margin-top:3px;accent-color:var(--cu);width:15px;height:15px;flex:none}
+.btn{width:100%;margin-top:20px;border:0;border-radius:2px;background:var(--cu);color:var(--black);font:500 12px var(--mono);letter-spacing:.22em;text-transform:uppercase;padding:18px;cursor:pointer;position:relative;overflow:hidden;transition:background .3s}
+.btn:hover{background:#d27a3e}.btn:disabled{opacity:.6;cursor:wait}
+.err{display:none;margin-top:12px;font-size:14px;color:#f0b3a8}
+.fine{font:500 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ash);margin-top:14px;text-align:center}
+.step{display:none}.step.on{display:block;animation:fin .6s var(--ease)}
+@keyframes fin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.prog{height:2px;background:var(--line);overflow:hidden;margin:6px 0 20px}.prog b{display:block;height:100%;width:0;background:var(--cu);transition:width .4s}
+.q{font:400 26px/.95 var(--disp);text-transform:uppercase;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:transparent;border:1px solid rgba(230,216,192,.2);border-radius:2px;padding:10px 14px;font:400 14px var(--text);cursor:pointer;color:var(--bone2);transition:all .2s}
+.chips button:hover{border-color:var(--bone2)}
+.chips button.sel{border-color:var(--cu);background:rgba(196,109,50,.18);color:var(--bone)}
+.qn{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:10px}
+.ghost{background:none;border:0;font:500 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ash);cursor:pointer}
+.small{width:auto;margin:0;padding:14px 22px}
+.done{text-align:center;padding:8px 0}
+.done .mk{width:54px;margin:0 auto 16px}
+.share{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.share a{font:500 10px var(--mono);letter-spacing:.16em;text-decoration:none;border:1px solid rgba(230,216,192,.2);padding:11px 14px;border-radius:2px}
+.share a:hover{border-color:var(--cu)}
+
+/* marquee */
+.mq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:20px 0;white-space:nowrap}
+.mq div{display:inline-block;animation:mq 34s linear infinite;font:400 34px var(--disp);text-transform:uppercase;letter-spacing:.02em;color:var(--bone)}
+.mq span{color:var(--cu);margin:0 26px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* sections */
+.sec{padding:150px 0;position:relative}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s,transform 1s var(--ease)}.rv.v{opacity:1;transform:none}
+.mf p{font:400 clamp(40px,6.4vw,104px)/.92 var(--disp);text-transform:uppercase;color:#2E2A26;transition:color .7s}
+.mf p.lit{color:var(--bone)}.mf p.lit em{color:var(--cu)}.mf em{font-style:normal}
+.mf p+p{margin-top:10px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+.split .im{position:relative;min-height:640px;overflow:hidden}
+.split .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 35%;filter:grayscale(1) contrast(1.35) brightness(.55);transform:scale(1.25)}
+.split .im:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,13,12,0) 40%,#0E0D0C)}
+.split .tx{padding:90px 56px;display:flex;flex-direction:column;justify-content:center}
+.steps{margin-top:34px;border-top:1px solid var(--line)}
+.st{display:grid;grid-template-columns:72px 1fr auto;gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);transition:padding .4s var(--ease)}
+.st:hover{padding-left:10px}
+.st .n{font:500 11px var(--mono);letter-spacing:.16em;color:var(--cu)}
+.st h3{font:400 40px/.9 var(--disp);text-transform:uppercase}
+.st p{font:300 15px var(--text);color:var(--bone2);margin-top:6px}
+.st .t{font:500 10px var(--mono);letter-spacing:.16em;color:var(--ash);text-transform:uppercase}
+.give{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:70px 0}
+.give .big{font:400 clamp(130px,17vw,260px)/.8 var(--disp);color:var(--cu)}
+.give h3{font:400 clamp(34px,3.8vw,58px)/.95 var(--disp);text-transform:uppercase}
+.give p{font:300 17px var(--text);color:var(--bone2);max-width:540px;margin-top:16px}
+.end{text-align:center;padding:170px 0 150px}
+.end .logo{width:min(560px,80vw);margin:34px auto 0}
+.end h2{font-size:clamp(56px,8vw,130px)}
+.end a.b{display:inline-block;margin-top:40px;font:500 12px var(--mono);letter-spacing:.22em;text-decoration:none;background:var(--cu);color:var(--black);padding:18px 30px;border-radius:2px}
+footer{border-top:1px solid var(--line);padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:500 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ash)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.logo .lt,.logo .rg{opacity:1!important;transform:none!important}.logo .mt path{fill:var(--bone)!important;stroke-width:0!important}.rv{opacity:1;transform:none}.hero h1 span i{transform:none}.hero .sub,.card,.hero .eb{opacity:1;transform:none}}
+@media(max-width:960px){.ph img{width:100%}.inl .btn{padding:0 16px;font-size:11px;letter-spacing:.14em}.hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:120px;padding-bottom:40px}
+ .ph img{right:auto;left:0;width:100%;min-width:0;object-position:68% 20%;height:62%}
+ .ph:after{background:linear-gradient(180deg,rgba(14,13,12,.15) 0%,rgba(14,13,12,.5) 35%,#0E0D0C 58%)}
+ .hero{align-items:flex-start}.side{display:none}.split{grid-template-columns:1fr}.split .im{min-height:420px}.split .im:after{background:linear-gradient(180deg,rgba(14,13,12,0) 50%,#0E0D0C)}
+ .split .tx{padding:50px 24px}.give{grid-template-columns:1fr;gap:10px}.sec{padding:100px 0}.row2{grid-template-columns:1fr}.st{grid-template-columns:52px 1fr}.st .t{display:none}.wrap{padding:0 22px}.nav .nl{width:120px!important}}
+</style>
+</head>
+<body class="lock">
+
+<div class="intro" id="intro"><div class="in"><div class="sheen"><svg class="logo" viewBox="122 276 1385 246" role="img" aria-label="AURAKIYA"><g id="wordmark">
+
+          
+          <g id="letter-A-mountain" class="lt mt" style="--i:0">
+            
+            <path class="logo-ink" d="M 285 306&#10;                 L 418 492&#10;                 L 372 492&#10;                 L 285 370&#10;                 L 198 492&#10;                 L 152 492 Z"/>
+            
+            <path class="logo-ink" d="M 206 492&#10;                 L 241 446&#10;                 L 253 459&#10;                 L 269 440&#10;                 L 282 454&#10;                 L 308 416&#10;                 L 370 492&#10;                 L 357 492&#10;                 L 310 441&#10;                 L 305 455&#10;                 L 298 448&#10;                 L 283 473&#10;                 L 269 462&#10;                 L 253 474&#10;                 L 241 464&#10;                 L 213 492 Z"/>
+          </g>
+
+          
+          <path id="letter-U" style="--i:1" class="logo-ink lt" d="M 404 353&#10;               L 441 353&#10;               L 441 422&#10;               A 40.5 35 0 0 0 522 422&#10;               L 522 353&#10;               L 559 353&#10;               L 559 422&#10;               A 77.5 70 0 0 1 404 422 Z"/>
+
+          
+          <g id="letter-R" class="lt" style="--i:2">
+            
+            <path class="logo-ink" fill-rule="evenodd" d="M 578 353&#10;                 L 678 353&#10;                 A 44 44 0 0 1 684.5 440.5&#10;                 L 736 492&#10;                 L 696 492&#10;                 L 646 441&#10;                 L 615 441&#10;                 L 615 492&#10;                 L 578 492 Z&#10;                 M 615 381&#10;                 L 674 381&#10;                 A 15.5 15.5 0 0 1 674 412&#10;                 L 615 412 Z"/>
+            
+            <path class="logo-ink" d="M 622 446&#10;                 L 634 446&#10;                 L 680 492&#10;                 L 668 492 Z"/>
+          </g>
+
+          
+          <path id="letter-A-2" style="--i:3" class="logo-ink lt" fill-rule="evenodd" d="M 806 353&#10;               L 842 353&#10;               L 914 492&#10;               L 874 492&#10;               L 859 462&#10;               L 789 462&#10;               L 774 492&#10;               L 734 492 Z&#10;               M 824 387&#10;               L 846 434&#10;               L 802 434 Z"/>
+
+          
+          <path id="letter-K" style="--i:4" class="logo-ink lt" d="M 922 353&#10;               L 959 353&#10;               L 959 409&#10;               L 1026 353&#10;               L 1076 353&#10;               L 993 421&#10;               L 1082 492&#10;               L 1030 492&#10;               L 969 441&#10;               L 959 449&#10;               L 959 492&#10;               L 922 492 Z"/>
+
+          
+          <path id="letter-I" style="--i:5" class="logo-ink lt" d="M 1089 353&#10;               L 1126 353&#10;               L 1126 492&#10;               L 1089 492 Z"/>
+
+          
+          <path id="letter-Y" style="--i:6" class="logo-ink lt" d="M 1134 353&#10;               L 1178 353&#10;               L 1225 411&#10;               L 1272 353&#10;               L 1316 353&#10;               L 1244 438&#10;               L 1244 492&#10;               L 1206 492&#10;               L 1206 438 Z"/>
+
+          
+          <path id="letter-A-3" style="--i:7" class="logo-ink lt" fill-rule="evenodd" d="M 1340 353&#10;               L 1376 353&#10;               L 1448 492&#10;               L 1408 492&#10;               L 1393 462&#10;               L 1323 462&#10;               L 1308 492&#10;               L 1268 492 Z&#10;               M 1358 387&#10;               L 1380 434&#10;               L 1336 434 Z"/>
+
+          
+          <g id="registered-trademark" class="lt rg" style="--i:8">
+            <circle class="logo-ink-stroke" cx="1455" cy="358" r="22.5" fill="none" stroke="#E6D8C0" stroke-width="4.2"/>
+            <path class="logo-ink" fill-rule="evenodd" d="M 1446 346&#10;                 L 1456.8 346&#10;                 A 7.2 7.2 0 0 1 1459.4 359.8&#10;                 L 1465.2 370&#10;                 L 1459.8 370&#10;                 L 1454.6 360.5&#10;                 L 1450.8 360.5&#10;                 L 1450.8 370&#10;                 L 1446 370 Z&#10;                 M 1450.8 350.2&#10;                 L 1456.2 350.2&#10;                 A 3.1 3.1 0 0 1 1456.2 356.4&#10;                 L 1450.8 356.4 Z"/>
+          </g>
+        </g></svg></div><div class="bar"><i></i></div><p class="lbl">[ Strength deserves care ]</p></div></div>
+
+<nav class="nav" id="nav"><div class="wrap"><a href="#top" aria-label="AURAKIYA"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="AURAKIYA" style="width:150px;display:block" class="nl"></a><a class="j" href="#top">JOIN THE LIST</a></div></nav>
+
+<main>
+<section class="hero" id="top">
+  <div class="ph"><img id="hero" src="/pitch/aurakiya/assets/aurakiya-hero-face.jpg" srcset="/pitch/aurakiya/assets/aurakiya-hero-face-m.jpg 1000w, /pitch/aurakiya/assets/aurakiya-hero-face.jpg 2200w" sizes="100vw" alt=""></div>
+  <p class="lbl side">[ Premium men’s skincare · Coming soon ]</p>
+  <div class="wrap">
+    <div>
+      <p class="lbl eb" style="margin-bottom:24px">[ AURAKIYA · <b>Coming soon</b> ]</p>
+      <h1 class="D"><span><i>Strength</i></span><span><i>deserves care.</i></span></h1>
+      <p class="sub">For the men who carry more than they show. Three steps, two minutes a day that are yours.</p>
+      <form class="inl" id="s1" novalidate>
+        <p class="lbl" style="margin-bottom:12px">[ Join the founding list · <b>first access + founding offer</b> ]</p>
+        <div class="row"><input type="email" id="em" autocomplete="email" placeholder="Your email" required aria-label="Email"><button class="btn" id="b1" type="submit">Get early access</button></div>
+        <label class="consent"><input type="checkbox" id="ok" checked><span>Email me about the launch and my founding offer. Unsubscribe anytime.</span></label>
+        <input type="text" id="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <p class="err" id="e1"></p>
+      </form>
+    </div>
+
+    <div class="card pop" id="join">
+      <div class="step" id="s2">
+        <h2 style="font-size:28px">You’re on the list.</h2>
+        <p class="sub2" style="margin-bottom:8px">Six quick taps help us build it for you.</p>
+        <div class="prog"><b id="pg"></b></div>
+        <div id="qs"></div>
+        <div class="qn"><button class="ghost" id="skip" type="button">Skip for now</button><button class="btn small" id="nx" type="button">Next</button></div>
+      </div>
+      <div class="step done" id="s3">
+        <img class="mk" src="/pitch/aurakiya/assets/AURAKIYA-mark-copper.svg" alt="">
+        <h2>Thanks, champ.</h2>
+        <p class="sub2">You’re a founding member. Watch your inbox for first access and your offer.</p>
+        <div class="share"><a id="shw" href="#" target="_blank" rel="noopener">SHARE ON WHATSAPP</a><a id="shc" href="#">COPY LINK</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div>Strength deserves care<span>/</span>Built in silence<span>/</span>Good stuff for your face, champ<span>/</span>For the men who carry more than they show<span>/</span>Strength deserves care<span>/</span>Built in silence<span>/</span>Good stuff for your face, champ<span>/</span>For the men who carry more than they show<span>/</span></div></div>
+
+<section class="sec"><div class="wrap">
+  <p class="lbl rv">[ The manifesto ]</p>
+  <div class="mf" id="mf" style="margin-top:30px">
+    <p>He shows up for everyone.</p>
+    <p>Work. Family. <em>Always first in.</em></p>
+    <p>He rarely puts himself first.</p>
+    <p>Two minutes a day says <em>you matter too.</em></p>
+    <p>Because <em>strength deserves care.</em></p>
+  </div>
+</div></section>
+
+<section class="split">
+  <div class="im"><img src="/pitch/aurakiya/assets/aurakiya-hero-face-m.jpg" alt="" loading="lazy"></div>
+  <div class="tx">
+    <p class="lbl rv">[ The routine ]</p>
+    <h2 class="D rv" style="font-size:clamp(52px,6vw,96px);margin-top:16px">Three steps.<br><span style="color:var(--cu)">Two minutes.</span></h2>
+    <div class="steps">
+      <div class="st rv"><span class="n">[ 01 ]</span><div><h3>Face wash</h3><p>Clears the day off. Doesn’t strip your skin.</p></div><span class="t">Daily</span></div>
+      <div class="st rv"><span class="n">[ 02 ]</span><div><h3>Pre-shave scrub</h3><p>Preps skin for a smoother shave.</p></div><span class="t">2–3× a week</span></div>
+      <div class="st rv"><span class="n">[ 03 ]</span><div><h3>Matte moisturiser</h3><p>Hydrates without the shine. Fragrance-free.</p></div><span class="t">Daily</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:110px"><div class="wrap">
+  <div class="give rv"><div class="big">1%</div><div><p class="lbl" style="margin-bottom:14px">[ Taking care of the men who rarely put themselves first ]</p><h3>Every purchase helps men look after more than their skin.</h3><p>We’re partnering with a men’s health charity. Founding members hear which one first.</p></div></div>
+</div></section>
+
+<section class="end" id="end"><div class="wrap">
+  <p class="lbl rv">[ Launching soon ]</p>
+  <div class="sheen rv" id="endlogo"><svg class="logo" viewBox="122 276 1385 246" role="img" aria-label="AURAKIYA"><g>
+
+          
+          <g class="lt mt" style="--i:0">
+            
+            <path class="logo-ink" d="M 285 306&#10;                 L 418 492&#10;                 L 372 492&#10;                 L 285 370&#10;                 L 198 492&#10;                 L 152 492 Z"/>
+            
+            <path class="logo-ink" d="M 206 492&#10;                 L 241 446&#10;                 L 253 459&#10;                 L 269 440&#10;                 L 282 454&#10;                 L 308 416&#10;                 L 370 492&#10;                 L 357 492&#10;                 L 310 441&#10;                 L 305 455&#10;                 L 298 448&#10;                 L 283 473&#10;                 L 269 462&#10;                 L 253 474&#10;                 L 241 464&#10;                 L 213 492 Z"/>
+          </g>
+
+          
+          <path style="--i:1" class="logo-ink lt" d="M 404 353&#10;               L 441 353&#10;               L 441 422&#10;               A 40.5 35 0 0 0 522 422&#10;               L 522 353&#10;               L 559 353&#10;               L 559 422&#10;               A 77.5 70 0 0 1 404 422 Z"/>
+
+          
+          <g class="lt" style="--i:2">
+            
+            <path class="logo-ink" fill-rule="evenodd" d="M 578 353&#10;                 L 678 353&#10;                 A 44 44 0 0 1 684.5 440.5&#10;                 L 736 492&#10;                 L 696 492&#10;                 L 646 441&#10;                 L 615 441&#10;                 L 615 492&#10;                 L 578 492 Z&#10;                 M 615 381&#10;                 L 674 381&#10;                 A 15.5 15.5 0 0 1 674 412&#10;                 L 615 412 Z"/>
+            
+            <path class="logo-ink" d="M 622 446&#10;                 L 634 446&#10;                 L 680 492&#10;                 L 668 492 Z"/>
+          </g>
+
+          
+          <path style="--i:3" class="logo-ink lt" fill-rule="evenodd" d="M 806 353&#10;               L 842 353&#10;               L 914 492&#10;               L 874 492&#10;               L 859 462&#10;               L 789 462&#10;               L 774 492&#10;               L 734 492 Z&#10;               M 824 387&#10;               L 846 434&#10;               L 802 434 Z"/>
+
+          
+          <path style="--i:4" class="logo-ink lt" d="M 922 353&#10;               L 959 353&#10;               L 959 409&#10;               L 1026 353&#10;               L 1076 353&#10;               L 993 421&#10;               L 1082 492&#10;               L 1030 492&#10;               L 969 441&#10;               L 959 449&#10;               L 959 492&#10;               L 922 492 Z"/>
+
+          
+          <path style="--i:5" class="logo-ink lt" d="M 1089 353&#10;               L 1126 353&#10;               L 1126 492&#10;               L 1089 492 Z"/>
+
+          
+          <path style="--i:6" class="logo-ink lt" d="M 1134 353&#10;               L 1178 353&#10;               L 1225 411&#10;               L 1272 353&#10;               L 1316 353&#10;               L 1244 438&#10;               L 1244 492&#10;               L 1206 492&#10;               L 1206 438 Z"/>
+
+          
+          <path style="--i:7" class="logo-ink lt" fill-rule="evenodd" d="M 1340 353&#10;               L 1376 353&#10;               L 1448 492&#10;               L 1408 492&#10;               L 1393 462&#10;               L 1323 462&#10;               L 1308 492&#10;               L 1268 492 Z&#10;               M 1358 387&#10;               L 1380 434&#10;               L 1336 434 Z"/>
+
+          
+          <g class="lt rg" style="--i:8">
+            <circle class="logo-ink-stroke" cx="1455" cy="358" r="22.5" fill="none" stroke="#E6D8C0" stroke-width="4.2"/>
+            <path class="logo-ink" fill-rule="evenodd" d="M 1446 346&#10;                 L 1456.8 346&#10;                 A 7.2 7.2 0 0 1 1459.4 359.8&#10;                 L 1465.2 370&#10;                 L 1459.8 370&#10;                 L 1454.6 360.5&#10;                 L 1450.8 360.5&#10;                 L 1450.8 370&#10;                 L 1446 370 Z&#10;                 M 1450.8 350.2&#10;                 L 1456.2 350.2&#10;                 A 3.1 3.1 0 0 1 1456.2 356.4&#10;                 L 1450.8 356.4 Z"/>
+          </g>
+        </g></svg></div>
+  <h2 class="D rv" style="margin-top:46px">Get in<br><span style="color:var(--cu)">before everyone.</span></h2>
+  <a class="b rv" href="#top" id="endcta">JOIN THE FOUNDING LIST</a>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 AURAKIYA</span><span>Strength deserves care.</span><span>Photo: Farhad Irani / Pexels</span></div></footer>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var intro=document.getElementById('intro');
+  function start(){document.body.classList.add('loaded')}
+  if(reduce||sessionStorage.getItem('ak_intro')){intro.classList.add('gone');document.body.classList.remove('lock');document.querySelector('.nav').classList.add('play');start()}
+  else{requestAnimationFrame(function(){intro.classList.add('play')});
+    setTimeout(function(){intro.classList.add('gone');document.body.classList.remove('lock');document.querySelector('.nav').classList.add('play');start();try{sessionStorage.setItem('ak_intro','1')}catch(e){}},3300)}
+  intro.addEventListener('click',function(){intro.classList.add('gone');document.body.classList.remove('lock');document.querySelector('.nav').classList.add('play');start()});
+
+  var nav=document.getElementById('nav'),img=document.getElementById('hero');
+  addEventListener('scroll',function(){nav.classList.toggle('s',scrollY>40)},{passive:true});
+  if(matchMedia('(hover:hover)').matches&&!reduce){addEventListener('mousemove',function(e){var x=(e.clientX/innerWidth-.5)*-18,y=(e.clientY/innerHeight-.5)*-12;img.style.setProperty('--mx',x+'px');img.style.setProperty('--my',y+'px')})}
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('v');if(e.target.id==='endlogo')e.target.classList.add('play');io.unobserve(e.target)}})},{threshold:.2});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  var lines=document.querySelectorAll('#mf p');
+  function lite(){var mid=innerHeight*.65;lines.forEach(function(p){p.classList.toggle('lit',p.getBoundingClientRect().top<mid)})}
+  addEventListener('scroll',lite,{passive:true});lite();
+
+  document.querySelectorAll('a[href="#top"]').forEach(function(a){a.addEventListener('click',function(){setTimeout(function(){var e=document.getElementById('em');if(e&&document.getElementById('s1').style.display!=='none')e.focus({preventScroll:true})},700)})});
+  /* form */
+.inl{margin-top:34px;max-width:520px;opacity:0;transform:translateY(16px);transition:all 1s var(--ease) .5s}
+.loaded .inl{opacity:1;transform:none}
+.inl .row{display:flex;border:1px solid rgba(230,216,192,.25);background:rgba(14,13,12,.55);backdrop-filter:blur(10px)}
+.inl input[type=email]{border:0;padding:18px 18px;flex:1;min-width:0}
+.inl .btn{width:auto;margin:0;padding:0 24px;white-space:nowrap}
+.inl .consent{margin-top:12px}
+.card.pop{display:none}.card.pop.on{display:block}
+  var ENDPOINT='https://formsubmit.co/ajax/ayush@thebeyondbranding.com';
+  var qs=new URLSearchParams(location.search),utm={};
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid','ttclid'].forEach(function(k){if(qs.get(k))utm[k]=qs.get(k)});
+  var lead={};
+  function post(d){return fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){if(!(j&&(j.success===true||j.success==='true')))throw 0;return j})}
+  function show(id){document.getElementById('join').classList.add('on');if(id!=='s1')document.getElementById('s1').style.display='none';document.querySelectorAll('.step').forEach(function(s){s.classList.remove('on')});document.getElementById(id).classList.add('on')}
+  var s1=document.getElementById('s1'),b1=document.getElementById('b1'),e1=document.getElementById('e1');
+  s1.addEventListener('submit',function(ev){ev.preventDefault();var em=document.getElementById('em').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){e1.textContent='Please enter a valid email.';e1.style.display='block';return}
+    if(document.getElementById('hp').value)return;e1.style.display='none';b1.disabled=true;b1.textContent='Joining…';
+    lead={type:'Founding list signup',email:em,marketing_consent:document.getElementById('ok').checked?'Yes':'No',signed_up:new Date().toISOString(),page:location.href.split('?')[0],referrer:document.referrer||'direct'};
+    Object.keys(utm).forEach(function(k){lead[k]=utm[k]});
+    post(Object.assign({},lead,{_subject:'AURAKIYA founding list: '+em,_replyto:em,_template:'table',_captcha:'false'})).then(function(){show('s2');renderQ()})
+    .catch(function(){b1.disabled=false;b1.textContent='Get early access';e1.textContent='Something went wrong. Please try again in a moment.';e1.style.display='block'})});
+  var Q=[{k:'country',q:'Where are you based?',o:['United States','Australia','United Kingdom','Canada','Somewhere else']},{k:'age',q:'How old are you?',o:['18–24','25–34','35–44','45–54','55+']},
+    {k:'routine',q:'Your routine today?',o:['Nothing yet','Just soap or face wash','2–3 steps','More than 3 steps']},
+    {k:'concern',q:'What bugs you most?',o:['Oily or shiny','Dry or tight','Razor bumps or irritation','Looks tired','Sensitive or red','Spots or breakouts'],multi:true},
+    {k:'buy_where',q:'Where do you buy skincare?',o:['Amazon','Brand websites','Target or Walmart','Sephora or Ulta','Pharmacy','Someone buys it for me'],multi:true},
+    {k:'kit_price',q:'What would you pay for a 3-step kit?',o:['Under $50','$50–$70','$70–$90','$90+']}];
+  var qi=0,ans={};
+  function renderQ(){var q=Q[qi];document.getElementById('pg').style.width=(qi/Q.length*100)+'%';
+    var h='<p class="q">'+q.q+'</p>'+(q.multi?'<p class="lbl" style="margin:-6px 0 12px">[ Pick any ]</p>':'')+'<div class="chips">';
+    q.o.forEach(function(o){h+='<button type="button" class="'+((ans[q.k]||[]).indexOf(o)>-1?'sel':'')+'">'+o+'</button>'});
+    document.getElementById('qs').innerHTML=h+'</div>';document.getElementById('nx').textContent=qi===Q.length-1?'Finish':'Next';
+    document.querySelectorAll('#qs .chips button').forEach(function(b){b.addEventListener('click',function(){var v=b.textContent,a=ans[q.k]||[];
+      if(q.multi){var i=a.indexOf(v);if(i>-1)a.splice(i,1);else a.push(v);b.classList.toggle('sel');ans[q.k]=a}
+      else{ans[q.k]=[v];document.querySelectorAll('#qs .chips button').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');setTimeout(next,260)}})})}
+  function finish(sk){document.getElementById('pg').style.width='100%';
+    if(!sk&&Object.keys(ans).length){var d={type:'Founding list survey',email:lead.email};Q.forEach(function(q){d[q.k]=(ans[q.k]||[]).join(', ')||'(skipped)'});Object.keys(utm).forEach(function(k){d[k]=utm[k]});d._subject='AURAKIYA survey: '+lead.email;d._template='table';d._captcha='false';post(d).catch(function(){})}
+    show('s3')}
+  function next(){if(qi<Q.length-1){qi++;renderQ()}else finish(false)}
+  document.getElementById('nx').addEventListener('click',next);document.getElementById('skip').addEventListener('click',function(){finish(true)});
+  var url=location.href.split('?')[0];
+  document.getElementById('shw').href='https://wa.me/?text='+encodeURIComponent('AURAKIYA: premium skincare for the men who carry more than they show. Join the founding list: '+url);
+  document.getElementById('shc').addEventListener('click',function(e){e.preventDefault();var t=this;(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(function(){t.textContent='LINK COPIED'}).catch(function(){t.textContent=url})});
+})();
+</script>
+</body>
+</html>
