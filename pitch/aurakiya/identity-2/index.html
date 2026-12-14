@@ -29,7 +29,7 @@ body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opac
 /* hero */
 .hero{position:relative;height:200vh}
 .hero .stick{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center;text-align:center}
-.hero .bg{position:absolute;inset:-6%;background:#0E0D0C center/cover no-repeat;filter:grayscale(.35) brightness(.42) contrast(1.15);transform:scale(var(--s,1.08));transition:transform .1s linear}
+.hero .bg{position:absolute;inset:-6%;background:#0E0D0C center/cover no-repeat;filter:grayscale(1) brightness(.5) contrast(1.35);transform:scale(var(--s,1.08));transition:transform .1s linear}
 .hero .bg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 60%,rgba(196,109,50,.22),transparent 60%),linear-gradient(180deg,rgba(14,13,12,.2),#0E0D0C 96%)}
 .hero .in{position:relative;z-index:2}
 .hero h1{font-size:clamp(84px,17vw,280px);color:var(--bone)}
@@ -156,6 +156,26 @@ footer{border-top:1px solid var(--line);padding:30px 0;font:500 11px var(--mono)
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .cursor{position:fixed;width:120px;height:120px;border-radius:50%;pointer-events:none;z-index:70;background:radial-gradient(circle,rgba(196,109,50,.28),transparent 70%);transform:translate(-50%,-50%);left:-200px;top:-200px;transition:left .25s ease-out,top .25s ease-out;mix-blend-mode:screen}
 @media (hover:none){.cursor{display:none}}
+
+/* posters */
+.posters{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px;margin-top:56px;align-items:start}
+.pst{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px;background:#0E0D0C;border:1px solid var(--line)}
+.pst img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.4) brightness(.62);transform:scale(1.12);transition:transform 6s ease}
+.pst:hover img.ph{transform:scale(1.2)}
+.pst:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 30%,rgba(14,13,12,.75) 100%);pointer-events:none}
+.pst .ov{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:26px;text-align:center}
+.pst .wm{display:flex;align-items:center;gap:16px;font:500 11px var(--mono);letter-spacing:.2em;color:var(--bone)}
+.pst .wm img{height:26px}
+.pst .tl{font:400 14px var(--text);color:var(--bone2);margin-top:14px;letter-spacing:.02em}
+.pst .meta{position:absolute;left:22px;right:22px;bottom:20px;display:flex;justify-content:space-between;font:500 10px var(--mono);letter-spacing:.1em;color:var(--bone2);text-transform:uppercase}
+.pst.forge .ov{align-items:flex-start;text-align:left;justify-content:flex-end;padding:30px 28px 60px}
+.pst.forge img.ph{filter:grayscale(1) contrast(1.15) brightness(.8)}
+.pst.forge .big{font:400 clamp(64px,7vw,104px)/.86 var(--disp);text-transform:uppercase;color:#fff}
+.pst.forge .big i{display:inline-block;width:.16em;height:.16em;background:var(--cu);margin-left:.06em;vertical-align:.08em}
+.pst.cu img.ph{filter:grayscale(1) sepia(.55) hue-rotate(-12deg) saturate(1.6) contrast(1.3) brightness(.55)}
+.shotlist{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.shotlist div{border-top:2px solid var(--cu);padding-top:12px}.shotlist b{display:block;font:500 11px var(--mono);letter-spacing:.12em;color:var(--cu);text-transform:uppercase;margin-bottom:4px}.shotlist span{font-size:14px;color:var(--bone2)}
+@media(max-width:960px){.posters,.shotlist{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
 @media(max-width:960px){.nav .pills{display:none}.intro,.cmp,.typeopts,.stack,.logos,.tales,.vids,.pack,.rules,.dec,.chg{grid-template-columns:1fr}.intro .ph.b{margin-top:0}.sw{grid-template-columns:1fr;height:auto}.sw div{min-height:110px}.mock .scr{grid-template-columns:1fr;padding:40px 24px}.mock .price{justify-self:start;margin-top:24px}.new .bd b,.new .bd span{font-size:72px}.old .bd b,.old .bd span{font-size:36px}.sec{padding:90px 0}.vids{grid-template-columns:1fr 1fr}.to{min-width:0}.to .s{font-size:84px}.hero .tag,.hero .tag2{display:none}}
 </style>
@@ -163,11 +183,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <body>
 <div class="cursor" id="cur"></div>
 <nav class="nav"><a href="/pitch/aurakiya/"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="AURAKIYA"></a>
-<div class="pills"><a href="#shift">The shift</a><a href="#type">Type</a><a href="#colour">Colour</a><a href="#tales">Four men</a><a href="#imagery">Imagery</a><a href="#motion">Video</a><a href="#apply">In use</a><a href="#decide">Decide</a></div>
+<div class="pills"><a href="#shift">The shift</a><a href="#type">Type</a><a href="#colour">Colour</a><a href="#tales">Four men</a><a href="#posters">The look</a><a href="#imagery">Imagery</a><a href="#motion">Video</a><a href="#apply">In use</a><a href="#decide">Decide</a></div>
 <a class="bk" href="#decide">DECIDE →</a></nav>
 
 <section class="hero" id="top"><div class="stick">
-  <div class="bg" id="hbg" style="background-image:url('https://images.pexels.com/photos/4284831/pexels-photo-4284831.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
+  <div class="bg" id="hbg" style="background-image:url('https://images.pexels.com/photos/821748/pexels-photo-821748.jpeg?auto=compress&cs=tinysrgb&w=1920');background-position:60% 30%"></div>
   <div class="in"><p class="lbl" style="margin-bottom:22px">[ AURAKIYA · IDENTITY 2.0 · <b>BLACK SUMMIT</b> ]</p>
   <h1 class="D"><span class="l1" id="l1">Strength</span><span class="l2" id="l2">deserves care.</span></h1>
   <p class="sub">The same mountain, the same promise. Now darker, harder and more masculine, built to stop a thumb mid-scroll.</p></div>
@@ -250,8 +270,43 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </div></section>
 
+
+<section class="sec" id="posters"><div class="wrap">
+  <p class="lbl rv">[ 05 · THE LOOK · SKIN, SHADOW, SILENCE ]</p>
+  <h2 class="D h2 rv" style="margin-top:16px">Close enough<br><span style="color:var(--cu)">to feel it.</span></h2>
+  <p class="lead rv">The background style for ads, the site hero and social: extreme black-and-white close-ups, real skin texture, half the face lost in shadow, the logo quiet in the middle. Built here from free Pexels photos with a grayscale, high-contrast grade.</p>
+  <div class="posters">
+    <div class="pst rv"><img class="ph" src="https://images.pexels.com/photos/821748/pexels-photo-821748.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="" style="object-position:55% 30%" onerror="this.remove()">
+      <div class="ov"><div class="wm"><span>FOR MEN</span><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="AURAKIYA"><span>WHO CARRY</span></div><p class="tl">— Strength deserves care. —</p></div>
+      <div class="meta"><span>Men’s skincare</span><span>[ Launch poster ]</span><span>Pexels 821748</span></div></div>
+    <div class="pst forge rv"><img class="ph" src="https://images.pexels.com/photos/8160468/pexels-photo-8160468.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="" style="object-position:50% 25%" onerror="this.remove()">
+      <div class="ov"><div class="big">Two<br>minutes<i></i></div><p class="tl" style="text-align:left">For the men who carry more than they show.</p></div>
+      <div class="meta"><span>[ Ad · 4:5 ]</span><span>Pexels 8160468</span></div></div>
+    <div class="pst cu rv"><img class="ph" src="https://images.pexels.com/photos/603559/pexels-photo-603559.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="" style="object-position:50% 30%" onerror="this.remove()">
+      <div class="ov"><img src="/pitch/aurakiya/assets/AURAKIYA-mark-copper.svg" alt="" style="height:54px"><p class="tl" style="font:400 34px/.95 var(--disp);text-transform:uppercase;color:var(--bone);margin-top:18px">Built in<br>silence.</p></div>
+      <div class="meta"><span>[ Social · copper grade ]</span><span>Pexels 603559</span></div></div>
+  </div>
+  <div class="posters" style="grid-template-columns:1fr 1fr 1.15fr;margin-top:16px">
+    <div class="pst rv"><img class="ph" src="https://images.pexels.com/photos/25758/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1000" alt="" style="object-position:50% 35%" onerror="this.remove()">
+      <div class="ov"><p class="tl" style="font:400 40px/.9 var(--disp);text-transform:uppercase;color:var(--bone);margin:0">Carry<br><span style="color:var(--cu)">less.</span></p></div>
+      <div class="meta"><span>[ Carrier ]</span><span>Pexels 25758</span></div></div>
+    <div class="pst forge rv"><img class="ph" src="https://images.pexels.com/photos/5912285/pexels-photo-5912285.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="" style="object-position:55% 30%" onerror="this.remove()">
+      <div class="ov"><img src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="AURAKIYA" style="height:22px"><p class="tl" style="text-align:left">Good stuff for your face, champ.</p></div>
+      <div class="meta"><span>[ Ritual ]</span><span>Pexels 5912285</span></div></div>
+    <div class="pst rv"><img class="ph" src="https://images.pexels.com/photos/1559486/pexels-photo-1559486.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="" style="object-position:50% 25%" onerror="this.remove()">
+      <div class="ov"><div class="wm"><img src="/pitch/aurakiya/assets/AURAKIYA-mark-bone.svg" alt="" style="height:34px"></div><p class="tl" style="font:400 52px/.9 var(--disp);text-transform:uppercase;color:var(--bone)">Strength<br><span style="color:var(--cu)">deserves care.</span></p></div>
+      <div class="meta"><span>[ Website hero ]</span><span>Pexels 1559486</span></div></div>
+  </div>
+  <div class="shotlist">
+    <div class="rv"><b>Frame</b><span>Extreme close-up. Eye, cheek, jaw, stubble. Crop past the edge of the face.</span></div>
+    <div class="rv"><b>Light</b><span>One hard side light. At least half the face in shadow.</span></div>
+    <div class="rv"><b>Grade</b><span>Black and white, high contrast, visible grain. Copper tint only on hero moments.</span></div>
+    <div class="rv"><b>Type</b><span>Logo small and centred, or one huge word. Never both.</span></div>
+  </div>
+  <p class="lbl rv" style="margin-top:18px">[ FOR PAID ADS: SAME LOOK, OUR OWN SHOOT OR AI-GENERATED FACES, SO NO STOCK MODEL APPEARS TO ENDORSE THE PRODUCT ]</p>
+</div></section>
 <section class="sec" id="imagery"><div class="wrap">
-  <p class="lbl rv">[ 05 · IMAGERY · PEXELS MOODBOARD ]</p>
+  <p class="lbl rv">[ 06 · IMAGERY · PEXELS MOODBOARD ]</p>
   <h2 class="D h2 rv" style="margin-top:16px">Low light.<br><span style="color:var(--cu)">High contrast.</span></h2>
   <p class="lead rv">Chiaroscuro portraits, fog on stone, wet skin, quiet rituals. Mostly black and white, with copper light. Every image below is free on Pexels; tap one to open it.</p>
   <div class="mood">
@@ -271,7 +326,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></section>
 
 <section class="sec" id="motion"><div class="wrap">
-  <p class="lbl rv">[ 06 · MOTION · PEXELS VIDEO ]</p>
+  <p class="lbl rv">[ 07 · MOTION · PEXELS VIDEO ]</p>
   <h2 class="D h2 rv" style="margin-top:16px">Rituals,<br>in slow motion.</h2>
   <p class="lead rv">Free Pexels clips for the teaser ad, the website hero and social cutdowns. Graded dark, cut to the manifesto. Tap a clip to watch it on Pexels.</p>
   <div class="vids">
@@ -288,7 +343,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></section>
 
 <section class="sec" id="apply"><div class="wrap">
-  <p class="lbl rv">[ 07 · IN USE ]</p>
+  <p class="lbl rv">[ 08 · IN USE ]</p>
   <h2 class="D h2 rv" style="margin-top:16px">How it<br>looks live.</h2>
   <div class="mock rv"><div class="bar"><i></i><i></i><i></i></div>
     <div class="scr" style="background-image:url('https://images.pexels.com/photos/12633469/pexels-photo-12633469.jpeg?auto=compress&cs=tinysrgb&w=1600')">
@@ -309,7 +364,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></section>
 
 <section class="sec" id="decide" style="background:radial-gradient(ellipse at 50% 110%,rgba(196,109,50,.22),transparent 60%)"><div class="wrap">
-  <p class="lbl rv">[ 08 · DECIDE ]</p>
+  <p class="lbl rv">[ 09 · DECIDE ]</p>
   <h2 class="D h2 rv" style="margin-top:16px">Pick the<br>direction.</h2>
   <div class="dec">
     <button class="dc sel rv" data-v="Black Summit (identity 2.0)"><p class="lbl" style="color:var(--cu)">[ RECOMMENDED ]</p><h4 style="margin-top:12px">Black Summit</h4><p>Dark-first, condensed headlines, mono labels, cinematic imagery. Same logo.</p></button>
