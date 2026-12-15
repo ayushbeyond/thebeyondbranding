@@ -1,10 +1,10 @@
 # AURAKIYA coming-soon page: go-live setup
 
-Everything below is switched on from the `window.AK` block at the top of `index.html`. Anything left blank stays off.
+Everything below is switched on from the `AURAKIYA_CONFIG` block in the script near the bottom of `index.html`. Anything left blank stays off.
 
 ## 1. Klaviyo (email list + welcome email)
 1. Create the Klaviyo account and a list called **Founders' Club**.
-2. Paste the **public API key / site ID** into `AK.klaviyo.publicKey` and the list ID into `AK.klaviyo.listId`.
+2. Paste the **public API key / site ID** into `klaviyoPublicApiKey` and the list ID into `klaviyoListId`.
 3. Signups then go straight to Klaviyo with these profile properties: `signup_source`, `signed_up_at`, `landing_page`, `referrer` and any `utm_*` / `fbclid` / `gclid` tags. Optional survey answers are saved as `survey_*` properties.
 4. Create a flow: trigger **Added to list → Founders' Club**, send immediately, using `email/welcome.html` (subject and preheader are in the file header).
 5. Until Klaviyo is connected, signups are emailed to admin@aurakiya.com via FormSubmit. **The first signup triggers a one-time FormSubmit activation email to admin@aurakiya.com: click the link in it, or signups won't be delivered.**
@@ -12,8 +12,8 @@ Everything below is switched on from the `window.AK` block at the top of `index.
 ## 2. Tracking (fires only after a confirmed successful signup)
 | Platform | Field | Event on signup |
 |---|---|---|
-| Meta Pixel | `AK.metaPixelId` | `PageView` and `Lead` (with an `eventID` for de-duplication with the Conversions API later) |
-| GA4 | `AK.ga4Id` | `generate_lead` (mark it as a key event in GA4) |
+| Meta Pixel | `metaPixelId` | `PageView` and `Lead` (with an `eventID` for de-duplication with the Conversions API later) |
+| GA4 | `ga4MeasurementId` | `generate_lead` (mark it as a key event in GA4) |
 | Google Ads | `AK.googleAds.id` + `leadLabel` | `conversion` |
 | GTM / dataLayer | — | `founders_club_signup`, `survey_start`, `survey_complete`, `consent_granted` |
 
