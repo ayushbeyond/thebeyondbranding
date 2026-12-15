@@ -28,8 +28,3 @@ Everything below is switched on from the `window.AK` block at the top of `index.
 - [ ] Test: signup on desktop + mobile, welcome email arrives, Meta Test Events shows `Lead`, GA4 DebugView shows `generate_lead`.
 - [ ] Approve complimentary-gift eligibility and offer terms.
 
-## 4. The 3D monogram
-- `js/a3d.js` is the minified build of `js/a3d.src.js` (Three.js r170, tree-shaken, ~133 KB gzipped), loaded only after the page has finished loading.
-- Rebuild after editing: `npm i three@0.170.0 esbuild && npx esbuild js/a3d.src.js --bundle --minify --format=esm --outfile=js/a3d.js`
-- `img/a-3d.webp` / `.png` is a still render shown while it loads, and as the fallback where WebGL isn't available.
-- It pauses when scrolled out of view or the tab is hidden, and shows a still frame for visitors who prefer reduced motion.
