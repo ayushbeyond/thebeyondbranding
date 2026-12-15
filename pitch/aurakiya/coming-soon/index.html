@@ -9,12 +9,12 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="AURAKIYA · Strength deserves care.">
 <meta property="og:description" content="Premium men’s skincare for the men who rarely put themselves first. Join the Founders’ Club.">
-<meta property="og:image" content="https://thebeyondbranding.com/pitch/aurakiya/coming-soon/img/photo.jpg">
+<meta property="og:image" content="https://thebeyondbranding.com/pitch/aurakiya/coming-soon/img/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#101010">
 <link rel="icon" href="/pitch/aurakiya/assets/AURAKIYA-mark-copper.svg">
-<link rel="preload" as="image" href="img/photo.jpg" media="(min-width:901px)">
-<link rel="preload" as="image" href="img/photo-mobile.jpg" media="(max-width:900px)">
+<link rel="preload" as="image" href="img/hero.webp" type="image/webp" media="(min-width:901px)">
+<link rel="preload" as="image" href="img/hero-mobile.webp" type="image/webp" media="(max-width:900px)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -53,8 +53,8 @@ img{display:block;max-width:100%}
 #lg circle{stroke:var(--iv)}
 
 /* 01 hero */
-.hero{display:grid;grid-template-columns:minmax(460px,44%) 1fr;min-height:100svh}
-.hl{display:flex;flex-direction:column;padding:34px var(--pad) 40px;min-height:100svh}
+.hero{position:relative;display:grid;grid-template-columns:minmax(460px,44%) 1fr;min-height:100svh}
+.hl{position:relative;z-index:3;display:flex;flex-direction:column;padding:34px var(--pad) 40px;min-height:100svh}
 .hd{display:flex;justify-content:space-between;align-items:center;gap:16px}
 .hd .lo{height:17px;width:auto}
 .hd .lo.ink{display:none}
@@ -72,8 +72,9 @@ body.ready .hero h1 .ln span{transform:none}
 .fade{opacity:0;transform:translateY(14px);transition:opacity 1s,transform 1s}
 .fade.f1{transition-delay:.55s}.fade.f2{transition-delay:.7s}.fade.f3{transition-delay:.85s}.fade.f4{transition-delay:1s}
 body.ready .fade{opacity:1;transform:none}
-.photo{position:relative;overflow:hidden;background:#cfcfcf}
-.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 35%;transform:scale(1.08);transition:transform 3.4s cubic-bezier(.2,.7,.1,1)}
+.photo{position:absolute;inset:0;overflow:hidden;background:#000}
+.photo:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(16,16,16,.92) 0%,rgba(16,16,16,.55) 34%,rgba(16,16,16,0) 58%),linear-gradient(0deg,rgba(16,16,16,.6),rgba(16,16,16,0) 22%)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 28%;transform:scale(1.08);transition:transform 3.4s cubic-bezier(.2,.7,.1,1)}
 body.ready .photo img{transform:scale(1)}
 .photo:before{content:"";position:absolute;inset:0;z-index:2;background:var(--ob);transform-origin:left;transition:transform 1.3s cubic-bezier(.77,0,.18,1) .1s}
 body.ready .photo:before{transform:scaleX(0)}
@@ -202,14 +203,12 @@ footer{border-top:1px solid var(--line);padding:56px var(--pad) calc(34px + env(
 @media(max-width:1100px){.fcw{grid-template-columns:1fr}.card{width:min(100%,420px)}}
 @media(max-width:900px){
  .hero{grid-template-columns:1fr;min-height:0}
- .photo{order:-1;height:56svh;min-height:340px}
- .photo img{object-position:60% 28%}
- .photo:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:38%;background:linear-gradient(0deg,var(--ob),rgba(16,16,16,0));z-index:2}
+ .photo{position:relative;inset:auto;order:-1;height:56svh;min-height:340px}
+ .photo img{object-position:62% 30%}
+ .photo:after{top:auto;bottom:-1px;height:42%;background:linear-gradient(0deg,var(--ob),rgba(16,16,16,0))}
  .hl{min-height:0;padding:0 22px 48px;margin-top:-56svh;position:relative;z-index:3;display:block}
  .hl{margin-top:calc(-1 * max(56svh,340px))}
  .hd{height:max(56svh,340px);align-items:flex-start;padding-top:22px}
- .hd .lo.bone{display:none}.hd .lo.ink{display:block}
- .hd a.eb{color:#101010;background:rgba(241,232,220,.55);padding:7px 10px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
  .hc{padding:0;margin:-24px 0 0;max-width:none}
  .hero h1{font-size:clamp(54px,16vw,88px);margin-top:16px}
  .hero .sup{font-size:17px}
@@ -243,9 +242,9 @@ window.AK={
  metaPixelId:'',                            // Meta Events Manager › Data sources › Pixel ID
  ga4Id:'',                                  // GA4 › Admin › Data streams › Measurement ID (G-XXXXXXX)
  googleAds:{id:'',leadLabel:''},            // Google Ads › Goals › Conversions › tag (AW-XXXXXXX / label)
- fallbackEndpoint:'https://formsubmit.co/ajax/ayush@thebeyondbranding.com', // used only until Klaviyo is connected
+ fallbackEndpoint:'https://formsubmit.co/ajax/admin@aurakiya.com', // signups emailed to AURAKIYA until Klaviyo is connected
  social:{instagram:'',tiktok:'',facebook:'',youtube:''}, // full URLs, once handles are verified
- contactEmail:''                            // verified contact address
+ contactEmail:'admin@aurakiya.com'           // contact address shown in the footer
 };
 /* Google consent mode: nothing is stored until the visitor accepts. */
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
@@ -304,8 +303,7 @@ gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user
  <div class="hl">
   <header class="hd">
    <img class="lo bone" src="/pitch/aurakiya/assets/AURAKIYA-logo-bone.svg" alt="AURAKIYA" width="96" height="17">
-   <img class="lo ink" src="/pitch/aurakiya/assets/AURAKIYA-logo-ink.svg" alt="" aria-hidden="true" width="96" height="17">
-   <a class="eb" href="#club">Founders’ Club</a>
+      <a class="eb" href="#club">Founders’ Club</a>
   </header>
   <div class="hc">
    <p class="eb fade f1">A new standard of everyday care</p>
@@ -316,7 +314,7 @@ gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user
   </div>
   <a class="scroll eb fade f4" href="#note"><span></span>The reason</a>
  </div>
- <div class="photo"><picture><source media="(max-width:900px)" srcset="img/photo-mobile.jpg"><img src="img/photo.jpg" alt="Black and white portrait of a man touching his brow, water on his skin"></picture></div>
+ <div class="photo"><picture><source media="(max-width:900px)" type="image/webp" srcset="img/hero-mobile.webp"><source media="(max-width:900px)" srcset="img/hero-mobile.jpg"><source type="image/webp" srcset="img/hero.webp"><img src="img/hero.jpg" alt="Black and white profile portrait of a bearded man looking ahead, lit against deep shadow" width="1448" height="1086" fetchpriority="high"></picture></div>
 </section>
 
 <!-- 02 · The human reason -->

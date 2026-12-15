@@ -7,7 +7,7 @@ Everything below is switched on from the `window.AK` block at the top of `index.
 2. Paste the **public API key / site ID** into `AK.klaviyo.publicKey` and the list ID into `AK.klaviyo.listId`.
 3. Signups then go straight to Klaviyo with these profile properties: `signup_source`, `signed_up_at`, `landing_page`, `referrer` and any `utm_*` / `fbclid` / `gclid` tags. Optional survey answers are saved as `survey_*` properties.
 4. Create a flow: trigger **Added to list → Founders' Club**, send immediately, using `email/welcome.html` (subject and preheader are in the file header).
-5. Until Klaviyo is connected, signups are emailed to ayush@thebeyondbranding.com as a fallback.
+5. Until Klaviyo is connected, signups are emailed to admin@aurakiya.com via FormSubmit. **The first signup triggers a one-time FormSubmit activation email to admin@aurakiya.com: click the link in it, or signups won't be delivered.**
 
 ## 2. Tracking (fires only after a confirmed successful signup)
 | Platform | Field | Event on signup |
@@ -21,7 +21,7 @@ Everything below is switched on from the `window.AK` block at the top of `index.
 - Consent: the cookie banner gates everything. Meta loads only after Accept; Google runs in consent mode v2 (cookieless until Accept). The Global Privacy Control signal is honoured.
 
 ## 3. Before launch
-- [ ] Add verified social URLs to `AK.social` (links stay greyed out until then) and `AK.contactEmail`.
+- [ ] Add verified social URLs to `AK.social` (links stay greyed out until then) (contact email is set to admin@aurakiya.com).
 - [ ] Confirm the copper `[placeholders]` in `privacy/index.html` and have it legally reviewed.
 - [ ] Replace placeholder textures in sections 03 and 04 with brief assets 04 and 05; swap the hero for asset 01/02 when final.
 - [ ] Remove `<meta name="robots" content="noindex,nofollow">` when the page moves to AURAKIYA's own domain, and update the `og:image` URL.
