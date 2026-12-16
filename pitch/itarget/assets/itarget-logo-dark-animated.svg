@@ -1,0 +1,182 @@
+<svg class="it-anim-boot it-pulse-on it-scan-on w-full h-auto block" viewBox="0 0 780 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="iTarget Enterprises — Precision Engineered">
+  <style>
+    @keyframes itArcSweep { 0% { stroke-dashoffset: 240; opacity: 0.15; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+    @keyframes itOuterArcLock { 0% { stroke-dashoffset: 180; opacity: 0; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+    @keyframes itTickSnap { 0% { opacity: 0; transform: scale(0.5); } 75% { opacity: 1; transform: scale(1.08); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes itTraceDraw { 0% { stroke-dashoffset: 130; opacity: 0.2; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+    @keyframes itCoreLock { 0% { opacity: 0; transform: scale(0.78); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes itDividerExpand { 0% { transform: scaleY(0); opacity: 0; } 100% { transform: scaleY(1); opacity: 1; } }
+    @keyframes itWordReveal { 0% { opacity: 0; transform: translateX(-16px); } 100% { opacity: 1; transform: translateX(0); } }
+    @keyframes itBladeSlice { 0% { opacity: 0; transform: translateX(-22px); } 100% { opacity: 1; transform: translateX(0); } }
+    @keyframes itRuleExpand { 0% { transform: scaleX(0); opacity: 0; } 100% { transform: scaleX(1); opacity: 1; } }
+    @keyframes itSubFade { 0% { opacity: 0; transform: translateY(6px); } 100% { opacity: 1; transform: translateY(0); } }
+    @keyframes itCircuitPacket { 0% { stroke-dashoffset: 120; opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @keyframes itCrosshairScan { 0%, 100% { opacity: 0.85; transform: scale(1); } 50% { opacity: 1; transform: scale(1.055); } }
+    .it-anim-boot .it-arc-main { stroke-dasharray: 240; stroke-dashoffset: 240; animation: itArcSweep 0.85s cubic-bezier(0.22,1,0.36,1) forwards; }
+    .it-anim-boot .it-arc-inner { stroke-dasharray: 240; stroke-dashoffset: 240; animation: itArcSweep 0.85s cubic-bezier(0.22,1,0.36,1) 0.12s forwards; }
+    .it-anim-boot .it-arc-outer { stroke-dasharray: 180; stroke-dashoffset: 180; animation: itOuterArcLock 0.75s cubic-bezier(0.22,1,0.36,1) 0.25s forwards; }
+    .it-anim-boot .it-tick { opacity: 0; transform-box: fill-box; transform-origin: center; animation: itTickSnap 0.35s ease-out 0.52s forwards; }
+    .it-anim-boot .it-trace { stroke-dasharray: 130; stroke-dashoffset: 130; animation: itTraceDraw 0.65s ease-out 0.62s forwards; }
+    .it-anim-boot .it-core { opacity: 0; transform-box: fill-box; transform-origin: center; animation: itCoreLock 0.45s ease-out 0.85s forwards; }
+    .it-anim-boot .it-divider { opacity: 0; transform-box: fill-box; transform-origin: center; animation: itDividerExpand 0.45s ease-out 0.96s forwards; }
+    .it-anim-boot .it-wordmark { opacity: 0; animation: itWordReveal 0.55s ease-out 1.05s forwards; }
+    .it-anim-boot .it-blade { opacity: 0; animation: itBladeSlice 0.42s ease-out 1.28s forwards; }
+    .it-anim-boot .it-rule { opacity: 0; transform-box: fill-box; transform-origin: center; animation: itRuleExpand 0.5s ease-out 1.32s forwards; }
+    .it-anim-boot .it-tagline { opacity: 0; animation: itSubFade 0.45s ease-out 1.44s forwards; }
+    .it-pulse-on .it-packet { stroke-dasharray: 16 104; animation: itCircuitPacket 2.6s linear infinite; }
+    .it-pulse-on .it-packet-d1 { animation-delay: 0.45s; }
+    .it-pulse-on .it-packet-d2 { animation-delay: 0.9s; }
+    .it-pulse-on .it-packet-d3 { animation-delay: 1.35s; }
+    .it-pulse-on .it-packet-d4 { animation-delay: 1.8s; }
+    .it-scan-on .it-tick-group { transform-box: fill-box; transform-origin: center; animation: itCrosshairScan 3.2s ease-in-out infinite; }
+  </style>
+  <defs>
+    <!-- Left Reticle & Core Stem Gradient -->
+    <linearGradient id="itargetDarkAnim-navy" x1="115" y1="40" x2="165" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3A566E"/>
+      <stop offset="100%" stop-color="#8FA9BF"/>
+    </linearGradient>
+
+    <!-- Right Reticle, Core Dot & 'i' / Wing Blade Gold Gradient -->
+    <linearGradient id="itargetDarkAnim-gold" x1="170" y1="40" x2="230" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7C631"/>
+      <stop offset="100%" stop-color="#E09B10"/>
+    </linearGradient>
+
+    <!-- Wordmark 'Target' Vertical Gradient -->
+    <linearGradient id="itargetDarkAnim-word" x1="480" y1="54" x2="480" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+
+    <!-- Tapered Vertical Divider Sheen -->
+    <linearGradient id="itargetDarkAnim-div" x1="282" y1="24" x2="282" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64839E" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#2FA2D6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#64839E" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- Tapered Horizontal Underline Sheen -->
+    <linearGradient id="itargetDarkAnim-rule" x1="312" y1="162" x2="736" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64839E" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#2FA2D6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#64839E" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===================================================================
+       1. EMBLEM GROUP (CENTERED AT cx=165, cy=110)
+  ==================================================================== -->
+  <g id="itargetDarkAnim-emblem">
+    <!-- Five Delicate 45-Degree Circuit Traces (1.8px stroke) -->
+    <g stroke="#64839E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path class="it-trace" d="M56 64 H82 L96 78 H108"/>
+      <path class="it-trace" d="M36 86 H72 L84 96 H98"/>
+      <path class="it-trace" d="M24 110 H92"/>
+      <path class="it-trace" d="M40 134 H74 L86 124 H98"/>
+      <path class="it-trace" d="M58 156 H84 L98 142 H108"/>
+    </g>
+
+    <!-- Animated Data Packets Along Circuit Traces (Dark Animated Mode) -->
+    
+    <g stroke="#2FA2D6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <path class="it-packet" d="M56 64 H82 L96 78 H108"/>
+      <path class="it-packet it-packet-d1" d="M36 86 H72 L84 96 H98"/>
+      <path class="it-packet it-packet-d2" d="M24 110 H92"/>
+      <path class="it-packet it-packet-d3" d="M40 134 H74 L86 124 H98"/>
+      <path class="it-packet it-packet-d4" d="M58 156 H84 L98 142 H108"/>
+    </g>
+
+    <!-- Circuit Terminal Ring & Solid Nodes -->
+    <g class="it-trace" stroke-width="1.8">
+      <!-- Node 1 (Optical Cyan on Dark / Steel on Light) -->
+      <circle cx="51" cy="64" r="4.2" fill="#0B141E" stroke="#2FA2D6"/>
+      <circle cx="51" cy="64" r="1.7" fill="#2FA2D6"/>
+      <!-- Node 2 (Solid) -->
+      <circle cx="31" cy="86" r="3.8" fill="#64839E"/>
+      <!-- Node 3 (Hollow Optical Ring) -->
+      <circle cx="19" cy="110" r="4.2" fill="#0B141E" stroke="#2FA2D6"/>
+      <!-- Node 4 (Hollow Ring) -->
+      <circle cx="35" cy="134" r="4.0" fill="#0B141E" stroke="#64839E"/>
+      <!-- Node 5 (Solid) -->
+      <circle cx="53" cy="156" r="3.8" fill="#64839E"/>
+    </g>
+
+    <!-- Outer Fine Segmented Mechanical Arcs (r=74, stroke-width=2.2) -->
+    <path class="it-arc-outer" d="M138 41.2 A74 74 0 0 0 97.5 80.5" stroke="url(#itargetDarkAnim-navy)" stroke-width="2.2" stroke-linecap="round"/>
+    <path class="it-arc-outer" d="M97.5 139.5 A74 74 0 0 0 138 178.8" stroke="url(#itargetDarkAnim-navy)" stroke-width="2.2" stroke-linecap="round"/>
+    <path class="it-arc-outer" d="M192 41.2 A74 74 0 0 1 232.5 80.5" stroke="url(#itargetDarkAnim-gold)" stroke-width="2.2" stroke-linecap="round"/>
+    <path class="it-arc-outer" d="M232.5 139.5 A74 74 0 0 1 192 178.8" stroke="url(#itargetDarkAnim-gold)" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Primary Concentric Split Target Reticle (r=66, stroke-width=7.5) -->
+    <path class="it-arc-main" d="M159 44.3 A66 66 0 0 0 159 175.7" stroke="url(#itargetDarkAnim-navy)" stroke-width="7.5"/>
+    <path class="it-arc-main" d="M171 44.3 A66 66 0 0 1 171 175.7" stroke="url(#itargetDarkAnim-gold)" stroke-width="7.5"/>
+
+    <!-- Secondary Inner Concentric Split Reticle (r=52, stroke-width=4.5) -->
+    <path class="it-arc-inner" d="M159 58.3 A52 52 0 0 0 159 161.7" stroke="url(#itargetDarkAnim-navy)" stroke-width="4.5"/>
+    <path class="it-arc-inner" d="M171 58.3 A52 52 0 0 1 171 161.7" stroke="url(#itargetDarkAnim-gold)" stroke-width="4.5"/>
+
+    <!-- Four Crisp Rectangular Crosshair Ticks (Top, Bottom, Left, Right) -->
+    <g class="it-tick-group" fill="#94AEC4">
+      <rect class="it-tick" x="163" y="25" width="4" height="30" rx="1"/>
+      <rect class="it-tick" x="163" y="165" width="4" height="30" rx="1"/>
+      <rect class="it-tick" x="85" y="108" width="30" height="4" rx="1"/>
+      <rect class="it-tick" x="215" y="108" width="30" height="4" rx="1"/>
+    </g>
+
+    <!-- Central Upright Rounded-Pill Lowercase 'i' + Circular Gold Dot -->
+    <g class="it-core">
+      <circle cx="165" cy="82" r="9.5" fill="url(#itargetDarkAnim-gold)"/>
+      <rect x="157" y="99" width="16" height="44" rx="8" fill="url(#itargetDarkAnim-navy)"/>
+    </g>
+  </g>
+
+  
+  <!-- ===================================================================
+       2. TAPERED DIAMOND OPTICAL DIVIDER (x=282)
+  ==================================================================== -->
+  <polygon class="it-divider it-sheen" points="282,22 283.6,110 282,198 280.4,110" fill="url(#itargetDarkAnim-div)"/>
+
+  <!-- ===================================================================
+       3. CUSTOM GEOMETRIC VECTOR ITALIC WORDMARK 'iTarget'
+          (100% Pure Geometric Paths — Zero Font Dependency)
+  ==================================================================== -->
+  <g id="itargetDarkAnim-wordmark">
+    <g class="it-wordmark">
+      <!-- Lowercase Gold 'i' (Dot + Slanted Stem) -->
+      <polygon points="334,54 352,54 349,70 331,70" fill="url(#itargetDarkAnim-gold)"/>
+      <polygon points="329,79 347,79 334,148 316,148" fill="url(#itargetDarkAnim-gold)"/>
+
+      <!-- Bold Wide-Stance Geometric 'T' -->
+      <path d="M362 54 H436 L433 71 H406 L392 148 H373 L387 71 H359 Z" fill="url(#itargetDarkAnim-word)"/>
+
+      <!-- Squared-Bowl Geometric Italic 'a' -->
+      <path fill-rule="evenodd" d="M443 79 H489 C501 79 506 86 504 98 L495 148 H477 L479 138 H444 C432 138 427 131 429 119 L431 110 C433 99 441 94 453 94 H485 L486 91 C487 88 485 87 481 87 H441 Z M454 106 C449 106 447 108 446 113 L445 119 C444 123 446 125 451 125 H481 L484 106 Z" fill="url(#itargetDarkAnim-word)"/>
+
+      <!-- Architectural Italic 'r' -->
+      <path d="M521 79 H539 L537 91 C543 82 552 78 564 78 H570 L567 95 H558 C545 95 538 101 535 114 L529 148 H511 Z" fill="url(#itargetDarkAnim-word)"/>
+
+      <!-- Squared-Bowl Geometric Italic 'g' with Clean Descender -->
+      <path fill-rule="evenodd" d="M590 79 H636 L634 89 L636 79 H653 L640 153 C637 169 626 177 608 177 H568 L571 162 H606 C615 162 620 158 622 149 L624 139 H584 C572 139 567 131 569 119 L574 96 C576 85 582 79 590 79 Z M597 94 C592 94 590 97 589 102 L586 117 C585 122 587 125 592 125 H626 L631 94 Z" fill="url(#itargetDarkAnim-word)"/>
+
+      <!-- Squared-Bowl Geometric Italic 'e' -->
+      <path fill-rule="evenodd" d="M674 79 H714 C726 79 731 87 729 99 L726 117 H672 L671 124 C670 130 673 133 679 133 H721 L718 148 H671 C658 148 652 140 654 127 L658 100 C660 86 666 79 674 79 Z M679 93 C675 93 673 95 672 100 L671 105 H712 L713 100 C714 95 712 93 707 93 Z" fill="url(#itargetDarkAnim-word)"/>
+
+      <!-- Final 't' Stem & Base (With Negative-Space Cut for Signature Gold Wing) -->
+      <path d="M747 56 H765 L762 72 H744 Z" fill="url(#itargetDarkAnim-word)"/>
+      <path d="M741 88 H759 L751 131 C750 134 752 135 756 135 H766 L764 148 H748 C736 148 731 142 733 130 Z" fill="url(#itargetDarkAnim-word)"/>
+    </g>
+
+    <!-- Signature Aerodynamic Gold Wing / Chevron Blade Slicing Top of 't' -->
+    <polygon class="it-blade" points="728,74 780,74 769,85 724,85" fill="url(#itargetDarkAnim-gold)"/>
+
+    <!-- Tapered Horizontal Underline Broken Cleanly Around 'g' Descender (x=612..648) -->
+    <g class="it-rule it-sheen">
+      <polygon points="314,162 610,160.3 610,163.7" fill="url(#itargetDarkAnim-rule)"/>
+      <polygon points="650,160.3 756,162 650,163.7" fill="url(#itargetDarkAnim-rule)"/>
+    </g>
+
+    <!-- Wide-Tracked Vector Tagline 'PRECISION ENGINEERED.' -->
+    <text class="it-tagline" x="315" y="188" fill="#CBD5E1" font-family="'IBM Plex Mono', 'Inter', sans-serif" font-weight="600" font-size="14.5" letter-spacing="7.6">PRECISION ENGINEERED.</text>
+  </g>
+</svg>

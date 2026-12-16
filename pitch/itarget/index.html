@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>iTarget Enterprises · Live-fire target systems, made in India</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Static, pop-up, turning, swing and slicing target systems for 10–50 m ranges. Built to your QR, installed by our own engineers, supported from Indore.">
+<meta name="theme-color" content="#0A1119">
+<meta property="og:title" content="iTarget Enterprises · Every range. Precisely engineered.">
+<meta property="og:description" content="Website concept for iTarget Enterprises by Beyond Branding.">
+<meta property="og:image" content="https://thebeyondbranding.com/pitch/itarget/assets/og.jpg">
+<link rel="icon" href="/pitch/itarget/assets/favicon-32.png" sizes="32x32">
+<link rel="icon" href="/pitch/itarget/assets/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/pitch/itarget/assets/favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/pitch/itarget/assets/cut-range.webp">
+<style>
+/* iTarget concept · Beyond Branding
+   Direction: Movora's heavy, cinematic dark sections + Machin's calm white engineering pages,
+   in iTarget's own language: navy night, precision gold, optical cyan for "live" cues only.
+   Type: Geist (display + body), Geist Mono (labels, buttons, specs). */
+:root{--bg:#0A1119;--bg2:#0E1822;--card:#121E2A;--card2:#172636;--line:rgba(143,169,191,.16);--line2:rgba(143,169,191,.28);--txt:#EEF2F5;--mute:#93A3B2;
+--gold:#F3B51B;--gold2:#E09B10;--goldg:linear-gradient(180deg,#F7C631,#E09B10);--cyan:#2FA2D6;--steel:#24445C;
+--paper:#F2F4F5;--paper2:#E7ECEF;--ink:#0B141E;--grey:#55636F;--pl:#D9E0E4;
+--ease:cubic-bezier(.22,1,.36,1);--pad:max(4vw,20px);--wrap:1360px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.55 Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit}
+.w{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:'Geist Mono',ui-monospace,monospace}
+.lbl{font:500 12px/1.3 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+.eb{display:inline-flex;align-items:center;gap:10px;font:500 12px/1 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.eb svg{width:14px;height:14px}
+.light .eb{color:#1C5A8A}
+.disp{font-weight:900;letter-spacing:-.045em;line-height:.88;text-transform:uppercase;margin:0}
+.h2{font-size:clamp(44px,7.2vw,112px)}
+.h3{font-weight:700;letter-spacing:-.03em;line-height:1.02;margin:0}
+.sub{color:var(--mute);font-size:18px;max-width:560px;margin:0}
+.light{background:var(--paper);color:var(--ink)}.light .sub{color:var(--grey)}
+section{position:relative}
+.sec{padding:clamp(88px,11vw,160px) 0}
+/* buttons, Movora-style: icon square + mono label */
+.b{display:inline-flex;align-items:stretch;min-height:50px;border:1px solid var(--line2);text-decoration:none;cursor:pointer;background:rgba(255,255,255,.02);color:var(--txt);transition:border-color .3s,background .3s}
+.b i{display:grid;place-items:center;width:50px;flex:none;background:var(--goldg);color:var(--ink);font-style:normal}
+.b i svg{width:16px;height:16px;transition:transform .45s var(--ease)}
+.b span{display:flex;align-items:center;padding:0 20px;font:600 13px/1 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.b:hover{border-color:var(--gold);background:rgba(243,181,27,.06)}.b:hover i svg{transform:rotate(45deg)}
+.b.solid{background:var(--goldg);border-color:transparent;color:var(--ink)}.b.solid i{background:var(--ink);color:var(--gold)}
+.light .b{color:var(--ink);border-color:#B9C4CC}.light .b:hover{background:#fff}
+.b.sm{min-height:42px}.b.sm i{width:42px}.b.sm span{padding:0 14px;font-size:12px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* intro */
+.intro{position:fixed;inset:0;z-index:200;background:var(--bg);display:grid;place-items:center;transition:transform 1s var(--ease) .1s,visibility 0s 1.2s}
+.intro .lg{width:min(560px,78vw)}
+.intro .bar{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--goldg);transform-origin:left;transform:scaleX(0);animation:load 2s var(--ease) forwards}
+.intro .tc{position:absolute;bottom:28px;left:var(--pad);right:var(--pad);display:flex;justify-content:space-between;color:var(--mute)}
+@keyframes load{to{transform:scaleX(1)}}
+.done .intro{transform:translateY(-100%);visibility:hidden}
+.nointro .intro{display:none}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .4s,border-color .4s,transform .5s var(--ease);border-bottom:1px solid transparent}
+.nav.sc{background:rgba(10,17,25,.82);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);border-color:var(--line)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.nav .logo{display:block;width:214px;line-height:0}
+.nav nav{display:flex;gap:4px}
+.nav nav a{font:500 12px/1 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--mute);padding:10px 12px;border-radius:2px;transition:color .25s,background .25s}
+.nav nav a:hover{color:var(--txt);background:rgba(255,255,255,.05)}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--line2);background:none;cursor:pointer}
+.menu{position:fixed;inset:0;z-index:99;background:var(--bg);padding:110px var(--pad) 40px;display:flex;flex-direction:column;gap:4px;clip-path:inset(0 0 100% 0);transition:clip-path .7s var(--ease)}
+.menu.open{clip-path:inset(0)}
+.menu a{font:800 clamp(36px,9vw,64px)/1.05 Geist;letter-spacing:-.04em;text-transform:uppercase;text-decoration:none;padding:6px 0;border-bottom:1px solid var(--line)}
+.menu small{margin-top:12px;color:var(--mute)}
+/* hero */
+.hero{min-height:calc(100svh - 64px);display:flex;flex-direction:column;overflow:hidden;background:radial-gradient(1100px 600px at 50% 38%,rgba(58,86,110,.42),transparent 70%),var(--bg)}
+.lane{position:absolute;inset:0;width:100%;height:100%;opacity:.9;pointer-events:none}
+.lane .ln{stroke:rgba(143,169,191,.14);stroke-width:1;fill:none}
+.lane .dl{stroke:rgba(243,181,27,.28);stroke-width:1;stroke-dasharray:4 6}
+.lane text{fill:rgba(147,163,178,.55);font:500 11px 'Geist Mono',monospace;letter-spacing:.08em}
+.hero-top{padding-top:96px}
+.wm{position:relative;z-index:1;width:min(86vw,1140px);margin:0 auto;line-height:0}
+.wm svg{width:100%;height:auto;overflow:visible}
+.wm .wm-letters{clip-path:inset(0 100% 0 0);transition:clip-path 1.3s var(--ease) .15s}
+.wm .wm-blade{opacity:0;transform:translateX(-40px);transition:opacity .6s,transform .9s var(--ease) 1.1s}
+.go .wm .wm-letters{clip-path:inset(-10% -2% -20% 0)}.go .wm .wm-blade{opacity:1;transform:none}
+.unit{position:absolute;left:50%;bottom:0;height:min(58vh,560px);transform:translateX(-50%);z-index:2;perspective:1200px}
+.unit img{height:100%;width:auto;transform-origin:50% 100%;transform:translateY(30%) rotateX(78deg);opacity:0;transition:transform 1.4s var(--ease) .55s,opacity .6s .55s;filter:drop-shadow(0 40px 60px rgba(0,0,0,.6))}
+.go .unit img{transform:none;opacity:1}
+.hero-bot{position:relative;z-index:3;margin-top:auto;display:grid;grid-template-columns:minmax(0,390px) 1fr minmax(0,370px);gap:24px;align-items:end;padding-bottom:34px;padding-top:24px;width:100%}.hero-bot>:last-child{grid-column:3}
+.hero-bot h1{text-shadow:0 2px 30px rgba(10,17,25,.8);font-weight:800;font-size:clamp(26px,2.8vw,40px);line-height:1;letter-spacing:-.035em;text-transform:uppercase;margin:0 0 16px;max-width:15ch}
+.hero-bot p{color:var(--mute);margin:0 0 22px;max-width:38ch;font-size:15px}.hero-bot .b span{padding:0 15px}
+.hero-bot .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.hstats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:rgba(10,17,25,.6);backdrop-filter:blur(6px)}
+.hstats div{padding:16px 18px;border-right:1px solid var(--line)}.hstats div:last-child{border-right:0}
+.hstats b{display:block;white-space:nowrap;font-weight:800;font-size:28px;letter-spacing:-.04em;line-height:1}.hstats small{display:block;color:var(--mute);margin-top:6px}
+.fadeup{opacity:0;transform:translateY(20px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.go .fadeup{opacity:1;transform:none}
+.reticle{position:fixed;left:0;top:0;width:64px;height:64px;margin:-32px 0 0 -32px;pointer-events:none;z-index:150;opacity:0;transition:opacity .3s;mix-blend-mode:difference}
+.reticle.on{opacity:1}
+/* client marquee, bordered cells */
+.cl{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:var(--bg)}
+.cl-t{display:flex;width:max-content;animation:mq 38s linear infinite}.cl:hover .cl-t{animation-play-state:paused}
+.cl-t div{display:flex;align-items:center;gap:14px;padding:30px 44px;border-right:1px solid var(--line);white-space:nowrap;color:var(--mute);font-weight:700;font-size:20px;letter-spacing:-.02em;text-transform:uppercase}
+.cl-t div svg{width:22px;height:22px;color:var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* about, Machin-style */
+.about .lead{font-weight:600;font-size:clamp(28px,3.6vw,52px);line-height:1.12;letter-spacing:-.035em;max-width:24ch;margin:0}
+.about .lead .wd{color:#B7C2CA;transition:color .25s}.about .lead .wd.on{color:var(--ink)}.about .lead .hl.on{color:#1C5A8A}
+.about .side{display:flex;flex-direction:column;justify-content:flex-end;gap:24px}
+.ab{display:grid;grid-template-columns:1.4fr .8fr;gap:56px;align-items:end;margin-bottom:64px}
+.band{position:relative}
+.band::before{content:"";position:absolute;left:0;right:0;top:12%;bottom:0;background:linear-gradient(180deg,#0E2A44,#0B141E)}
+.band .w{position:relative}
+.band figure{margin:0;overflow:hidden}
+.band img{width:100%;aspect-ratio:21/9;object-fit:cover;transform:scale(1.12);transition:transform .1s linear}
+.band figcaption{position:absolute;right:calc(var(--pad) + 16px);top:16px;background:rgba(10,17,25,.8);padding:8px 12px;color:#D5DEE6}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:40px 0 56px;color:#fff}
+.kpis b{display:block;font-weight:700;font-size:20px;letter-spacing:-.02em;margin-top:8px}.kpis .lbl{color:#8FB4D6}
+/* systems */
+.big-t{font-weight:900;font-size:clamp(60px,13.5vw,220px);letter-spacing:-.055em;line-height:.82;text-transform:uppercase;margin:0}
+.chars .wdw{display:inline-block;white-space:nowrap}.chars .c{display:inline-block;opacity:0;transform:translateY(40%);transition:opacity .6s,transform .9s var(--ease);transition-delay:calc(var(--i)*35ms)}
+.chars.in .c{opacity:1;transform:none}
+.sys-head{display:flex;flex-direction:column;gap:24px;margin-bottom:48px}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--line);margin-bottom:28px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 8px;border:0;border-right:1px solid var(--line);background:transparent;cursor:pointer;color:var(--mute);font:500 11px 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;transition:background .3s,color .3s}
+.tile:last-child{border-right:0}.tile:hover{background:rgba(255,255,255,.03);color:var(--txt)}
+.tile[aria-pressed=true]{background:var(--goldg);color:var(--ink);font-weight:600}
+.tile svg{width:60px;height:38px;fill:none;stroke:currentColor;stroke-width:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.row{position:sticky;top:calc(96px + var(--k)*14px);display:grid;grid-template-columns:72px 1fr 1.1fr;gap:32px;padding:28px;border:1px solid var(--line);background:linear-gradient(180deg,var(--card2),var(--card));min-height:380px;transition:border-color .4s,opacity .4s}
+.row:hover{border-color:rgba(243,181,27,.5)}
+.row.hide{display:none}
+.row .no{font:600 15px 'Geist Mono',monospace;color:var(--gold)}
+.row .ph{position:relative;background:radial-gradient(circle at 50% 62%,#1D3247,#05090D 72%);overflow:hidden;display:grid;place-items:center}
+.row .ph img{width:100%;height:100%;object-fit:cover;mix-blend-mode:lighten;transform:scale(1.25);transition:transform 1s var(--ease)}.row:hover .ph img{transform:scale(1.33)}
+.row .ph .code{position:absolute;top:12px;left:12px;background:var(--goldg);color:var(--ink);padding:5px 8px;font:600 11px 'Geist Mono',monospace}
+.row .tx{display:flex;flex-direction:column;gap:18px}
+.row h3{font-weight:800;font-size:clamp(30px,3.4vw,48px);letter-spacing:-.04em;line-height:.95;text-transform:uppercase;margin:0}
+.row p{margin:0;color:var(--mute);max-width:48ch}
+.chips{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{align-self:flex-start;padding:9px 12px;border:1px solid var(--line2);font-size:14px;background:rgba(255,255,255,.02)}
+.chips li em{font-style:normal;color:var(--gold);font-family:'Geist Mono',monospace;font-size:12px;margin-right:8px}
+.row .acts{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+.note{margin:28px 0 0;color:var(--mute);font-size:14px}
+/* motion keyframes */
+.mo-pop{transform-box:view-box;animation:mPop 3.6s cubic-bezier(.5,0,.2,1) infinite}@keyframes mPop{0%,12%{transform:rotate(-90deg)}32%,72%{transform:rotate(0)}92%,100%{transform:rotate(-90deg)}}
+.mo-turn{transform-box:fill-box;transform-origin:center;animation:mTurn 3.2s ease-in-out infinite}@keyframes mTurn{0%,18%,82%,100%{transform:scaleX(1)}34%,66%{transform:scaleX(.08)}}
+.mo-swing{transform-box:view-box;transform-origin:32px 4px;animation:mSwing 1.5s ease-in-out infinite alternate}@keyframes mSwing{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
+.mo-slide{animation:mSlide 1.8s ease-in-out infinite alternate}@keyframes mSlide{from{transform:translateX(-17px)}to{transform:translateX(17px)}}
+.mo-hit{transform-box:fill-box;transform-origin:center;animation:mHit 2.4s ease-out infinite}@keyframes mHit{0%,60%{transform:scale(0);opacity:0}70%{transform:scale(1.6);opacity:1}100%{transform:scale(1);opacity:1}}
+/* range lane: 10 / 25 / 50 m */
+.rng{overflow:hidden}
+.rng-stage{position:relative;margin-top:56px;border:1px solid #C9D2D8;background:linear-gradient(180deg,#fff,#EEF2F4);overflow:hidden}
+.rng-stage svg{display:block;width:100%;height:auto}
+.rng-stage .tg{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(.06);transition:transform .8s var(--ease)}
+.rng.in .tg{transform:none}
+.rng.in .t1{transition-delay:.2s}.rng.in .t2{transition-delay:.55s}.rng.in .t3{transition-delay:.9s}
+.rng .shot{opacity:0;transition:opacity .2s}.rng.in .shot{opacity:1}.rng.in .s1{transition-delay:1.3s}.rng.in .s2{transition-delay:1.6s}.rng.in .s3{transition-delay:1.9s}
+.rng-cards{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #C9D2D8;border-top:0;background:#fff}
+.rng-cards div{padding:24px;border-right:1px solid #C9D2D8}.rng-cards div:last-child{border-right:0;background:repeating-linear-gradient(135deg,#F6F8F9 0 10px,#fff 10px 20px)}
+.rng-cards b{display:block;font-weight:900;font-size:44px;letter-spacing:-.05em;line-height:1;margin:8px 0}
+.rng-cards p{margin:0;color:var(--grey);font-size:15px}
+/* spec */
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.flip{position:relative;aspect-ratio:1/1.05;border:1px solid var(--line);background:radial-gradient(circle at 50% 70%,#1C3146,#070C11 75%);display:grid;place-items:end center;overflow:hidden;perspective:1100px}
+.flip .grid{position:absolute;inset:0;background-image:linear-gradient(to right,rgba(143,169,191,.08) 1px,transparent 1px),linear-gradient(to bottom,rgba(143,169,191,.08) 1px,transparent 1px);background-size:40px 40px}
+.flip img{position:relative;height:84%;width:auto;transform-origin:50% 66%;animation:popUp 4.4s cubic-bezier(.5,0,.2,1) infinite}
+@keyframes popUp{0%,12%{transform:rotateX(-82deg)}30%,74%{transform:rotateX(0)}92%,100%{transform:rotateX(-82deg)}}
+.flip .hud{position:absolute;top:16px;left:16px;right:16px;display:flex;justify-content:space-between;color:var(--mute)}
+.live{display:inline-flex;align-items:center;gap:8px}.live i{width:8px;height:8px;border-radius:50%;background:var(--cyan);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(47,162,214,.6)}70%,100%{box-shadow:0 0 0 9px rgba(47,162,214,0)}}
+.flip .deg{position:absolute;right:20px;bottom:20px;font:600 13px 'Geist Mono',monospace;color:var(--gold)}
+.tbl{width:100%;border-collapse:collapse;margin:28px 0 32px}
+.tbl th{text-align:left;font:500 12px 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);width:40%}
+.tbl th,.tbl td{padding:16px 0;border-top:1px solid var(--line)}.tbl tr:last-child>*{border-bottom:1px solid var(--line)}
+/* procurement */
+.pq{display:flex;align-items:center;gap:20px;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:56px 0}
+.pq .ic{width:46px;height:46px;background:var(--goldg);display:grid;place-items:center;flex:none}
+.pq p{margin:0;font:500 14px/1.5 'Geist Mono',monospace;letter-spacing:.04em;text-transform:uppercase}
+.proc{display:grid;grid-template-columns:1.5fr 1fr;gap:24px}
+.caps{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);margin:0;padding:0;list-style:none}
+.caps li{padding:28px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);transition:background .3s}
+.caps li:nth-child(2n){border-right:0}.caps li:nth-last-child(-n+2){border-bottom:0}.caps li:hover{background:rgba(255,255,255,.025)}
+.caps .k{display:inline-block;font:600 11px 'Geist Mono',monospace;letter-spacing:.06em;color:var(--gold);margin-bottom:14px}
+.caps h3{font-weight:700;font-size:22px;letter-spacing:-.02em;margin:0 0 8px}.caps p{margin:0;color:var(--mute);font-size:15px}
+.kit{border:1px solid var(--line);background:linear-gradient(180deg,var(--card2),var(--card));padding:30px;border-top:2px solid var(--gold)}
+.kit h3{font-weight:800;font-size:32px;letter-spacing:-.04em;text-transform:uppercase;margin:0 0 8px}.kit>p{margin:0 0 18px;color:var(--mute);font-size:15px}
+.kit ul{list-style:none;margin:0;padding:0}.kit li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.kit li b{display:block;font-weight:500;font-size:15px}.kit li small{color:var(--mute);font:12px 'Geist Mono',monospace}
+/* installs gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 12px;scrollbar-width:none;cursor:grab}
+.gal::-webkit-scrollbar{display:none}.gal.drag{cursor:grabbing;scroll-snap-type:none}
+.gal figure{flex:none;width:min(520px,80vw);margin:0;scroll-snap-align:start}
+.gal .im{overflow:hidden;aspect-ratio:4/5;background:#ddd}.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);pointer-events:none}.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{display:flex;justify-content:space-between;gap:12px;padding-top:14px}
+.gal figcaption b{font-weight:700;font-size:20px;letter-spacing:-.02em;text-transform:uppercase}.gal figcaption small{color:var(--grey)}
+.gal .wide{width:min(860px,88vw)}.gal .wide .im{aspect-ratio:16/10}
+.gnav{display:flex;gap:8px}.gnav button{width:50px;height:50px;border:1px solid #B9C4CC;background:none;cursor:pointer;display:grid;place-items:center;color:var(--ink)}.gnav button:hover{background:#fff}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);margin:56px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{padding:28px 22px 32px;border-right:1px solid var(--line);position:relative;overflow:hidden}.steps li:last-child{border-right:0}
+.steps li::before{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:var(--goldg);transform:scaleX(0);transform-origin:left;transition:transform .9s var(--ease) calc(var(--i)*.15s)}
+.steps.in li::before{transform:none}
+.steps .n{font:600 13px 'Geist Mono',monospace;color:var(--gold)}.steps h3{font-weight:700;font-size:22px;letter-spacing:-.025em;margin:40px 0 10px;line-height:1.1}.steps p{margin:0;color:var(--mute);font-size:15px}
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:start}
+details{border-bottom:1px solid var(--pl)}details:first-child{border-top:1px solid var(--pl)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:24px 0;font-weight:600;font-size:19px;letter-spacing:-.015em}
+summary::-webkit-details-marker{display:none}
+summary .pl{flex:none;width:34px;height:34px;border:1px solid #B9C4CC;display:grid;place-items:center;transition:transform .4s var(--ease),background .3s}
+details[open] summary .pl{transform:rotate(45deg);background:var(--gold);border-color:var(--gold)}
+details p{margin:0 0 24px;color:var(--grey);max-width:60ch}
+/* quote */
+.cta .big-t{margin-bottom:56px}
+.cta .big-t .g{background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qg{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.ct{display:flex;flex-direction:column;border:1px solid var(--line)}
+.ct a,.ct div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 24px;border-bottom:1px solid var(--line);text-decoration:none}
+.ct>*:last-child{border-bottom:0}.ct a:hover{background:rgba(255,255,255,.03)}
+.ct b{font-weight:600;font-size:20px;letter-spacing:-.02em}.ct small{color:var(--mute)}
+form{border:1px solid var(--line);background:linear-gradient(180deg,var(--card2),var(--card));padding:32px;display:flex;flex-direction:column;gap:18px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:flex;flex-direction:column;gap:8px;font:500 11px 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+input,select,textarea{background:var(--bg);border:1px solid var(--line2);color:var(--txt);padding:13px 14px;font:400 16px Geist,sans-serif;letter-spacing:0;text-transform:none;min-height:50px;width:100%;border-radius:0;transition:border-color .25s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+.send{display:flex;gap:10px;flex-wrap:wrap}.send .b{flex:1 1 220px}.send .b span{flex:1;justify-content:center}
+.fine{margin:0;color:var(--mute);font-size:13px}
+/* footer */
+footer{border-top:1px solid var(--line);padding:72px 0 40px;background:var(--bg)}
+.fg2{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+footer h4{font:500 12px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 16px}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}footer ul a{text-decoration:none;color:var(--txt);opacity:.85}footer ul a:hover{opacity:1;color:var(--gold)}
+.fwm{margin:72px 0 28px;opacity:.9}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:24px;border-top:1px solid var(--line);color:var(--mute)}
+/* reveals */
+[data-r]{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}[data-r].in{opacity:1;transform:none}
+/* logo boot (from the brand SVG) */
+@keyframes itArc{0%{stroke-dashoffset:240;opacity:.15}100%{stroke-dashoffset:0;opacity:1}}@keyframes itOut{0%{stroke-dashoffset:180;opacity:0}100%{stroke-dashoffset:0;opacity:1}}@keyframes itTrace{0%{stroke-dashoffset:130;opacity:.2}100%{stroke-dashoffset:0;opacity:1}}@keyframes itIn{0%{opacity:0;transform:scale(.78)}100%{opacity:1;transform:scale(1)}}@keyframes itSlideIn{0%{opacity:0;transform:translateX(-16px)}100%{opacity:1;transform:none}}@keyframes itFade{0%{opacity:0}100%{opacity:1}}@keyframes itPacket{0%{stroke-dashoffset:120;opacity:0}15%,85%{opacity:1}100%{stroke-dashoffset:0;opacity:0}}@keyframes itScan{0%,100%{opacity:.85;transform:scale(1)}50%{opacity:1;transform:scale(1.055)}}
+.it-anim-boot .it-arc-main,.it-anim-boot .it-arc-inner{stroke-dasharray:240;stroke-dashoffset:240;animation:itArc .85s var(--ease) forwards}.it-anim-boot .it-arc-inner{animation-delay:.12s}.it-anim-boot .it-arc-outer{stroke-dasharray:180;stroke-dashoffset:180;animation:itOut .75s var(--ease) .25s forwards}.it-anim-boot .it-trace{stroke-dasharray:130;stroke-dashoffset:130;animation:itTrace .65s ease-out .62s forwards}
+.it-anim-boot .it-tick,.it-anim-boot .it-core,.it-anim-boot .it-divider,.it-anim-boot .it-rule{opacity:0;transform-box:fill-box;transform-origin:center;animation:itIn .45s ease-out .52s forwards}.it-anim-boot .it-core{animation-delay:.85s}.it-anim-boot .it-divider{animation-delay:.96s}.it-anim-boot .it-rule{animation-delay:1.32s}
+.it-anim-boot .it-wordmark,.it-anim-boot .it-blade{opacity:0;animation:itSlideIn .55s var(--ease) 1.05s forwards}.it-anim-boot .it-blade{animation-delay:1.28s}.it-anim-boot .it-tagline{opacity:0;animation:itFade .45s ease-out 1.44s forwards}
+.it-pulse-on .it-packet{stroke-dasharray:16 104;animation:itPacket 2.6s linear infinite}.it-packet-d1{animation-delay:.45s!important}.it-packet-d2{animation-delay:.9s!important}.it-packet-d3{animation-delay:1.35s!important}.it-packet-d4{animation-delay:1.8s!important}
+.it-scan-on .it-tick-group{transform-box:fill-box;transform-origin:center;animation:itScan 3.2s ease-in-out infinite}
+/* motion controls */
+.mtg{position:fixed;left:16px;bottom:16px;z-index:90;border:1px solid var(--line2);background:rgba(10,17,25,.85);backdrop-filter:blur(8px);color:var(--mute);font:500 11px 'Geist Mono',monospace;letter-spacing:.06em;text-transform:uppercase;padding:9px 12px;cursor:pointer}
+.still *,.still *::before,.still *::after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.intro{display:none}[data-r],.fadeup{opacity:1;transform:none}.chars .c{opacity:1;transform:none}.wm .wm-letters{clip-path:none}.wm .wm-blade{opacity:1;transform:none}.unit img{opacity:1;transform:none}.rng .tg{transform:none}.rng .shot{opacity:1}.it-anim-boot *{opacity:1!important;stroke-dashoffset:0!important}.it-packet{display:none}.reticle{display:none}}
+/* responsive */
+@media (max-width:1100px){.hero{min-height:0}.hero-top{position:relative}.unit{position:relative;left:auto;bottom:auto;transform:none;height:auto;width:min(78vw,560px);margin:-10vw auto 0}.unit img{width:100%;height:auto}.hero-bot{grid-template-columns:1fr;margin-top:0}.hero-bot>:last-child{grid-column:auto}.nav nav{display:none}.burger{display:grid;place-items:center}.hero-bot,.ab,.spec,.proc,.faq,.qg{grid-template-columns:1fr}.row{grid-template-columns:48px 1fr;}.row .tx{grid-column:2}.row .ph{grid-column:2;aspect-ratio:16/10}.tiles{grid-template-columns:repeat(3,1fr)}.tile:nth-child(3){border-right:0}.tile:nth-child(-n+3){border-bottom:1px solid var(--line)}.steps{grid-template-columns:repeat(2,1fr)}.steps li{border-bottom:1px solid var(--line)}.kpis{grid-template-columns:1fr 1fr}.rng-cards{grid-template-columns:1fr 1fr}.rng-cards div:nth-child(2){border-right:0}.rng-cards div:nth-child(-n+2){border-bottom:1px solid #C9D2D8}.fg2{grid-template-columns:1fr 1fr}.sys-head{grid-template-columns:1fr}}
+@media (max-width:680px){body{font-size:16px}.nav .w{height:64px}.nav .logo{width:168px}.nav .b span{display:none}.hero-top{padding-top:96px}.unit{width:96vw;bottom:0}.hero-bot{padding-bottom:84px}.hstats b{font-size:24px}.hstats div{padding:12px}.row{grid-template-columns:1fr;padding:18px;gap:16px;position:relative;top:auto;min-height:0}.rng-stage{overflow-x:auto}.rng-stage svg{min-width:760px}.row .no,.row .tx,.row .ph{grid-column:1}.chips li{font-size:13px}.tiles{grid-template-columns:repeat(2,1fr)}.tile{border-bottom:1px solid var(--line)}.tile:nth-child(2n){border-right:0}.tile:nth-child(3){border-right:1px solid var(--line)}.caps{grid-template-columns:1fr}.caps li{border-right:0!important;border-bottom:1px solid var(--line)!important}.steps{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr;gap:20px}.rng-cards{grid-template-columns:1fr}.rng-cards div{border-right:0!important;border-bottom:1px solid #C9D2D8}.fg{grid-template-columns:1fr}form{padding:20px}.fg2{grid-template-columns:1fr 1fr}.band img{aspect-ratio:4/3}.cl-t div{padding:22px 28px;font-size:17px}.reticle{display:none}.mtg{display:none}.pq{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="lg"><svg style="width:100%;height:auto;display:block" class="it-anim-boot it-pulse-on" viewBox="0 0 780 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"> <defs> <linearGradient id="in-navy" x1="115" y1="40" x2="165" y2="180" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#3A566E"/> <stop offset="100%" stop-color="#8FA9BF"/> </linearGradient> <linearGradient id="in-gold" x1="170" y1="40" x2="230" y2="180" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F7C631"/> <stop offset="100%" stop-color="#E09B10"/> </linearGradient> <linearGradient id="in-word" x1="480" y1="54" x2="480" y2="156" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF"/> <stop offset="100%" stop-color="#CBD5E1"/> </linearGradient> <linearGradient id="in-div" x1="282" y1="24" x2="282" y2="196" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#64839E" stop-opacity="0.1"/> <stop offset="50%" stop-color="#2FA2D6" stop-opacity="0.95"/> <stop offset="100%" stop-color="#64839E" stop-opacity="0.1"/> </linearGradient> <linearGradient id="in-rule" x1="312" y1="162" x2="736" y2="162" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#64839E" stop-opacity="0.15"/> <stop offset="50%" stop-color="#2FA2D6" stop-opacity="0.95"/> <stop offset="100%" stop-color="#64839E" stop-opacity="0.15"/> </linearGradient> </defs> <g id="in-emblem"> <g stroke="#64839E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"> <path class="it-trace" d="M56 64 H82 L96 78 H108"/> <path class="it-trace" d="M36 86 H72 L84 96 H98"/> <path class="it-trace" d="M24 110 H92"/> <path class="it-trace" d="M40 134 H74 L86 124 H98"/> <path class="it-trace" d="M58 156 H84 L98 142 H108"/> </g> <g stroke="#2FA2D6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"> <path class="it-packet" d="M56 64 H82 L96 78 H108"/> <path class="it-packet it-packet-d1" d="M36 86 H72 L84 96 H98"/> <path class="it-packet it-packet-d2" d="M24 110 H92"/> <path class="it-packet it-packet-d3" d="M40 134 H74 L86 124 H98"/> <path class="it-packet it-packet-d4" d="M58 156 H84 L98 142 H108"/> </g> <g class="it-trace" stroke-width="1.8"> <circle cx="51" cy="64" r="4.2" fill="#0B141E" stroke="#2FA2D6"/> <circle cx="51" cy="64" r="1.7" fill="#2FA2D6"/> <circle cx="31" cy="86" r="3.8" fill="#64839E"/> <circle cx="19" cy="110" r="4.2" fill="#0B141E" stroke="#2FA2D6"/> <circle cx="35" cy="134" r="4.0" fill="#0B141E" stroke="#64839E"/> <circle cx="53" cy="156" r="3.8" fill="#64839E"/> </g> <path class="it-arc-outer" d="M138 41.2 A74 74 0 0 0 97.5 80.5" stroke="url(#in-navy)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-outer" d="M97.5 139.5 A74 74 0 0 0 138 178.8" stroke="url(#in-navy)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-outer" d="M192 41.2 A74 74 0 0 1 232.5 80.5" stroke="url(#in-gold)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-outer" d="M232.5 139.5 A74 74 0 0 1 192 178.8" stroke="url(#in-gold)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-main" d="M159 44.3 A66 66 0 0 0 159 175.7" stroke="url(#in-navy)" stroke-width="7.5"/> <path class="it-arc-main" d="M171 44.3 A66 66 0 0 1 171 175.7" stroke="url(#in-gold)" stroke-width="7.5"/> <path class="it-arc-inner" d="M159 58.3 A52 52 0 0 0 159 161.7" stroke="url(#in-navy)" stroke-width="4.5"/> <path class="it-arc-inner" d="M171 58.3 A52 52 0 0 1 171 161.7" stroke="url(#in-gold)" stroke-width="4.5"/> <g class="it-tick-group" fill="#94AEC4"> <rect class="it-tick" x="163" y="25" width="4" height="30" rx="1"/> <rect class="it-tick" x="163" y="165" width="4" height="30" rx="1"/> <rect class="it-tick" x="85" y="108" width="30" height="4" rx="1"/> <rect class="it-tick" x="215" y="108" width="30" height="4" rx="1"/> </g> <g class="it-core"> <circle cx="165" cy="82" r="9.5" fill="url(#in-gold)"/> <rect x="157" y="99" width="16" height="44" rx="8" fill="url(#in-navy)"/> </g> </g> <polygon class="it-divider it-sheen" points="282,22 283.6,110 282,198 280.4,110" fill="url(#in-div)"/> <g id="in-wordmark"> <g class="it-wordmark"> <polygon points="334,54 352,54 349,70 331,70" fill="url(#in-gold)"/> <polygon points="329,79 347,79 334,148 316,148" fill="url(#in-gold)"/> <path d="M362 54 H436 L433 71 H406 L392 148 H373 L387 71 H359 Z" fill="url(#in-word)"/> <path fill-rule="evenodd" d="M443 79 H489 C501 79 506 86 504 98 L495 148 H477 L479 138 H444 C432 138 427 131 429 119 L431 110 C433 99 441 94 453 94 H485 L486 91 C487 88 485 87 481 87 H441 Z M454 106 C449 106 447 108 446 113 L445 119 C444 123 446 125 451 125 H481 L484 106 Z" fill="url(#in-word)"/> <path d="M521 79 H539 L537 91 C543 82 552 78 564 78 H570 L567 95 H558 C545 95 538 101 535 114 L529 148 H511 Z" fill="url(#in-word)"/> <path fill-rule="evenodd" d="M590 79 H636 L634 89 L636 79 H653 L640 153 C637 169 626 177 608 177 H568 L571 162 H606 C615 162 620 158 622 149 L624 139 H584 C572 139 567 131 569 119 L574 96 C576 85 582 79 590 79 Z M597 94 C592 94 590 97 589 102 L586 117 C585 122 587 125 592 125 H626 L631 94 Z" fill="url(#in-word)"/> <path fill-rule="evenodd" d="M674 79 H714 C726 79 731 87 729 99 L726 117 H672 L671 124 C670 130 673 133 679 133 H721 L718 148 H671 C658 148 652 140 654 127 L658 100 C660 86 666 79 674 79 Z M679 93 C675 93 673 95 672 100 L671 105 H712 L713 100 C714 95 712 93 707 93 Z" fill="url(#in-word)"/> <path d="M747 56 H765 L762 72 H744 Z" fill="url(#in-word)"/> <path d="M741 88 H759 L751 131 C750 134 752 135 756 135 H766 L764 148 H748 C736 148 731 142 733 130 Z" fill="url(#in-word)"/> </g> <polygon class="it-blade" points="728,74 780,74 769,85 724,85" fill="url(#in-gold)"/> <g class="it-rule it-sheen"> <polygon points="314,162 610,160.3 610,163.7" fill="url(#in-rule)"/> <polygon points="650,160.3 756,162 650,163.7" fill="url(#in-rule)"/> </g> <text class="it-tagline" x="315" y="188" fill="#CBD5E1" font-family="'IBM Plex Mono', 'Inter', sans-serif" font-weight="600" font-size="14.5" letter-spacing="7.6">PRECISION ENGINEERED.</text> </g> </svg></div><div class="bar"></div><div class="tc lbl"><span>iTarget Enterprises</span><span>Indore · India</span></div></div>
+
+<header class="nav" id="nav">
+<div class="w">
+<a class="logo" href="#top" aria-label="iTarget Enterprises home"><svg style="width:100%;height:auto;display:block" class="it-anim-boot it-pulse-on" viewBox="0 0 780 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="iTarget Enterprises — Precision Engineered"> <defs> <linearGradient id="hd-navy" x1="115" y1="40" x2="165" y2="180" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#3A566E"/> <stop offset="100%" stop-color="#8FA9BF"/> </linearGradient> <linearGradient id="hd-gold" x1="170" y1="40" x2="230" y2="180" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F7C631"/> <stop offset="100%" stop-color="#E09B10"/> </linearGradient> <linearGradient id="hd-word" x1="480" y1="54" x2="480" y2="156" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF"/> <stop offset="100%" stop-color="#CBD5E1"/> </linearGradient> <linearGradient id="hd-div" x1="282" y1="24" x2="282" y2="196" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#64839E" stop-opacity="0.1"/> <stop offset="50%" stop-color="#2FA2D6" stop-opacity="0.95"/> <stop offset="100%" stop-color="#64839E" stop-opacity="0.1"/> </linearGradient> <linearGradient id="hd-rule" x1="312" y1="162" x2="736" y2="162" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#64839E" stop-opacity="0.15"/> <stop offset="50%" stop-color="#2FA2D6" stop-opacity="0.95"/> <stop offset="100%" stop-color="#64839E" stop-opacity="0.15"/> </linearGradient> </defs> <g id="hd-emblem"> <g stroke="#64839E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"> <path class="it-trace" d="M56 64 H82 L96 78 H108"/> <path class="it-trace" d="M36 86 H72 L84 96 H98"/> <path class="it-trace" d="M24 110 H92"/> <path class="it-trace" d="M40 134 H74 L86 124 H98"/> <path class="it-trace" d="M58 156 H84 L98 142 H108"/> </g> <g stroke="#2FA2D6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"> <path class="it-packet" d="M56 64 H82 L96 78 H108"/> <path class="it-packet it-packet-d1" d="M36 86 H72 L84 96 H98"/> <path class="it-packet it-packet-d2" d="M24 110 H92"/> <path class="it-packet it-packet-d3" d="M40 134 H74 L86 124 H98"/> <path class="it-packet it-packet-d4" d="M58 156 H84 L98 142 H108"/> </g> <g class="it-trace" stroke-width="1.8"> <circle cx="51" cy="64" r="4.2" fill="#0B141E" stroke="#2FA2D6"/> <circle cx="51" cy="64" r="1.7" fill="#2FA2D6"/> <circle cx="31" cy="86" r="3.8" fill="#64839E"/> <circle cx="19" cy="110" r="4.2" fill="#0B141E" stroke="#2FA2D6"/> <circle cx="35" cy="134" r="4.0" fill="#0B141E" stroke="#64839E"/> <circle cx="53" cy="156" r="3.8" fill="#64839E"/> </g> <path class="it-arc-outer" d="M138 41.2 A74 74 0 0 0 97.5 80.5" stroke="url(#hd-navy)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-outer" d="M97.5 139.5 A74 74 0 0 0 138 178.8" stroke="url(#hd-navy)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-outer" d="M192 41.2 A74 74 0 0 1 232.5 80.5" stroke="url(#hd-gold)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-outer" d="M232.5 139.5 A74 74 0 0 1 192 178.8" stroke="url(#hd-gold)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-main" d="M159 44.3 A66 66 0 0 0 159 175.7" stroke="url(#hd-navy)" stroke-width="7.5"/> <path class="it-arc-main" d="M171 44.3 A66 66 0 0 1 171 175.7" stroke="url(#hd-gold)" stroke-width="7.5"/> <path class="it-arc-inner" d="M159 58.3 A52 52 0 0 0 159 161.7" stroke="url(#hd-navy)" stroke-width="4.5"/> <path class="it-arc-inner" d="M171 58.3 A52 52 0 0 1 171 161.7" stroke="url(#hd-gold)" stroke-width="4.5"/> <g class="it-tick-group" fill="#94AEC4"> <rect class="it-tick" x="163" y="25" width="4" height="30" rx="1"/> <rect class="it-tick" x="163" y="165" width="4" height="30" rx="1"/> <rect class="it-tick" x="85" y="108" width="30" height="4" rx="1"/> <rect class="it-tick" x="215" y="108" width="30" height="4" rx="1"/> </g> <g class="it-core"> <circle cx="165" cy="82" r="9.5" fill="url(#hd-gold)"/> <rect x="157" y="99" width="16" height="44" rx="8" fill="url(#hd-navy)"/> </g> </g> <polygon class="it-divider it-sheen" points="282,22 283.6,110 282,198 280.4,110" fill="url(#hd-div)"/> <g id="hd-wordmark"> <g class="it-wordmark"> <polygon points="334,54 352,54 349,70 331,70" fill="url(#hd-gold)"/> <polygon points="329,79 347,79 334,148 316,148" fill="url(#hd-gold)"/> <path d="M362 54 H436 L433 71 H406 L392 148 H373 L387 71 H359 Z" fill="url(#hd-word)"/> <path fill-rule="evenodd" d="M443 79 H489 C501 79 506 86 504 98 L495 148 H477 L479 138 H444 C432 138 427 131 429 119 L431 110 C433 99 441 94 453 94 H485 L486 91 C487 88 485 87 481 87 H441 Z M454 106 C449 106 447 108 446 113 L445 119 C444 123 446 125 451 125 H481 L484 106 Z" fill="url(#hd-word)"/> <path d="M521 79 H539 L537 91 C543 82 552 78 564 78 H570 L567 95 H558 C545 95 538 101 535 114 L529 148 H511 Z" fill="url(#hd-word)"/> <path fill-rule="evenodd" d="M590 79 H636 L634 89 L636 79 H653 L640 153 C637 169 626 177 608 177 H568 L571 162 H606 C615 162 620 158 622 149 L624 139 H584 C572 139 567 131 569 119 L574 96 C576 85 582 79 590 79 Z M597 94 C592 94 590 97 589 102 L586 117 C585 122 587 125 592 125 H626 L631 94 Z" fill="url(#hd-word)"/> <path fill-rule="evenodd" d="M674 79 H714 C726 79 731 87 729 99 L726 117 H672 L671 124 C670 130 673 133 679 133 H721 L718 148 H671 C658 148 652 140 654 127 L658 100 C660 86 666 79 674 79 Z M679 93 C675 93 673 95 672 100 L671 105 H712 L713 100 C714 95 712 93 707 93 Z" fill="url(#hd-word)"/> <path d="M747 56 H765 L762 72 H744 Z" fill="url(#hd-word)"/> <path d="M741 88 H759 L751 131 C750 134 752 135 756 135 H766 L764 148 H748 C736 148 731 142 733 130 Z" fill="url(#hd-word)"/> </g> <polygon class="it-blade" points="728,74 780,74 769,85 724,85" fill="url(#hd-gold)"/> <g class="it-rule it-sheen"> <polygon points="314,162 610,160.3 610,163.7" fill="url(#hd-rule)"/> <polygon points="650,160.3 756,162 650,163.7" fill="url(#hd-rule)"/> </g> <text class="it-tagline" x="315" y="188" fill="#CBD5E1" font-family="'IBM Plex Mono', 'Inter', sans-serif" font-weight="600" font-size="14.5" letter-spacing="7.6">PRECISION ENGINEERED.</text> </g> </svg></a>
+<nav aria-label="Main"><a href="#systems">Systems</a><a href="#ranges">Ranges</a><a href="#procurement">Procurement</a><a href="#installations">Installations</a><a href="#faq">FAQ</a></nav>
+<div style="display:flex;gap:8px"><a class="b sm solid" href="#quote" aria-label="Get a quote"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Get a quote</span></a><button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 6h16M2 14h16"/></svg></button></div>
+</div>
+</header>
+<nav class="menu" id="menu" aria-label="Mobile"><a href="#systems">Systems</a><a href="#ranges">Ranges</a><a href="#procurement">Procurement</a><a href="#installations">Installations</a><a href="#faq">FAQ</a><a href="#quote">Get a quote</a><button class="mtg2 lbl" type="button" data-motion style="margin-top:auto;align-self:flex-start;border:1px solid var(--line2);background:none;color:var(--mute);padding:10px 12px;cursor:pointer">❚❚ Pause motion</button><small class="lbl">+91 98260 89060 · Indore, MP</small></nav>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" id="hero">
+<svg class="lane" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<g class="ln"><path d="M720 330 L-200 900"/><path d="M720 330 L240 900"/><path d="M720 330 L560 900"/><path d="M720 330 L880 900"/><path d="M720 330 L1200 900"/><path d="M720 330 L1640 900"/></g>
+<g><path class="dl" d="M330 572 H1110"/><text x="1124" y="576">50 M</text><path class="dl" d="M150 684 H1290"/><text x="1304" y="688">25 M</text><path class="dl" d="M-40 802 H1480"/><text x="1370" y="796">10 M</text></g>
+</svg>
+<div class="hero-top">
+<div class="wm" aria-hidden="true"><svg style="width:100%;height:auto;display:block" viewBox="312 50 470 130" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="iTarget"><defs><linearGradient id="wm-gold" x1="170" y1="40" x2="230" y2="180" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F7C631"/> <stop offset="100%" stop-color="#E09B10"/> </linearGradient><linearGradient id="wm-word" x1="480" y1="54" x2="480" y2="156" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF"/> <stop offset="100%" stop-color="#7F95A8"/> </linearGradient></defs><g class="wm-letters"> <polygon points="334,54 352,54 349,70 331,70" fill="url(#wm-gold)"/> <polygon points="329,79 347,79 334,148 316,148" fill="url(#wm-gold)"/> <path d="M362 54 H436 L433 71 H406 L392 148 H373 L387 71 H359 Z" fill="url(#wm-word)"/> <path fill-rule="evenodd" d="M443 79 H489 C501 79 506 86 504 98 L495 148 H477 L479 138 H444 C432 138 427 131 429 119 L431 110 C433 99 441 94 453 94 H485 L486 91 C487 88 485 87 481 87 H441 Z M454 106 C449 106 447 108 446 113 L445 119 C444 123 446 125 451 125 H481 L484 106 Z" fill="url(#wm-word)"/> <path d="M521 79 H539 L537 91 C543 82 552 78 564 78 H570 L567 95 H558 C545 95 538 101 535 114 L529 148 H511 Z" fill="url(#wm-word)"/> <path fill-rule="evenodd" d="M590 79 H636 L634 89 L636 79 H653 L640 153 C637 169 626 177 608 177 H568 L571 162 H606 C615 162 620 158 622 149 L624 139 H584 C572 139 567 131 569 119 L574 96 C576 85 582 79 590 79 Z M597 94 C592 94 590 97 589 102 L586 117 C585 122 587 125 592 125 H626 L631 94 Z" fill="url(#wm-word)"/> <path fill-rule="evenodd" d="M674 79 H714 C726 79 731 87 729 99 L726 117 H672 L671 124 C670 130 673 133 679 133 H721 L718 148 H671 C658 148 652 140 654 127 L658 100 C660 86 666 79 674 79 Z M679 93 C675 93 673 95 672 100 L671 105 H712 L713 100 C714 95 712 93 707 93 Z" fill="url(#wm-word)"/> <path d="M747 56 H765 L762 72 H744 Z" fill="url(#wm-word)"/> <path d="M741 88 H759 L751 131 C750 134 752 135 756 135 H766 L764 148 H748 C736 148 731 142 733 130 Z" fill="url(#wm-word)"/> </g><polygon class="wm-blade" points="728,74 780,74 769,85 724,85" fill="url(#wm-gold)"/></svg></div>
+<div class="unit"><img src="/pitch/itarget/assets/cut-range.webp" alt="Three iTarget target units on a range lane" width="570" height="555" fetchpriority="high"></div>
+</div>
+<div class="hero-bot w">
+<div class="fadeup" style="transition-delay:.9s">
+<div class="eb"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>Live-fire target systems · Made in India</div>
+<h1>Every range. Precisely engineered.</h1>
+<p>Static, pop-up, turning, swing and slicing targets for 10–50 m ranges. Built to your QR, installed by our own engineers, supported from Indore.</p>
+<div class="ctas"><a class="b solid" href="#quote"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Get a quote</span></a><a class="b" href="#documents"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></i><span>Catalogue PDF</span></a></div>
+</div>
+<div class="hstats lbl fadeup" style="transition-delay:1.05s">
+<div><b data-count="28" data-suf="+">28+</b><small>Years experience</small></div>
+<div><b>10–50<span style="font-size:.5em"> M</span></b><small>Range configs</small></div>
+<div><b data-count="100" data-suf="%">100%</b><small>Made in India</small></div>
+</div>
+</div>
+</section>
+
+<!-- CLIENTS -->
+<div class="cl" aria-label="Systems in service with CISF Barwaha, BSF Indore, North Western Railway Ajmer, shooting academies and institutions"><div class="cl-t" aria-hidden="true"><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>CISF Barwaha</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>BSF Indore</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>North Western Railway · Ajmer</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>Shooting academies</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>Schools &amp; NCC</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>Professional shooters</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>CISF Barwaha</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>BSF Indore</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>North Western Railway · Ajmer</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>Shooting academies</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>Schools &amp; NCC</div><div><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="3"/><path d="M11 0v5M11 17v5M0 11h5M17 11h5"/></svg>Professional shooters</div></div></div>
+
+<!-- ABOUT -->
+<section class="light about sec" id="about">
+<div class="w ab">
+<div><div class="eb"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>About iTarget</div><p class="lead" id="fill">iTarget designs, builds and installs <span class="hl">live-fire target systems</span> for armed forces, police, railways and academies, built to <span class="hl">your QR</span>, installed by <span class="hl">our own engineers</span> and supported from Indore.</p></div>
+<div class="side" data-r><p class="sub">A CAPF qualification range and a 10 m academy hall need different targets, controls and paperwork. We start from how you train and how you buy.</p><div><a class="b" href="#systems"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Explore systems</span></a></div></div>
+</div>
+<div class="band">
+<div class="w">
+<figure data-r><img id="par" src="/pitch/itarget/assets/range-outdoor.webp" alt="iTarget outdoor field range with silhouette targets across several lanes" loading="lazy" width="1600" height="720"><figcaption class="lbl">Field installation · [site, year — confirm]</figcaption></figure>
+<div class="kpis">
+<div data-r><span class="lbl">Compliance</span><b>Built to QR / TD</b></div>
+<div data-r style="--d:.06s"><span class="lbl">Ranges</span><b>10 · 25 · 50 m, 100–300 m next</b></div>
+<div data-r style="--d:.12s"><span class="lbl">Operation</span><b>Range console, 230 VAC</b></div>
+<div data-r style="--d:.18s"><span class="lbl">Established</span><b>2016 · 28+ yrs in ranges</b></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SYSTEMS -->
+<section class="sec" id="systems" style="background:radial-gradient(900px 500px at 100% 0%,rgba(58,86,110,.35),transparent 70%),var(--bg)">
+<div class="w">
+<div class="eb"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>Target systems</div>
+<div class="sys-head"><h2 class="big-t chars" data-chars>Target systems</h2><p class="sub" data-r>Choose by how the target moves. Every system is configured per site and installed by our engineers.</p></div>
+<div class="tiles" role="group" aria-label="Filter target systems by motion" data-r>
+<button class="tile" type="button" data-f="all" aria-pressed="true"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 36H62"/><rect x="8" y="14" width="10" height="16"/><rect x="27" y="10" width="10" height="20"/><rect x="46" y="14" width="10" height="16"/></svg>All</button>
+<button class="tile" type="button" data-f="static" aria-pressed="false"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 36H62M32 30V36"/><rect x="20" y="4" width="24" height="26"/><circle cx="32" cy="17" r="7"/><circle class="mo-hit" cx="34" cy="15" r="2" fill="currentColor" stroke="none"/></svg>Static</button>
+<button class="tile" type="button" data-f="popup" aria-pressed="false"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 36H62"/><rect x="22" y="30" width="20" height="6"/><g class="mo-pop" style="transform-origin:32px 30px"><path d="M32 30V6"/><rect x="28" y="6" width="8" height="16"/></g></svg>Pop-up</button>
+<button class="tile" type="button" data-f="turning" aria-pressed="false"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 36H62M32 30V36"/><g class="mo-turn"><rect x="22" y="4" width="20" height="26"/><circle cx="32" cy="17" r="5"/></g></svg>Turning</button>
+<button class="tile" type="button" data-f="moving" aria-pressed="false"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M8 4H56"/><g class="mo-swing"><path d="M32 4V16"/><rect x="25" y="16" width="14" height="16"/></g><g class="mo-slide"><path d="M20 38H44" stroke-dasharray="2 3"/></g></svg>Swing · slicing</button>
+<button class="tile" type="button" data-f="range" aria-pressed="false"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 36H62"/><g class="mo-pop" style="transform-origin:18px 34px"><rect x="14" y="16" width="8" height="18"/></g><g class="mo-pop" style="transform-origin:36px 34px;animation-delay:.4s"><rect x="32" y="16" width="8" height="18"/></g><g class="mo-pop" style="transform-origin:54px 34px;animation-delay:.8s"><rect x="50" y="16" width="8" height="18"/></g></svg>Packages</button>
+</div>
+<div class="rows" id="rows"><article class="row" data-cat="static" style="--k:0"><span class="no">01</span><div class="ph"><img src="/pitch/itarget/assets/r-practice.webp" alt="10 m practice target system, product render" loading="lazy" width="840" height="840"><span class="code">IT-ST10</span></div><div class="tx"><h3>10 m practice target system</h3><p>Lit target unit for air pistol and air rifle lanes, with spare target storage below the face.</p><ul class="chips"><li><em>(01)</em>10 m indoor lanes</li><li><em>(02)</em>Lit target face</li><li><em>(03)</em>Daily, high-volume use</li></ul><div class="acts"><a class="b solid" href="#quote" data-sys="10 m practice target system"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Enquire</span></a><a class="b" href="#quote" data-sys="10 m practice target system" data-notes="Please send specifications for the 10 m practice target system."><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Request specs</span></a></div></div></article>
+<article class="row" data-cat="popup" style="--k:1"><span class="no">02</span><div class="ph"><img src="/pitch/itarget/assets/r-popup.webp" alt="Pop-up target system, product render" loading="lazy" width="840" height="840"><span class="code">IT-PU25</span></div><div class="tx"><h3>Pop-up target system</h3><p>Remote 90° flip-up target for timed exposure drills, run from the range console.</p><ul class="chips"><li><em>(01)</em>800 × 1600 mm target</li><li><em>(02)</em>0–90° flip-up, remote</li><li><em>(03)</em>230 VAC · powder-coated steel</li></ul><div class="acts"><a class="b solid" href="#quote" data-sys="Pop-up target system"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Enquire</span></a><a class="b" href="#spec"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Datasheet</span></a></div></div></article>
+<article class="row" data-cat="turning" style="--k:2"><span class="no">03</span><div class="ph"><img src="/pitch/itarget/assets/r-turning.webp" alt="Turning target system, product render" loading="lazy" width="840" height="840"><span class="code">IT-TT50</span></div><div class="tx"><h3>Turning target system</h3><p>Target face rotates 90° to present and conceal for decision and reaction drills.</p><ul class="chips"><li><em>(01)</em>25 · 50 m ranges</li><li><em>(02)</em>90° present / conceal</li><li><em>(03)</em>Range console control</li></ul><div class="acts"><a class="b solid" href="#quote" data-sys="Turning target system"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Enquire</span></a><a class="b" href="#quote" data-sys="Turning target system" data-notes="Please send specifications for the turning target system."><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Request specs</span></a></div></div></article>
+<article class="row" data-cat="moving" style="--k:3"><span class="no">04</span><div class="ph"><img src="/pitch/itarget/assets/r-swing.webp" alt="Swing target system, product render" loading="lazy" width="840" height="840"><span class="code">IT-SW25</span></div><div class="tx"><h3>Swing target system</h3><p>Suspended target swings on a supported frame for moving-target engagement.</p><ul class="chips"><li><em>(01)</em>25 m ranges</li><li><em>(02)</em>Side-to-side swing</li><li><em>(03)</em>Dual-base frame</li></ul><div class="acts"><a class="b solid" href="#quote" data-sys="Swing target system"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Enquire</span></a><a class="b" href="#quote" data-sys="Swing target system" data-notes="Please send specifications for the swing target system."><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Request specs</span></a></div></div></article>
+<article class="row" data-cat="moving" style="--k:4"><span class="no">05</span><div class="ph"><img src="/pitch/itarget/assets/r-slicing.webp" alt="Slicing target system, product render" loading="lazy" width="840" height="840"><span class="code">IT-SL50</span></div><div class="tx"><h3>Slicing target system</h3><p>Presents a target that slides across the lane for configured field drills.</p><ul class="chips"><li><em>(01)</em>50 m field ranges</li><li><em>(02)</em>Lateral slicing motion</li><li><em>(03)</em>Configured per drill</li></ul><div class="acts"><a class="b solid" href="#quote" data-sys="Slicing target system"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Enquire</span></a><a class="b" href="#quote" data-sys="Slicing target system" data-notes="Please send specifications for the slicing target system."><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Request specs</span></a></div></div></article>
+<article class="row" data-cat="range" style="--k:5"><span class="no">06</span><div class="ph"><img src="/pitch/itarget/assets/r-range.webp" alt="Multi-lane range package, product render" loading="lazy" width="840" height="840"><span class="code">IT-RS</span></div><div class="tx"><h3>Multi-lane range package</h3><p>Complete lanes of mixed targets, controls and installation, configured per site.</p><ul class="chips"><li><em>(01)</em>10–50 m, any lane count</li><li><em>(02)</em>Mixed target types</li><li><em>(03)</em>Survey to commissioning</li></ul><div class="acts"><a class="b solid" href="#quote" data-sys="Multi-lane range package"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Enquire</span></a><a class="b" href="#quote" data-sys="Multi-lane range package" data-notes="Please send specifications for the multi-lane range package."><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Request specs</span></a></div></div></article>
+</div>
+<p class="note">Renders are indicative. Target face, lane spacing and controls are confirmed with our engineers before manufacture. Model codes proposed, pending iTarget sign-off.</p>
+</div>
+</section>
+
+<!-- RANGES 10/25/50 -->
+<section class="light sec rng" id="ranges">
+<div class="w">
+<div class="ab" style="margin-bottom:0"><div><div class="eb"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>Range configurations</div><h2 class="disp h2">10 m to 50 m.<br>One supplier.</h2></div><p class="sub" data-r>From air-pistol halls to tactical field ranges. Scroll into view and watch the lane come up.</p></div>
+<div class="rng-stage" data-r>
+<svg viewBox="0 0 1200 300" role="img" aria-label="Side view of a range lane with targets rising at 10, 25 and 50 metres">
+<defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#0B141E"/><stop offset="1" stop-color="#24445C"/></linearGradient></defs>
+<path d="M40 250 H1040" stroke="#0B141E" stroke-width="2"/>
+<g stroke="#9AA8B3" stroke-width="1"><path d="M40 250 v10"/><path d="M276 250 v10"/><path d="M630 250 v10"/><path d="M1000 250 v10"/></g>
+<g font-family="Geist Mono, monospace" font-size="12" fill="#55636F"><text x="40" y="282">FIRING LINE</text><text x="252" y="282">10 M</text><text x="606" y="282">25 M</text><text x="976" y="282">50 M</text></g>
+<g fill="#0B141E"><rect x="20" y="214" width="40" height="36"/><circle cx="40" cy="200" r="10"/></g>
+<path d="M62 206 L992 150" stroke="#F3B51B" stroke-width="1" stroke-dasharray="3 7" opacity=".7"/>
+<g class="tg t1"><rect x="266" y="236" width="22" height="14" fill="#24445C"/><rect x="274" y="196" width="6" height="40" fill="#0B141E"/><rect x="258" y="150" width="38" height="50" fill="#fff" stroke="#0B141E" stroke-width="2"/><circle cx="277" cy="175" r="10" fill="none" stroke="#0B141E" stroke-width="1.5"/><circle class="shot s1" cx="279" cy="173" r="3.5" fill="#F3B51B"/></g>
+<g class="tg t2"><rect x="618" y="236" width="26" height="14" fill="#24445C"/><rect x="628" y="186" width="6" height="50" fill="#0B141E"/><rect x="606" y="118" width="50" height="72" fill="#fff" stroke="#0B141E" stroke-width="2"/><circle cx="631" cy="154" r="14" fill="none" stroke="#0B141E" stroke-width="1.5"/><circle class="shot s2" cx="633" cy="151" r="3.5" fill="#F3B51B"/></g>
+<g transform="translate(-120 0)"><g class="tg t3"><rect x="1106" y="236" width="30" height="14" fill="#24445C"/><rect x="1118" y="176" width="6" height="60" fill="#0B141E"/><rect x="1092" y="92" width="58" height="88" fill="#fff" stroke="#0B141E" stroke-width="2"/><circle cx="1121" cy="136" r="18" fill="none" stroke="#0B141E" stroke-width="1.5"/><circle class="shot s3" cx="1124" cy="133" r="3.5" fill="#F3B51B"/></g></g>
+<path d="M1040 250 H1160" stroke="#2FA2D6" stroke-width="2" stroke-dasharray="4 5"/><text x="1160" y="236" font-family="Geist Mono, monospace" font-size="12" fill="#1C6FA0" text-anchor="end">100–300 M →</text>
+</svg>
+</div>
+<div class="rng-cards">
+<div><span class="lbl" style="color:#1C5A8A">10 m</span><b>Academy</b><p>Lit practice units for air pistol and air rifle. Indoor, multi-lane.</p></div>
+<div><span class="lbl" style="color:#1C5A8A">25 m</span><b>Police</b><p>Pop-up and turning targets for timed pistol and carbine drills.</p></div>
+<div><span class="lbl" style="color:#1C5A8A">50 m</span><b>CAPF</b><p>Field ranges with moving, slicing and turning targets on one console.</p></div>
+<div><span class="lbl" style="color:#1C5A8A">100–300 m</span><b>Next</b><p>Long-distance range systems in development [CONFIRM timing].</p></div>
+</div>
+</div>
+</section>
+
+<!-- SPEC -->
+<section class="sec" id="spec">
+<div class="w spec">
+<div class="flip" data-r><div class="grid"></div><div class="hud lbl"><span class="live"><i></i>Live motion</span><span>IT-PU25</span></div><img src="/pitch/itarget/assets/cut-popup.webp" alt="iTarget pop-up target unit flipping up from flat to 90 degrees" width="184" height="520" loading="lazy"><span class="deg">0° → 90°</span></div>
+<div>
+<div class="eb"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>Spec in focus</div>
+<h2 class="disp" style="font-size:clamp(44px,5.6vw,84px)">Pop-up<br>target system</h2>
+<p class="sub" style="margin-top:22px">Lies flat until called, then flips to 90° on command from the range console for timed exposure drills.</p>
+<table class="tbl"><tbody>
+<tr><th scope="row">Target size</th><td>800 × 1600 mm</td></tr>
+<tr><th scope="row">Motion</th><td>Flip-up, 0° to 90°</td></tr>
+<tr><th scope="row">Operation</th><td>Remote, from range console</td></tr>
+<tr><th scope="row">Power</th><td>230 VAC / 50 Hz</td></tr>
+<tr><th scope="row">Construction</th><td>Heavy-duty steel, powder coated</td></tr>
+</tbody></table>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="b solid" href="#documents"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></i><span>Datasheet PDF</span></a><a class="b" href="#quote" data-sys="Pop-up target system" data-notes="Requesting a demonstration of the pop-up target system."><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Book a demo</span></a></div>
+</div>
+</div>
+</section>
+
+<!-- PROCUREMENT -->
+<section class="sec" id="procurement" style="background:var(--bg2);border-top:1px solid var(--line)">
+<div class="w">
+<div class="eb"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>Built for how you buy</div>
+<div class="ab" style="margin-bottom:0"><h2 class="disp h2">Tender-ready from day one.</h2><p class="sub" data-r>Government ranges are bought against qualitative requirements, trial directives and proof of past supply. We prepare the paperwork alongside the hardware.</p></div>
+<div class="pq" data-r><span class="ic"><svg width="16" height="18" viewBox="0 0 16 18" fill="#0B141E"><rect x="1" y="1" width="5" height="16"/><rect x="10" y="1" width="5" height="16"/></svg></span><p>Physically checked by your board of officers.<br>Documented to your QR. Supported from Indore.</p></div>
+<div class="proc">
+<ol class="caps" data-r>
+<li><span class="k">01 · QR / TD</span><h3>Compliance statement</h3><p>Clause-by-clause response to your QRs and trial directives, with specs and drawings for the bid.</p></li>
+<li><span class="k">02 · GeM</span><h3>GeM &amp; e-procurement</h3><p>Listed on the Government e-Marketplace [CONFIRM IDs]; bids on CPPP and state portals.</p></li>
+<li><span class="k">03 · TRIAL</span><h3>Demo for the board</h3><p>Equipment available for physical trial by your board of officers before order.</p></li>
+<li><span class="k">04 · PROOF</span><h3>Supply records</h3><p>Installation certificates and user references from past supplies, for technical evaluation.</p></li>
+<li><span class="k">05 · MAKE IN INDIA</span><h3>Local manufacture</h3><p>Built in Indore. Local-content and MSME declarations where the tender asks [CONFIRM].</p></li>
+<li><span class="k">06 · AMC</span><h3>Warranty, AMC, spares</h3><p>[X]-year warranty, annual maintenance contracts and a stocked spares list per system.</p></li>
+</ol>
+<div class="kit" id="documents" data-r style="--d:.08s">
+<div class="eb" style="margin-bottom:14px"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>Tender document kit</div>
+<h3>Everything for your file</h3>
+<p>Public documents download here. Certificates and supply records go out on request to your official email.</p>
+<ul>
+<li><span><b>Product catalogue</b><small>PDF · all systems</small></span><a class="b sm solid" href="#documents" aria-label="Download product catalogue"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></i></a></li>
+<li><span><b>Pop-up datasheet · IT-PU25</b><small>PDF · from iTarget's infographic</small></span><a class="b sm solid" href="#documents" aria-label="Download pop-up datasheet"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></i></a></li>
+<li><span><b>Company profile</b><small>PDF · works, team, capability</small></span><a class="b sm solid" href="#documents" aria-label="Download company profile"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg></i></a></li>
+<li><span><b>Udyam / MSME certificate</b><small>On request</small></span><a class="b sm" href="#quote" data-notes="Please send: Udyam / MSME certificate"><span>Request</span></a></li>
+<li><span><b>GST registration</b><small>On request</small></span><a class="b sm" href="#quote" data-notes="Please send: GST registration"><span>Request</span></a></li>
+<li><span><b>Past supply list</b><small>On request · for evaluation</small></span><a class="b sm" href="#quote" data-notes="Please send: past supply and installation list"><span>Request</span></a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- INSTALLATIONS -->
+<section class="light sec" id="installations" style="padding-bottom:clamp(72px,8vw,120px)">
+<div class="w" style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px">
+<div><div class="eb"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>Field installations</div><h2 class="disp h2">Ranges we<br>have built.</h2></div>
+<div class="gnav"><button type="button" id="gp" aria-label="Previous photos"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M11 3 5 9l6 6"/></svg></button><button type="button" id="gn" aria-label="Next photos"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m7 3 6 6-6 6"/></svg></button></div>
+</div>
+<div class="gal" id="gal">
+<figure class="wide"><div class="im"><img src="/pitch/itarget/assets/range-outdoor.webp" alt="Outdoor field range with silhouette targets" loading="lazy"></div><figcaption><b>Outdoor field range · 25–50 m</b><small class="lbl">[Client · year — confirm]</small></figcaption></figure>
+<figure><div class="im"><img src="/pitch/itarget/assets/hero-field.webp" alt="Static target unit on an outdoor range" loading="lazy"></div><figcaption><b>Static target</b><small class="lbl">[Client · year]</small></figcaption></figure>
+<figure><div class="im"><img src="/pitch/itarget/assets/field-panel.webp" alt="Field target panel with figure target face" loading="lazy"></div><figcaption><b>Figure target panel</b><small class="lbl">[Client · year]</small></figcaption></figure>
+<figure><div class="im"><img src="/pitch/itarget/assets/field-units.webp" alt="Two field target units with silhouette faces" loading="lazy"></div><figcaption><b>Field units</b><small class="lbl">[Client · year]</small></figcaption></figure>
+<figure class="wide"><div class="im"><img src="/pitch/itarget/assets/indoor-range.webp" alt="Long indoor range with overhead target carriers" loading="lazy"></div><figcaption><b>Indoor ranges</b><small class="lbl">Representative image</small></figcaption></figure>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec" id="process">
+<div class="w">
+<div class="eb"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>How a range comes together</div>
+<div class="ab" style="margin-bottom:0"><h2 class="disp h2">Brief to<br>range-ready.</h2><p class="sub" data-r>One team from survey to spares, so nothing is lost between the drawing and the range.</p></div>
+<ol class="steps" id="steps">
+<li style="--i:0"><span class="n">01</span><h3>Site survey</h3><p>Range length, lanes, discipline, power and safety baffles reviewed on site.</p></li>
+<li style="--i:1"><span class="n">02</span><h3>Configuration &amp; BOQ</h3><p>Targets, controls and layout fixed in a bill of quantities and drawing.</p></li>
+<li style="--i:2"><span class="n">03</span><h3>Manufacture &amp; test</h3><p>Built in Indore and cycle-tested before dispatch.</p></li>
+<li style="--i:3"><span class="n">04</span><h3>Install &amp; commission</h3><p>Our engineers install, align lanes and run live drills with your range officers.</p></li>
+<li style="--i:4"><span class="n">05</span><h3>Support &amp; spares</h3><p>Manuals, AMC and spares from the team that built it.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="light sec" id="faq">
+<div class="w faq">
+<div><div class="eb"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>Questions buyers ask</div><h2 class="disp h2">Before you<br>raise a file.</h2></div>
+<div data-r>
+<details><summary>Are you listed on GeM?<span class="pl" aria-hidden="true">+</span></summary><p>Yes [CONFIRM]. Our GeM seller ID and catalogue IDs are in the tender document kit. We also bid on CPPP and state e-procurement portals.</p></details>
+<details><summary>Can you build to our QR or trial directive?<span class="pl" aria-hidden="true">+</span></summary><p>Yes. Send the QR or TD and we return a clause-by-clause compliance statement with drawings before you finalise the tender.</p></details>
+<details><summary>Can our board of officers see the equipment first?<span class="pl" aria-hidden="true">+</span></summary><p>Yes. We arrange a physical demonstration for your board before order, at our works in Indore or at your site [CONFIRM].</p></details>
+<details><summary>What is the delivery and installation time?<span class="pl" aria-hidden="true">+</span></summary><p>Typically [X–Y weeks — CONFIRM] from order to commissioning, depending on lanes and site readiness. Our own engineers install.</p></details>
+<details><summary>What warranty and AMC do you offer?<span class="pl" aria-hidden="true">+</span></summary><p>[X]-year warranty [CONFIRM], with annual maintenance contracts and a stocked spares list for every system we supply.</p></details>
+<details><summary>Do you supply outside Madhya Pradesh?<span class="pl" aria-hidden="true">+</span></summary><p>Yes. Systems are in service with North Western Railway in Ajmer as well as units in Madhya Pradesh. Installation outside MP [CONFIRM coverage].</p></details>
+</div>
+</div>
+</section>
+
+<!-- QUOTE -->
+<section class="sec cta" id="quote" style="background:radial-gradient(900px 520px at 0% 0%,rgba(58,86,110,.4),transparent 70%),radial-gradient(700px 400px at 100% 100%,rgba(243,181,27,.08),transparent 70%),var(--bg)">
+<div class="w">
+<div class="eb"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5.5"/><circle cx="7" cy="7" r="1.6" fill="currentColor"/></svg>Start a range brief</div>
+<h2 class="big-t chars" data-chars>Let's build <span class="g">your range.</span></h2>
+<div class="qg">
+<div>
+<p class="sub" style="margin-bottom:28px">Send your range length, lanes and requirements. The engineering desk replies with a recommended configuration and a quotation, budgetary or tender-format.</p>
+<div class="ct">
+<a href="tel:+919826089060"><span><small class="lbl">Phone · WhatsApp</small><br><b>+91 98260 89060</b></span><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+<a href="mailto:itarget0911@gmail.com"><span><small class="lbl">Email</small><br><b>itarget0911@gmail.com</b></span><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+<div><span><small class="lbl">Works</small><br><b>Indore, Madhya Pradesh</b></span></div>
+</div>
+</div>
+<form id="brief" novalidate aria-label="Range brief">
+<div class="fg">
+<label>Name and rank / role<input name="name" autocomplete="name" required></label>
+<label>Organisation / unit<input name="org" autocomplete="organization"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+<label>System<select name="sys"><option>Not sure yet</option><option>10 m practice target system</option><option>Pop-up target system</option><option>Turning target system</option><option>Swing target system</option><option>Slicing target system</option><option>Multi-lane range package</option></select></label>
+<label>Range length<select name="len"><option>10 m</option><option selected>25 m</option><option>50 m</option><option>Multi-distance</option></select></label>
+<label>Procurement stage<select name="stage"><option>Budgetary quote</option><option>Preparing QRs / tender</option><option>Tender live</option><option>Direct purchase</option><option>AMC / spares</option></select></label>
+</div>
+<label>Lanes, target types, anything else<textarea name="notes" rows="4"></textarea></label>
+<div class="send"><button class="b solid" type="submit" data-via="wa"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Send on WhatsApp</span></button><button class="b" type="submit" data-via="mail"><i><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></i><span>Send by email</span></button></div>
+<p class="fine">Your brief opens ready to send; nothing is sent until you press send. Reply within [2 working days — CONFIRM].</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="w">
+<div class="fg2">
+<div><div style="width:230px;line-height:0"><svg style="width:100%;height:auto;display:block"  viewBox="0 0 780 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="iTarget Enterprises — Precision Engineered"> <defs> <linearGradient id="ft-navy" x1="115" y1="40" x2="165" y2="180" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#3A566E"/> <stop offset="100%" stop-color="#8FA9BF"/> </linearGradient> <linearGradient id="ft-gold" x1="170" y1="40" x2="230" y2="180" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F7C631"/> <stop offset="100%" stop-color="#E09B10"/> </linearGradient> <linearGradient id="ft-word" x1="480" y1="54" x2="480" y2="156" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF"/> <stop offset="100%" stop-color="#CBD5E1"/> </linearGradient> <linearGradient id="ft-div" x1="282" y1="24" x2="282" y2="196" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#64839E" stop-opacity="0.1"/> <stop offset="50%" stop-color="#2FA2D6" stop-opacity="0.95"/> <stop offset="100%" stop-color="#64839E" stop-opacity="0.1"/> </linearGradient> <linearGradient id="ft-rule" x1="312" y1="162" x2="736" y2="162" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#64839E" stop-opacity="0.15"/> <stop offset="50%" stop-color="#2FA2D6" stop-opacity="0.95"/> <stop offset="100%" stop-color="#64839E" stop-opacity="0.15"/> </linearGradient> </defs> <g id="ft-emblem"> <g stroke="#64839E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"> <path class="it-trace" d="M56 64 H82 L96 78 H108"/> <path class="it-trace" d="M36 86 H72 L84 96 H98"/> <path class="it-trace" d="M24 110 H92"/> <path class="it-trace" d="M40 134 H74 L86 124 H98"/> <path class="it-trace" d="M58 156 H84 L98 142 H108"/> </g> <g class="it-trace" stroke-width="1.8"> <circle cx="51" cy="64" r="4.2" fill="#0B141E" stroke="#2FA2D6"/> <circle cx="51" cy="64" r="1.7" fill="#2FA2D6"/> <circle cx="31" cy="86" r="3.8" fill="#64839E"/> <circle cx="19" cy="110" r="4.2" fill="#0B141E" stroke="#2FA2D6"/> <circle cx="35" cy="134" r="4.0" fill="#0B141E" stroke="#64839E"/> <circle cx="53" cy="156" r="3.8" fill="#64839E"/> </g> <path class="it-arc-outer" d="M138 41.2 A74 74 0 0 0 97.5 80.5" stroke="url(#ft-navy)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-outer" d="M97.5 139.5 A74 74 0 0 0 138 178.8" stroke="url(#ft-navy)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-outer" d="M192 41.2 A74 74 0 0 1 232.5 80.5" stroke="url(#ft-gold)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-outer" d="M232.5 139.5 A74 74 0 0 1 192 178.8" stroke="url(#ft-gold)" stroke-width="2.2" stroke-linecap="round"/> <path class="it-arc-main" d="M159 44.3 A66 66 0 0 0 159 175.7" stroke="url(#ft-navy)" stroke-width="7.5"/> <path class="it-arc-main" d="M171 44.3 A66 66 0 0 1 171 175.7" stroke="url(#ft-gold)" stroke-width="7.5"/> <path class="it-arc-inner" d="M159 58.3 A52 52 0 0 0 159 161.7" stroke="url(#ft-navy)" stroke-width="4.5"/> <path class="it-arc-inner" d="M171 58.3 A52 52 0 0 1 171 161.7" stroke="url(#ft-gold)" stroke-width="4.5"/> <g class="it-tick-group" fill="#94AEC4"> <rect class="it-tick" x="163" y="25" width="4" height="30" rx="1"/> <rect class="it-tick" x="163" y="165" width="4" height="30" rx="1"/> <rect class="it-tick" x="85" y="108" width="30" height="4" rx="1"/> <rect class="it-tick" x="215" y="108" width="30" height="4" rx="1"/> </g> <g class="it-core"> <circle cx="165" cy="82" r="9.5" fill="url(#ft-gold)"/> <rect x="157" y="99" width="16" height="44" rx="8" fill="url(#ft-navy)"/> </g> </g> <polygon class="it-divider it-sheen" points="282,22 283.6,110 282,198 280.4,110" fill="url(#ft-div)"/> <g id="ft-wordmark"> <g class="it-wordmark"> <polygon points="334,54 352,54 349,70 331,70" fill="url(#ft-gold)"/> <polygon points="329,79 347,79 334,148 316,148" fill="url(#ft-gold)"/> <path d="M362 54 H436 L433 71 H406 L392 148 H373 L387 71 H359 Z" fill="url(#ft-word)"/> <path fill-rule="evenodd" d="M443 79 H489 C501 79 506 86 504 98 L495 148 H477 L479 138 H444 C432 138 427 131 429 119 L431 110 C433 99 441 94 453 94 H485 L486 91 C487 88 485 87 481 87 H441 Z M454 106 C449 106 447 108 446 113 L445 119 C444 123 446 125 451 125 H481 L484 106 Z" fill="url(#ft-word)"/> <path d="M521 79 H539 L537 91 C543 82 552 78 564 78 H570 L567 95 H558 C545 95 538 101 535 114 L529 148 H511 Z" fill="url(#ft-word)"/> <path fill-rule="evenodd" d="M590 79 H636 L634 89 L636 79 H653 L640 153 C637 169 626 177 608 177 H568 L571 162 H606 C615 162 620 158 622 149 L624 139 H584 C572 139 567 131 569 119 L574 96 C576 85 582 79 590 79 Z M597 94 C592 94 590 97 589 102 L586 117 C585 122 587 125 592 125 H626 L631 94 Z" fill="url(#ft-word)"/> <path fill-rule="evenodd" d="M674 79 H714 C726 79 731 87 729 99 L726 117 H672 L671 124 C670 130 673 133 679 133 H721 L718 148 H671 C658 148 652 140 654 127 L658 100 C660 86 666 79 674 79 Z M679 93 C675 93 673 95 672 100 L671 105 H712 L713 100 C714 95 712 93 707 93 Z" fill="url(#ft-word)"/> <path d="M747 56 H765 L762 72 H744 Z" fill="url(#ft-word)"/> <path d="M741 88 H759 L751 131 C750 134 752 135 756 135 H766 L764 148 H748 C736 148 731 142 733 130 Z" fill="url(#ft-word)"/> </g> <polygon class="it-blade" points="728,74 780,74 769,85 724,85" fill="url(#ft-gold)"/> <g class="it-rule it-sheen"> <polygon points="314,162 610,160.3 610,163.7" fill="url(#ft-rule)"/> <polygon points="650,160.3 756,162 650,163.7" fill="url(#ft-rule)"/> </g> <text class="it-tagline" x="315" y="188" fill="#CBD5E1" font-family="'IBM Plex Mono', 'Inter', sans-serif" font-weight="600" font-size="14.5" letter-spacing="7.6">PRECISION ENGINEERED.</text> </g> </svg></div><p style="color:var(--mute);margin:18px 0 0;max-width:34ch">Live-fire target systems, designed, manufactured and supported in Indore, India.</p></div>
+<div><h4>Systems</h4><ul><li><a href="#systems">Static &amp; practice</a></li><li><a href="#systems">Pop-up &amp; turning</a></li><li><a href="#systems">Swing &amp; slicing</a></li><li><a href="#systems">Range packages</a></li></ul></div>
+<div><h4>Buyers</h4><ul><li><a href="#documents">Document kit</a></li><li><a href="#procurement">GeM &amp; procurement</a></li><li><a href="#faq">FAQ</a></li><li><a href="#quote">Request a quote</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="tel:+919826089060">+91 98260 89060</a></li><li><a href="https://wa.me/919826089060">WhatsApp</a></li><li><a href="mailto:itarget0911@gmail.com">Email</a></li><li><span style="opacity:.85">Indore, MP</span></li></ul></div>
+</div>
+<div class="fwm" aria-hidden="true"><svg style="width:100%;height:auto;display:block" viewBox="312 50 470 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="wf-gold" x1="170" y1="40" x2="230" y2="180" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F7C631"/> <stop offset="100%" stop-color="#E09B10"/> </linearGradient><linearGradient id="wf-word" x1="480" y1="54" x2="480" y2="156" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#3A566E"/> <stop offset="100%" stop-color="#24445C"/> </linearGradient></defs><g class="wf-letters"> <polygon points="334,54 352,54 349,70 331,70" fill="url(#wf-gold)"/> <polygon points="329,79 347,79 334,148 316,148" fill="url(#wf-gold)"/> <path d="M362 54 H436 L433 71 H406 L392 148 H373 L387 71 H359 Z" fill="url(#wf-word)"/> <path fill-rule="evenodd" d="M443 79 H489 C501 79 506 86 504 98 L495 148 H477 L479 138 H444 C432 138 427 131 429 119 L431 110 C433 99 441 94 453 94 H485 L486 91 C487 88 485 87 481 87 H441 Z M454 106 C449 106 447 108 446 113 L445 119 C444 123 446 125 451 125 H481 L484 106 Z" fill="url(#wf-word)"/> <path d="M521 79 H539 L537 91 C543 82 552 78 564 78 H570 L567 95 H558 C545 95 538 101 535 114 L529 148 H511 Z" fill="url(#wf-word)"/> <path fill-rule="evenodd" d="M590 79 H636 L634 89 L636 79 H653 L640 153 C637 169 626 177 608 177 H568 L571 162 H606 C615 162 620 158 622 149 L624 139 H584 C572 139 567 131 569 119 L574 96 C576 85 582 79 590 79 Z M597 94 C592 94 590 97 589 102 L586 117 C585 122 587 125 592 125 H626 L631 94 Z" fill="url(#wf-word)"/> <path fill-rule="evenodd" d="M674 79 H714 C726 79 731 87 729 99 L726 117 H672 L671 124 C670 130 673 133 679 133 H721 L718 148 H671 C658 148 652 140 654 127 L658 100 C660 86 666 79 674 79 Z M679 93 C675 93 673 95 672 100 L671 105 H712 L713 100 C714 95 712 93 707 93 Z" fill="url(#wf-word)"/> <path d="M747 56 H765 L762 72 H744 Z" fill="url(#wf-word)"/> <path d="M741 88 H759 L751 131 C750 134 752 135 756 135 H766 L764 148 H748 C736 148 731 142 733 130 Z" fill="url(#wf-word)"/> </g><polygon class="wf-blade" points="728,74 780,74 769,85 724,85" fill="url(#wf-gold)"/></svg></div>
+<div class="legal lbl"><span>© 2026 iTarget Enterprises · Indore</span><span>GSTIN [CONFIRM] · Udyam [CONFIRM]</span></div>
+</div>
+</footer>
+
+<button class="mtg" id="mtg" type="button" aria-pressed="false">❚❚ Pause motion</button>
+<svg class="reticle" id="ret" viewBox="0 0 64 64" fill="none" stroke="#F3B51B" stroke-width="1.5" aria-hidden="true"><circle cx="32" cy="32" r="18"/><circle cx="32" cy="32" r="2" fill="#F3B51B"/><path d="M32 2v14M32 48v14M2 32h14M48 32h14"/></svg>
+
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const R=matchMedia('(prefers-reduced-motion: reduce)').matches, root=document.documentElement;
+// intro: logo lock-on, once per session
+let seen=false;try{seen=sessionStorage.getItem('itIntro')}catch(e){}
+const go=()=>{root.classList.add('done');setTimeout(()=>document.body.classList.add('go'),R?0:250)};
+if(R||seen){root.classList.add('nointro');document.body.classList.add('go')}
+else{try{sessionStorage.setItem('itIntro',1)}catch(e){}const t=setTimeout(go,2300);$('#intro').addEventListener('click',()=>{clearTimeout(t);go()})}
+
+// reveals
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px',threshold:.1});
+$$('[data-r],.rng,#steps').forEach(el=>R?el.classList.add('in'):io.observe(el));
+// big titles: letter by letter
+$$('[data-chars]').forEach(h=>{let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim()){f.append(w);return}const ww=document.createElement('span');ww.className='wdw';[...w].forEach(ch=>{const s=document.createElement('span');s.className='c';s.style.setProperty('--i',i++);s.textContent=ch;ww.append(s)});f.append(ww)});c.replaceWith(f)}else walk(c)})};h.setAttribute('aria-label',h.textContent);walk(h);R?h.classList.add('in'):io.observe(h)});
+// count-up
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||R)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.count,suf=el.dataset.suf||'',t0=performance.now()+900;const tk=t=>{const k=Math.max(0,Math.min(1,(t-t0)/1400));el.textContent=Math.round(to*(1-Math.pow(1-k,3)))+suf;if(k<1)requestAnimationFrame(tk)};requestAnimationFrame(tk)}),{threshold:.5});
+$$('[data-count]').forEach(el=>cio.observe(el));
+
+// word fill on scroll (about)
+const fill=$('#fill');const words=[];
+const wrap=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim()){f.append(w);return}const s=document.createElement('span');s.className='wd'+(n.classList&&n.classList.contains('hl')?' hl':'');s.textContent=w;words.push(s);f.append(s)});c.replaceWith(f)}else wrap(c)})};
+wrap(fill);
+const nav=$('#nav'),par=$('#par');let tk=false;
+const onS=()=>{tk=false;nav.classList.toggle('sc',scrollY>30);
+ const r=fill.getBoundingClientRect(),vh=innerHeight,p=R?1:Math.max(0,Math.min(1,(vh*.85-r.top)/(r.height+vh*.35)));const n=Math.round(p*words.length);words.forEach((w,i)=>w.classList.toggle('on',i<n));
+ if(par&&!R){const b=par.getBoundingClientRect();if(b.bottom>0&&b.top<vh){const q=(b.top+b.height/2-vh/2)/vh;par.style.transform=`scale(1.12) translateY(${q*-4}%)`}}};
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});onS();
+
+// menu
+const bg=$('#burger'),mn=$('#menu');bg.addEventListener('click',()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});$$('a',mn).forEach(a=>a.addEventListener('click',()=>{mn.classList.remove('open');bg.setAttribute('aria-expanded','false')}));
+
+// reticle cursor over the hero (desktop)
+const ret=$('#ret'),hero=$('#hero');
+if(matchMedia('(pointer:fine)').matches&&!R){hero.addEventListener('pointermove',e=>{ret.style.transform=`translate(${e.clientX}px,${e.clientY}px)`;ret.classList.add('on')});hero.addEventListener('pointerleave',()=>ret.classList.remove('on'))}
+
+// motion filter
+const tiles=$$('.tile'),rows=$$('#rows .row');
+tiles.forEach(t=>t.addEventListener('click',()=>{const f=t.dataset.f;tiles.forEach(x=>x.setAttribute('aria-pressed',x===t));let k=0;rows.forEach(r=>{const s=f==='all'||r.dataset.cat===f;r.classList.toggle('hide',!s);if(s){r.style.setProperty('--k',k++);if(!R)r.animate([{opacity:0,transform:'translateY(20px)'},{opacity:1,transform:'none'}],{duration:550,easing:'cubic-bezier(.22,1,.36,1)'})}})}));
+
+// gallery drag + buttons
+const gal=$('#gal');let down=false,sx=0,sl=0;
+gal.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=gal.scrollLeft;gal.classList.add('drag')});
+addEventListener('pointerup',()=>{down=false;gal.classList.remove('drag')});
+gal.addEventListener('pointermove',e=>{if(down)gal.scrollLeft=sl-(e.clientX-sx)});
+$('#gp').addEventListener('click',()=>gal.scrollBy({left:-gal.clientWidth*.7,behavior:'smooth'}));$('#gn').addEventListener('click',()=>gal.scrollBy({left:gal.clientWidth*.7,behavior:'smooth'}));
+
+// pause motion
+const mts=[$('#mtg'),...$$('[data-motion]')];mts.forEach(b=>b.addEventListener('click',()=>{const s=root.classList.toggle('still');mts.forEach(m=>{m.setAttribute('aria-pressed',s);m.textContent=s?'▶ Play motion':'❚❚ Pause motion'})}));
+
+// prefill + send brief
+const form=$('#brief');
+$$('[data-sys],[data-notes]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.sys)form.sys.value=a.dataset.sys;if(a.dataset.notes)form.notes.value=a.dataset.notes}));
+let via='wa';$$('[data-via]',form).forEach(b=>b.addEventListener('click',()=>via=b.dataset.via));
+form.addEventListener('submit',e=>{e.preventDefault();const n=form.name;if(!n.value.trim()){n.setCustomValidity('Please add your name');n.reportValidity();n.focus();return}n.setCustomValidity('');
+ const v=k=>form[k].value.trim(),body=`Range brief\nName: ${v('name')}\nOrganisation: ${v('org')}\nPhone: ${v('phone')}\nSystem: ${v('sys')}\nRange length: ${v('len')}\nStage: ${v('stage')}\nNotes: ${v('notes')}`;
+ open(via==='wa'?'https://wa.me/919826089060?text='+encodeURIComponent(body):'mailto:itarget0911@gmail.com?subject='+encodeURIComponent('Range brief — '+(v('org')||'new enquiry'))+'&body='+encodeURIComponent(body),'_blank','noopener')});
+})();
+</script>
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="iTarget Enterprises" data-offer="Like this? We can build it for real in days." data-note="Website redesign concept · photos, renders and specs from iTarget · Ayush, Beyond Branding" data-sector="defence-manufacturing"></script>
+</body>
+</html>
