@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kidswear Logo Identity — Proposal · Beyond Branding</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Proposal for a new D2C kidswear brand in India: three logo concepts, wordmark, symbol, colour, typography, label and packaging adaptations, guidelines, source files and full commercial rights.">
+<meta property="og:title" content="Kidswear Logo Identity × Beyond Branding — Proposal">
+<meta property="og:description" content="Three concepts, one complete logo identity, every source file. Built to work on a 2 cm neck label and a Myntra thumbnail.">
+<meta property="og:image" content="https://thebeyondbranding.com/assets/tara-and-tot-identity-1.webp">
+<meta name="theme-color" content="#FBF7F1">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Direction: Beyond Branding white theme, warmed for kidswear. Cream paper, one coral accent,
+   a few soft "toy-box" colours used only inside the concept illustrations. Grown-up type, playful shapes. */
+:root{
+  --bg:#FBF7F1;--card:#FFFFFF;--soft:#F3ECE1;--ink:#1D1B19;--ink2:#4A4640;--mute:#8B857B;--line:rgba(29,27,25,.1);
+  --coral:#F2603E;--coral2:#FFE4DB;--sun:#FFC845;--sky:#8EC5E8;--mint:#9ED9B8;--lilac:#C9B6F2;--red:#D91C2B;
+  --wrap:1180px;--pad:max(5vw,20px);--r:22px;
+  --disp:"Bricolage Grotesque","Inter Tight",system-ui,sans-serif;
+  --body:"Inter Tight",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+::selection{background:var(--coral);color:#fff}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.mono{font:500 11.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0}
+h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.03em;line-height:.98;margin:0}
+h2{font-size:clamp(34px,5.6vw,72px)}
+h3{font-size:clamp(21px,2vw,26px);letter-spacing:-.02em;line-height:1.1;font-weight:700}
+p{margin:0}
+.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.6;color:var(--ink2);max-width:62ch}
+.co{color:var(--coral)}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.s{background:rgba(251,247,241,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:20px}
+.brandx{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 13px/1 var(--body);letter-spacing:.08em;text-transform:uppercase}
+.brandx b{width:28px;height:28px;border-radius:8px;background:var(--red);color:#fff;display:grid;place-items:center;font:800 12px/1 var(--body);letter-spacing:-.04em}
+.brandx i{font-style:normal;color:var(--mute)}
+.nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:13.5px;color:var(--ink2)}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px/1 var(--body);text-decoration:none;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-co{background:var(--coral);color:#fff;box-shadow:0 12px 30px -12px rgba(242,96,62,.7)}
+.btn-gh{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-gh:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.nav .btn{min-height:40px;padding:0 18px;font-size:14px;white-space:nowrap}
+@media(max-width:560px){.brandx i{display:none}.brandx span{white-space:nowrap}}
+@media(max-width:900px){.nav ul{display:none}}
+
+/* hero */
+.hero{padding:clamp(120px,16vh,170px) 0 clamp(60px,9vw,110px);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(30px,5vw,70px);align-items:center}
+.hero h1{font-size:clamp(46px,7.6vw,104px);margin:20px 0 26px}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:13.5px;color:var(--ink2)}
+.chip b{color:var(--ink);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.toybox{position:relative;aspect-ratio:1/1;max-width:440px;width:100%;justify-self:center}
+.toybox span{position:absolute;display:block;animation:bob 6s ease-in-out infinite}
+.toybox .t1{width:46%;height:46%;left:4%;top:8%;background:var(--sun);border-radius:50%}
+.toybox .t2{width:40%;height:52%;right:6%;top:2%;background:var(--sky);border-radius:999px 999px 18px 18px;animation-delay:-1.5s}
+.toybox .t3{width:44%;height:40%;left:10%;bottom:6%;background:var(--mint);border-radius:22px;transform:rotate(-8deg);animation-delay:-3s}
+.toybox .t4{width:0;height:0;right:10%;bottom:10%;border-left:80px solid transparent;border-right:80px solid transparent;border-bottom:136px solid var(--coral);animation-delay:-4.5s}
+.toybox .t5{width:18%;height:18%;left:44%;top:42%;background:var(--lilac);border-radius:50%;animation-delay:-2s}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media (prefers-reduced-motion:reduce){.toybox span{animation:none}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.toybox{max-width:300px;order:-1;justify-self:start}.toybox .t4{border-left-width:54px;border-right-width:54px;border-bottom-width:92px}}
+
+/* sections */
+.sec{padding:clamp(70px,10vw,130px) 0;border-top:1px solid var(--line)}
+.sec-hd{display:grid;grid-template-columns:200px 1fr;gap:30px;margin-bottom:clamp(36px,5vw,60px)}
+.sec-hd .lead{margin-top:20px}
+@media(max-width:760px){.sec-hd{grid-template-columns:1fr;gap:14px}}
+
+/* brief */
+.brief{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.bi{background:var(--card);border-radius:var(--r);padding:22px 22px 24px;box-shadow:inset 0 0 0 1px var(--line);display:flex;gap:14px}
+.bi .n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--coral2);color:var(--coral);display:grid;place-items:center;font:700 13px/1 var(--mono)}
+.bi h4{margin:4px 0 4px;font:600 16px/1.3 var(--body)}
+.bi p{font-size:14.5px;color:var(--ink2);line-height:1.5}
+@media(max-width:960px){.brief{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.brief{grid-template-columns:1fr}}
+.note{margin-top:22px;padding:18px 22px;border-radius:16px;background:var(--coral2);color:#7A2A17;font-size:15px}
+.note b{color:#5C1D0D}
+
+/* insights */
+.ins{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.in{background:var(--card);border-radius:var(--r);padding:28px;box-shadow:inset 0 0 0 1px var(--line)}
+.in .k{font:800 44px/1 var(--disp);letter-spacing:-.04em;color:var(--coral);margin-bottom:14px}
+.in h3{margin-bottom:8px}
+.in p{color:var(--ink2);font-size:15.5px}
+@media(max-width:760px){.ins{grid-template-columns:1fr}}
+
+/* directions */
+.dirs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.dir{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column}
+.dir .art{aspect-ratio:4/3;display:grid;place-items:center;position:relative}
+.dir .art svg{width:64%;height:auto}
+.dir .bd{padding:24px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.dir .tag{font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.dir p{font-size:15px;color:var(--ink2)}
+.sw{display:flex;gap:6px;margin-top:auto;padding-top:12px}
+.sw i{width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.fit{font-size:13.5px!important;color:var(--ink)!important;border-top:1px dashed var(--line);padding-top:12px;margin-top:4px}
+.fit b{font-weight:600}
+@media(max-width:960px){.dirs{grid-template-columns:1fr}.dir{flex-direction:row}.dir .art{aspect-ratio:auto;width:40%;flex:none}}
+@media(max-width:560px){.dir{flex-direction:column}.dir .art{width:auto;aspect-ratio:16/10}}
+
+/* applications */
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ap{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:inset 0 0 0 1px var(--line)}
+.ap .mk{height:120px;border-radius:14px;background:var(--soft);display:grid;place-items:center;margin-bottom:14px;position:relative;overflow:hidden}
+.ap h4{margin:0 0 4px;font:600 15.5px/1.3 var(--body)}
+.ap p{font-size:13.5px;color:var(--ink2);line-height:1.5}
+.lbl-neck{width:88px;height:40px;background:#fff;border-radius:4px;display:grid;place-items:center;box-shadow:0 4px 10px rgba(0,0,0,.08);font:700 9px/1 var(--body);letter-spacing:.1em;color:var(--mute)}
+.lbl-tag{width:62px;height:96px;background:var(--coral);border-radius:8px 8px 10px 10px;position:relative;box-shadow:0 6px 14px rgba(0,0,0,.12);transform:rotate(-6deg)}
+.lbl-tag:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--soft);left:50%;top:10px;translate:-50% 0}
+.lbl-tag:after{content:"";position:absolute;left:14px;right:14px;top:44px;height:14px;border-radius:7px;background:rgba(255,255,255,.85)}
+.lbl-box{width:110px;height:72px;background:var(--sun);border-radius:8px;position:relative;box-shadow:0 6px 14px rgba(0,0,0,.1)}
+.lbl-box:after{content:"";position:absolute;left:0;right:0;top:20px;height:3px;background:rgba(0,0,0,.08)}
+.lbl-ig{width:66px;height:66px;border-radius:50%;background:var(--sky);box-shadow:0 0 0 4px #fff,0 0 0 6px var(--coral)}
+.lbl-mkt{width:120px;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.lbl-mkt i{height:42px;border-radius:6px;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.lbl-mkt i:first-child{background:var(--mint)}
+.lbl-fav{display:flex;align-items:flex-end;gap:10px}
+.lbl-fav i{border-radius:6px;background:var(--ink)}
+.lbl-bw{display:flex;gap:8px}.lbl-bw i{width:44px;height:44px;border-radius:50%}
+.lbl-emb{width:70px;height:70px;border-radius:50%;background:repeating-linear-gradient(45deg,#fff 0 3px,var(--lilac) 3px 5px);box-shadow:0 0 0 3px #fff}
+@media(max-width:960px){.apps{grid-template-columns:1fr 1fr}}
+
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
+.st{background:var(--card);border-radius:var(--r);padding:22px;box-shadow:inset 0 0 0 1px var(--line);position:relative}
+.st .d{font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin-bottom:12px}
+.st h4{margin:0 0 6px;font:700 17px/1.25 var(--disp);letter-spacing:-.01em}
+.st p{font-size:14px;color:var(--ink2);line-height:1.5}
+.st.you{background:var(--coral2);box-shadow:none}
+@media(max-width:1000px){.tl{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.tl{grid-template-columns:1fr}}
+
+/* files */
+.files{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}
+.fbox{background:var(--card);border-radius:var(--r);padding:28px;box-shadow:inset 0 0 0 1px var(--line)}
+.fbox h3{margin-bottom:14px}
+.fmt{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.fmt span{font:500 12px/1 var(--mono);padding:8px 11px;border-radius:8px;background:var(--soft)}
+ul.ck{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+ul.ck li{position:relative;padding-left:28px;font-size:15px;color:var(--ink2);line-height:1.5}
+ul.ck li:before{content:"";position:absolute;left:0;top:4px;width:17px;height:17px;border-radius:50%;background:var(--coral) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2 7 10.6l4.6-5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}
+ul.ck li b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.files{grid-template-columns:1fr}}
+
+/* pricing */
+.tiers{display:grid;grid-template-columns:1fr 1.08fr 1fr;gap:16px;align-items:stretch}
+.tier{background:var(--card);border-radius:var(--r);padding:30px 26px;box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;gap:16px;position:relative}
+.tier.rec{background:var(--ink);color:#fff;box-shadow:0 30px 60px -30px rgba(29,27,25,.55)}
+.tier.rec .tg,.tier.rec .sub{color:rgba(255,255,255,.65)}
+.tier.rec ul.ck li{color:rgba(255,255,255,.82)}
+.tier.rec ul.ck li b{color:#fff}
+.badge{position:absolute;top:-13px;left:26px;background:var(--coral);color:#fff;font:600 12px/1 var(--body);padding:8px 12px;border-radius:999px}
+.tg{font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.price{font:800 clamp(38px,4vw,50px)/1 var(--disp);letter-spacing:-.04em}
+.price small{font:500 14px/1 var(--body);letter-spacing:0;opacity:.6;margin-left:4px}
+.sub{font-size:14.5px;color:var(--ink2)}
+.tier .btn{margin-top:auto;width:100%}
+.tier.rec .btn-gh{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+@media(max-width:960px){.tiers{grid-template-columns:1fr}.tier.rec{order:-1}}
+.terms{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.terms div{background:var(--soft);border-radius:16px;padding:18px}
+.terms b{display:block;font:700 15px/1.3 var(--body);margin-bottom:4px}
+.terms span{font-size:13.5px;color:var(--ink2);line-height:1.45;display:block}
+@media(max-width:860px){.terms{grid-template-columns:1fr 1fr}}
+
+/* work */
+.feat{display:grid;grid-template-columns:1.3fr 1fr;gap:0;background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);text-decoration:none;margin-bottom:18px}
+.feat img{width:100%;height:100%;object-fit:cover}
+.feat .bd{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:12px;justify-content:center}
+.feat .bd p{color:var(--ink2);font-size:15.5px}
+.feat .why{font-size:14px!important;color:var(--coral)!important;font-weight:600}
+@media(max-width:820px){.feat{grid-template-columns:1fr}}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wk{text-decoration:none;background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);transition:transform .25s}
+.wk:hover{transform:translateY(-4px)}
+.wk figure{margin:0}
+.wk img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.wk figcaption{padding:18px 20px 22px}
+.wk .t{font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.wk h3{font-size:20px;margin:8px 0 6px}
+.wk p{font-size:14px;color:var(--ink2);line-height:1.5}
+.wk .why{color:var(--coral);font-weight:600;margin-top:6px}
+@media(max-width:900px){.work{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.work{grid-template-columns:1fr}}
+.clients{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-top:40px}
+.clients div{height:70px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center;padding:14px}
+.clients img{max-height:22px;width:auto;filter:brightness(0);opacity:.7}
+.clients .tl2 img{max-height:32px}
+@media(max-width:900px){.clients{grid-template-columns:repeat(4,1fr)}}
+
+/* need */
+.need{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.nd{display:flex;gap:16px;background:var(--card);border-radius:18px;padding:20px 22px;box-shadow:inset 0 0 0 1px var(--line)}
+.nd .n{flex:none;font:800 22px/1 var(--disp);color:var(--coral);width:30px}
+.nd b{display:block;font-weight:600;margin-bottom:2px}
+.nd span{font-size:14.5px;color:var(--ink2);line-height:1.5;display:block}
+@media(max-width:760px){.need{grid-template-columns:1fr}}
+
+/* close */
+.close{padding:clamp(80px,12vw,150px) 0 clamp(120px,14vw,170px);text-align:center;border-top:1px solid var(--line)}
+.close h2{font-size:clamp(40px,7vw,92px);max-width:14ch;margin:20px auto 22px}
+.close .lead{margin:0 auto}
+.close .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+.contact{margin-top:28px;font-size:14.5px;color:var(--ink2)}
+.contact a{text-decoration:none}
+.contact a:hover{color:var(--coral)}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.js .rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+</style>
+<script>document.documentElement.className+=' js'</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brandx" href="https://thebeyondbranding.com" target="_blank" rel="noopener"><b>BB</b><span>Beyond Branding <i>× Kidswear</i></span></a>
+    <ul>
+      <li><a href="#brief">Brief</a></li>
+      <li><a href="#directions">Concepts</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#investment">Investment</a></li>
+      <li><a href="#work">Work</a></li>
+    </ul>
+    <a class="btn btn-co" href="#investment">See pricing</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="mono rv">Proposal · Logo identity · Kidswear D2C, India</p>
+      <h1 class="rv">A logo parents trust and kids <em>point at.</em></h1>
+      <p class="lead rv">A complete logo identity for your new kidswear brand (ages 2–10): three creative concepts first, then one finished system that works on a 2&nbsp;cm neck label, a courier box and a Myntra thumbnail, with every source file and full commercial rights.</p>
+      <div class="meta rv">
+        <span class="chip">Prepared for <b>Mohammad Sohail</b></span>
+        <span class="chip">Date <b>18 Dec 2026</b></span>
+        <span class="chip">Timeline <b>15 working days</b></span>
+      </div>
+      <div class="hero-cta rv">
+        <a class="btn btn-co" href="#investment">View investment</a>
+        <a class="btn btn-gh" href="#directions">The three directions</a>
+      </div>
+    </div>
+    <div class="toybox" aria-hidden="true"><span class="t1"></span><span class="t2"></span><span class="t3"></span><span class="t4"></span><span class="t5"></span></div>
+  </div>
+</section>
+
+<!-- BRIEF -->
+<section class="sec" id="brief">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">01 · Your brief</p>
+      <div>
+        <h2 class="rv">Nine things you asked for.<br><span class="co">All nine, covered.</span></h2>
+        <p class="lead rv">Simple, attractive, timeless and easy to recognise; modern, premium, memorable and distinctive. Here's each requirement and how we'll deliver it. All nine are included in the Complete Identity package.</p>
+      </div>
+    </div>
+    <div class="brief">
+      <div class="bi rv"><span class="n">01</span><div><h4>Primary logo (wordmark)</h4><p>Custom-drawn lettering for your brand name, not a typed font, so it's ownable and trademark-friendly.</p></div></div>
+      <div class="bi rv"><span class="n">02</span><div><h4>Secondary logo</h4><p>A stacked or compact lockup for square spaces: tags, stickers, profile pictures.</p></div></div>
+      <div class="bi rv"><span class="n">03</span><div><h4>Brand symbol / icon</h4><p>A standalone mark that's recognisable without the name, sized to work at 16&nbsp;px and on a woven label.</p></div></div>
+      <div class="bi rv"><span class="n">04</span><div><h4>Typography</h4><p>A headline and body pairing, licensed for commercial use, for website, packaging and ads.</p></div></div>
+      <div class="bi rv"><span class="n">05</span><div><h4>Colour palette</h4><p>Primary and secondary colours with HEX, RGB, CMYK and Pantone values, checked for fabric and print.</p></div></div>
+      <div class="bi rv"><span class="n">06</span><div><h4>Black &amp; white version</h4><p>One-colour, reversed and outline versions for embroidery, screen print and heat-transfer labels.</p></div></div>
+      <div class="bi rv"><span class="n">07</span><div><h4>Website &amp; social variations</h4><p>Header logo, favicon, Instagram profile, highlight covers and marketplace brand-store logo sizes.</p></div></div>
+      <div class="bi rv"><span class="n">08</span><div><h4>Tags, neck labels &amp; packaging</h4><p>Logo adaptations for hang tags, printed and woven neck labels, poly mailers and boxes.</p></div></div>
+      <div class="bi rv"><span class="n">09</span><div><h4>Logo guidelines</h4><p>A clear PDF rulebook: clear space, minimum sizes, colour use and the do's and don'ts.</p></div></div>
+    </div>
+    <p class="note rv"><b>Plus what you asked for at the end:</b> 2–3 creative concepts with explanations before we finalise, every editable source file, and full commercial usage rights transferred to you.</p>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section class="sec" id="thinking">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">02 · How we think about it</p>
+      <div>
+        <h2 class="rv">Kidswear logos have<br><span class="co">two buyers and tiny spaces.</span></h2>
+        <p class="lead rv">Four things we design around from day one, so the logo doesn't need fixing six months after launch.</p>
+      </div>
+    </div>
+    <div class="ins">
+      <div class="in rv"><div class="k">2</div><h3>Parents pay. Kids choose.</h3><p>Parents need to see quality and safety; children need something they can recognise and point to. The best kidswear brands look grown-up in the wordmark and playful in the symbol. That's the balance we aim for.</p></div>
+      <div class="in rv"><div class="k">2 cm</div><h3>It has to survive a neck label.</h3><p>Kids' labels are often printed straight onto fabric (tagless) for comfort, or woven at small sizes where fine detail disappears. We test every concept at actual label size, in one colour, before we show it to you.</p></div>
+      <div class="in rv"><div class="k">40 px</div><h3>Marketplaces shrink you.</h3><p>On Myntra, Amazon and Flipkart your logo sits small beside big brands. A simple, bold symbol and a compact lockup keep you recognisable in listings, brand stores and ad thumbnails.</p></div>
+      <div class="in rv"><div class="k">TM</div><h3>Distinctive means registrable.</h3><p>Amazon Brand Registry and most marketplace brand programmes need a trademark. We run a visual conflict check on the shortlisted concept and design it to be easy to file (Class 25, clothing).</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DIRECTIONS -->
+<section class="sec" id="directions">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">03 · Creative directions</p>
+      <div>
+        <h2 class="rv">Three concepts,<br><span class="co">three different feelings.</span></h2>
+        <p class="lead rv">You'll receive one fully worked logo concept in each direction, shown on real products, with the thinking behind it. You pick one (or combine strengths), and we refine it into the final system. The sketches below show the feeling, not the final logos.</p>
+      </div>
+    </div>
+    <div class="dirs">
+      <article class="dir rv">
+        <div class="art" style="background:#FFF4D6" aria-hidden="true">
+          <svg viewBox="0 0 200 150"><circle cx="58" cy="88" r="38" fill="#FFC845"/><rect x="96" y="50" width="56" height="76" rx="28" fill="#8EC5E8"/><path d="M118 30 146 76H90Z" fill="#F2603E"/><rect x="40" y="36" width="34" height="34" rx="8" fill="#9ED9B8" transform="rotate(-10 57 53)"/></svg>
+        </div>
+        <div class="bd">
+          <span class="tag">Concept A</span>
+          <h3>Building Blocks</h3>
+          <p>A symbol built from simple geometric shapes, like stacking toys, paired with a rounded, confident wordmark. Bright but controlled colour.</p>
+          <p class="fit"><b>Feels:</b> energetic, modern, everyday. <b>Best if</b> you sell playwear and basics in high volume.</p>
+          <div class="sw"><i style="background:#FFC845"></i><i style="background:#8EC5E8"></i><i style="background:#F2603E"></i><i style="background:#9ED9B8"></i><i style="background:#1D1B19"></i></div>
+        </div>
+      </article>
+      <article class="dir rv">
+        <div class="art" style="background:#FFE9E2" aria-hidden="true">
+          <svg viewBox="0 0 200 150"><path d="M36 92c14-30 40-30 52 0 12-30 40-30 52 0" fill="none" stroke="#F2603E" stroke-width="9" stroke-linecap="round"/><circle cx="74" cy="56" r="7" fill="#1D1B19"/><circle cx="126" cy="56" r="7" fill="#1D1B19"/><path d="M84 112c10 10 22 10 32 0" fill="none" stroke="#1D1B19" stroke-width="6" stroke-linecap="round"/><path d="M160 30l5 11 12 2-9 8 2 12-10-6-11 6 2-12-9-8 12-2z" fill="#FFC845"/></svg>
+        </div>
+        <div class="bd">
+          <span class="tag">Concept B</span>
+          <h3>Little Character</h3>
+          <p>A friendly, hand-drawn character or doodle mark (an animal, a face or an object tied to your name) with soft custom lettering. Warm and memorable.</p>
+          <p class="fit"><b>Feels:</b> warm, lovable, story-led. <b>Best if</b> you want kids to recognise and ask for the brand.</p>
+          <div class="sw"><i style="background:#F2603E"></i><i style="background:#FFC845"></i><i style="background:#F8D4C8"></i><i style="background:#C9B6F2"></i><i style="background:#1D1B19"></i></div>
+        </div>
+      </article>
+      <article class="dir rv">
+        <div class="art" style="background:#EEF0EA" aria-hidden="true">
+          <svg viewBox="0 0 200 150"><circle cx="100" cy="75" r="46" fill="none" stroke="#5E6B5B" stroke-width="3"/><circle cx="100" cy="75" r="36" fill="#D9C7B0"/><path d="M84 92V60l16 20 16-20v32" fill="none" stroke="#2F3A2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="146" cy="36" r="6" fill="#E6A99A"/></svg>
+        </div>
+        <div class="bd">
+          <span class="tag">Concept C</span>
+          <h3>Modern Boutique</h3>
+          <p>A refined wordmark with gentle details and a monogram symbol. Muted pastels and earthy tones that read as premium next to big labels.</p>
+          <p class="fit"><b>Feels:</b> premium, calm, giftable. <b>Best if</b> you're priced above mass-market or sell occasion and festive wear.</p>
+          <div class="sw"><i style="background:#5E6B5B"></i><i style="background:#D9C7B0"></i><i style="background:#E6A99A"></i><i style="background:#F4EFE6"></i><i style="background:#2F3A2E"></i></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATIONS -->
+<section class="sec" id="applications">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">04 · Where it has to work</p>
+      <div>
+        <h2 class="rv">Designed for the label,<br><span class="co">not just the screen.</span></h2>
+        <p class="lead rv">Every concept is shown on these before you choose, so you're judging the logo the way customers will actually meet it.</p>
+      </div>
+    </div>
+    <div class="apps">
+      <div class="ap rv"><div class="mk"><div class="lbl-neck">NECK LABEL</div></div><h4>Neck labels</h4><p>Printed tagless and woven versions, at real size.</p></div>
+      <div class="ap rv"><div class="mk"><div class="lbl-tag"></div></div><h4>Hang tags</h4><p>Front logo placement, back with size and care.</p></div>
+      <div class="ap rv"><div class="mk"><div class="lbl-box"></div></div><h4>Packaging</h4><p>Poly mailer, gift box and sticker placements.</p></div>
+      <div class="ap rv"><div class="mk"><div class="lbl-emb"></div></div><h4>Embroidery</h4><p>Symbol simplified for thread on chest and sleeve.</p></div>
+      <div class="ap rv"><div class="mk"><div class="lbl-ig"></div></div><h4>Instagram</h4><p>Profile picture and highlight covers.</p></div>
+      <div class="ap rv"><div class="mk"><div class="lbl-mkt"><i></i><i></i><i></i><i></i></div></div><h4>Marketplaces</h4><p>Myntra, Amazon and Flipkart brand-store logos.</p></div>
+      <div class="ap rv"><div class="mk"><div class="lbl-fav"><i style="width:16px;height:16px"></i><i style="width:32px;height:32px"></i><i style="width:48px;height:48px"></i></div></div><h4>Website</h4><p>Header logo, favicon and app icon sizes.</p></div>
+      <div class="ap rv"><div class="mk"><div class="lbl-bw"><i style="background:#1D1B19"></i><i style="background:#fff;box-shadow:inset 0 0 0 2px #1D1B19"></i></div></div><h4>One colour</h4><p>Black, white and reversed for print and fabric.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">05 · Process &amp; timeline</p>
+      <div>
+        <h2 class="rv">Concepts in a week.<br><span class="co">Finished in three.</span></h2>
+        <p class="lead rv">15 working days from the advance and a filled brand questionnaire. Your review time is on top of that; most clients reply within a day.</p>
+      </div>
+    </div>
+    <div class="tl">
+      <div class="st rv"><div class="d">Day 1–2</div><h4>Discovery</h4><p>A 30-minute call, a short questionnaire, and a look at your competitors on Myntra and Instagram.</p></div>
+      <div class="st rv"><div class="d">Day 3–7</div><h4>Three concepts</h4><p>Each concept presented with rationale, colour, type and real product mockups.</p></div>
+      <div class="st you rv"><div class="d">Your call</div><h4>You choose</h4><p>Pick one direction, or tell us what you like from each. Feedback on a call or WhatsApp.</p></div>
+      <div class="st rv"><div class="d">Day 8–11</div><h4>Refine</h4><p>Up to three revision rounds on the chosen concept, plus the trademark conflict check.</p></div>
+      <div class="st rv"><div class="d">Day 12–15</div><h4>System &amp; handover</h4><p>All variations, label and packaging adaptations, guidelines and source files delivered.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FILES -->
+<section class="sec" id="files">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">06 · What you'll own</p>
+      <div>
+        <h2 class="rv">Every file.<br><span class="co">Every right.</span></h2>
+        <p class="lead rv">You'll never need to come back to us for a logo file. Your printer, label maker, website developer and marketplace manager get exactly what they need.</p>
+      </div>
+    </div>
+    <div class="files">
+      <div class="fbox rv">
+        <h3>Source &amp; export files</h3>
+        <div class="fmt"><span>.AI</span><span>.EPS</span><span>.SVG</span><span>.PDF</span><span>.PNG</span><span>.JPG</span><span>Figma</span></div>
+        <ul class="ck">
+          <li><b>Editable master files</b> in Adobe Illustrator and Figma, with outlined and live-text versions</li>
+          <li><b>Print-ready vectors</b> in CMYK and Pantone for labels, tags and packaging</li>
+          <li><b>Screen-ready PNG and SVG</b> in every colourway, with transparent backgrounds</li>
+          <li><b>Named, organised folders</b>: Primary, Secondary, Symbol, Mono, Social, Labels</li>
+          <li><b>Guidelines PDF</b>, also shared as a link your team can open on a phone</li>
+        </ul>
+      </div>
+      <div class="fbox rv">
+        <h3>Rights &amp; ownership</h3>
+        <ul class="ck">
+          <li><b>Full commercial usage rights</b> to the final logo and system, for any product, channel or country</li>
+          <li><b>Copyright transferred to your company</b> in writing once the final payment is made</li>
+          <li><b>Commercially licensed fonts</b> only, or clear guidance if a paid font licence is needed</li>
+          <li><b>No stock icons or AI-generated marks</b> in the final logo, so it's original and registrable</li>
+          <li><b>Trademark conflict check</b> on the chosen concept (the filing itself is done by your trademark attorney)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVESTMENT -->
+<section class="sec" id="investment">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">07 · Investment</p>
+      <div>
+        <h2 class="rv">One fixed price.<br><span class="co">No surprises.</span></h2>
+        <p class="lead rv">Complete Identity covers your full brief. Choose Launch Kit if you'd also like the actual tag, label and packaging artwork designed and print-ready, not just the logo placements.</p>
+      </div>
+    </div>
+    <div class="tiers">
+      <div class="tier rv">
+        <span class="tg">Essential</span>
+        <div class="price">₹40,000</div>
+        <p class="sub">The core logo, if you need to launch lean.</p>
+        <ul class="ck">
+          <li><b>2 concepts</b>, 2 revision rounds</li>
+          <li>Primary wordmark and symbol</li>
+          <li>Colour palette and typography</li>
+          <li>Black &amp; white versions</li>
+          <li>Instagram and website logo sizes</li>
+          <li>One-page usage sheet</li>
+          <li>All source files and full rights</li>
+        </ul>
+        <a class="btn btn-gh" data-tier="Essential (₹40,000)" href="#">Choose Essential</a>
+      </div>
+      <div class="tier rec rv">
+        <span class="badge">Covers your full brief</span>
+        <span class="tg">Complete Identity</span>
+        <div class="price">₹75,000</div>
+        <p class="sub">All nine requirements, done properly.</p>
+        <ul class="ck">
+          <li><b>3 concepts</b> with rationale and mockups</li>
+          <li><b>3 revision rounds</b> on the chosen concept</li>
+          <li>Primary, secondary and symbol</li>
+          <li>Typography and full colour palette</li>
+          <li>Black &amp; white, reversed and embroidery versions</li>
+          <li>Website, Instagram and marketplace variations</li>
+          <li>Logo adaptations for tags, neck labels and packaging</li>
+          <li>Complete logo guidelines PDF</li>
+          <li>Trademark conflict check</li>
+          <li>All source files and full rights</li>
+        </ul>
+        <a class="btn btn-co" data-tier="Complete Identity (₹75,000)" href="#">Choose Complete</a>
+      </div>
+      <div class="tier rv">
+        <span class="tg">Launch Kit</span>
+        <div class="price">₹1,40,000</div>
+        <p class="sub">Everything in Complete, plus your launch artwork.</p>
+        <ul class="ck">
+          <li><b>Everything in Complete Identity</b></li>
+          <li>Hang tag design, front and back, print-ready</li>
+          <li>Neck label and wash-care label artwork</li>
+          <li>Poly mailer and gift box design</li>
+          <li>Thank-you card and stickers</li>
+          <li>Pattern and graphic set for prints and packaging</li>
+          <li>12 Instagram post and story templates</li>
+          <li>Myntra, Amazon and Flipkart brand-store banner kit</li>
+        </ul>
+        <a class="btn btn-gh" data-tier="Launch Kit (₹1,40,000)" href="#">Choose Launch Kit</a>
+      </div>
+    </div>
+    <div class="terms">
+      <div class="rv"><b>50% to start</b><span>Balance before final source files are handed over.</span></div>
+      <div class="rv"><b>GST extra</b><span>Prices are exclusive of GST, as applicable.</span></div>
+      <div class="rv"><b>Extra rounds</b><span>₹5,000 per additional revision round, if ever needed.</span></div>
+      <div class="rv"><b>Valid 14 days</b><span>Prices held until 1 January 2027.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">08 · Relevant work</p>
+      <div>
+        <h2 class="rv">We've done<br><span class="co">kidswear before.</span></h2>
+        <p class="lead rv">Selected from our identity, apparel and marketplace work, with why each one matters for your brand.</p>
+      </div>
+    </div>
+    <a class="feat rv" href="/work/tara-and-tot.html" target="_blank" rel="noopener">
+      <img src="/assets/tara-and-tot-identity-1.webp" alt="Tara and tot kidswear brand identity" loading="lazy">
+      <div class="bd">
+        <span class="mono">Kidswear · Hyderabad · Identity &amp; guidelines</span>
+        <h3 style="font-size:clamp(26px,3vw,38px)">Tara &amp; tot</h3>
+        <p>A complete identity for a festive kidswear label: icon, wordmark, lockups, submark and badge, patterns, guidelines, three shopping bags and four hang tags with fronts and backs.</p>
+        <p class="why">The same kind of system you've asked for, in the same category.</p>
+      </div>
+    </a>
+    <div class="work">
+      <a class="wk rv" href="/work/tara-and-tot.html" target="_blank" rel="noopener"><figure><img src="/assets/tara-and-tot-identity-2.webp" alt="Tara and tot identity applications" loading="lazy"><figcaption><span class="t">Kidswear · Tags &amp; bags</span><h3>Tara &amp; tot, applied</h3><p>Hang tags, bags and patterns from the same system.</p><p class="why">Your requirement 08</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/manek.html" target="_blank" rel="noopener"><figure><img src="/assets/manek-brochure-bag.webp" alt="Manek premium shirting packaging and brochure" loading="lazy"><figcaption><span class="t">Apparel · Packaging</span><h3>Manek</h3><p>Packaging and collateral for premium shirting.</p><p class="why">Premium apparel presentation</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/valdaria.html" target="_blank" rel="noopener"><figure><img src="/assets/valdaria-exhibition-booth.webp" alt="Valdaria clothing brand identity at exhibition" loading="lazy"><figcaption><span class="t">New apparel brand</span><h3>Valdaria</h3><p>A new clothing brand that read as established from day one.</p><p class="why">New brand, premium feel</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/gowardhan-ghee.html" target="_blank" rel="noopener"><figure><img src="/assets/gowardhan-ghee-amazon.webp" alt="Gowardhan Ghee Amazon listing images" loading="lazy"><figcaption><span class="t">Amazon listing design</span><h3>Gowardhan Ghee</h3><p>Marketplace images that answer buyer questions in order.</p><p class="why">Your marketplace channels</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/indian-kawfee-co.html" target="_blank" rel="noopener"><figure><img src="/assets/indian-kawfee-jar.webp" alt="Indian Kawfee Co. packaging" loading="lazy"><figcaption><span class="t">Identity · Packaging</span><h3>Indian Kawfee Co.</h3><p>A D2C identity carried onto packaging people pick up.</p><p class="why">D2C brand from scratch</p></figcaption></figure></a>
+      <a class="wk rv" href="/work/overcmr.html" target="_blank" rel="noopener"><figure><img src="/assets/overcmr-magnetar-concepts.webp" alt="Overcmr product graphic concepts" loading="lazy"><figcaption><span class="t">Concepts · Amazon brand</span><h3>Overcmr</h3><p>Three distinct flagship concepts presented side by side.</p><p class="why">How we present concepts</p></figcaption></figure></a>
+    </div>
+    <div class="clients rv">
+      <div><img src="/assets/client-marriott.svg" alt="Marriott"></div>
+      <div><img src="/assets/client-radisson.svg" alt="Radisson"></div>
+      <div class="tl2"><img src="/assets/client-dubai-media-office.svg" alt="Government of Dubai Media Office"></div>
+      <div><img src="/assets/client-wazirx.svg" alt="WazirX"></div>
+      <div><img src="/assets/client-aiolec.svg" alt="Aiolec"></div>
+      <div><img src="/assets/client-esperti.svg" alt="ESPERTI"></div>
+      <div><img src="/assets/client-soul-av.svg" alt="Soul AV"></div>
+      <div><img src="/assets/client-wemasy.svg" alt="Wemasy"></div>
+    </div>
+    <p style="text-align:center;margin-top:30px" class="rv"><a class="btn btn-gh" href="/portfolio.html" target="_blank" rel="noopener">Full portfolio</a></p>
+  </div>
+</section>
+
+<!-- NEED -->
+<section class="sec" id="need">
+  <div class="wrap">
+    <div class="sec-hd">
+      <p class="mono rv">09 · To get started</p>
+      <div>
+        <h2 class="rv">What we'll need<br><span class="co">from you.</span></h2>
+        <p class="lead rv">Short answers are fine. We'll send a simple questionnaire once you confirm.</p>
+      </div>
+    </div>
+    <div class="need">
+      <div class="nd rv"><span class="n">1</span><div><b>Brand name</b><span>The final name and any tagline. If the name isn't locked yet, we can help with that too.</span></div></div>
+      <div class="nd rv"><span class="n">2</span><div><b>Product range</b><span>Everyday, playwear, festive, nightwear? Boys, girls or both?</span></div></div>
+      <div class="nd rv"><span class="n">3</span><div><b>Price positioning</b><span>Your typical price per piece, and the brands you'd sit next to.</span></div></div>
+      <div class="nd rv"><span class="n">4</span><div><b>Brands you like (and don't)</b><span>Two or three of each, from any category, with a line on why.</span></div></div>
+      <div class="nd rv"><span class="n">5</span><div><b>Launch channels and date</b><span>Your own website, Myntra, Amazon, Flipkart, Instagram, and when you go live.</span></div></div>
+      <div class="nd rv"><span class="n">6</span><div><b>Label and packaging plans</b><span>Woven or printed labels? Any supplier already chosen? Their specs help us design to fit.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="close" id="start">
+  <div class="wrap">
+    <p class="mono rv">Next step</p>
+    <h2 class="rv">Let's give your brand <span class="co">its first face.</span></h2>
+    <p class="lead rv">Confirm a package and we'll send the questionnaire and advance details the same day. Concepts land within a week.</p>
+    <div class="row rv">
+      <a class="btn btn-co" id="wa" href="https://wa.me/19108301588" target="_blank" rel="noopener">Approve on WhatsApp</a>
+      <a class="btn btn-gh" id="em" href="mailto:ayush@thebeyondbranding.com">Reply by email</a>
+    </div>
+    <p class="contact rv">Ayush Vyas, Founder &amp; Creative Director · <a href="mailto:ayush@thebeyondbranding.com">ayush@thebeyondbranding.com</a> · <a href="https://thebeyondbranding.com" target="_blank" rel="noopener">thebeyondbranding.com</a></p>
+  </div>
+</section>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  function s(){nav.classList.toggle('s',scrollY>20)}addEventListener('scroll',s,{passive:true});s();
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    els.forEach(function(el){io.observe(el)});
+  } else els.forEach(function(el){el.classList.add('on')});
+  var WA='19108301588',EM='ayush@thebeyondbranding.com';
+  function msg(t){return 'Hi Ayush, I have gone through the kidswear logo identity proposal'+(t?' and would like to go ahead with the '+t+' package':'')+'. Please share the next steps.'}
+  function set(t){
+    document.getElementById('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg(t));
+    document.getElementById('em').href='mailto:'+EM+'?subject='+encodeURIComponent('Kidswear logo identity: proposal approved')+'&body='+encodeURIComponent(msg(t));
+  }
+  set('Complete Identity (₹75,000)');
+  document.querySelectorAll('[data-tier]').forEach(function(b){
+    b.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg(b.dataset.tier));b.target='_blank';b.rel='noopener';
+    b.addEventListener('click',function(){set(b.dataset.tier)});
+  });
+})();
+</script>
+<script src="/pitch/bar.js" defer data-client="Kidswear brand" data-offer="Complete kidswear logo identity in 15 days" data-note="Proposal for Mohammad Sohail · Ayush, Beyond Branding" data-sector="kidswear" data-proposal="#investment"></script>
+</body>
+</html>
