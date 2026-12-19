@@ -129,3 +129,12 @@ summary{cursor:pointer;list-style:none;display:flex;justify-content:space-betwee
 .brand span{font-weight:800}.red-pack .bow{filter:drop-shadow(0 15px 15px #0002)}
 @media(max-width:760px){.hero-photo{top:245px;bottom:155px}.hero:after{background:linear-gradient(180deg,#93040c 0%,#a3040c 24%,#a8040b00 40%,#95030b00 64%,#98030b 82%,#92020a 100%),linear-gradient(90deg,#8f00053b,transparent 85%)}}
 @media(max-width:380px){.hero-photo{top:253px}}
+/* Optical spacing and tag positions aligned to the original shelf photograph. */
+h1,h2,h3{letter-spacing:-.045em;word-spacing:.045em}
+.hero h1{letter-spacing:-.055em;word-spacing:.06em}
+.claim h2{letter-spacing:-.055em;word-spacing:.06em}
+.brand{letter-spacing:-.045em}
+.price{letter-spacing:-.055em}
+.slot-overlay{grid-template-rows:45% 36%;padding:0 5.5% 0 7%;gap:0 1.5%}
+.bow{width:clamp(90px,10.5vw,144px);top:41px;right:0}
+@media(max-width:760px){.slot-overlay{grid-template-rows:46% 36%;padding:0 5.5% 0 7%;gap:0 1.5%}.bow{width:105px;right:4px}.hero h1{letter-spacing:-.055em;font-size:clamp(48px,11.8vw,82px)}}
