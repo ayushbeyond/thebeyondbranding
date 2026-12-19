@@ -9,6 +9,7 @@
   let selectedPackage = '';
   const wa = 'https://wa.me/19108301588?text=';
   const claim = document.getElementById('claim-link');
+  const arrow = '<svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg>';
   const status = document.getElementById('selection-status');
   const feedback = document.getElementById('slot-feedback');
   const closed = () => Date.now() >= deadline || count === 0;
@@ -18,7 +19,7 @@
     const desc = [selectedPackage, selectedSlot && 'preferred box ' + String(selectedSlot).padStart(2,'0')].filter(Boolean).join(' · ');
     document.getElementById('claim-detail').textContent = isClosed ? 'The Christmas drop has ended.' : desc ? 'Your selection: ' + desc : count + ' of 10 production slots available.';
     claim.href = wa + encodeURIComponent(isClosed ? 'Hi Beyond, I would like to discuss a January campaign for my brand.' : 'Hi Beyond, I would like to enquire about a Christmas production slot for my brand.' + (desc ? ' My selection: ' + desc + '.' : ''));
-    if(isClosed) claim.innerHTML = 'Enquire about January <span aria-hidden="true">↗</span>';
+    if(isClosed) claim.innerHTML = 'Enquire about January ' + arrow;
     status.hidden = !selectedSlot;
     if(selectedSlot) status.textContent = 'Preferred box ' + String(selectedSlot).padStart(2,'0') + ' selected. Choose a package below. Availability is confirmed on booking.';
   }
@@ -70,8 +71,8 @@
       message.textContent = count === 0 ? 'All Christmas slots are reserved.' : 'Christmas bookings have closed.';
       feedback.textContent = message.textContent;
       slots.querySelectorAll('button').forEach(el => {el.disabled = true; el.setAttribute('aria-label', 'Slot ' + el.dataset.slot + ', unavailable');});
-      document.querySelectorAll('[data-book]:not(#claim-link)').forEach(el => {el.href = '#claim'; el.innerHTML = 'Enquire about January <span aria-hidden="true">↗</span>';});
-      document.querySelectorAll('[data-teaser]').forEach(el => {el.href = wa + encodeURIComponent('Hi Beyond, I would like to discuss a January campaign for my brand.'); el.textContent = 'Discuss a January campaign ↗';});
+      document.querySelectorAll('[data-book]:not(#claim-link)').forEach(el => {el.href = '#claim'; el.innerHTML = 'Enquire about January ' + arrow;});
+      document.querySelectorAll('[data-teaser]').forEach(el => {el.href = wa + encodeURIComponent('Hi Beyond, I would like to discuss a January campaign for my brand.'); el.innerHTML = 'Discuss a January campaign ' + arrow;});
     }
     updateClaim();
   }

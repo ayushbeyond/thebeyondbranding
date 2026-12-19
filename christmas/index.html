@@ -15,23 +15,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/santa-hero.webp" media="(min-width:761px)">
-<link rel="preload" as="image" href="assets/santa-hero-small.webp" media="(max-width:760px)">
-<link rel="stylesheet" href="christmas.css">
-<script defer src="christmas.js"></script>
+<link rel="preload" as="image" href="assets/santa-hero.webp" media="(min-width:901px)">
+<link rel="preload" as="image" href="assets/santa-hero-small.webp" media="(max-width:900px)">
+<link rel="stylesheet" href="christmas.css?v=3">
+<script defer src="christmas.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <section class="hero" aria-labelledby="hero-heading">
-  <picture class="hero-photo">
-    <source media="(max-width:760px)" srcset="assets/santa-hero-small.webp">
-    <img src="assets/santa-hero.webp" width="1672" height="941" alt="Santa in black sunglasses and red velvet, holding a large red gift box with an ivory satin ribbon" fetchpriority="high">
-  </picture>
   <header class="header shell">
     <a class="brand" href="../" aria-label="Beyond Branding home">BEYOND<span>BRANDING</span></a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span></button>
     <nav id="navigation"><a href="#shelf">The drop</a><a href="#packages">Packages</a><a href="#work">Our work</a><a href="#teaser">Free teaser</a></nav>
-    <a class="button nav-cta" href="#claim" data-book>Book your slot <span aria-hidden="true">↗</span></a>
+    <a class="button nav-cta" href="#claim" data-book>Book your slot <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
   </header>
   <div class="hero-inner shell" id="main">
     <div class="hero-copy">
@@ -39,7 +35,11 @@
       <h1 id="hero-heading">Santa fired<br>his agency.</h1>
       <p class="hero-tag">Your 2027 campaigns.<br>Wrapped and ready.</p>
       <p class="hero-desc">Book by 31 December. Production starts 5 January. A limited drop of creative slots for brands ready to stand out.</p>
-      <div class="hero-actions"><a href="#packages" class="button light" data-book>Unwrap your campaign <span aria-hidden="true">↗</span></a><a href="#teaser" class="text-link">Get a free teaser <span aria-hidden="true">↗</span></a></div>
+  <picture class="hero-photo">
+    <source media="(max-width:900px)" srcset="assets/santa-hero-small.webp">
+    <img src="assets/santa-hero.webp" width="1672" height="941" alt="Santa in black sunglasses and red velvet, holding a large red gift box with an ivory satin ribbon" fetchpriority="high">
+  </picture>
+      <div class="hero-actions"><a href="#packages" class="button light" data-book>Unwrap your campaign <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a><a href="#teaser" class="text-link">Get a free teaser <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div>
     </div>
     <div class="hero-bottom">
       <div class="deadline" aria-label="Booking deadline: 31 December 2026, 11:59 PM IST">
@@ -47,7 +47,7 @@
         <div class="timer" aria-hidden="true"><span><b data-time="days">--</b><small>Days</small></span><span><b data-time="hours">--</b><small>Hours</small></span><span><b data-time="minutes">--</b><small>Mins</small></span><span><b data-time="seconds">--</b><small>Secs</small></span></div>
         <span class="closed-message" hidden>Christmas bookings have closed.</span>
       </div>
-      <div class="hero-facts"><span><i aria-hidden="true">✳</i> 10 production slots</span><span><i aria-hidden="true">✦</i> Free 6-second teaser</span><span><i aria-hidden="true">↗</i> Starts 5 January</span></div>
+      <div class="hero-facts"><span><svg class="fact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8H7.5A2.5 2.5 0 1 1 10 5.5ZM12 8h4.5A2.5 2.5 0 1 0 14 5.5Z"/></svg> 10 production slots</span><span><svg class="fact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></svg> Free 6-second teaser</span><span><svg class="fact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg> Starts 5 January</span></div>
     </div>
   </div>
 </section>
@@ -58,7 +58,7 @@
     <h2>10 boxes.<br>10 brands.</h2>
     <p>Not another festive post. A January production slot for a campaign worth talking about.</p>
     <div class="stock"><strong data-left>10</strong><span>of 10 slots<br>available</span></div>
-    <a href="#packages" class="button red-button" data-book>Explore packages <span aria-hidden="true">↗</span></a>
+    <a href="#packages" class="button red-button" data-book>Explore packages <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
   </div>
   <div class="shelf-content">
     <div class="shelf-frame">
@@ -68,7 +68,7 @@
     <div class="shelf-meta"><span><i class="dot"></i> Available <i class="dot booked"></i> Reserved</span><span id="slot-feedback" aria-live="polite">Select an available box.</span></div>
   </div>
 </section>
-<section class="ribbon-band" aria-label="Campaign deliverables"><div class="shell"><span>Launch reels</span><span aria-hidden="true">✳</span><span>Ad creatives</span><span aria-hidden="true">✳</span><span>Personalised campaigns</span><span aria-hidden="true">✳</span><span>Brand refresh</span></div></section>
+<section class="ribbon-band" aria-label="Campaign deliverables"><div class="shell"><span>Launch reels</span><span class="ribbon-separator" aria-hidden="true"></span><span>Ad creatives</span><span class="ribbon-separator" aria-hidden="true"></span><span>Personalised campaigns</span><span class="ribbon-separator" aria-hidden="true"></span><span>Brand refresh</span></div></section>
 <section id="teaser" class="teaser section-pad">
   <div class="shell teaser-grid">
     <figure class="studio-photo">
@@ -79,13 +79,13 @@
       <p class="eyebrow red">Try before you book</p>
       <h2>One photo.<br>A whole new<br>campaign.</h2>
       <p>Send us your product photo. We’ll turn it into a personalised 6-second festive teaser, so you can see the creative potential before you commit.</p>
-      <a href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20would%20like%20a%20free%206-second%20Christmas%20teaser%20for%20my%20product." target="_blank" rel="noopener" class="button red-button" data-teaser>Send my product photo <span aria-hidden="true">↗</span></a>
+      <a href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20would%20like%20a%20free%206-second%20Christmas%20teaser%20for%20my%20product." target="_blank" rel="noopener" class="button red-button" data-teaser>Send my product photo <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
       <div class="teaser-note">Free teaser · first 20 requests · within 24 hours</div>
     </div>
   </div>
 </section>
 <section id="work" class="work section-pad shell">
-  <div class="section-head"><div><p class="eyebrow red">From our portfolio</p><h2>Good creative<br>isn't seasonal.</h2></div><a class="text-link dark-link" href="../portfolio.html">Explore our work ↗</a></div>
+  <div class="section-head"><div><p class="eyebrow red">From our portfolio</p><h2>Good creative<br>isn't seasonal.</h2></div><a class="text-link dark-link" href="../portfolio.html">Explore our work <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div>
   <div class="work-grid">
     <figure><img src="../assets/indian-kawfee-jar.webp" width="1122" height="1402" alt="Indian Kawfee product packaging project" loading="lazy"><figcaption><strong>Indian Kawfee</strong><span>Packaging</span></figcaption></figure>
     <figure><img src="../assets/marriott-indore-hamper.webp" width="1122" height="1402" alt="Marriott Indore hamper project" loading="lazy"><figcaption><strong>Marriott Indore</strong><span>Hospitality</span></figcaption></figure>
@@ -100,17 +100,17 @@
       <article class="pack ivory">
         <div class="pack-top"><span>01 / REEL DROP</span><span>Launch-ready</span></div>
         <img class="bow" src="assets/red-bow.webp" width="320" height="310" alt="" loading="lazy">
-        <div class="pack-copy"><h3>Reel Drop</h3><p class="price"><small>From</small> $700</p><p>3 launch reels</p><ul><li>3 festive or launch reels, 9:16</li><li>Hooks, captions and cover frames</li><li>Free storyboard + content plan</li></ul><a class="button ink-button" data-package="Reel Drop" data-book href="#claim">Claim Reel Drop <span aria-hidden="true">↗</span></a></div>
+        <div class="pack-copy"><h3>Reel Drop</h3><p class="price"><small>From</small> $700</p><p>3 launch reels</p><ul><li>3 festive or launch reels, 9:16</li><li>Hooks, captions and cover frames</li><li>Free storyboard + content plan</li></ul><a class="button ink-button" data-package="Reel Drop" data-book href="#claim">Claim Reel Drop <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div>
       </article>
       <article class="pack red-pack">
         <div class="pack-top"><span>02 / AD ENGINE</span><span>Recommended</span></div>
         <img class="bow" src="assets/ivory-bow.webp" width="320" height="284" alt="" loading="lazy">
-        <div class="pack-copy"><h3>Ad Engine</h3><p class="price"><small>From</small> $1,800</p><p>Multi-format campaigns</p><ul><li>6 ad creatives + 2 reels</li><li>Personalised variants per market</li><li>Free storyboard + 30-day content plan</li></ul><a class="button light" data-package="Ad Engine" data-book href="#claim">Claim Ad Engine <span aria-hidden="true">↗</span></a></div>
+        <div class="pack-copy"><h3>Ad Engine</h3><p class="price"><small>From</small> $1,800</p><p>Multi-format campaigns</p><ul><li>6 ad creatives + 2 reels</li><li>Personalised variants per market</li><li>Free storyboard + 30-day content plan</li></ul><a class="button light" data-package="Ad Engine" data-book href="#claim">Claim Ad Engine <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div>
       </article>
       <article class="pack carbon">
         <div class="pack-top"><span>03 / FULL WRAP</span><span>Brand + campaign</span></div>
         <img class="bow" src="assets/red-bow.webp" width="320" height="310" alt="" loading="lazy">
-        <div class="pack-copy"><h3>Full Wrap</h3><p class="price"><small>From</small> $2,400</p><p>Ad Engine + brand refresh</p><ul><li>Everything in Ad Engine</li><li>Identity refresh and social templates</li><li>Free storyboard + 30-day content plan</li></ul><a class="button light" data-package="Full Wrap" data-book href="#claim">Claim Full Wrap <span aria-hidden="true">↗</span></a></div>
+        <div class="pack-copy"><h3>Full Wrap</h3><p class="price"><small>From</small> $2,400</p><p>Ad Engine + brand refresh</p><ul><li>Everything in Ad Engine</li><li>Identity refresh and social templates</li><li>Free storyboard + 30-day content plan</li></ul><a class="button light" data-package="Full Wrap" data-book href="#claim">Claim Full Wrap <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div>
       </article>
     </div>
     <p class="fineprint">Starting prices. A fixed quote tailored to your brief is agreed within 24 hours, before work begins.</p>
@@ -138,7 +138,7 @@
 <section id="claim" class="claim">
   <div class="shell claim-inner">
     <div><p class="eyebrow">Christmas, Unwrapped.</p><h2>Make 2027<br>impossible<br>to ignore.</h2></div>
-    <div class="claim-form"><p id="claim-detail">10 production slots. One Christmas drop.</p><p>Tell Ayush about your brand and the creative you need. Get a fixed quote within 24 hours.</p><a class="button light" id="claim-link" href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20want%20a%20Christmas%20slot%20for%20my%20brand." target="_blank" rel="noopener" data-book>Claim my slot on WhatsApp <span aria-hidden="true">↗</span></a><a class="text-link" href="mailto:ayush@thebeyondbranding.com?subject=Christmas%20slot">Prefer email? ↗</a></div>
+    <div class="claim-form"><p id="claim-detail">10 production slots. One Christmas drop.</p><p>Tell Ayush about your brand and the creative you need. Get a fixed quote within 24 hours.</p><a class="button light" id="claim-link" href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20want%20a%20Christmas%20slot%20for%20my%20brand." target="_blank" rel="noopener" data-book>Claim my slot on WhatsApp <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a><a class="text-link" href="mailto:ayush@thebeyondbranding.com?subject=Christmas%20slot">Prefer email? <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div>
   </div>
 </section>
 </main>
@@ -149,6 +149,6 @@
     <div class="legal"><span>© 2026 Beyond Branding. All rights reserved.</span><a href="../">thebeyondbranding.com</a></div>
   </div>
 </footer>
-<a class="mobile-cta" href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20would%20like%20a%20free%206-second%20Christmas%20teaser%20for%20my%20product." target="_blank" rel="noopener" data-teaser><span class="wa-symbol" aria-hidden="true">◉</span> Get a free 6-second teaser <span aria-hidden="true">↗</span></a>
+<a class="mobile-cta" href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20would%20like%20a%20free%206-second%20Christmas%20teaser%20for%20my%20product." target="_blank" rel="noopener" data-teaser><svg class="wa-symbol" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.7 11.7a8.7 8.7 0 0 1-8.7 8.7 8.8 8.8 0 0 1-4.1-1l-4.1 1 1-4.1a8.7 8.7 0 1 1 15.9-4.6Z"/><path d="M9 7.5 7.5 9c0 3.2 4.3 7.5 7.5 7.5l1.5-1.5-3-2-1 1c-1.6-.5-3-1.9-3.5-3.5l1-1Z"/></svg> Get a free 6-second teaser <svg class="cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
 </body>
 </html>
