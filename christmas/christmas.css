@@ -215,3 +215,12 @@ h1,h2,h3{letter-spacing:-.045em;word-spacing:.045em}
   .hero-actions .text-link{font-size:12px}
   .timer b{font-size:22px}
 }
+@media(max-width:380px){
+  .pack h3{font-size:31px}
+  .pack .bow{width:80px;top:37px;right:6px}
+  .price{font-size:49px}
+}
+@media(min-width:761px) and (max-width:900px){
+  .pack .bow{width:65px;top:35px;right:3px}
+  .pack-copy{padding-top:56px}
+}
