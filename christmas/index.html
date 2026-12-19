@@ -2,392 +2,153 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Christmas slots</title>
-<meta name="claude:search" content="A Christmas offer landing page for a branding and motion studio, selling ten production slots for reels, ads and personalised campaigns before a 31 December deadline. Visitors watch an animated gift-box film, see a shelf of ten slots, compare three packages and book on WhatsApp. Bold black type on white with red and orange, like a festive agency sales page.">
-<meta name="description" content="10 Christmas production slots for reels, ads and personalised campaigns. Book by 31 Dec, start 5 Jan. Free storyboard + content plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#b50712">
+<title>Christmas, Unwrapped. | Beyond Branding</title>
+<meta name="description" content="Santa fired his agency. Book one of 10 January 2027 production slots for launch reels, ads and campaigns by 31 December. Creative packages from $700.">
+<link rel="canonical" href="https://www.thebeyondbranding.com/christmas/">
+<meta property="og:title" content="Santa fired his agency. | Beyond Branding Christmas Drop">
+<meta property="og:description" content="New year. Better creative. Book by 31 December, production starts 5 January.">
+<meta property="og:image" content="https://www.thebeyondbranding.com/christmas/assets/santa-hero.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon-96x96.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0f0a08);--off:light-dark(#f1efe7,#1d1511);--card:light-dark(#fff,#17100c);--ink:light-dark(#141414,#f5efe4);--muted:light-dark(#5b574f,#bdb2a3);--line:light-dark(#dddad2,#3a2c22);--red:#d9232e;--orange:#e4571d;--dark:#17100c;--cream:#f5efe4;--gold:#ffcf73;--kraft:#c48d57}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,Helvetica,Arial,sans-serif;overflow-x:clip}
-a{color:inherit}img,svg{max-width:100%}
-.wrap{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
-h1,h2,h3{font-family:"Inter Tight",Inter,Helvetica,Arial,sans-serif;letter-spacing:-.045em;margin:0}
-h2{font-size:clamp(32px,5vw,52px);line-height:1.02;font-weight:900}h2 span{color:var(--muted)}
-.eyebrow{font-weight:700;font-size:13px;display:flex;gap:8px;align-items:center}.eyebrow::before{content:"";width:10px;height:10px;background:var(--red)}
-.lede{font-size:18px;color:var(--muted);max-width:60ch}
-.btn{display:inline-flex;align-items:center;min-height:48px;background:var(--ink);color:var(--bg);text-decoration:none;padding:0 24px;border-radius:999px;font-weight:700;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.btn.red{background:var(--red);color:#fff}.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
-section{padding-block:clamp(48px,7vw,96px)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/santa-hero.webp" media="(min-width:761px)">
+<link rel="preload" as="image" href="assets/santa-hero-small.webp" media="(max-width:760px)">
+<link rel="stylesheet" href="christmas.css">
+<script defer src="christmas.js"></script>
 </head>
 <body>
-
-<style>
-.bar{position:sticky;top:0;z-index:30;background:var(--dark);color:var(--cream);font-size:14px}
-.bar .wrap{display:flex;gap:12px;justify-content:space-between;align-items:center;min-height:52px;flex-wrap:wrap;padding-block:6px}
-.bar b{color:#fff;font-variant-numeric:tabular-nums}.bar .live{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:8px;animation:blink 1.4s infinite}
-.bar a{background:var(--red);color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:700}
-@keyframes blink{50%{opacity:.25}}
-header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:20px;gap:16px;flex-wrap:wrap}
-.logo{font-family:"Inter Tight",sans-serif;font-weight:900;letter-spacing:-.05em;font-size:24px;text-decoration:none}.logo span{color:var(--red)}
-nav{display:flex;gap:20px;font-weight:500;font-size:15px;flex-wrap:wrap}nav a{text-decoration:none}nav a:hover{color:var(--red)}
-</style>
-<div class="bar"><div class="wrap"><span><i class="live" aria-hidden="true"></i>Christmas slots close in <b id="barCount">11d 7h 18m</b> · <b id="barSlots">10 of 10 left</b></span><a href="#claim">Claim yours</a></div></div>
-<header><div class="wrap"><a class="logo" href="#top">BEYOND<span>BRANDING</span></a><nav><a href="#shelf">Slots</a><a href="#packages">Packages</a><a href="#demo">Free teaser</a><a href="#claim">Book</a></nav></div></header>
-
-<style>
-.hero{background:var(--off);border-radius:32px;padding:clamp(24px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;overflow:hidden}
-.hero h1{font-size:clamp(44px,7vw,88px);line-height:.95;font-weight:900;margin:16px 0 18px}
-.count{display:flex;gap:10px;margin:26px 0;flex-wrap:wrap}
-.count div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 14px;text-align:center;min-width:76px}
-.count b{display:block;font:900 32px/1 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
-.count b.tick{animation:tick .45s ease}
-.count span{font-size:13px;color:var(--muted)}
-@keyframes tick{0%{transform:translateY(-8px);opacity:.2}100%{transform:none;opacity:1}}
-.cta{display:flex;gap:10px;flex-wrap:wrap}
-.small{font-size:14px;color:var(--muted);margin-top:16px}
-@media(max-width:860px){.hero{grid-template-columns:1fr}}
-</style>
-<main id="top" class="wrap">
-<div class="hero">
-  <div>
-    <div class="eyebrow">01 Christmas slots</div>
-    <h1>Your 2027 ads, wrapped before New Year.</h1>
-    <p class="lede">10 production slots for reels, ads and personalised campaigns. Book by 31 Dec, start 5 Jan. Every booking includes a free storyboard + 30-day content plan.</p>
-    <div class="count" aria-label="Countdown to 31 December, 11:59 PM IST">
-      <div><b id="d">11</b><span>Days</span></div><div><b id="h">7</b><span>Hours</span></div><div><b id="m">18</b><span>Mins</span></div><div><b id="s">00</b><span>Secs</span></div>
+<a class="skip" href="#main">Skip to content</a>
+<section class="hero" aria-labelledby="hero-heading">
+  <picture class="hero-photo">
+    <source media="(max-width:760px)" srcset="assets/santa-hero-small.webp">
+    <img src="assets/santa-hero.webp" width="1672" height="941" alt="Santa in black sunglasses and red velvet, holding a large red gift box with an ivory satin ribbon" fetchpriority="high">
+  </picture>
+  <header class="header shell">
+    <a class="brand" href="../" aria-label="Beyond Branding home">BEYOND<span>BRANDING</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="navigation"><a href="#shelf">The drop</a><a href="#packages">Packages</a><a href="#work">Our work</a><a href="#teaser">Free teaser</a></nav>
+    <a class="button nav-cta" href="#claim" data-book>Book your slot <span aria-hidden="true">↗</span></a>
+  </header>
+  <div class="hero-inner shell" id="main">
+    <div class="hero-copy">
+      <p class="eyebrow">The Christmas Drop / 2026</p>
+      <h1 id="hero-heading">Santa fired<br>his agency.</h1>
+      <p class="hero-tag">Your 2027 campaigns.<br>Wrapped and ready.</p>
+      <p class="hero-desc">Book by 31 December. Production starts 5 January. A limited drop of creative slots for brands ready to stand out.</p>
+      <div class="hero-actions"><a href="#packages" class="button light" data-book>Unwrap your campaign <span aria-hidden="true">↗</span></a><a href="#teaser" class="text-link">Get a free teaser <span aria-hidden="true">↗</span></a></div>
     </div>
-    <div class="cta">
-      <a class="btn red" href="#claim">Claim my slot</a>
-      <a class="btn ghost" href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20want%20a%20Christmas%20slot%20for%20my%20brand." target="_blank" rel="noopener">WhatsApp Ayush</a>
-    </div>
-    <p class="small">Fixed quote in 24 hours. Senior-led by Ayush. London · Dubai · Mumbai.</p>
-  </div>
-
-<style>
-.film{position:relative;aspect-ratio:9/13;border-radius:26px;overflow:hidden;background:var(--dark);box-shadow:0 30px 60px -30px rgba(23,16,12,.6)}
-.film svg{position:absolute;inset:0;width:100%;height:100%}
-.segs{position:absolute;top:14px;left:14px;right:14px;display:flex;gap:5px;z-index:2}
-.segs i{flex:1;height:3px;border-radius:3px;background:rgba(245,239,228,.25);overflow:hidden}
-.segs i::after{content:"";display:block;height:100%;width:100%;background:var(--cream);transform:scaleX(0);transform-origin:left;animation:seg 12s linear infinite}
-.segs i:nth-child(2)::after{animation-name:seg2}.segs i:nth-child(3)::after{animation-name:seg3}.segs i:nth-child(4)::after{animation-name:seg4}
-@keyframes seg{0%{transform:scaleX(0)}25%,100%{transform:scaleX(1)}}
-@keyframes seg2{0%,25%{transform:scaleX(0)}50%,100%{transform:scaleX(1)}}
-@keyframes seg3{0%,50%{transform:scaleX(0)}75%,100%{transform:scaleX(1)}}
-@keyframes seg4{0%,75%{transform:scaleX(0)}100%{transform:scaleX(1)}}
-.tagline{position:absolute;top:30px;left:18px;font-size:13px;color:var(--cream);opacity:.8;z-index:2;font-weight:700}
-.caps{position:absolute;left:18px;right:18px;bottom:22px;z-index:2;color:#fff;font:900 clamp(22px,3vw,30px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.04em;min-height:2.2em}
-.caps p{position:absolute;bottom:0;margin:0;opacity:0;animation:cap 12s infinite}
-.caps p:nth-child(1){animation-delay:0s}.caps p:nth-child(2){animation-delay:3s}.caps p:nth-child(3){animation-delay:6s}.caps p:nth-child(4){animation-delay:9s;color:var(--gold)}
-@keyframes cap{0%{opacity:0;transform:translateY(12px)}4%,21%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-8px)}}
-.sun{animation:drift 12s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes drift{50%{transform:translate(-14px,10px) scale(1.06)}}
-.lid{animation:lid 12s cubic-bezier(.6,0,.3,1) infinite;transform-box:fill-box;transform-origin:20% 100%}
-@keyframes lid{0%,22%{transform:none}32%,68%{transform:translate(-30px,-96px) rotate(-16deg)}78%,100%{transform:none}}
-.prod{animation:prod 12s cubic-bezier(.5,0,.3,1) infinite}
-@keyframes prod{0%,25%{transform:translateY(96px)}36%,68%{transform:translateY(0)}79%,100%{transform:translateY(96px)}}
-.beam{animation:beam 12s infinite;opacity:0}
-@keyframes beam{0%,24%{opacity:0}33%,67%{opacity:.85}76%,100%{opacity:0}}
-.spark{animation:spark 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes spark{0%,100%{transform:scale(.3);opacity:0}50%{transform:scale(1);opacity:1}}
-.snow circle{animation:fall linear infinite}
-@keyframes fall{from{transform:translateY(-40px)}to{transform:translateY(560px)}}
-.ribbon-loose{animation:ribbon 12s infinite}
-@keyframes ribbon{0%,20%{opacity:1}28%,72%{opacity:0}80%,100%{opacity:1}}
-</style>
-  <div class="film" role="img" aria-label="Animated preview of the hero film: a plain kraft box unwraps, golden light pours out and a product rises on a turntable">
-    <div class="segs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <div class="tagline">Beyond Motion · hero film preview</div>
-    <svg viewBox="0 0 360 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1710"/><stop offset="1" stop-color="#120b08"/></linearGradient>
-        <linearGradient id="lightg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffcf73" stop-opacity=".95"/><stop offset="1" stop-color="#ffcf73" stop-opacity="0"/></linearGradient>
-        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5efe4"/><stop offset="1" stop-color="#cfc4b4"/></linearGradient>
-        <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2317"/><stop offset="1" stop-color="#1c110b"/></linearGradient>
-      </defs>
-      <rect width="360" height="520" fill="url(#sky)"/>
-      <circle class="sun" cx="300" cy="70" r="120" fill="#e4571d"/>
-      <circle cx="300" cy="70" r="70" fill="#d9232e" opacity=".55"/>
-      <g class="snow" fill="#f5efe4" id="snow"></g>
-      <rect y="372" width="360" height="148" fill="url(#wood)"/>
-      <rect y="372" width="360" height="3" fill="#5a3a26"/>
-      <ellipse cx="180" cy="404" rx="110" ry="14" fill="#000" opacity=".35"/>
-      <polygon class="beam" points="118,282 242,282 320,40 40,40" fill="url(#lightg)"/>
-      <g class="prod">
-        <ellipse cx="180" cy="282" rx="46" ry="8" fill="#141414"/>
-        <rect x="160" y="196" width="40" height="84" rx="12" fill="url(#glass)"/>
-        <rect x="168" y="180" width="24" height="20" rx="4" fill="#141414"/>
-        <rect x="160" y="228" width="40" height="28" fill="#d9232e"/>
-        <text x="180" y="246" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="900" font-size="9" fill="#fff">BRAND</text>
-        <rect x="164" y="202" width="5" height="70" rx="2.5" fill="#fff" opacity=".7"/>
-      </g>
-      <polygon points="250,290 270,276 270,384 250,398" fill="#8f5f34"/>
-      <rect x="110" y="290" width="140" height="108" fill="#c48d57"/>
-      <rect x="110" y="290" width="140" height="6" fill="#a87440"/>
-      <rect x="171" y="290" width="18" height="108" fill="#d9232e"/>
-      <rect x="171" y="290" width="4" height="108" fill="#ff5a5f" opacity=".6"/>
-      <g class="lid">
-        <polygon points="104,272 256,272 276,258 124,258" fill="#e0a771"/>
-        <rect x="104" y="272" width="152" height="22" fill="#d39a62"/>
-        <polygon points="256,272 276,258 276,280 256,294" fill="#a4703f"/>
-        <rect x="171" y="272" width="18" height="22" fill="#d9232e"/>
-        <polygon points="171,272 189,272 199,258 181,258" fill="#e8434c"/>
-        <g class="ribbon-loose">
-          <path d="M180 266 C160 236 140 246 150 262 C156 270 170 268 180 266 Z" fill="#d9232e"/>
-          <path d="M180 266 C200 236 222 246 210 262 C204 270 190 268 180 266 Z" fill="#b51c26"/>
-          <circle cx="180" cy="265" r="6" fill="#e8434c"/>
-        </g>
-      </g>
-      <g fill="#ffcf73">
-        <path class="spark" style="animation-delay:.2s" d="M80 170 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
-        <path class="spark" style="animation-delay:1.1s" d="M276 210 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
-        <path class="spark" style="animation-delay:1.7s" d="M110 110 l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2z"/>
-      </g>
-    </svg>
-    <div class="caps" aria-hidden="true">
-      <p>Your product, as it is.</p>
-      <p>Into an ad people stop for.</p>
-      <p>10 Christmas slots.</p>
-      <p>Santa fired his agency.</p>
-    </div>
-  </div>
-</div>
-</main>
-
-<style>
-.ticker{background:var(--red);color:#fff;overflow:hidden;margin-top:clamp(28px,4vw,48px);transform:rotate(-1.2deg);width:104%;margin-left:-2%}
-.ticker div{display:flex;width:max-content;animation:marq 28s linear infinite}
-.ticker p{margin:0;padding:14px 0;font:800 clamp(18px,2.2vw,24px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;white-space:nowrap}
-.ticker p span{opacity:.55;margin-inline:18px}
-@keyframes marq{to{transform:translateX(-50%)}}
-</style>
-<div class="ticker"><div><p>Reels <span>●</span> Ad creatives <span>●</span> Personalised ads per market <span>●</span> Booking closes 31 Dec <span>●</span> Work starts 5 Jan <span>●</span> Free storyboard + content plan <span>●</span>&nbsp;</p><p aria-hidden="true">Reels <span>●</span> Ad creatives <span>●</span> Personalised ads per market <span>●</span> Booking closes 31 Dec <span>●</span> Work starts 5 Jan <span>●</span> Free storyboard + content plan <span>●</span>&nbsp;</p></div></div>
-
-<style>
-.shelfhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
-.left{font:900 clamp(72px,12vw,150px)/.85 "Inter Tight",sans-serif;letter-spacing:-.06em;color:var(--red);text-align:right}
-.left small{display:block;font-size:15px;letter-spacing:0;color:var(--muted);font-weight:600;margin-top:8px}
-.shelf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 12px;margin-top:36px;padding-inline:8px}
-.slot{text-align:center;padding:18px 4px 0;border-bottom:14px solid #6b4429;box-shadow:0 10px 0 -2px #3a2317;margin-bottom:34px}
-.slot svg{width:min(110px,100%);height:auto;display:block;margin:auto}
-.slot.open svg{animation:bob 3.2s ease-in-out infinite}
-.slot p{margin:8px 0 10px;font-size:14px;color:var(--muted);font-weight:500}
-.slot.booked p{color:var(--ink);font-weight:700}
-@keyframes bob{50%{transform:translateY(-6px)}}
-@media(max-width:700px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.shelfhead{grid-template-columns:1fr}.left{text-align:left}}
-</style>
-<section id="shelf" class="wrap">
-  <div class="shelfhead">
-    <div>
-      <div class="eyebrow">02 The shelf</div>
-      <h2>10 gift boxes. <span>When they are gone, the offer is gone.</span></h2>
-      <p class="lede">Booked slots get wrapped and tagged by industry. No fake counters, no resetting timers.</p>
-    </div>
-    <div class="left"><b id="leftNum">10</b><small>slots left of 10</small></div>
-  </div>
-  <div class="shelf" id="slots"></div>
-</section>
-
-<style>
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px;align-items:stretch}
-.card{border:1px solid var(--line);border-radius:26px;padding:30px;background:var(--card);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
-.card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(0,0,0,.35)}
-.card h3{font-size:28px;margin:10px 0 4px;font-weight:800}
-.card .price{font:900 46px/1 "Inter Tight",sans-serif;letter-spacing:-.05em;margin:18px 0 6px}
-.card .price small{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0;margin-right:6px}
-.card ul{padding-left:18px;margin:12px 0 24px;flex:1}.card li{margin:6px 0}
-.card.featured{background:var(--dark);color:var(--cream);border-color:var(--dark)}
-.card.featured .price small,.card.featured .name{color:#cfc4b4}
-.card.featured::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--orange);right:-120px;top:-130px;animation:drift 10s ease-in-out infinite}
-.card.featured>*{position:relative}
-.card.featured .btn{background:var(--red);color:#fff}
-.tag{align-self:flex-start;background:var(--red);color:#fff;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700}
-.name{font-weight:700;color:var(--muted)}
-.note{font-size:14px;color:var(--muted);margin-top:18px}
-@media(max-width:900px){.cards{grid-template-columns:1fr}}
-</style>
-<section id="packages" class="wrap" style="border-top:1px solid var(--line)">
-  <div class="eyebrow">03 Packages</div>
-  <h2>Festive pricing. <span>January prices return on 1 Jan.</span></h2>
-  <div class="cards">
-    <article class="card"><div class="name">Reel Drop</div><h3>3 launch reels</h3><p class="price"><small>from</small>$700</p><ul><li>3 festive or launch reels, 9:16</li><li>Hooks, captions and cover frames</li><li>Free storyboard + content plan</li></ul><a class="btn" href="#claim">Claim Reel Drop</a></article>
-    <article class="card featured"><span class="tag">Recommended</span><h3>Ad Engine</h3><p class="price"><small>from</small>$1,800</p><ul><li>6 ad creatives + 2 reels</li><li>Personalised variants per market</li><li>Free storyboard + 30-day content plan</li></ul><a class="btn" href="#claim">Claim Ad Engine</a></article>
-    <article class="card"><div class="name">Full Wrap</div><h3>Ad Engine + brand refresh</h3><p class="price"><small>from</small>$2,400</p><ul><li>Everything in Ad Engine</li><li>Identity refresh and social template system</li><li>Free storyboard + 30-day content plan</li></ul><a class="btn" href="#claim">Claim Full Wrap</a></article>
-  </div>
-  <p class="note">Starting points from the Beyond Branding rate card. Your fixed quote is agreed before work begins, within 24 hours of your brief.</p>
-</section>
-
-<style>
-.dark{background:var(--dark);color:var(--cream);border-radius:32px;padding:clamp(28px,5vw,64px);position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
-:root[data-theme=dark] .dark,.dark{border:1px solid #2c1f17}
-.dark::before{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:var(--orange);left:-200px;bottom:-260px}
-.dark>*{position:relative}.dark h2 span{color:#ffb59d}.dark .lede{color:#d8d0c2}
-.flow{display:flex;align-items:center;justify-content:center;gap:12px}
-.flow figure{margin:0;text-align:center;font-size:14px;color:#d8d0c2}
-.flow svg{display:block;border-radius:16px}
-.arrow{width:64px;height:4px;background:linear-gradient(90deg,var(--gold) 50%,transparent 50%) 0 0/16px 4px;animation:dash .8s linear infinite;flex:none}
-@keyframes dash{to{background-position:16px 0}}
-.phone .prod2{animation:sway 3s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
-@keyframes sway{50%{transform:rotate(-4deg) translateY(-4px)}}
-@media(max-width:860px){.dark{grid-template-columns:1fr}}
-</style>
-<section id="demo" class="wrap" style="padding-top:0">
-  <div class="dark">
-    <div>
-      <div class="eyebrow">04 Personalised demo</div>
-      <h2>Send one product photo. <span>See your brand in the film.</span></h2>
-      <p class="lede">We send back a 6-second festive teaser within 24 hours, made with your product. Capped at the first 20 requests.</p>
-      <a class="btn red" href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20here%20is%20my%20product%20photo%20for%20the%20Christmas%20teaser." target="_blank" rel="noopener">Send my photo</a>
-    </div>
-    <div class="flow" aria-label="Your plain product photo becomes a festive 9:16 teaser">
-      <figure>
-        <svg width="120" height="150" viewBox="0 0 120 150" aria-hidden="true"><rect width="120" height="150" fill="#e9e4da"/><ellipse cx="60" cy="122" rx="30" ry="5" fill="#000" opacity=".15"/><rect x="44" y="52" width="32" height="70" rx="10" fill="#fff"/><rect x="50" y="38" width="20" height="16" rx="3" fill="#141414"/><rect x="44" y="78" width="32" height="22" fill="#d9232e"/></svg>
-        <figcaption>Your photo</figcaption>
-      </figure>
-      <i class="arrow" aria-hidden="true"></i>
-      <figure class="phone">
-        <svg width="120" height="214" viewBox="0 0 120 214" aria-hidden="true"><rect width="120" height="214" rx="16" fill="#141414"/><rect x="5" y="5" width="110" height="204" rx="12" fill="#2a1710"/><circle cx="96" cy="40" r="34" fill="#e4571d"/><polygon points="40,160 80,160 104,30 16,30" fill="#ffcf73" opacity=".35"/><rect x="5" y="160" width="110" height="49" fill="#3a2317"/><g class="prod2"><rect x="46" y="88" width="28" height="70" rx="9" fill="#f5efe4"/><rect x="51" y="76" width="18" height="14" rx="3" fill="#141414"/><rect x="46" y="112" width="28" height="20" fill="#d9232e"/></g><g fill="#fff"><circle cx="22" cy="60" r="2"/><circle cx="70" cy="44" r="1.5"/><circle cx="34" cy="120" r="2"/><circle cx="98" cy="96" r="1.5"/><circle cx="56" cy="22" r="1.5"/></g><rect x="14" y="180" width="70" height="8" rx="4" fill="#f5efe4"/></svg>
-        <figcaption>Your festive teaser</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<style>
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px;position:relative}
-.track{position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
-.track i{position:absolute;top:-5px;width:12px;height:12px;border-radius:50%;background:var(--red);animation:run 6s ease-in-out infinite}
-@keyframes run{0%{left:0}45%,55%{left:50%}100%{left:calc(100% - 12px)}}
-.step{padding-top:36px;position:relative}.step::before{content:"";position:absolute;top:2px;left:0;width:16px;height:16px;border-radius:50%;border:3px solid var(--ink);background:var(--bg)}
-.step b{color:var(--red);font-weight:700}.step h3{font-size:24px;margin:6px 0;font-weight:800}.step p{color:var(--muted);margin:0}
-@media(max-width:760px){.steps{grid-template-columns:1fr}.track{display:none}}
-</style>
-<section class="wrap" style="border-top:1px solid var(--line)">
-  <div class="eyebrow">05 How it works</div>
-  <h2>Booked in December. <span>Delivered from 5 Jan.</span></h2>
-  <div class="steps">
-    <div class="track" aria-hidden="true"><i></i></div>
-    <div class="step"><b>December</b><h3>Claim your slot</h3><p>Pay the advance, or book a 15-minute call on WhatsApp the same day.</p></div>
-    <div class="step"><b>Within 48 hours</b><h3>Storyboard</h3><p>Free storyboard + 30-day content plan before production starts.</p></div>
-    <div class="step"><b>From 5 Jan 2027</b><h3>First cut</h3><p>Work starts in booking order. Early booking, early delivery.</p></div>
-  </div>
-</section>
-
-<style>
-.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
-details{border-top:1px solid var(--line);padding:18px 0}details:last-child{border-bottom:1px solid var(--line)}
-summary{font:800 20px/1.2 "Inter Tight",sans-serif;letter-spacing:-.02em;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
-summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--red);font-size:28px;transition:transform .25s}
-details[open] summary::after{transform:rotate(45deg)}details p{color:var(--muted);margin:10px 0 0}
-@media(max-width:860px){.faq{grid-template-columns:1fr}}
-</style>
-<section class="wrap" style="border-top:1px solid var(--line)">
-  <div class="faq">
-    <div><div class="eyebrow">06 Questions</div><h2>Before you claim.</h2></div>
-    <div>
-      <details open><summary>What does booking lock in?</summary><p>Your production slot, festive pricing, and the free storyboard + content plan bonus. Work starts 5 Jan in booking order.</p></details>
-      <details><summary>Is the advance refundable?</summary><p>Yes, refundable until kickoff. Terms are confirmed in writing with your fixed quote.</p></details>
-      <details><summary>Do I need branding first?</summary><p>No. Reels and ads can run on your current brand, or choose Full Wrap and we refresh the identity as part of the slot.</p></details>
-      <details><summary>Which countries?</summary><p>UK, US, UAE, India and Europe. Variants can be localised per market, including French.</p></details>
-    </div>
-  </div>
-</section>
-
-<style>
-.claim{background:var(--red);color:#fff;padding-block:clamp(48px,7vw,96px);position:relative;overflow:hidden}
-.claim::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--orange);right:-180px;top:-260px;animation:drift 14s ease-in-out infinite}
-.claim .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
-.claim h2{font-size:clamp(40px,7vw,84px);line-height:.95;color:#fff}
-.claim p{font-size:18px;max-width:52ch}
-.claim .btn{background:#fff;color:var(--red)}.claim .btn.ghost{background:transparent;color:#fff;border-color:#fff}
-.claim .eyebrow::before{background:#fff}
-.claim .mini{font-variant-numeric:tabular-nums;font:900 clamp(28px,4vw,44px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em;margin:0 0 6px}
-.claim small{display:block;font-size:14px;opacity:.85;margin-top:14px}
-@media(max-width:860px){.claim .wrap{grid-template-columns:1fr}}
-footer{background:var(--dark);color:var(--cream);padding-block:24px;font-size:15px}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.wa{position:fixed;right:16px;bottom:16px;z-index:40;background:#25d366;color:#fff;text-decoration:none;font-weight:700;padding:0 20px;min-height:48px;display:flex;align-items:center;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-</style>
-<section class="claim" id="claim">
-  <div class="wrap">
-    <div>
-      <div class="eyebrow">07 Claim</div>
-      <h2>Take a box off the shelf.</h2>
-      <p>Message Ayush on WhatsApp with your brand name and the package you want. You get a fixed quote within 24 hours and your slot is held while you decide.</p>
-    </div>
-    <div>
-      <p class="mini" id="claimCount">11d 7h 18m left</p>
-      <p style="margin-top:0"><b id="claimSlots">10 of 10</b> slots still open</p>
-      <div class="cta">
-        <a class="btn" href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20want%20a%20Christmas%20slot%20for%20my%20brand." target="_blank" rel="noopener">Claim my slot on WhatsApp</a>
-        <a class="btn ghost" href="mailto:ayush@thebeyondbranding.com?subject=Christmas%20slot">Email Ayush</a>
+    <div class="hero-bottom">
+      <div class="deadline" aria-label="Booking deadline: 31 December 2026, 11:59 PM IST">
+        <span class="deadline-label">Bookings<br>close in</span>
+        <div class="timer" aria-hidden="true"><span><b data-time="days">--</b><small>Days</small></span><span><b data-time="hours">--</b><small>Hours</small></span><span><b data-time="minutes">--</b><small>Mins</small></span><span><b data-time="seconds">--</b><small>Secs</small></span></div>
+        <span class="closed-message" hidden>Christmas bookings have closed.</span>
       </div>
-      <small>ayush@thebeyondbranding.com · WhatsApp +1 910 830 1588</small>
+      <div class="hero-facts"><span><i aria-hidden="true">✳</i> 10 production slots</span><span><i aria-hidden="true">✦</i> Free 6-second teaser</span><span><i aria-hidden="true">↗</i> Starts 5 January</span></div>
     </div>
   </div>
 </section>
-<footer><div class="wrap"><b>BEYONDBRANDING</b><span>Brand, packaging, websites and launch films. Fixed quote in 24 hours.</span></div></footer>
-<a class="wa" href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20want%20a%20Christmas%20slot%20for%20my%20brand." target="_blank" rel="noopener">WhatsApp</a>
-
-<script>
-{
-  // Update this list when a slot is paid: {industry:'Skincare, Dubai'}
-  const booked = [];
-  const deadline = new Date('2026-12-31T23:59:59+05:30');
-  const $ = id => document.getElementById(id);
-
-  const left = 10 - booked.length;
-  $('barSlots').textContent = left + ' of 10 left';
-  $('leftNum').textContent = left;
-  $('claimSlots').textContent = left + ' of 10';
-
-  const wrapped = '<svg viewBox="0 0 110 100" aria-hidden="true"><ellipse cx="55" cy="96" rx="44" ry="4" fill="#000" opacity=".2"/><rect x="14" y="40" width="82" height="56" fill="#d9232e"/><polygon points="96,40 104,34 104,88 96,96" fill="#a51a23"/><rect x="10" y="30" width="90" height="14" fill="#e8434c"/><rect x="49" y="30" width="12" height="66" fill="#ffcf73"/><path d="M55 30 C40 6 24 16 34 28 Z" fill="#ffcf73"/><path d="M55 30 C70 6 86 16 76 28 Z" fill="#e0ad4f"/></svg>';
-  const open = '<svg viewBox="0 0 110 100" aria-hidden="true"><ellipse cx="55" cy="96" rx="44" ry="4" fill="#000" opacity=".15"/><rect x="14" y="40" width="82" height="56" fill="#c48d57"/><polygon points="96,40 104,34 104,88 96,96" fill="#8f5f34"/><rect x="10" y="30" width="90" height="14" fill="#d39a62"/><rect x="14" y="44" width="82" height="3" fill="#a87440"/><text x="55" y="76" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="900" font-size="15" fill="#5a3a20">OPEN</text></svg>';
-  const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  $('slots').innerHTML = Array.from({length:10}, (_, i) => {
-    const b = booked[i];
-    return '<div class="slot ' + (b ? 'booked' : 'open') + '" style="--i:' + i + '">' + (b ? wrapped : open) +
-      '<p>' + (b ? esc(b.industry) : 'Slot ' + (i + 1) + ' open') + '</p></div>';
-  }).join('');
-  document.querySelectorAll('.slot.open svg').forEach((s, i) => s.style.animationDelay = (i * 0.25) + 's');
-
-  const snow = $('snow');
-  let flakes = '';
-  for (let i = 0; i < 38; i++) {
-    const x = Math.round(Math.random() * 360), r = (Math.random() * 1.8 + .6).toFixed(1);
-    const dur = (Math.random() * 6 + 6).toFixed(1), delay = (-Math.random() * 12).toFixed(1), op = (Math.random() * .5 + .3).toFixed(2);
-    flakes += '<circle cx="' + x + '" cy="0" r="' + r + '" opacity="' + op + '" style="animation-duration:' + dur + 's;animation-delay:' + delay + 's"/>';
-  }
-  snow.innerHTML = flakes;
-
-  const prev = {};
-  const set = (id, v) => {
-    const el = $(id);
-    if (prev[id] !== v) {
-      el.textContent = v;
-      if (prev[id] !== undefined) { el.classList.remove('tick'); void el.offsetWidth; el.classList.add('tick'); }
-      prev[id] = v;
-    }
-  };
-  const tick = () => {
-    const ms = Math.max(0, deadline - Date.now());
-    const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
-    set('d', String(d)); set('h', String(h)); set('m', String(m).padStart(2, '0')); set('s', String(s).padStart(2, '0'));
-    const txt = ms ? d + 'd ' + h + 'h ' + m + 'm' : 'closed';
-    $('barCount').textContent = txt;
-    $('claimCount').textContent = ms ? txt + ' left' : 'Christmas booking has closed';
-  };
-  tick();
-  setInterval(tick, 1000);
-}
-</script>
+<main>
+<section id="shelf" class="shelf-section shell">
+  <div class="section-intro">
+    <p class="eyebrow red">Limited edition</p>
+    <h2>10 boxes.<br>10 brands.</h2>
+    <p>Not another festive post. A January production slot for a campaign worth talking about.</p>
+    <div class="stock"><strong data-left>10</strong><span>of 10 slots<br>available</span></div>
+    <a href="#packages" class="button red-button" data-book>Explore packages <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="shelf-content">
+    <div class="shelf-frame">
+      <img src="assets/gift-shelf.webp" width="1440" height="810" alt="Ten premium red and ivory gift boxes in two rows of five inside a red architectural alcove" loading="lazy">
+      <div class="slot-overlay" id="slots" role="group" aria-label="Choose a production slot"></div>
+    </div>
+    <div class="shelf-meta"><span><i class="dot"></i> Available <i class="dot booked"></i> Reserved</span><span id="slot-feedback" aria-live="polite">Select an available box.</span></div>
+  </div>
+</section>
+<section class="ribbon-band" aria-label="Campaign deliverables"><div class="shell"><span>Launch reels</span><span aria-hidden="true">✳</span><span>Ad creatives</span><span aria-hidden="true">✳</span><span>Personalised campaigns</span><span aria-hidden="true">✳</span><span>Brand refresh</span></div></section>
+<section id="teaser" class="teaser section-pad">
+  <div class="shell teaser-grid">
+    <figure class="studio-photo">
+      <img src="assets/santa-studio.webp" width="1280" height="720" alt="Santa reviewing advertising storyboards in a creative studio" loading="lazy">
+      <figcaption>CHRISTMAS, UNWRAPPED. / CREATIVE DIRECTION</figcaption>
+    </figure>
+    <div class="teaser-copy">
+      <p class="eyebrow red">Try before you book</p>
+      <h2>One photo.<br>A whole new<br>campaign.</h2>
+      <p>Send us your product photo. We’ll turn it into a personalised 6-second festive teaser, so you can see the creative potential before you commit.</p>
+      <a href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20would%20like%20a%20free%206-second%20Christmas%20teaser%20for%20my%20product." target="_blank" rel="noopener" class="button red-button" data-teaser>Send my product photo <span aria-hidden="true">↗</span></a>
+      <div class="teaser-note">Free teaser · first 20 requests · within 24 hours</div>
+    </div>
+  </div>
+</section>
+<section id="work" class="work section-pad shell">
+  <div class="section-head"><div><p class="eyebrow red">From our portfolio</p><h2>Good creative<br>isn't seasonal.</h2></div><a class="text-link dark-link" href="../portfolio.html">Explore our work ↗</a></div>
+  <div class="work-grid">
+    <figure><img src="../assets/indian-kawfee-jar.webp" width="1122" height="1402" alt="Indian Kawfee product packaging project" loading="lazy"><figcaption><strong>Indian Kawfee</strong><span>Packaging</span></figcaption></figure>
+    <figure><img src="../assets/marriott-indore-hamper.webp" width="1122" height="1402" alt="Marriott Indore hamper project" loading="lazy"><figcaption><strong>Marriott Indore</strong><span>Hospitality</span></figcaption></figure>
+    <figure><img src="../assets/overcmr-paddles-display.webp" width="1122" height="1402" alt="OverCMR padel product campaign design" loading="lazy"><figcaption><strong>OverCMR</strong><span>Product branding</span></figcaption></figure>
+  </div>
+</section>
+<section id="packages" class="packages section-pad">
+  <div class="shell">
+    <div class="section-head"><div><p class="eyebrow red">The gift collection</p><h2>Pick your present.</h2></div><p>Three ways to start 2027 with better creative.<br>Festive pricing ends 31 December.</p></div>
+    <p class="selection-status" id="selection-status" hidden></p>
+    <div class="package-grid">
+      <article class="pack ivory">
+        <div class="pack-top"><span>01 / REEL DROP</span><span>Launch-ready</span></div>
+        <img class="bow" src="assets/red-bow.webp" width="320" height="310" alt="" loading="lazy">
+        <div class="pack-copy"><h3>Reel Drop</h3><p class="price"><small>From</small> $700</p><p>3 launch reels</p><ul><li>3 festive or launch reels, 9:16</li><li>Hooks, captions and cover frames</li><li>Free storyboard + content plan</li></ul><a class="button ink-button" data-package="Reel Drop" data-book href="#claim">Claim Reel Drop <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="pack red-pack">
+        <div class="pack-top"><span>02 / AD ENGINE</span><span>Recommended</span></div>
+        <img class="bow" src="assets/ivory-bow.webp" width="320" height="284" alt="" loading="lazy">
+        <div class="pack-copy"><h3>Ad Engine</h3><p class="price"><small>From</small> $1,800</p><p>Multi-format campaigns</p><ul><li>6 ad creatives + 2 reels</li><li>Personalised variants per market</li><li>Free storyboard + 30-day content plan</li></ul><a class="button light" data-package="Ad Engine" data-book href="#claim">Claim Ad Engine <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="pack carbon">
+        <div class="pack-top"><span>03 / FULL WRAP</span><span>Brand + campaign</span></div>
+        <img class="bow" src="assets/red-bow.webp" width="320" height="310" alt="" loading="lazy">
+        <div class="pack-copy"><h3>Full Wrap</h3><p class="price"><small>From</small> $2,400</p><p>Ad Engine + brand refresh</p><ul><li>Everything in Ad Engine</li><li>Identity refresh and social templates</li><li>Free storyboard + 30-day content plan</li></ul><a class="button light" data-package="Full Wrap" data-book href="#claim">Claim Full Wrap <span aria-hidden="true">↗</span></a></div>
+      </article>
+    </div>
+    <p class="fineprint">Starting prices. A fixed quote tailored to your brief is agreed within 24 hours, before work begins.</p>
+  </div>
+</section>
+<section id="process" class="process section-pad shell">
+  <p class="eyebrow red">How it works</p>
+  <h2>December booking.<br>January production.</h2>
+  <div class="steps">
+    <article><span class="step-number">01</span><p class="eyebrow red">By 31 December</p><h3>Claim your slot.</h3><p>Choose a package. Pay the agreed advance, or book a 15-minute WhatsApp call.</p></article>
+    <article><span class="step-number">02</span><p class="eyebrow red">Within 48 hours</p><h3>Plan the creative.</h3><p>Get your storyboard and content plan before production starts.</p></article>
+    <article><span class="step-number">03</span><p class="eyebrow red">From 5 January 2027</p><h3>Start production.</h3><p>Work begins in booking order. Delivery is agreed with your fixed quote.</p></article>
+  </div>
+</section>
+<section class="faq section-pad shell">
+  <div><p class="eyebrow red">The details</p><h2>Before you<br>unwrap.</h2></div>
+  <div>
+    <details open><summary>What does booking lock in?</summary><p>Your production slot, festive pricing, and the free storyboard and content plan bonus. Production starts 5 January in booking order.</p></details>
+    <details><summary>Is the advance refundable?</summary><p>Yes, refundable until kickoff. Terms are confirmed in writing with your fixed quote.</p></details>
+    <details><summary>Do I need branding first?</summary><p>No. Reels and ads can run on your existing brand, or choose Full Wrap for an identity refresh as part of the slot.</p></details>
+    <details><summary>Which markets do you work in?</summary><p>UK, US, UAE, India and Europe. Variants can be localised per market, including French.</p></details>
+    <details><summary>Will my campaign be delivered before Christmas?</summary><p>No. This is a December booking offer for January production. Work starts from 5 January 2027, and delivery dates are agreed in your quote.</p></details>
+  </div>
+</section>
+<section id="claim" class="claim">
+  <div class="shell claim-inner">
+    <div><p class="eyebrow">Christmas, Unwrapped.</p><h2>Make 2027<br>impossible<br>to ignore.</h2></div>
+    <div class="claim-form"><p id="claim-detail">10 production slots. One Christmas drop.</p><p>Tell Ayush about your brand and the creative you need. Get a fixed quote within 24 hours.</p><a class="button light" id="claim-link" href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20want%20a%20Christmas%20slot%20for%20my%20brand." target="_blank" rel="noopener" data-book>Claim my slot on WhatsApp <span aria-hidden="true">↗</span></a><a class="text-link" href="mailto:ayush@thebeyondbranding.com?subject=Christmas%20slot">Prefer email? ↗</a></div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-top"><a class="brand" href="../">BEYOND<span>BRANDING</span></a><p>Branding by humans.<br>Accelerated by AI.</p></div>
+    <div class="footer-links"><div><strong>Work</strong><a href="../portfolio.html">All projects</a><a href="../websites.html">Websites</a><a href="../portfolio.html#identity">Brand identity</a><a href="../portfolio.html#packaging">Packaging</a></div><div><strong>Studio</strong><a href="../index.html#about">About Ayush</a><a href="../index.html#why">Why Beyond Branding</a><span>London · Dubai · Mumbai</span></div><div><strong>Contact</strong><a href="https://wa.me/19108301588" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:ayush@thebeyondbranding.com">Email</a><a href="https://instagram.com/thebeyondbranding" target="_blank" rel="noopener">Instagram</a><a href="https://linkedin.com/in/ayush-branding" target="_blank" rel="noopener">LinkedIn</a></div></div>
+    <div class="legal"><span>© 2026 Beyond Branding. All rights reserved.</span><a href="../">thebeyondbranding.com</a></div>
+  </div>
+</footer>
+<a class="mobile-cta" href="https://wa.me/19108301588?text=Hi%20Beyond%2C%20I%20would%20like%20a%20free%206-second%20Christmas%20teaser%20for%20my%20product." target="_blank" rel="noopener" data-teaser><span class="wa-symbol" aria-hidden="true">◉</span> Get a free 6-second teaser <span aria-hidden="true">↗</span></a>
 </body>
 </html>
