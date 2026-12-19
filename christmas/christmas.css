@@ -224,3 +224,30 @@ h1,h2,h3{letter-spacing:-.045em;word-spacing:.045em}
   .pack .bow{width:65px;top:35px;right:3px}
   .pack-copy{padding-top:56px}
 }
+
+/* Transparent campaign character: red studio is now rendered by CSS, not baked into the image. */
+.hero {
+  background:radial-gradient(ellipse at 78% 45%,#e30613 0%,#bc0610 39%,#96020a 72%,#790309 100%);
+}
+.hero:after{display:none}
+@media(min-width:901px){
+  .hero-photo{position:absolute;z-index:-1;top:65px;right:0;bottom:auto;left:auto;width:min(59%,880px);height:calc(100% - 65px);overflow:hidden;margin:0;pointer-events:none}
+  .hero-photo img{height:100%;width:100%;object-fit:cover;object-position:50% top}
+}
+@media(min-width:901px) and (max-width:1100px){
+  .hero-photo{width:51%;right:0}
+  .hero-photo img{object-position:46% top}
+}
+@media(max-width:900px){
+  .hero{background:radial-gradient(ellipse at 68% 52%,#d70713 0%,#aa050e 52%,#8e030a 100%)}
+  .hero-photo{height:clamp(315px,93vw,445px);margin-top:12px;margin-bottom:8px}
+  .hero-photo img{object-fit:cover;object-position:50% top}
+  .hero-photo:after{display:none}
+}
+@media(min-width:761px) and (max-width:900px){
+  .hero-photo{height:430px}
+  .hero-photo img{object-fit:contain;object-position:center top}
+}
+@media(max-width:380px){
+  .hero-photo{height:305px}
+}
