@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- google-tag --><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6XNBKNC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3D Visualisation for Architects and Builders | Beyond Spaces</title>
+<meta name="description" content="3D elevations, interiors, floor plans and walkthroughs for architects and builders, made from the drawings you already have. The 3D studio of Beyond Branding.">
+<link rel="canonical" href="https://thebeyondbranding.com/spaces/">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#1b2f8f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beyond Spaces: see the building before it’s built">
+<meta property="og:description" content="3D elevations, interiors, floor plans and walkthroughs for architects and builders.">
+<meta property="og:url" content="https://thebeyondbranding.com/spaces/">
+<meta property="og:image" content="https://thebeyondbranding.com/spaces/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+/* Beyond Spaces: blue and white, charcoal and grey. The dimension line is the brand graphic. */
+:root{color-scheme:light;--blue:#1b2f8f;--deep:#14246f;--ink:#232322;--soft:#5b5c60;--grey:#d6d7d8;--pale:#eeeff0;--gut:clamp(20px,4.6vw,72px);--band:clamp(64px,9vw,136px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.5 "Hanken Grotesk",-apple-system,system-ui,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+h1,h2{font-weight:600;letter-spacing:-.03em;line-height:1;text-wrap:balance}
+h1{font-size:clamp(46px,6.4vw,100px);line-height:.96}
+h2{font-size:clamp(36px,4.6vw,68px)}
+h3{font-size:22px;line-height:1.2;font-weight:600;letter-spacing:-.01em}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.wrap{padding-inline:max(var(--gut),env(safe-area-inset-left),env(safe-area-inset-right))}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:#fff;color:var(--blue);font-weight:600;text-decoration:none;border:0;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:#fff}
+
+/* top */
+.top{background:var(--blue);color:#fff;overflow:hidden;padding-top:env(safe-area-inset-top)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:26px}
+.nav img{width:172px;height:auto}
+.nav nav{display:flex;align-items:center;gap:34px;font-size:17px;font-weight:500}
+.nav nav a{text-decoration:none;padding-block:10px}
+.nav nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.nav .btn{min-height:46px;padding:0 20px}
+.nav .btn:hover{text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:end}
+.hero div{align-self:center;padding-block:clamp(40px,6vw,96px)}
+.hero p{max-width:480px;margin:28px 0 36px;font-size:clamp(19px,1.6vw,23px);line-height:1.42}
+.hero img{width:min(100%,640px);height:auto;margin-left:auto;margin-top:12px}
+
+/* stage viewer */
+.stage{position:relative;background:var(--pale)}
+.view{position:relative;aspect-ratio:1800/922;overflow:hidden;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.view i{position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--blue);pointer-events:none}
+.rule{background:#fff;padding-block:30px 8px}
+.rule label{display:block;font-weight:600;font-size:clamp(22px,2vw,28px);letter-spacing:-.015em;line-height:1.2;margin-bottom:18px}
+.dim{position:relative;height:48px}
+.dim svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.dim input{position:absolute;inset:0;width:calc(100% + 28px);margin:0 -14px;height:48px;-webkit-appearance:none;appearance:none;background:none;cursor:ew-resize}
+.dim input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:44px;background:var(--blue);border:0;border-radius:0}
+.dim input::-moz-range-thumb{width:28px;height:44px;background:var(--blue);border:0;border-radius:0}
+.stops{position:relative;height:48px;list-style:none}
+.stops li{position:absolute;top:0}.stops li:nth-child(2){left:33.333%;transform:translateX(-50%)}.stops li:nth-child(3){left:66.667%;transform:translateX(-50%)}.stops li:nth-child(4){right:0}
+.stops button{border:0;background:none;padding:10px 0;min-height:44px;cursor:pointer;font-weight:500;color:var(--soft)}
+.stops button[aria-pressed=true]{color:var(--blue);font-weight:700}
+
+.say{padding-block:var(--band)}
+.say p{max-width:1180px;font-size:clamp(30px,4vw,60px);line-height:1.1;letter-spacing:-.025em;font-weight:500;text-wrap:pretty}
+
+/* services */
+.room{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 62%}
+.make{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:48px clamp(32px,6vw,96px);padding-block:var(--band)}
+.make dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(24px,4vw,64px)}
+.make dt{font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.15;margin-bottom:10px}
+.make dd{color:var(--soft)}
+
+.plan{background:#dddcdb;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:center}
+.plan img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.plan div{padding:32px var(--gut) 56px 16px}
+.plan h2{font-size:clamp(32px,3.6vw,54px)}
+.plan p{margin-top:20px;max-width:440px}
+
+/* steps */
+.steps{padding-block:var(--band)}
+.steps h2{max-width:800px;margin-bottom:clamp(36px,4vw,60px)}
+.steps ol{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(12px,1.6vw,28px)}
+.steps img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.steps h3{margin:20px 0 8px}
+.steps p{font-size:17px;color:var(--soft)}
+
+.kit{background:var(--ink);color:#fff;padding-block:var(--band);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px clamp(32px,6vw,96px)}
+.kit p{margin-top:22px;max-width:460px;font-size:20px;color:#d6d7d8}
+.kit ul{list-style:none}
+.kit li{padding:20px 0;border-top:1px solid #6d6e70;font-size:clamp(23px,2.3vw,34px);line-height:1.15;font-weight:500;letter-spacing:-.02em}
+.kit li:last-child{border-bottom:1px solid #6d6e70}
+
+/* enquiry */
+.ask{background:var(--blue);color:#fff;padding-block:var(--band);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px clamp(32px,6vw,96px)}
+.ask h2{font-size:clamp(42px,5.6vw,88px)}
+.ask>div p{margin-top:24px;max-width:430px;font-size:20px}
+.ask address{font-style:normal;margin-top:36px;font-size:19px;line-height:1.7}
+fieldset{border:0;margin:0 0 32px;padding:0;min-width:0}
+legend,.field label{padding:0;font-weight:600;margin-bottom:14px;display:block}
+.picks{display:flex;flex-wrap:wrap;gap:10px}
+.picks label{position:relative;cursor:pointer}
+.picks input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.picks span{display:flex;align-items:center;min-height:50px;padding:0 20px;border:2px solid #fff;font-weight:600;transition:background .15s,color .15s}
+.picks input:checked+span{background:#fff;color:var(--blue)}
+.picks input:focus-visible+span{outline:3px solid #fff;outline-offset:4px}
+.field{margin-bottom:32px}
+.field label{margin-bottom:4px}
+.field input{width:100%;height:56px;background:none;border:0;border-bottom:2px solid #fff;color:#fff;font-size:20px;border-radius:0;padding:0}
+.field input::placeholder{color:#c3caec;opacity:1}
+.field input:focus{outline:0;border-bottom-width:4px}
+#sent{margin-top:18px}
+
+footer{background:var(--deep);color:#fff;padding-block:48px max(48px,env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px}
+footer img{width:230px;height:auto}
+footer p{max-width:560px;font-size:16px;color:#d5daf1}
+
+@media(max-width:860px){
+  .nav nav a:not(.btn){display:none}
+  .nav img{width:150px}
+  .hero,.make,.plan,.kit,.ask{grid-template-columns:minmax(0,1fr)}
+  .hero{gap:0}
+  .hero div{padding-block:28px 36px}
+  .hero p{margin:20px 0 26px}
+  .hero img{width:82%;margin:0 0 0 auto}
+  .view{aspect-ratio:1/1}
+  .room{aspect-ratio:4/3}
+  .plan div{padding:8px var(--gut) 56px}
+  .steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){.make dl{grid-template-columns:minmax(0,1fr);gap:32px}.stops button{font-size:16px}.btn{width:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap nav">
+    <a href="./" aria-label="Beyond Spaces home"><img src="assets/logo-white.svg" alt="Beyond Spaces" width="441" height="165"></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#steps">How it works</a>
+      <a href="#kit">Launch kit</a>
+      <a class="btn" href="#start">Start a project</a>
+    </nav>
+  </div>
+  <div class="wrap hero">
+    <div>
+      <h1>See the building before it’s built</h1>
+      <p>3D elevations, interiors, floor plans and walkthroughs for architects and builders, made from the drawings you already have.</p>
+      <a class="btn" href="#start">Send us your drawings</a>
+    </div>
+    <img src="assets/tower.webp" alt="White concept tower with six floor slabs, three of them wrapping into a lower wing, the same shape as the Beyond Spaces logo" width="836" height="1030" fetchpriority="high">
+  </div>
+</header>
+
+<main>
+<section class="stage" aria-label="One house from drawing to final image">
+  <div class="view" id="view">
+    <picture><source media="(max-width:860px)" srcset="assets/line-m.webp"><img src="assets/line.webp" alt="Line drawing of a two-storey concept house with a pool" width="1800" height="922"></picture>
+    <picture><source media="(max-width:860px)" srcset="assets/clay-m.webp"><img src="assets/clay.webp" alt="The same house as a plain grey 3D model" width="1800" height="922"></picture>
+    <picture><source media="(max-width:860px)" srcset="assets/day-m.webp"><img src="assets/day.webp" alt="The same house with its materials, in daylight" width="1800" height="922"></picture>
+    <picture><source media="(max-width:860px)" srcset="assets/dusk-m.webp"><img src="assets/dusk.webp" alt="The same house at dusk with the lights on" width="1800" height="922"></picture>
+    <i id="edge" hidden></i>
+  </div>
+  <div class="wrap rule">
+    <label for="scrub">Drag from drawing to dusk</label>
+    <div class="dim">
+      <svg aria-hidden="true" id="dimline"></svg>
+      <input id="scrub" type="range" min="0" max="3" step="0.01" value="3" aria-valuetext="Dusk">
+    </div>
+    <ul class="stops" id="stops">
+      <li><button type="button" data-v="0" aria-pressed="false">Drawing</button></li>
+      <li><button type="button" data-v="1" aria-pressed="false">Model</button></li>
+      <li><button type="button" data-v="2" aria-pressed="false">Day</button></li>
+      <li><button type="button" data-v="3" aria-pressed="true">Dusk</button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap say">
+  <p>You look at a plan and see the room. Your client, the bank and the buyer usually can’t. We turn your drawings into images they understand at a glance.</p>
+</section>
+
+<section id="services">
+  <img class="room" src="assets/interior.webp" alt="Concept living room with a teak slat wall, cream sofa and orange armchair in afternoon light" width="1560" height="1040" loading="lazy">
+  <div class="wrap make">
+    <h2>What we make</h2>
+    <dl>
+      <div><dt>Exterior elevations</dt><dd>Street, garden and aerial views, in daylight or at dusk, for client approvals and site hoardings.</dd></div>
+      <div><dt>Interiors</dt><dd>Rooms with your real finishes, furniture and lighting, so material choices are settled before anyone buys.</dd></div>
+      <div><dt>3D floor plans</dt><dd>Furnished cutaways of each unit type, ready for brochures and listing pages.</dd></div>
+      <div><dt>Walkthrough films</dt><dd>A moving camera through the finished space, edited with our film studio, <a href="https://thebeyondmotion.com">Beyond Motion</a>.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="plan">
+  <img src="assets/plan.webp" alt="Furnished 3D floor plan of a three-bedroom concept apartment" width="1500" height="1000" loading="lazy">
+  <div>
+    <h2>A plan any buyer can read</h2>
+    <p>A furnished 3D plan shows how big the bedroom feels, where the sofa goes and how the kitchen opens. Send us a unit layout and we’ll build it to scale.</p>
+  </div>
+</section>
+
+<section class="wrap steps" id="steps">
+  <h2>You approve it at every stage</h2>
+  <ol>
+    <li><img src="assets/line.webp" alt="" style="object-position:62% 50%" width="1800" height="922" loading="lazy"><h3>Drawing</h3><p>Send plans, sections and elevations as DWG, PDF or SketchUp. You get one fixed quote before work begins.</p></li>
+    <li><img src="assets/clay.webp" alt="" style="object-position:62% 50%" width="1800" height="922" loading="lazy"><h3>Model</h3><p>Check the massing and pick the camera angle before any detail goes in.</p></li>
+    <li><img src="assets/day.webp" alt="" style="object-position:62% 50%" width="1800" height="922" loading="lazy"><h3>Materials</h3><p>Review stone, timber, glass and planting in plain daylight.</p></li>
+    <li><img src="assets/dusk.webp" alt="" style="object-position:62% 50%" width="1800" height="922" loading="lazy"><h3>Final light</h3><p>Get finished images sized for print, hoardings and the web.</p></li>
+  </ol>
+</section>
+
+<section class="wrap kit" id="kit">
+  <div>
+    <h2>Selling the project too?</h2>
+    <p>Beyond Spaces is part of Beyond Branding, so the images can go straight into everything a launch needs, from one team.</p>
+  </div>
+  <ul>
+    <li>Project name and logo</li>
+    <li>Brochure and sales deck</li>
+    <li>Project website</li>
+    <li>Site hoardings and signage</li>
+    <li>Launch film, reels and ads</li>
+  </ul>
+</section>
+
+<section class="wrap ask" id="start">
+  <div>
+    <h2>Send us your drawings</h2>
+    <p>Tell us what you’re building and we’ll reply with a scope and one fixed price.</p>
+    <address>
+      <a href="https://wa.me/19108301588">+1 (910) 830-1588</a><br>
+      <a href="mailto:ayush@thebeyondbranding.com?subject=Beyond%20Spaces%20project">ayush@thebeyondbranding.com</a>
+    </address>
+  </div>
+  <form id="form">
+    <fieldset>
+      <legend>What do you need?</legend>
+      <div class="picks">
+        <label><input type="checkbox" id="n1" value="Exterior elevation" checked><span>Exterior elevation</span></label>
+        <label><input type="checkbox" id="n2" value="Interiors"><span>Interiors</span></label>
+        <label><input type="checkbox" id="n3" value="3D floor plan"><span>3D floor plan</span></label>
+        <label><input type="checkbox" id="n4" value="Walkthrough film"><span>Walkthrough film</span></label>
+        <label><input type="checkbox" id="n5" value="Launch kit"><span>Launch kit</span></label>
+      </div>
+    </fieldset>
+    <div class="field"><label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Name or firm"></div>
+    <div class="field"><label for="project">The project</label><input id="project" placeholder="For example, 3-storey villa in Indore"></div>
+    <button class="btn" type="submit">Continue on WhatsApp</button>
+    <p id="sent" role="status" hidden>WhatsApp should open with your message, and you can attach the drawings there. If it didn’t, message +1 (910) 830-1588.</p>
+  </form>
+</section>
+</main>
+
+<footer class="wrap">
+  <img src="assets/logo-white.svg" alt="Beyond Spaces" width="441" height="165" loading="lazy">
+  <p>The 3D studio of <a href="https://thebeyondbranding.com/">Beyond Branding</a>. Every image on this page is a concept made by the studio, not a client project.</p>
+</footer>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)}, view=$("view"), scrub=$("scrub"), edge=$("edge"),
+      imgs=[].slice.call(view.querySelectorAll("img")), btns=[].slice.call(document.querySelectorAll("#stops button")),
+      names=["Drawing","Model","Day","Dusk"], raf=0;
+
+  function show(v){
+    v=Math.max(0,Math.min(3,v)); scrub.value=v;
+    var f=v-Math.floor(v), split=f>.005&&f<.995;
+    imgs.forEach(function(im,i){ var p=Math.max(0,Math.min(1,v-i+1)); im.style.clipPath=i===0||p>=.995?"none":"inset(0 "+(100-p*100)+"% 0 0)"; });
+    edge.hidden=!split; edge.style.left=f*100+"%";
+    var n=Math.round(v); btns.forEach(function(b,i){ b.setAttribute("aria-pressed",!split&&i===n); });
+    scrub.setAttribute("aria-valuetext",split?names[Math.floor(v)]+" to "+names[Math.ceil(v)]:names[n]);
+  }
+  function stop(){ cancelAnimationFrame(raf); }
+  function glide(to,ms){
+    stop(); var from=+scrub.value,t0=performance.now();
+    if(matchMedia("(prefers-reduced-motion: reduce)").matches||from===to){ show(to); return; }
+    (function step(t){ var k=Math.min(1,Math.max(0,(t-t0)/ms)); show(from+(to-from)*(k<.5?2*k*k:1-Math.pow(2-2*k,2)/2)); if(k<1) raf=requestAnimationFrame(step); })(t0);
+  }
+  scrub.addEventListener("input",function(){ stop(); show(+scrub.value); });
+  btns.forEach(function(b){ b.addEventListener("click",function(){ var to=+b.dataset.v; glide(to,500+350*Math.abs(to-scrub.value)); }); });
+
+  // drag anywhere on the picture
+  var x0=null,v0=0;
+  view.addEventListener("pointerdown",function(e){ stop(); x0=e.clientX; v0=+scrub.value; view.setPointerCapture(e.pointerId); });
+  view.addEventListener("pointermove",function(e){ if(x0!==null) show(v0+(e.clientX-x0)/view.clientWidth*(view.clientWidth<700?3:1.6)); });
+  ["pointerup","pointercancel"].forEach(function(n){ view.addEventListener(n,function(){ x0=null; }); });
+
+  // the dimension line the handle runs along
+  var svg=$("dimline");
+  function draw(){
+    var w=svg.clientWidth,y=24,d="M0 "+y+"H"+w;
+    for(var i=0;i<4;i++){ var x=w*i/3; d+="M"+x+" 6V42M"+(x-8)+" "+(y+8)+"L"+(x+8)+" "+(y-8); }
+    svg.innerHTML='<path d="'+d+'" fill="none" stroke="#1b2f8f" stroke-width="2"/>';
+  }
+  new ResizeObserver(draw).observe(svg); draw(); show(3);
+
+  // play the build-up once, the first time the house is properly in view
+  if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var io=new IntersectionObserver(function(en){ if(en[0].isIntersecting){ io.disconnect(); if(+scrub.value===3&&x0===null){ show(0); setTimeout(function(){ if(+scrub.value===0&&x0===null) glide(3,4200); },500); } } },{threshold:.55});
+    io.observe(view);
+  }
+
+  $("form").addEventListener("submit",function(e){
+    e.preventDefault();
+    var need=[].slice.call(document.querySelectorAll(".picks input:checked")).map(function(i){return i.value}).join(", "),
+        n=$("name").value.trim(),p=$("project").value.trim(),
+        msg="Hi Beyond Spaces"+(n?", this is "+n:"")+". I have a project to discuss."+(p?" Project: "+p+".":"")+(need?" I need: "+need+".":""),
+        a=document.createElement("a");
+    a.href="https://wa.me/19108301588?text="+encodeURIComponent(msg); a.target="_blank"; a.rel="noopener"; document.body.appendChild(a); a.click(); a.remove();
+    $("sent").hidden=false;
+  });
+})();
+</script>
+</body>
+</html>
