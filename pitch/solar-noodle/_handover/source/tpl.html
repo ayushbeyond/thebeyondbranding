@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en-GB" data-sky="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Solar Noodle website concept by Beyond Branding</title>
+<meta name="description" content="A website concept for Solar Noodle, Fitzrovia, designed by Beyond Branding. Not the restaurant's official website.">
+<meta property="og:type" content="website"><meta property="og:title" content="Solar Noodle website concept"><meta property="og:description" content="A website idea built around the long, pulled stroke in the Solar logo. By Beyond Branding."><meta property="og:url" content="https://thebeyondbranding.com/pitch/solar-noodle/"><meta property="og:image" content="https://thebeyondbranding.com/pitch/solar-noodle/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Gabarito;src:url(data:font/woff2;base64,{{GAB}}) format('woff2');font-weight:400 900;font-display:block}
+@font-face{font-family:SolarHan;src:url(data:font/woff2;base64,{{HAN}}) format('woff2');font-weight:700;font-display:block}
+:root{--green:#214434;--deep:#062b1e;--cream:#F6EBD8;--noodle:#EDBE62;--noodle-edge:#C98F33;--noodle-hi:#FBE3A6;--chilli:#C8371B;
+--pad:clamp(20px,5vw,88px);--bg:var(--cream);--ink:var(--green)}
+[data-sky=night]{--bg:var(--green);--ink:var(--cream)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 clamp(17px,1.25vw,20px)/1.5 Gabarito,SolarHan,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:800;letter-spacing:-.03em;line-height:.94;text-wrap:balance}
+h2{font-size:clamp(46px,8vw,128px)}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+img{display:block;max-width:100%}
+.han{font-family:SolarHan,sans-serif;font-weight:700}
+:focus-visible{outline:3px solid var(--noodle);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid currentColor;background:none}
+.btn.fill{background:var(--cream);color:var(--green);border-color:var(--cream)}
+
+/* layers: section backgrounds 0, noodle 1, content 2 */
+main{position:relative;isolation:isolate}
+#noodle{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:visible}
+#noodle path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+section{position:relative}
+.on{position:relative;z-index:2}
+.pt{position:absolute;width:1px;height:1px;pointer-events:none}
+.themed{background:var(--bg);color:var(--ink);transition:background-color .9s,color .9s}
+
+/* nav */
+.nav{position:absolute;inset:0 0 auto;z-index:6;display:flex;align-items:center;gap:clamp(14px,3vw,44px);padding:24px var(--pad);color:var(--cream);font-weight:600}
+.nav svg{width:clamp(112px,12vw,178px);display:block;margin-right:auto;fill:currentColor}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.sky{display:inline-flex;align-items:center;gap:10px;border:0;background:none;padding:10px 0;font-weight:600}
+.sky i{width:26px;height:26px;border-radius:50%;background:var(--noodle);box-shadow:0 0 0 5px rgba(237,190,98,.25);transition:box-shadow .5s,background .5s}
+[data-sky=night] .sky i{background:transparent;box-shadow:inset 9px -4px 0 0 var(--cream)}
+
+/* hero */
+.hero{min-height:min(100svh,1000px);background:var(--deep) url({{hero_d}}) 78% 40%/cover;color:var(--cream);display:flex;align-items:center;padding:130px var(--pad) 150px}
+.hero h1{font-size:clamp(58px,8.1vw,136px)}
+.hero h1 span{display:block}
+.hero .sub{max-width:24ch;font-size:clamp(19px,1.6vw,25px);line-height:1.4;margin:clamp(52px,6vw,84px) 0 30px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(50px,7vw,110px);display:block;fill:var(--bg);transition:fill .9s}
+
+/* biang */
+.biang{padding:clamp(80px,10vw,150px) var(--pad) clamp(90px,10vw,160px);overflow:clip}
+.biang .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,6vw,100px);align-items:center}
+.glyph{font-size:clamp(230px,34vw,560px);line-height:1;margin-left:-.04em}
+.biang p{max-width:36ch;margin-top:26px;font-size:clamp(19px,1.5vw,24px)}
+.pullbox{margin-top:clamp(40px,6vw,90px);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.pullbox svg{width:100%;height:clamp(170px,21vw,300px);display:block;overflow:visible}
+#grip{cursor:grab}#grip:active{cursor:grabbing}
+.pullrow{display:flex;gap:14px 22px;align-items:center;flex-wrap:wrap}
+.pullrow span{opacity:.85}
+#shout{position:absolute;left:50%;top:0;transform:translate(-50%,-30%) rotate(-5deg) scale(.4);opacity:0;font-weight:900;font-size:clamp(80px,17vw,280px);line-height:.8;letter-spacing:-.05em;color:var(--chilli);pointer-events:none;white-space:nowrap;z-index:4}
+[data-sky=night] #shout{color:var(--noodle)}
+#shout.go{animation:shout 1s cubic-bezier(.2,1.6,.4,1)}
+@keyframes shout{0%{opacity:0;transform:translate(-50%,-30%) rotate(-5deg) scale(.4)}18%,60%{opacity:1;transform:translate(-50%,-30%) rotate(-5deg) scale(1)}100%{opacity:0;transform:translate(-50%,-30%) rotate(-5deg) scale(1.05)}}
+.pullshot{color:var(--cream);background:#0c100d;min-height:min(105svh,1000px);display:flex;align-items:center;padding:clamp(70px,9vw,140px) var(--pad);z-index:2;overflow:clip}
+.pullshot img{position:absolute;inset:0 0 0 auto;height:100%;width:66%;object-fit:cover;object-position:50% 55%;-webkit-mask:linear-gradient(90deg,transparent,#000 34%);mask:linear-gradient(90deg,transparent,#000 34%)}
+.pullshot h2{position:relative;max-width:5.6em}
+
+/* dishes */
+.dish{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,5vw,90px);align-items:center;min-height:min(92svh,860px);padding:60px var(--pad)}
+.dish:nth-of-type(even) .pic{order:2}
+.dish .pic img{width:100%;max-width:860px;margin:auto;filter:drop-shadow(0 34px 26px rgba(4,24,16,.34))}
+.dish .pic.tall img{max-width:min(690px,78svh)}
+.dish h3{font-size:clamp(42px,5.6vw,92px);font-weight:800;letter-spacing:-.03em;line-height:.95;text-wrap:balance}
+.dish .han{font-size:clamp(24px,2.5vw,40px);margin-top:16px;display:block}
+.dish p{max-width:30ch;margin-top:16px;font-size:clamp(18px,1.4vw,22px)}
+
+/* mood */
+.mood{background:var(--chilli);color:var(--cream);padding:clamp(70px,8vw,130px) var(--pad);z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(28px,6vw,100px);align-items:center;overflow:clip}
+.mood ul{list-style:none;margin:34px 0 0;padding:0}
+.mood li button{width:100%;text-align:left;border:0;border-top:2px solid rgba(246,235,216,.35);background:none;padding:15px 0;font-weight:700;font-size:clamp(23px,2.3vw,36px);line-height:1.15;letter-spacing:-.01em;transition:padding .25s}
+.mood li:last-child button{border-bottom:2px solid rgba(246,235,216,.35)}
+.mood li button[aria-pressed=true]{padding-left:22px;box-shadow:inset 10px 0 0 var(--noodle)}
+.plate{text-align:center}
+.plate img{width:min(100%,600px);height:clamp(250px,36vw,520px);object-fit:contain;margin:auto;filter:drop-shadow(0 26px 22px rgba(60,8,0,.45))}
+.plate img.in{animation:serve .55s cubic-bezier(.2,1.2,.3,1)}
+@keyframes serve{from{transform:translateX(60%) rotate(24deg);opacity:0}}
+.plate b{display:block;font-size:clamp(25px,2.4vw,38px);line-height:1.1;margin-top:18px}
+
+/* menu */
+.menu{padding:clamp(80px,9vw,150px) var(--pad)}
+.menu .hd{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.filt{display:flex;flex-wrap:wrap;gap:8px}
+.filt button{min-height:46px;padding:0 20px;border-radius:99px;border:2px solid var(--ink);background:var(--bg);font-weight:700}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tile{aspect-ratio:4/5;display:flex;flex-direction:column;padding:0 0 22px;text-align:center;overflow:hidden}
+.tile img{width:100%;flex:1;min-height:0;object-fit:contain;object-position:50% 60%}
+.tile b{font-size:clamp(17px,1.5vw,23px);line-height:1.12;padding:0 14px;text-wrap:balance}
+.tile .han{font-size:clamp(14px,1.05vw,17px);margin-top:6px}
+.tile.g{background:#214434;color:#F6EBD8}.tile.c{background:#F6EBD6;color:#214434}
+.tile[hidden]{display:none}
+
+/* room */
+.room{background:#1b0f08;color:var(--cream);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.room .knot{z-index:2;position:relative;min-height:min(100svh,940px);background:#2a170b}
+.room .knot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.room .txt{padding:clamp(60px,8vw,130px) var(--pad);display:flex;flex-direction:column;justify-content:center}
+.room p{max-width:34ch;margin-top:24px;font-size:clamp(19px,1.5vw,24px)}
+.room .dine{grid-column:1/-1;display:grid;grid-template-columns:1.5fr 1fr;z-index:2;position:relative}
+.dine img{width:100%;height:clamp(300px,46vw,720px);object-fit:cover}
+
+/* visit */
+.visit{color:var(--cream);background:#0f0a06;z-index:2;min-height:min(100svh,1000px);display:flex;align-items:center;padding:clamp(80px,9vw,140px) var(--pad);overflow:clip}
+.visit .ph{position:absolute;inset:0 0 0 auto;width:62%;height:100%;object-fit:cover;object-position:70% 30%;-webkit-mask:linear-gradient(90deg,transparent,#000 38%);mask:linear-gradient(90deg,transparent,#000 38%)}
+.visit .in{position:relative;max-width:640px}
+.open{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:clamp(19px,1.5vw,24px);margin-top:30px}
+.open i{width:13px;height:13px;border-radius:50%;background:var(--noodle);flex:none}.open.shut i{background:none;box-shadow:inset 0 0 0 3px var(--noodle)}
+.visit dl{display:grid;grid-template-columns:auto 1fr;gap:8px 26px;margin:22px 0 34px;font-size:clamp(18px,1.4vw,22px)}
+.visit dt{font-weight:700}.visit dd{margin:0}
+
+/* foot */
+footer{position:relative;background:var(--green);color:var(--cream);padding:clamp(90px,11vw,170px) var(--pad) 46px;overflow:clip}
+footer .big{width:min(1180px,86%);margin:0 0 0 auto;display:block;fill:var(--noodle)}
+footer .ln{display:flex;justify-content:space-between;gap:14px 40px;flex-wrap:wrap;margin-top:clamp(50px,7vw,100px)}
+footer .c{max-width:60ch;font-size:16px;opacity:.85}
+
+@media(max-width:820px){
+.nav .lk{display:none}
+.hero{min-height:0;height:auto;align-items:flex-start;background:var(--deep) url({{hero_m}}) 56% 100%/auto 600px no-repeat;padding:112px var(--pad) 0;height:1000px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(#03281b 40%,rgba(3,40,27,0) 54%)}
+.hero h1{font-size:clamp(54px,16.2vw,84px)}
+.hero .sub{margin:42px 0 20px;max-width:24ch}
+.hero .btn{min-height:48px;padding:0 20px}
+.biang .top{grid-template-columns:1fr;gap:18px}
+.glyph{font-size:min(74vw,400px)}
+.dish{grid-template-columns:1fr;min-height:0;padding:44px var(--pad) 56px;gap:26px}
+.dish:nth-of-type(even) .pic{order:0}
+.mood{grid-template-columns:1fr}
+.plate{order:2}.plate img{height:62vw}
+.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile:nth-child(1),.tile:nth-child(2){order:-2}.tile:nth-child(4){order:-1}.tile:nth-child(3){order:0}.tile:nth-child(6){order:1}.tile:nth-child(5){order:2}.tile:nth-child(n+7){order:3}
+.room{grid-template-columns:1fr}
+.room .knot{min-height:118vw}
+.dine img{height:58vw}
+.visit{padding-top:74vw;align-items:flex-end;min-height:0}
+.visit .ph{inset:0 0 auto 0;width:100%;height:100vw;object-position:85% 0;-webkit-mask:linear-gradient(#000 58%,transparent);mask:linear-gradient(#000 58%,transparent)}
+.pullshot{min-height:125vw;align-items:flex-start;padding-top:9vw}.pullshot img{width:100%;-webkit-mask:none;mask:none}.pullshot h2{font-size:10.4vw}.dish .on:not(.pic),.biang .top .on:not(.glyph),.room .txt .on{max-width:86%}.pullrow span{max-width:84%}.menu h2{max-width:80%}
+footer .big{width:90%}
+}
+@media(min-width:521px) and (max-width:820px){.hero{background-image:url({{hero_d}});background-size:auto 640px;background-position:86% 100%}}
+@media(max-width:820px){.pullrow{max-width:84%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main id="page">
+<svg id="noodle" aria-hidden="true"><path class="e"/><path class="b"/><path class="h"/></svg>
+
+<header class="nav">
+<svg viewBox="85 75 1260 405" role="img" aria-label="Solar Noodle"><path fill-rule="evenodd" d="{{LOGO}}"/></svg>
+<a class="lk" href="#menu">Menu</a><a class="lk" href="#room">The room</a><a class="lk" href="#visit">Visit</a>
+<button class="sky" type="button" id="sky"><i aria-hidden="true"></i><span>Day</span></button>
+</header>
+
+<section class="hero">
+<div class="on">
+<h1><span>Happiness</span><span>comes in</span><span id="bowls">bowls.</span></h1>
+<p class="sub">Handmade noodles and everyday comfort, fully halal, on Goodge Street.</p>
+<div class="acts"><a class="btn fill" href="#menu">See the menu</a><a class="btn" href="#visit">Find us</a></div>
+</div>
+<svg class="wave" viewBox="0 0 1600 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0C420 26 640 78 980 74S1440 22 1600 4V110H0Z"/></svg>
+</section>
+
+<section class="biang themed" id="biang">
+<div class="top">
+<div class="glyph han on" lang="zh" role="img" aria-label="The Chinese character biang">𰻝</div>
+<div class="on"><h2>Say it like it sounds.</h2><p>Biáng is said to be the sound of dough hitting the counter. It’s also one of the most complicated characters in written Chinese. The noodles are simpler: wide, chewy and made by hand.</p></div>
+</div>
+<div class="pullbox on" id="pull">
+<div id="shout" aria-hidden="true">BIÁNG!</div>
+<svg viewBox="0 0 1200 260" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g id="flour" fill="currentColor"></g><path id="dough" fill="#F3DDA4" stroke="#C98F33" stroke-width="3"/><path id="crease" fill="none" stroke="#D9B45F" stroke-width="3" stroke-linecap="round"/><circle id="grip" r="80" fill="transparent"/></svg>
+<div class="pullrow"><button class="btn" type="button" id="slap">Pull a noodle</button><button class="btn" type="button" id="snd" aria-pressed="false">Sound off</button><span>Or drag the end of the dough and let go.</span></div>
+</div>
+</section>
+
+<section class="pullshot"><img src="{{pull}}" alt="Two flour-dusted hands pulling a long sheet of noodle dough"><h2>Good things take a little pulling.</h2></section>
+
+<div class="themed" id="dishes">
+<section class="dish"><div class="pic tall on"><img src="{{shortrib}}" alt="A braised short rib standing in a Solar bowl of biang biang noodles"></div><div class="on"><h3>Braised Short Rib Biang Biang Noodles</h3><span class="han" lang="zh">牛肋排油泼面</span><p>A whole rib, bone and all, over wide noodles with chilli, bean sprouts and pak choi.</p></div></section>
+<section class="dish"><div class="pic on"><img src="{{rougamo}}" alt="Beef rougamo in Solar’s printed paper wrap" style="max-width:720px"></div><div class="on"><h3>Beef Rougamo</h3><span class="han" lang="zh">牛肉肉夹馍</span><p>Flaky on the outside, juicy on the inside. The one to eat walking.</p></div></section>
+<section class="dish"><div class="pic on"><img src="{{tomatoegg}}" alt="Tomato and egg noodles with pak choi"></div><div class="on"><h3>Tomato & Egg Noodles</h3><span class="han" lang="zh">番茄鸡蛋拌面</span><p>Soft egg, sweet tomato and thin noodles. Home cooking in a bowl.</p></div></section>
+<section class="dish"><div class="pic on"><img src="{{brisket}}" alt="Chow mein topped with braised beef brisket"></div><div class="on"><h3>Braised Brisket Chow Mein</h3><span class="han" lang="zh">牛腩炒面</span><p>Wok-tossed noodles and peppers, finished with braised beef.</p></div></section>
+</div>
+
+<section class="mood" id="mood">
+<div><h2>What kind of day is it?</h2><ul id="moods"></ul></div>
+<div class="plate" aria-live="polite"><img id="mimg" src="{{shortrib}}" alt=""><b id="mname"></b><span class="han" id="mhan" lang="zh"></span></div>
+</section>
+
+<section class="menu themed" id="menu">
+<div class="hd on"><h2>The menu</h2><div class="filt" id="filt" role="group" aria-label="Filter the menu"><button type="button" data-f="all" aria-pressed="true">Everything</button><button type="button" data-f="biang" aria-pressed="false">Biang biang</button><button type="button" data-f="chow" aria-pressed="false">Chow mein</button><button type="button" data-f="nomeat" aria-pressed="false">No meat</button></div></div>
+<div class="tiles on" id="tiles"></div>
+
+</section>
+
+<section class="room" id="room">
+<div class="knot"><img src="{{knot}}" alt="Solar’s glowing noodle-knot sign on a dark wood wall"></div>
+<div class="txt"><div class="on"><h2>Fully halal. Every bowl.</h2><p>No separate menu and no need to ask. Come as you are, bring everyone, and order anything.</p></div></div>
+<div class="dine"><img src="{{dining}}" alt="The dining room, with patterned blue lamps over wooden booths"><img src="{{table}}" alt="A table with rougamo, tomato and egg noodles and brisket noodles"></div>
+</section>
+
+<section class="visit" id="visit">
+<img class="ph" src="{{front}}" alt="Solar Noodle’s lit shopfront on Goodge Street at night">
+<div class="in"><h2>Hello, Fitzrovia.</h2>
+<div class="open" id="open"><i aria-hidden="true"></i><span></span></div>
+<dl><dt>Find us</dt><dd>57–59 Goodge Street, Fitzrovia, London</dd><dt>Mon to Sat</dt><dd>12:00–21:00</dd><dt>Sunday</dt><dd>12:00–20:30</dd></dl>
+<div class="acts"><a class="btn fill" href="https://www.google.com/maps/search/?api=1&query=57-59+Goodge+Street+London" target="_blank" rel="noopener">Get directions</a><a class="btn" href="https://www.instagram.com/solar_noodle/" target="_blank" rel="noopener">Instagram</a></div></div>
+</section>
+
+<footer>
+<svg class="big on" id="big" viewBox="85 75 1260 405" role="img" aria-label="Solar Noodle"><path fill-rule="evenodd" d="{{LOGO}}"/></svg>
+<div class="ln on"><b>Good noodles. Good mood.</b><p class="c">Website concept by Beyond Branding. This is a design proposal, not the restaurant’s official website. Some photographs are concept visuals and would be replaced with real photography.</p></div>
+</footer>
+</main>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const root=document.documentElement,page=$('#page');
+
+/* London time, sky and opening hours */
+const L=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',weekday:'short',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return{d:`${p.year}-${p.month}-${p.day}`,h:+p.hour+p.minute/60,w:p.weekday,m:+p.month,day:+p.day}};
+function sun(){const n=L(),doy=(n.m-1)*30.4+n.day,dec=-23.44*Math.cos(2*Math.PI*(doy+10)/365)*Math.PI/180,lat=51.52*Math.PI/180;
+ const half=Math.acos(-Math.tan(lat)*Math.tan(dec))*12/Math.PI,noon=12+(n.m>3&&n.m<11?1:0);return n.h>noon-half&&n.h<noon+half?'day':'night'}
+function setSky(s){root.dataset.sky=s;$('#sky span').textContent=s=='day'?'Day':'Night';$('#sky').setAttribute('aria-label',`Showing the ${s} version. Switch to ${s=='day'?'night':'day'}`)}
+setSky(/sky=(day|night)/.exec(location.search)?.[1]||sun());
+$('#sky').onclick=()=>setSky(root.dataset.sky=='day'?'night':'day');
+function hours(){const n=L(),el=$('#open'),c=n.w=='Sun'?20.5:21;let t,o=false;
+ if(n.d<'2026-12-27')t='Opening Sunday 27 December';
+ else if(n.h<12)t='Opens today at 12:00';else if(n.h<c){o=true;t=`Open now until ${c==21?'21:00':'20:30'}`}else t='Closed now. Opens tomorrow at 12:00';
+ el.classList.toggle('shut',!o);el.lastElementChild.textContent=t}
+hours();setInterval(hours,6e4);
+
+/* moods */
+const M=[['Cold, wet and very London','shortrib','Braised Short Rib Biang Biang Noodles','牛肋排油泼面'],['Ten minutes between meetings','rougamo','Beef Rougamo','牛肉肉夹馍'],['Missing home','tomatoegg','Tomato & Egg Noodles','番茄鸡蛋拌面'],['No meat today','veggie','Veggie Chow Mein','素炒面'],['Can’t decide, want both','tomatobrisket','Tomato & Egg & Braised Brisket Biang Biang Noodles','番茄鸡蛋牛腩油泼面']];
+const IMG={shortrib:$('.dish .tall img').src,rougamo:$$('.dish img')[1].src,tomatoegg:$$('.dish img')[2].src,veggie:'{{veggie}}',tomatobrisket:'{{tomatobrisket}}'};
+function mood(i,go){const m=M[i],im=$('#mimg');im.src=IMG[m[1]];im.alt=m[2];$('#mname').textContent=m[2];$('#mhan').textContent=m[3];$$('#moods button').forEach((b,j)=>b.setAttribute('aria-pressed',i==j));if(go){im.classList.remove('in');void im.offsetWidth;im.classList.add('in')}}
+M.forEach((m,i)=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=m[0];b.onclick=()=>mood(i,1);li.append(b);$('#moods').append(li)});mood(0);
+
+/* menu */
+const T=[['Beef Rougamo','牛肉肉夹馍','g','{{t_rougamo}}',''],['Veggie Chow Mein','素炒面','c','{{t_veggie}}','chow nomeat'],['Braised Brisket Chow Mein','牛腩炒面','g','{{t_brisket}}','chow'],['Classic Biang Biang Noodles, No Meat','经典油泼面 - 无肉','c','{{t_classic}}','biang nomeat'],['Chicken & Sweetcorn Wontons','鸡肉玉米馄饨','c','{{t_wontons}}',''],['Braised Short Rib Biang Biang Noodles','牛肋排油泼面','g','{{t_shortrib}}','biang'],['Tomato & Egg Noodles','番茄鸡蛋拌面','c','{{t_tomatoegg}}',''],['Tomato & Egg & Braised Brisket Biang Biang Noodles','番茄鸡蛋牛腩油泼面','g','{{t_tomatobrisket}}','biang']];
+T.forEach(t=>{const a=document.createElement('article');a.className='tile '+t[2];a.dataset.k=t[4];const i=new Image;i.src=t[3];i.alt='';const b=document.createElement('b');b.textContent=t[0];const h=document.createElement('span');h.className='han';h.lang='zh';h.textContent=t[1];a.append(i,b,h);$('#tiles').append(a)});
+$$('#filt button').forEach(b=>b.onclick=()=>{$$('#filt button').forEach(x=>x.setAttribute('aria-pressed',x==b));$$('.tile').forEach(t=>t.hidden=b.dataset.f!='all'&&!t.dataset.k.split(' ').includes(b.dataset.f));lay()});
+
+/* one noodle, top to bottom */
+const P=$$('#noodle path');let len=0,tab=[],shown=0,want=0;
+function lay(){
+ const r=page.getBoundingClientRect(),W=r.width,m=W<821,at=e=>{const q=e.getBoundingClientRect();return[q.left-r.left,q.top-r.top,q.width,q.height]};
+ const pts=[];const b=at($('#bowls')),fs=parseFloat(getComputedStyle($('h1')).fontSize),x0=b[0],y0=b[1]+b[3]+fs*.1;
+ const hero=at($('.hero')),bg=at($('#biang'));
+ // the underline, then off across the wave and behind the big character
+ let d=`M${x0+fs*.12} ${y0+fs*.18}C${x0+fs*.9} ${y0} ${x0+fs*1.7} ${y0-fs*.02} ${x0+fs*2.7} ${y0+fs*.02}`;
+ pts.push([x0+fs*2.7,y0+fs*.02]);
+ const hb=hero[1]+hero[3],X=(d,p)=>W*(m?p:d);
+ pts.push(m?[W*.955,y0+fs*1.5]:[W*.305,y0+(hb-y0)*.42]);
+ pts.push([X(.33,.965),hb-20]);
+ pts.push([X(.455,.95),bg[1]+bg[3]*.1]);
+ pts.push([X(.455,.965),bg[1]+bg[3]*.42]);
+ pts.push([X(.6,.95),bg[1]+bg[3]*.68]);
+ pts.push([X(.72,.965),bg[1]+bg[3]*.84]);
+ pts.push([X(.74,.7),bg[1]+bg[3]+60]);
+ $$('.dish').forEach(e=>{const i=at(e.querySelector('img')),q=at(e);pts.push([i[0]+i[2]*.5,i[1]+i[3]*.55]);if(m)pts.push([W*.955,(i[1]+i[3]+q[1]+q[3])/2+10])});
+ const mo=at($('#mood')),me=at($('#menu')),tl=at($('#tiles')),rm=at($('#room')),tx=at($('#room .txt')),vi=at($('#visit')),fo=at($('footer'));
+ pts.push([W*.5,mo[1]+mo[3]*.5],[X(.485,.95),me[1]+10],[X(.485,.955),tl[1]+20],[X(.25,.5),tl[1]+tl[3]*.6],[X(.25,.5),rm[1]-10]);
+ pts.push([X(.25,.96),tx[1]+10],[X(.25,.96),tx[1]+tx[3]-10],[W*.05,vi[1]+vi[3]*.2],[W*.045,fo[1]-30],[W*.03,fo[1]+(at($('#big'))[1]+at($('#big'))[3]-fo[1])*.42]);
+ const big=at($('#big')),k=big[2]/1260;const end=[big[0]+(112-85)*k,big[1]+(452-75)*k];
+ pts.push(end);
+ for(let i=0;i<pts.length-1;i++){const a=pts[i-1]||[2*pts[0][0]-pts[1][0]-fs*1.5,pts[1][1]],p=pts[i],q=pts[i+1],z=pts[i+2]||[q[0]+80,q[1]+10],t=.19;
+  d+=`C${(p[0]+(q[0]-a[0])*t).toFixed(1)} ${(p[1]+(q[1]-a[1])*t).toFixed(1)} ${(q[0]-(z[0]-p[0])*t).toFixed(1)} ${(q[1]-(z[1]-p[1])*t).toFixed(1)} ${q[0].toFixed(1)} ${q[1].toFixed(1)}`}
+ const w=m?13:24;[[w+5,'var(--noodle-edge)'],[w,'var(--noodle)'],[w*.22,'var(--noodle-hi)']].forEach(([s,c],i)=>{P[i].setAttribute('d',d);P[i].style.stroke=c;P[i].style.strokeWidth=s});
+ len=P[0].getTotalLength();tab=[];let my=0;for(let i=0;i<=500;i++){my=Math.max(my,P[0].getPointAtLength(len*i/500).y);tab.push(my)}
+ P.forEach(p=>p.style.strokeDasharray=len+' '+len);aim();if(calm)shown=len;paint()}
+function aim(){const y=scrollY+innerHeight*(.62+.38*Math.min(1,scrollY/Math.max(1,page.offsetHeight-innerHeight-40)));let i=tab.findIndex(v=>v>y);if(i<0)i=500;want=calm?len:Math.max(len*i/500,parseFloat(getComputedStyle($('h1')).fontSize)*2.6);kick()}
+function paint(){P.forEach(p=>p.style.strokeDashoffset=len-shown)}
+let run=0;function kick(){if(!run&&!calm){run=1;requestAnimationFrame(tick)}}
+function tick(){shown+=(want-shown)*.09;if(Math.abs(want-shown)<1){shown=want;run=0}paint();if(run)requestAnimationFrame(tick)}
+addEventListener('scroll',aim,{passive:true});
+
+/* pull and slap */
+const D=$('#dough'),C=$('#crease'),G=$('#grip'),F=$('#flour'),svg=$('#pull svg');
+const small=innerWidth<821,B=small?330:460,X0=small?40:130,MX=small?660:1090;if(small)svg.setAttribute('viewBox','0 0 700 260');
+let ex=B,amp=0,ph=0,drag=false,auto=null,live=0,bits=[],ac=null,sound=false;
+function dough(){const x0=X0,x1=ex,n=70,L0=x1-x0,th=Math.max(15,62*Math.pow((B-X0)/L0,.85)),en=Math.min(.45,th*1.1/L0),up=[],dn=[],md=[];
+ for(let i=0;i<=n;i++){const u=(1-Math.cos(Math.PI*i/n))/2,ed=Math.min(u,1-u),x=x0+L0*u,sag=drag||auto?Math.sin(Math.PI*u)*Math.min(46,L0*.05):0,y=135+sag+amp*Math.sin(Math.PI*2.5*u+.3)*Math.cos(ph)*Math.sin(Math.PI*u),bulb=1+(L0>B?.5:.12)*(Math.exp(-u*9)+Math.exp(-(1-u)*9)),cap=ed<en?Math.sqrt(1-Math.pow(1-ed/en,2)):1;
+  const t=th*bulb*cap;up.push(`${x.toFixed(1)} ${(y-t).toFixed(1)}`);dn.unshift(`${x.toFixed(1)} ${(y+t).toFixed(1)}`);if(i>14&&i<n-14)md.push(`${x.toFixed(1)} ${(y-t*.35).toFixed(1)}`)}
+ D.setAttribute('d','M'+up.join('L')+'L'+dn.join('L')+'Z');C.setAttribute('d','M'+md.join('L'));G.setAttribute('cx',x1);G.setAttribute('cy',135)}
+function anim(){if(!live){live=1;requestAnimationFrame(step)}}
+function step(){if(auto){auto.t+=1/26;ex=B+(MX-B-40)*(1-Math.pow(1-Math.min(1,auto.t),3));if(auto.t>=1.12){auto=null;slap()}}
+ else if(!drag){ph+=.62;amp*=.92;ex+=(B-ex)*(amp>12?.004:.07)}
+ bits=bits.filter(b=>(b.x+=b.vx,b.y+=b.vy,b.vy+=.32,b.a-=.018)>0);F.innerHTML=bits.map(b=>`<circle cx="${b.x|0}" cy="${b.y|0}" r="${b.r}" opacity="${b.a.toFixed(2)}"/>`).join('');
+ dough();if(drag||auto||bits.length||amp>.4||Math.abs(ex-B)>1)requestAnimationFrame(step);else live=0}
+function slap(){if(calm){ex=B;dough()}else{amp=Math.min(80,(ex-B+40)*(small?.2:.15));ph=0;for(let i=0;i<46;i++)bits.push({x:X0+Math.random()*(ex-X0),y:140,vx:(Math.random()-.5)*7,vy:-3-Math.random()*8,r:1.5+Math.random()*4,a:1});}
+ const s=$('#shout');s.classList.remove('go');void s.offsetWidth;s.classList.add('go');thud();anim()}
+function thud(){if(!sound)return;ac=ac||new(window.AudioContext||webkitAudioContext)();ac.resume();const t=ac.currentTime,b=ac.createBuffer(1,ac.sampleRate*.25,ac.sampleRate),c=b.getChannelData(0);for(let i=0;i<c.length;i++)c[i]=(Math.random()*2-1)*Math.exp(-i/(ac.sampleRate*.022));
+ const n=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();n.buffer=b;f.type='lowpass';f.frequency.value=2100;g.gain.value=.9;n.connect(f).connect(g).connect(ac.destination);n.start(t);
+ const o=ac.createOscillator(),h=ac.createGain();o.frequency.setValueAtTime(170,t);o.frequency.exponentialRampToValueAtTime(48,t+.16);h.gain.setValueAtTime(.8,t);h.gain.exponentialRampToValueAtTime(.001,t+.24);o.connect(h).connect(ac.destination);o.start(t);o.stop(t+.25)}
+const sx=e=>new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse()).x;
+G.addEventListener('pointerdown',e=>{drag=true;auto=null;G.setPointerCapture(e.pointerId);anim()});
+G.addEventListener('pointermove',e=>{if(drag)ex=Math.max(B-90,Math.min(MX,sx(e)))});
+const end=()=>{if(drag){drag=false;ex>B+90?slap():anim()}};G.addEventListener('pointerup',end);G.addEventListener('pointercancel',end);
+G.addEventListener('touchmove',e=>e.preventDefault(),{passive:false});
+$('#slap').onclick=()=>{if(calm)return slap();auto={t:0};anim()};
+$('#snd').onclick=e=>{sound=!sound;e.target.textContent=sound?'Sound on':'Sound off';e.target.setAttribute('aria-pressed',sound);thud()};
+dough();
+
+let rt;const re=()=>{clearTimeout(rt);rt=setTimeout(lay,120)};addEventListener('resize',re);new ResizeObserver(re).observe(page);
+document.fonts.ready.then(lay);addEventListener('load',lay);lay();
+})();
+</script>
+<script src="https://thebeyondbranding.com/pitch/bar.js" defer data-client="Solar Noodle" data-offer="Festive offer: 25% off" data-note="Book by 31 December 2026. Work starts 5 January." data-sector="restaurant" data-proposal="https://thebeyondbranding.com/pitch/solar-noodle/proposal.html"></script>
+</body>
+</html>
