@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>flaunt MEN. homepage concept by Beyond Branding</title>
+<meta name="description" content="A homepage concept for flaunt MEN. by Beyond Branding. Not the brand's official store.">
+<meta property="og:type" content="website"><meta property="og:title" content="flaunt MEN. homepage concept"><meta property="og:description" content="A calmer, more premium homepage idea by Beyond Branding."><meta property="og:url" content="https://thebeyondbranding.com/pitch/flaunt-men/"><meta property="og:image" content="https://thebeyondbranding.com/pitch/flaunt-men/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico"><link rel="preload" as="image" href="assets/h-range.webp">
+<style>
+@font-face{font-family:Archivo;src:url(assets/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Archivo;src:url(assets/rupee.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;unicode-range:U+20B9}
+:root{--ink:#111;--soft:#5b554b;--paper:#fffdf8;--cream:#f4ede1;--sand:#e4d8c3;--yellow:#ffd900;--navy:#0c2e7c;--blue:#1e3a8a;--red:#b22222;--pad:clamp(20px,4.4vw,72px);--gap:clamp(72px,10vw,150px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 17px/1.5 Archivo,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-weight:900;font-stretch:110%;letter-spacing:-.028em;line-height:.96;text-wrap:balance}
+h2{font-size:clamp(38px,5.6vw,84px)}
+h3{font-size:20px;letter-spacing:-.015em;line-height:1.15;font-stretch:104%;font-weight:800}
+.wrap{padding-inline:var(--pad);max-width:1600px;margin-inline:auto}
+.sec{padding-block:var(--gap)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:26px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover{background:var(--yellow);color:var(--ink)}
+.link{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* header */
+.ship{background:var(--ink);color:#fff;text-align:center;font-size:14px;font-weight:600;padding:9px 16px}
+header{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid #0000}
+header.on{border-color:var(--sand)}
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px}
+.bar nav{display:flex;gap:26px;font-weight:600;font-size:16px}
+.bar nav a{text-decoration:none;padding:10px 0;border-bottom:2px solid #0000}.bar nav a:hover{border-color:var(--ink)}
+.logo{font-weight:900;font-stretch:112%;letter-spacing:-.045em;line-height:.82;font-size:27px;text-decoration:none}
+.logo span{display:block}
+.cartb{justify-self:end;font-weight:700;min-height:44px;display:flex;align-items:center;gap:8px}
+.cartb b{display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:13px;background:var(--yellow);font-size:14px;padding:0 7px}
+.menu{display:none;font-weight:700;min-height:44px;text-align:left}
+/* hero */
+.hero{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);height:clamp(540px,calc(100svh - 176px),860px);background:var(--g)}
+.slide img{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 60%)}
+.say{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:40px var(--pad) 90px;gap:26px}
+.say h1,.say h2{font-size:clamp(46px,7vw,118px);line-height:.89;letter-spacing:-.04em;font-stretch:114%}
+.say p{font-size:clamp(18px,1.5vw,22px);line-height:1.4;max-width:32ch;font-weight:500}
+.ctl{position:absolute;left:var(--pad);bottom:30px;display:flex;align-items:center;gap:8px}
+.ctl button{height:44px;min-width:44px;display:grid;place-items:center;border-radius:22px}
+.ctl .rd{border:2px solid var(--ink)}.ctl .rd:hover{background:var(--ink);color:var(--yellow)}
+.pip{width:44px}.pip i{display:block;width:100%;height:4px;background:#1113;border-radius:2px;overflow:hidden}
+.pip i::after{content:"";display:block;height:100%;width:0;background:var(--ink)}
+.pip.done i::after{width:100%}
+.pip.cur i::after{width:100%}
+.auto .pip.cur i::after{animation:fill 6s linear}
+@keyframes fill{from{width:0}}
+/* assurance */
+.sure{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--sand)}
+.sure p{padding:26px 24px 26px 0;font-weight:600;line-height:1.3}.sure span{display:block;color:var(--soft);font-weight:400;font-size:15px;margin-top:3px}
+/* products */
+.top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(28px,4vw,56px)}
+.rail{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.5vw,24px)}
+.prod .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--sand);border-radius:6px}
+.prod img{width:100%;height:100%;object-fit:cover}
+.prod h3{margin-top:18px;min-height:2.3em}
+.prod .un{color:var(--soft);font-size:16px;margin-top:6px;min-height:3em}
+.sz{display:flex;gap:6px;margin:14px 0 12px}
+.sz button{min-height:40px;padding:0 13px;border:1.5px solid var(--sand);border-radius:20px;font-size:14.5px;font-weight:600}
+.sz button[aria-pressed=true]{border-color:var(--ink)}
+.buy{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:50px;padding:0 18px;border-radius:25px;background:var(--ink);color:#fff;font-weight:700;transition:background .2s,color .2s}
+.buy:hover{background:var(--yellow);color:var(--ink)}
+.buy s{opacity:.6;font-weight:400;font-size:14px;margin-right:6px}
+/* proof */
+.proof{background:var(--ink);color:#fff}
+.pg{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(32px,7vw,120px);align-items:center}
+.pg video{width:100%;max-width:520px;justify-self:center;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:#f39a40}
+.tests{list-style:none;padding:0;margin-top:clamp(28px,4vw,52px)}
+.tests li{display:grid;grid-template-columns:minmax(150px,.8fr) 1.2fr;gap:24px;align-items:center;padding:20px 0;border-top:1px solid #3a3a3a}
+.tests b{font-size:clamp(34px,4vw,60px);font-weight:900;font-stretch:112%;letter-spacing:-.04em;line-height:1;color:var(--yellow)}
+.tests strong{display:block;font-weight:700}.tests span{color:#bdb8ae}
+.note{color:#a39e94;font-size:15px;margin-top:22px}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(4,1fr)}
+.cats a{position:relative;aspect-ratio:3/4;overflow:hidden;text-decoration:none;color:#fff}
+.cats img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.cats a:hover img{transform:scale(1.04)}
+.cats span{position:absolute;left:clamp(16px,2vw,32px);bottom:clamp(14px,2vw,28px);font-weight:900;font-stretch:112%;letter-spacing:-.035em;line-height:.9;font-size:clamp(26px,3.2vw,52px);text-shadow:0 1px 18px #0006}
+/* campaign */
+.camp{background:var(--navy);color:#fff;overflow:hidden}
+.cg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,90px);align-items:center}
+.cg p{margin:22px 0 30px;font-size:19px;max-width:34ch;color:#d5def5}
+.cg .btn{background:var(--yellow);color:var(--ink)}.cg .btn:hover{background:#fff}
+.posts{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:calc(var(--pad)*-1);padding-right:var(--pad)}
+.posts::-webkit-scrollbar{display:none}
+.posts img{flex:0 0 min(78%,460px);width:min(78%,460px);aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;border-radius:6px}
+.pc{display:flex;gap:8px;margin-top:20px}.pc button{width:48px;height:48px;border:2px solid #fff;border-radius:24px;display:grid;place-items:center}.pc button:hover{background:#fff;color:var(--navy)}
+/* reviews */
+.rev{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,120px)}
+.rev blockquote{font-weight:700;font-size:clamp(23px,2.5vw,38px);line-height:1.18;letter-spacing:-.02em}
+.rev figcaption{margin-top:20px;color:var(--soft)}.rev figcaption b{color:var(--ink)}
+/* kits */
+.kits{background:var(--cream)}
+.kg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.kg>img{width:100%;height:100%;object-fit:cover;max-height:860px}
+.kt{padding:var(--gap) var(--pad)}
+.kt>p{margin:18px 0 34px;max-width:44ch;color:var(--soft)}
+.kit{display:grid;grid-template-columns:1fr auto;gap:6px 24px;align-items:center;padding:24px 0;border-top:1.5px solid #d3c6ae}
+.kit h3{font-size:clamp(21px,2vw,28px)}.kit p{color:var(--soft);grid-column:1}
+.kit .buy{grid-row:1/3;grid-column:2;width:auto;min-width:172px}
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(40px,8vw,140px)}
+.why .t p{margin-top:22px;max-width:56ch;font-size:18px}
+.who{display:flex;gap:16px;align-items:center;margin-top:32px}.who img{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--sand)}
+.pr{border-top:1.5px solid var(--ink);padding:22px 0 30px}.pr p{margin-top:8px;color:var(--soft)}
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,110px);padding-top:0}
+details{border-top:1.5px solid var(--sand)}details:last-child{border-bottom:1.5px solid var(--sand)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:21px 0;font-weight:700;font-size:19px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;font-size:28px;line-height:1}details[open] summary::after{content:"–"}
+details p{padding:0 40px 24px 0;color:var(--soft);max-width:62ch}
+/* footer */
+footer{background:var(--yellow);padding:clamp(48px,7vw,100px) 0 60px}
+.big{font-weight:900;font-stretch:116%;letter-spacing:-.05em;line-height:.84;font-size:clamp(50px,11.4vw,190px)}
+.ft{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:44px;font-weight:600}.ft a{padding:8px 0;text-decoration:none}.ft a:hover{text-decoration:underline;text-underline-offset:5px}
+.dis{margin-top:26px;font-size:15px;max-width:70ch}
+/* cart */
+dialog{border:0;padding:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(440px,100vw);max-width:none;background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:#0008}
+dialog[open]{animation:in .28s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{transform:translateX(100%)}}
+.ci{display:flex;flex-direction:column;height:100%;padding:22px 24px 26px}
+.ch{display:flex;justify-content:space-between;align-items:center}.ch h2{font-size:34px}.ch button{min-height:44px;font-weight:700}
+.meter{margin:18px 0 8px;font-weight:600}.meter i{display:block;height:6px;border-radius:3px;background:var(--sand);margin-top:10px;overflow:hidden}.meter i::after{content:"";display:block;height:100%;width:var(--w,0%);background:var(--ink);transition:width .4s}
+.items{flex:1;overflow:auto;list-style:none;padding:0;margin-top:10px}
+.items li{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--sand)}
+.items img{width:64px;height:78px;object-fit:cover;border-radius:4px}.items small{color:var(--soft);font-size:15px;display:block}
+.q{display:flex;align-items:center;margin-top:4px}.q button{width:40px;height:40px;font-size:22px;margin-left:-12px}.q button+span+button{margin-left:0}.q span{min-width:20px;text-align:center;font-weight:700}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:22px;padding:18px 0}
+.ci .off{background:var(--sand);color:var(--soft);border-radius:26px;min-height:52px;display:grid;place-items:center;font-weight:600;text-align:center}
+@media(max-width:1100px){.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad);scrollbar-width:none}.prod{flex:0 0 min(70vw,290px);scroll-snap-align:start}}
+@media(max-width:800px){
+.bar{height:62px}.bar nav{display:none}.menu{display:block}
+.bar nav.open{display:grid;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:8px var(--pad) 24px;gap:0;font-size:26px;font-weight:900;border-bottom:1px solid var(--sand)}
+.slide{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;height:auto}
+.slide img{order:-1;aspect-ratio:1/1.02;height:auto}
+.say{padding:26px var(--pad) 98px;gap:14px;justify-content:flex-start}.say h1,.say h2{font-size:clamp(42px,13vw,64px)}
+.ctl{bottom:18px;gap:5px}#pv,#nx{display:none}.pip{width:20px;min-width:20px}#pz{margin-left:6px}
+.sure{grid-template-columns:1fr 1fr}.sure p{padding:16px 12px 16px 0}
+.top{align-items:start;flex-direction:column;gap:12px}
+.pg,.cg,.rev,.kg,.why,.faq{grid-template-columns:1fr}
+.tests li{grid-template-columns:1fr;gap:4px}
+.cats{grid-template-columns:1fr 1fr}
+.kg>img{aspect-ratio:1;max-height:none;object-position:50% 40%}.kt{padding-block:52px}
+.kit{grid-template-columns:1fr}.kit .buy{grid-row:auto;grid-column:1;width:100%;margin-top:10px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<p class="ship">Free shipping above ₹499</p>
+<header id="hd"><div class="wrap bar">
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Shop"><a href="#start">Shop all</a><a href="#cats">Face</a><a href="#cats">Body</a><a href="#cats">Hair</a><a href="#cats">Tattoo</a><a href="#kits">Kits</a></nav>
+<a class="logo" href="#top" aria-label="flaunt MEN. home"><span>flaunt</span><span>MEN.</span></a>
+<button class="cartb" id="openCart">Cart <b id="n">0</b></button>
+</div></header>
+<main id="top">
+<section class="hero" aria-roledescription="carousel" aria-label="Featured products">
+<div class="track" id="tr" tabindex="0">
+<article class="slide" style="--g:#d8c4a6;--op:50% 62%"><div class="say"><h1>We simply unlock you.</h1><p>Performance skincare and grooming, built for Indian skin and Indian heat.</p><a class="btn" href="#start">Shop all</a></div><img src="assets/h-range.webp" alt="Facewash, sunscreen, body wash and deodorant lotion on a sunlit stone counter"></article>
+<article class="slide" style="--g:#c9a27f;--op:50% 55%"><div class="say"><h2>Matte till midnight.</h2><p>Oil &amp; Acne Control Facewash. Washes out oil and breakouts, daily.</p><button class="btn" data-add="fw50">Add 50 ml for ₹149</button></div><img loading="lazy" src="assets/h-face.webp" alt="Yellow facewash bottle on travertine steps"></article>
+<article class="slide" style="--g:#dba586;--op:50% 40%"><div class="say"><h2>Fresh from gym to dinner.</h2><p>Odour Control Body Wash. A daily wash that removes odour bacteria.</p><button class="btn" data-add="bw100">Add 100 ml for ₹199</button></div><img loading="lazy" src="assets/h-shower.webp" alt="Man in a clay-tiled shower pouring blue body wash into his palm"></article>
+<article class="slide" style="--g:#c6d0d4;--op:50% 60%"><div class="say"><h2>Dry shirts all day.</h2><p>Deodorant and Antiperspirant Lotion, for underarms, chest, back and neck.</p><button class="btn" data-add="dl50">Add 50 ml for ₹199</button></div><img loading="lazy" src="assets/h-deo.webp" alt="Navy deodorant lotion bottle on pale stone"></article>
+</div>
+<div class="ctl" id="ctl"><button class="rd" id="pv" aria-label="Previous slide"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M11.5 3 5.5 9l6 6"/></svg></button><button class="pip" aria-label="Slide 1"><i></i></button><button class="pip" aria-label="Slide 2"><i></i></button><button class="pip" aria-label="Slide 3"><i></i></button><button class="pip" aria-label="Slide 4"><i></i></button><button class="rd" id="nx" aria-label="Next slide"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6.5 3 6 6-6 6"/></svg></button><button class="rd" id="pz" aria-label="Pause slideshow"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"/></svg></button></div>
+</section>
+<div class="wrap"><div class="sure"><p>Made in India<span>For Indian men’s skin</span></p><p>Dermat tested<span>Before it ships</span></p><p>Lab reports, published<span>On every product page</span></p><p>30-day promise<span>Store credit if it doesn’t work</span></p></div></div>
+
+<section class="sec wrap" id="start"><div class="top"><h2>Start here.</h2><a class="link" href="#kits">Not sure? Try a kit first</a></div><div class="rail" id="rail"></div></section>
+
+<section class="proof sec"><div class="wrap pg"><video id="film" muted loop playsinline preload="auto" poster="assets/poster.webp" aria-label="The facewash standing still while noon turns to midnight around it"><source src="assets/midnight.mp4" type="video/mp4"></video><div><h2>Proof is in the pudding.</h2><ul class="tests">
+<li><b>96%</b><div><strong>Oil &amp; Acne Control Facewash</strong><span>Reduction in acne-causing bacteria, with excess oil control</span></div></li>
+<li><b>SPF 51.9</b><div><strong>Sweat-Resistant Sunscreen</strong><span>Tested on real skin in an independent lab, sold as SPF 50</span></div></li>
+<li><b>99%</b><div><strong>Odour Control Body Wash</strong><span>Reduction in odour-causing bacteria</span></div></li>
+<li><b>100 hrs</b><div><strong>Deodorant and Antiperspirant Lotion</strong><span>Of odour defence and freshness, with sweat control</span></div></li></ul><p class="note">In-vitro and in-vivo studies at ISO-certified labs.</p></div></div></section>
+
+<nav class="cats" id="cats" aria-label="Categories"><a href="#start"><img loading="lazy" src="assets/c-face.webp" alt=""><span>Face care</span></a><a href="#start"><img loading="lazy" src="assets/c-body.webp" alt=""><span>Body care</span></a><a href="#start"><img loading="lazy" src="assets/c-hair.webp" alt=""><span>Hair removal</span></a><a href="#start"><img loading="lazy" src="assets/c-tat.webp" alt=""><span>Tattoo care</span></a></nav>
+
+<section class="camp sec"><div class="wrap cg"><div><h2>Your daily three, sorted.</h2><p>The Routine Trio: full-size facewash, sunscreen and body wash. ₹849 together, ₹1,047 apart.</p><button class="btn" data-add="trio">Add the trio for ₹849</button><div class="pc"><button id="cp" aria-label="Previous poster"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M11.5 3 5.5 9l6 6"/></svg></button><button id="cn" aria-label="Next poster"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6.5 3 6 6-6 6"/></svg></button></div></div><div class="posts" id="posts" tabindex="0" aria-label="Campaign posters"><img src="assets/ad2.webp" alt="Your routine. Sorted. The Routine Trio"><img src="assets/ad1.webp" alt="Good grooming starts here."><img src="assets/ad3.webp" alt="Everything you need. Nothing you don’t."></div></div></section>
+
+<section class="sec wrap rev" aria-label="Reviews"><figure><blockquote>“Does not come off even when I sweat. Completely matte look, and no white cast.”</blockquote><figcaption><b>Vicky</b>, on the Sweat-Resistant Sunscreen</figcaption></figure><figure><blockquote>“Within minutes the burning sensation was replaced by a soothing feeling!”</blockquote><figcaption><b>Prakarsh</b>, on the Tattoo Aftercare Duo</figcaption></figure></section>
+
+<section class="kits" id="kits"><div class="kg"><img loading="lazy" src="assets/kit.webp" alt="Facewash bottle on travertine against a terracotta wall"><div class="kt"><h2>Still unsure? Start small.</h2><p>Trial sizes of the same products. They travel well too.</p>
+<div class="kit"><h3>Face Trial Duo</h3><p>Facewash 50 ml, sunscreen 25 ml</p><button class="buy" data-add="ftd"><span>Add</span><span><s>₹498</s>₹349</span></button></div>
+<div class="kit"><h3>Body Trial Duo</h3><p>Body wash 100 ml, deo lotion 50 ml</p><button class="buy" data-add="btd"><span>Add</span><span><s>₹498</s>₹349</span></button></div>
+<div class="kit"><h3>Full Trial Set</h3><p>All four daily products, about ₹200 each</p><button class="buy" data-add="fts"><span>Add</span><span><s>₹996</s>₹799</span></button></div></div></div></section>
+
+<section class="sec wrap why"><div class="t"><h2>Why we exist.</h2><p>The men’s shelf in India was never built for men. The same products, darker packaging, a higher price.</p><p>So we build for Indian skin and Indian weather. Every product states what it unlocks, and every claim is tested in an independent lab before we print it.</p><div class="who"><img src="assets/founder.webp" alt=""><p style="margin:0"><b>Karan Surana</b><br>Founder, flaunt MEN.</p></div></div>
+<div><div class="pr"><h3>Honesty</h3><p>You will not become a macho overnight. Our products will not reinvent you. They will simply unlock you.</p></div><div class="pr"><h3>Integrity</h3><p>Use it for 30 days. If it doesn’t work, tell us why and get store credit.</p></div><div class="pr"><h3>Performance</h3><p>Every product is tested by dermats and for performance before it ships.</p></div></div></section>
+
+<section class="sec wrap faq"><h2>First time buying grooming for yourself?</h2><div>
+<details open><summary>Will it work on my skin type?</summary><p>It’s designed for Indian men’s skin: oily, combination or sensitive. Tested across skin tones and skin types.</p></details>
+<details><summary>Which product should I start with?</summary><p>The one that solves your biggest problem. Facewash for oil, sunscreen for sweat and sun, body wash for odour, deodorant lotion for back and chest sweat, hair removal lotion for body hair.</p></details>
+<details><summary>How long until I see results?</summary><p>Most products show a visible difference within the first few uses. Give each one a couple of weeks of daily use before you judge.</p></details>
+<details><summary>What if a product doesn’t work for me?</summary><p>Tell us what went wrong within 30 days of delivery and we give you store credit for it.</p></details>
+<details><summary>Do you have trial sizes?</summary><p>Yes. The facewash, sunscreen, body wash and deodorant lotion each come in a trial size, on their own or in a kit.</p></details></div></section>
+</main>
+<footer><div class="wrap"><p class="big">simply<br>unlocks you.</p><div class="ft"><a href="#start">Shop all</a><a href="#kits">Trial kits</a><a href="#top">Back to top</a></div><p class="dis">This is a design concept by The Beyond Branding, not the live flaunt MEN. store. Nothing can be ordered here. Prices and claims are from flauntmen.com, 25 December 2026.</p></div></footer>
+<dialog id="cart" aria-label="Cart"><div class="ci"><div class="ch"><h2>Your cart</h2><button id="closeCart">Close</button></div><div class="meter"><span id="mt"></span><i id="mb"></i></div><ul class="items" id="items"></ul><div class="tot"><span>Total</span><span id="tt"></span></div><p class="off">Checkout is off in this concept</p></div></dialog>
+<script>
+const I={fw:"assets/p-face.webp",ss:"assets/p-sun.webp",bw:"assets/p-wash.webp",dl:"assets/p-deo.webp",hr:"assets/p-hair.webp",kit:"assets/ad2.webp"};
+const P=[["fw","Oil & Acne Control Facewash","Matte till midnight. Washes out oil and breakouts.",[["fw50","50 ml",149,199],["fw100","100 ml",199,249]]],
+["ss","Sweat-Resistant Sunscreen","Holds through sweat. SPF 50, zero white cast.",[["ss25","25 ml",249,299],["ss40","40 ml",349,399]]],
+["bw","Odour Control Body Wash","Fresh from gym to dinner. Removes odour bacteria.",[["bw100","100 ml",199,249],["bw250","250 ml",349,399]]],
+["dl","Deodorant and Antiperspirant Lotion","Dry shirts all day. Sweat and odour control.",[["dl50","50 ml",199,249],["dl100","100 ml",349,399]]],
+["hr","In-Shower Hair Removal Lotion","Smooth in 5 minutes. No razor, no cuts.",[["hr100","100 ml",449,0]]]];
+const C={trio:["Routine Trio","Three full sizes",849,"kit"],ftd:["Face Trial Duo","Two trial sizes",349,"fw"],btd:["Body Trial Duo","Two trial sizes",349,"bw"],fts:["Full Trial Set","Four trial sizes",799,"kit"]};
+const $=s=>document.querySelector(s),R=n=>"₹"+n.toLocaleString("en-IN");
+P.forEach(([k,n,u,v])=>{v.forEach(x=>C[x[0]]=[n,x[1],x[2],k]);
+ const a=document.createElement("article");a.className="prod";
+ a.innerHTML=`<div class="im"><img loading="lazy" src="${I[k]}" alt="${n}"></div><h3>${n}</h3><p class="un">${u}</p><div class="sz">${v.map((x,i)=>`<button aria-pressed="${!i}">${x[1]}</button>`).join("")}</div><button class="buy"></button>`;
+ const b=a.querySelector(".buy"),set=x=>{b.dataset.add=x[0];b.innerHTML=`<span>Add</span><span>${x[3]?`<s>${R(x[3])}</s>`:""}${R(x[2])}</span>`};set(v[0]);
+ a.querySelectorAll(".sz button").forEach((e,i,l)=>e.onclick=()=>{l.forEach(q=>q.setAttribute("aria-pressed",q===e));set(v[i])});
+ $("#rail").append(a)});
+// cart, in memory only
+const cart={};
+function draw(){const e=Object.entries(cart),t=e.reduce((s,[k,q])=>s+C[k][2]*q,0);$("#n").textContent=e.reduce((s,x)=>s+x[1],0);$("#tt").textContent=R(t);
+ $("#mt").textContent=!t?"Add something and we’ll count you towards free shipping.":t>=499?"You’ve got free shipping.":`${R(499-t)} away from free shipping.`;$("#mb").style.setProperty("--w",Math.min(100,t/4.99)+"%");
+ $("#items").innerHTML=e.map(([k,q])=>`<li><img src="${I[C[k][3]]}" alt=""><div><b>${C[k][0]}</b><small>${C[k][1]}</small><div class="q"><button data-d="${k}" aria-label="Remove one">–</button><span>${q}</span><button data-u="${k}" aria-label="Add one">+</button></div></div><b>${R(C[k][2]*q)}</b></li>`).join("")}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-add]"),u=e.target.closest("[data-u]"),d=e.target.closest("[data-d]");
+ if(a){cart[a.dataset.add]=(cart[a.dataset.add]||0)+1;draw();$("#cart").showModal()}
+ if(u){cart[u.dataset.u]++;draw()}if(d&&!--cart[d.dataset.d])delete cart[d.dataset.d];if(d)draw()});
+$("#openCart").onclick=()=>$("#cart").showModal();$("#closeCart").onclick=()=>$("#cart").close();$("#cart").onclick=e=>{if(e.target.id=="cart")e.target.close()};draw();
+// hero
+const tr=$("#tr"),pips=[...document.querySelectorAll(".pip")],ctl=$("#ctl"),still=matchMedia("(prefers-reduced-motion:reduce)").matches;let at=0,auto=!still,tm;
+const go=i=>{i=(i+4)%4;tr.scrollTo({left:i*tr.clientWidth,behavior:still?"auto":"smooth"})};
+const mark=()=>{pips.forEach((p,i)=>{p.classList.remove("cur","done");p.classList.toggle("done",i<at);p.toggleAttribute("aria-current",i==at)});void ctl.offsetWidth;pips[at].classList.add("cur");ctl.classList.toggle("auto",auto);clearTimeout(tm);if(auto)tm=setTimeout(()=>document.hidden?mark():go(at+1),6000)};
+const stop=()=>{auto=false;clearTimeout(tm);$("#pz").innerHTML='<svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M3 1l10 6-10 6z"/></svg>';$("#pz").setAttribute("aria-label","Play slideshow");mark()};
+tr.addEventListener("scroll",()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);if(i!=at){at=i;mark()}},{passive:true});
+tr.addEventListener("pointerdown",()=>auto&&stop());tr.addEventListener("keydown",e=>{if(e.key=="ArrowRight"||e.key=="ArrowLeft"){e.preventDefault();stop();go(at+(e.key=="ArrowRight"?1:-1))}});
+pips.forEach((p,i)=>p.onclick=()=>{stop();go(i)});$("#pv").onclick=()=>{stop();go(at-1)};$("#nx").onclick=()=>{stop();go(at+1)};
+$("#pz").onclick=()=>{if(auto)stop();else{auto=true;$("#pz").innerHTML='<svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"/></svg>';$("#pz").setAttribute("aria-label","Pause slideshow");mark()}};mark();
+addEventListener("resize",()=>tr.scrollTo({left:at*tr.clientWidth,behavior:"instant"}));
+const po=$("#posts"),st=()=>po.firstElementChild.offsetWidth+18;$("#cn").onclick=()=>po.scrollBy({left:st(),behavior:"smooth"});$("#cp").onclick=()=>po.scrollBy({left:-st(),behavior:"smooth"});
+// film plays only while visible
+const f=$("#film");if(!still)new IntersectionObserver(([e])=>e.isIntersecting?f.play().catch(()=>{}):f.pause(),{threshold:.3}).observe(f);else f.controls=true;
+const m=$(".menu"),nv=$("#nav");m.onclick=()=>m.setAttribute("aria-expanded",nv.classList.toggle("open"));nv.onclick=()=>{nv.classList.remove("open");m.setAttribute("aria-expanded",false)};
+addEventListener("scroll",()=>$("#hd").classList.toggle("on",scrollY>40),{passive:true});
+</script>
+<script src="/pitch/bar.js" defer data-client="flaunt MEN." data-offer="Like this? Let’s build it." data-note="Homepage, product visuals and reels · Ayush, Beyond Branding" data-sector="grooming" data-proposal="/pitch/flaunt-men/proposal.html"></script>
+</body></html>
