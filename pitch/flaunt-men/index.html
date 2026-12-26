@@ -7,11 +7,11 @@
 <title>flaunt MEN. homepage concept by Beyond Branding</title>
 <meta name="description" content="A homepage concept for flaunt MEN. by Beyond Branding. Not the brand's official store.">
 <meta property="og:type" content="website"><meta property="og:title" content="flaunt MEN. homepage concept"><meta property="og:description" content="A calmer, more premium homepage idea by Beyond Branding."><meta property="og:url" content="https://thebeyondbranding.com/pitch/flaunt-men/"><meta property="og:image" content="https://thebeyondbranding.com/pitch/flaunt-men/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico"><link rel="preload" as="image" href="assets/h-range.webp">
+<link rel="icon" href="/favicon.ico"><link rel="preload" as="image" href="assets/spin/face-18.webp"><link rel="preload" as="font" type="font/woff2" href="assets/archivo.woff2" crossorigin>
 <style>
 @font-face{font-family:Archivo;src:url(assets/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 @font-face{font-family:Archivo;src:url(assets/rupee.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;unicode-range:U+20B9}
-:root{--ink:#111;--soft:#5b554b;--paper:#fffdf8;--cream:#f4ede1;--sand:#e4d8c3;--yellow:#ffd900;--navy:#0c2e7c;--blue:#1e3a8a;--red:#b22222;--pad:clamp(20px,4.4vw,72px);--gap:clamp(72px,10vw,150px)}
+:root{--bb:76px;--hd:72px;--ink:#111;--soft:#5b554b;--paper:#fbf6ec;--cream:#f4ecdf;--sand:#e2d7c4;--yellow:#ffd900;--navy:#0c2e7c;--blue:#1e3a8a;--red:#b22222;--pad:clamp(20px,4.4vw,72px);--gap:clamp(72px,10vw,150px)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{font:400 17px/1.5 Archivo,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:clip}
@@ -38,63 +38,86 @@ header.on{border-color:var(--sand)}
 .logo{font-weight:900;font-stretch:112%;letter-spacing:-.045em;line-height:.82;font-size:27px;text-decoration:none}
 .logo span{display:block}
 .cartb{justify-self:end;font-weight:700;min-height:44px;display:flex;align-items:center;gap:8px}
+.cartb b.hop{animation:hop .45s cubic-bezier(.3,1.6,.5,1)}@keyframes hop{40%{transform:scale(1.45)}}
 .cartb b{display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:13px;background:var(--yellow);font-size:14px;padding:0 7px}
 .menu{display:none;font-weight:700;min-height:44px;text-align:left}
-/* hero */
-.hero{position:relative}
-.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
-.track::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);height:clamp(540px,calc(100svh - 176px),860px);background:var(--g)}
-.slide img{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 60%)}
-.say{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:40px var(--pad) 90px;gap:26px}
-.say h1,.say h2{font-size:clamp(46px,7vw,118px);line-height:.89;letter-spacing:-.04em;font-stretch:114%}
-.say p{font-size:clamp(18px,1.5vw,22px);line-height:1.4;max-width:32ch;font-weight:500}
-.ctl{position:absolute;left:var(--pad);bottom:30px;display:flex;align-items:center;gap:8px}
+/* hero: layers driven by one progress value, never a scroll container */
+.hero{position:relative;overflow:hidden;overflow:clip;height:clamp(440px,calc(100svh - var(--hd) - 40px - var(--bb)),940px);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;background:#a4bb52}
+.hero.drag{cursor:grabbing}
+.sc,.man{--grid:linear-gradient(var(--gl) 1.5px,#0000 1.5px),linear-gradient(90deg,var(--gl) 1.5px,#0000 1.5px)}
+.sc{position:absolute;inset:0;background-color:var(--g);will-change:clip-path;visibility:hidden}.sc:first-child{visibility:visible}
+.sc::before{content:"";position:absolute;inset:-90px;background-image:var(--grid);background-size:88px 88px;background-position:50% 50%;transform:translate3d(var(--gx,0),0,0)}
+.sc::after{content:"";position:absolute;left:73%;bottom:4.2%;width:min(34%,430px);height:7%;border-radius:50%;background:radial-gradient(closest-side,#0006,#0000);transform:translate(calc(-50% + var(--bx,0px)),0)}
+.sc canvas{position:absolute;z-index:1;left:73%;top:3%;height:94%;aspect-ratio:620/1130;transform:translate3d(calc(-50% + var(--bx,0px)),0,0);pointer-events:none}
+.sc .say{position:absolute;inset:0 auto 0 0;width:64%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:clamp(14px,2.6svh,26px);padding:0 0 76px var(--pad)}
+.say h2{font-size:min(var(--fs,9.7vw),var(--fh,21svh),178px);line-height:.9;white-space:nowrap;letter-spacing:-.045em;font-stretch:118%;text-wrap:initial}
+.say h2 span{display:block;overflow:hidden;overflow:clip;padding:.04em .06em .13em 0;margin-bottom:-.13em}
+.say h2 span i{display:block;font-style:normal;transform:translate3d(0,var(--ty,0%),0);will-change:transform}
+.say p{font-size:clamp(17px,1.5vw,22px);line-height:1.38;max-width:30ch;font-weight:500}
+.say p,.say .btn{opacity:var(--op,1);transform:translate3d(var(--tx,0px),0,0)}
+.sc .btn{z-index:3}.sc .btn:hover{background:#fff}
+.ctl{position:absolute;z-index:5;left:var(--pad);bottom:20px;display:flex;align-items:center;gap:8px}
 .ctl button{height:44px;min-width:44px;display:grid;place-items:center;border-radius:22px}
-.ctl .rd{border:2px solid var(--ink)}.ctl .rd:hover{background:var(--ink);color:var(--yellow)}
+.ctl .rd{border:2px solid var(--ink)}.ctl .rd:hover{background:var(--ink);color:#fff}
 .pip{width:44px}.pip i{display:block;width:100%;height:4px;background:#1113;border-radius:2px;overflow:hidden}
-.pip i::after{content:"";display:block;height:100%;width:0;background:var(--ink)}
-.pip.done i::after{width:100%}
-.pip.cur i::after{width:100%}
-.auto .pip.cur i::after{animation:fill 6s linear}
-@keyframes fill{from{width:0}}
-/* assurance */
-.sure{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--sand)}
-.sure p{padding:26px 24px 26px 0;font-weight:600;line-height:1.3}.sure span{display:block;color:var(--soft);font-weight:400;font-size:15px;margin-top:3px}
+.pip i::after{content:"";display:block;height:100%;width:100%;background:var(--ink);transform:scaleX(0);transform-origin:0 50%}
+.pip.cur i::after{transform:none}.auto .pip.cur i::after{animation:fill 7s linear}
+@keyframes fill{from{transform:scaleX(0)}}
+/* ticker */
+.tick{background:var(--ink);color:#fff;overflow:hidden;font-weight:700;font-size:14px;letter-spacing:.04em}
+.tick div{display:flex;width:max-content;animation:tick 34s linear infinite}.tick:hover div{animation-play-state:paused}
+.tick span{padding:13px 0;white-space:pre}.tick span::before{content:"★";color:var(--yellow);margin:0 14px 0 28px}
+@keyframes tick{to{transform:translate3d(-50%,0,0)}}
 /* products */
 .top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(28px,4vw,56px)}
 .rail{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.5vw,24px)}
-.prod .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--sand);border-radius:6px}
+.prod{background:#fff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 0 0 1px #1111}
+.prod .im{position:relative;aspect-ratio:1;overflow:hidden;width:100%;display:block;cursor:pointer}
 .prod img{width:100%;height:100%;object-fit:cover}
-.prod h3{margin-top:18px;min-height:2.3em}
-.prod .un{color:var(--soft);font-size:16px;margin-top:6px;min-height:3em}
+.prod .alt{position:absolute;inset:0;clip-path:inset(100% 0 0 0);transition:clip-path .55s cubic-bezier(.65,0,.2,1)}
+.prod .alt img{transform:scale(1.14);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.prod .im[aria-pressed=true] .alt{clip-path:inset(0)}.prod .im[aria-pressed=true] .alt img{transform:none}
+.prod .tx{padding:18px 16px 16px;display:flex;flex-direction:column;flex:1}
+.prod h3{min-height:2.3em}
+.prod .un{color:var(--soft);font-size:16px;line-height:1.4;margin:6px 0 auto}
 .sz{display:flex;gap:6px;margin:14px 0 12px}
 .sz button{min-height:40px;padding:0 13px;border:1.5px solid var(--sand);border-radius:20px;font-size:14.5px;font-weight:600}
 .sz button[aria-pressed=true]{border-color:var(--ink)}
 .buy{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:50px;padding:0 18px;border-radius:25px;background:var(--ink);color:#fff;font-weight:700;transition:background .2s,color .2s}
 .buy:hover{background:var(--yellow);color:var(--ink)}
 .buy s{opacity:.6;font-weight:400;font-size:14px;margin-right:6px}
+/* manifesto */
+.man{background-color:var(--paper);--gl:#1111110d;background-image:var(--grid);background-size:88px 88px;background-position:50% 0}
+.man p{font-weight:900;font-stretch:112%;letter-spacing:-.04em;line-height:1;font-size:clamp(38px,7.4vw,124px);max-width:15ch;margin-inline:auto;text-align:center;text-wrap:balance}
+.man span{opacity:.13;transition:opacity .35s}.man span.on{opacity:1}
+/* midnight: scroll moves the day */
+.day{height:340vh;position:relative;background:#f4a24a}
+.pin{position:sticky;top:var(--hd);height:calc(100svh - var(--hd) - var(--bb));min-height:420px;overflow:hidden;overflow:clip}
+.pin canvas{position:absolute;inset:0;width:100%;height:100%}
+.clock{position:absolute;left:7%;top:13%;background:#0b0b10;color:var(--yellow);border-radius:60px;padding:12px 28px;font-weight:800;font-size:clamp(24px,2.7vw,42px);line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap}.clock small{color:#fff;font-size:.62em;margin-left:.35em}
+.dcta{position:absolute;left:7%;bottom:11%;display:flex;gap:22px;align-items:center;color:#fff;opacity:0;transform:translate3d(0,24px,0);transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.dcta.on{opacity:1;transform:none;pointer-events:auto}.dcta .btn{background:#fff;color:var(--ink)}.dcta .btn:hover{background:var(--yellow)}.dcta p{font-size:17px;font-weight:500;max-width:24ch;line-height:1.35}
 /* proof */
 .proof{background:var(--ink);color:#fff}
-.pg{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(32px,7vw,120px);align-items:center}
-.pg video{width:100%;max-width:520px;justify-self:center;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:#f39a40}
-.tests{list-style:none;padding:0;margin-top:clamp(28px,4vw,52px)}
-.tests li{display:grid;grid-template-columns:minmax(150px,.8fr) 1.2fr;gap:24px;align-items:center;padding:20px 0;border-top:1px solid #3a3a3a}
-.tests b{font-size:clamp(34px,4vw,60px);font-weight:900;font-stretch:112%;letter-spacing:-.04em;line-height:1;color:var(--yellow)}
-.tests strong{display:block;font-weight:700}.tests span{color:#bdb8ae}
+.pg{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(28px,6vw,110px);align-items:start}
+.pg h2{position:sticky;top:calc(var(--hd) + 48px)}
+.tests{list-style:none;padding:0}
+.tests li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(18px,2.4vw,34px) 0;border-top:1px solid #3a3a3a}.tests li:first-child{border:0;padding-top:0}
+.tests b{font-size:clamp(54px,7.5vw,128px);font-weight:900;font-stretch:116%;letter-spacing:-.055em;line-height:.9;color:var(--yellow);font-variant-numeric:tabular-nums;white-space:nowrap}.tests b small{font-size:.5em;letter-spacing:-.03em}
+.tests strong{display:block;font-weight:700;font-size:19px}.tests span{color:#bdb8ae}
 .note{color:#a39e94;font-size:15px;margin-top:22px}
 /* categories */
-.cats{display:grid;grid-template-columns:repeat(4,1fr)}
-.cats a{position:relative;aspect-ratio:3/4;overflow:hidden;text-decoration:none;color:#fff}
-.cats img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.cats a:hover img{transform:scale(1.04)}
-.cats span{position:absolute;left:clamp(16px,2vw,32px);bottom:clamp(14px,2vw,28px);font-weight:900;font-stretch:112%;letter-spacing:-.035em;line-height:.9;font-size:clamp(26px,3.2vw,52px);text-shadow:0 1px 18px #0006}
+.cats{display:flex;gap:10px;padding:10px}
+.cats a{position:relative;flex:1 1 0;height:clamp(420px,46vw,680px);overflow:hidden;text-decoration:none;color:#fff;border-radius:16px;background:var(--c);transition:flex-grow .6s cubic-bezier(.2,.8,.2,1)}
+.cats img{position:absolute;left:50%;top:0;height:100%;width:auto;min-width:100%;max-width:none;object-fit:cover;transform:translateX(-50%)}
+@media(hover:hover){.cats a:hover{flex-grow:1.7}}
+.cats span{position:absolute;left:18px;bottom:18px;background:#fff;color:var(--ink);border-radius:40px;padding:12px 20px;font-weight:800;font-size:clamp(17px,1.4vw,21px);white-space:nowrap}
 /* campaign */
 .camp{background:var(--navy);color:#fff;overflow:hidden}
 .cg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,90px);align-items:center}
 .cg p{margin:22px 0 30px;font-size:19px;max-width:34ch;color:#d5def5}
 .cg .btn{background:var(--yellow);color:var(--ink)}.cg .btn:hover{background:#fff}
-.posts{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:calc(var(--pad)*-1);padding-right:var(--pad)}
+.posts{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overflow-y:hidden;scrollbar-width:none;margin-right:calc(var(--pad)*-1);padding-right:var(--pad)}
 .posts::-webkit-scrollbar{display:none}
 .posts img{flex:0 0 min(78%,460px);width:min(78%,460px);aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;border-radius:6px}
 .pc{display:flex;gap:8px;margin-top:20px}.pc button{width:48px;height:48px;border:2px solid #fff;border-radius:24px;display:grid;place-items:center}.pc button:hover{background:#fff;color:var(--navy)}
@@ -103,9 +126,8 @@ header.on{border-color:var(--sand)}
 .rev blockquote{font-weight:700;font-size:clamp(23px,2.5vw,38px);line-height:1.18;letter-spacing:-.02em}
 .rev figcaption{margin-top:20px;color:var(--soft)}.rev figcaption b{color:var(--ink)}
 /* kits */
-.kits{background:var(--cream)}
+.kits{background:var(--cream)}.kpic{overflow:hidden;overflow:clip;position:relative;min-height:560px}.kpic img{position:absolute;left:0;top:-9%;width:100%;height:118%;object-fit:cover;object-position:50% 70%;transform:translate3d(0,var(--py,0),0);will-change:transform}
 .kg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
-.kg>img{width:100%;height:100%;object-fit:cover;max-height:860px}
 .kt{padding:var(--gap) var(--pad)}
 .kt>p{margin:18px 0 34px;max-width:44ch;color:var(--soft)}
 .kit{display:grid;grid-template-columns:1fr auto;gap:6px 24px;align-items:center;padding:24px 0;border-top:1.5px solid #d3c6ae}
@@ -124,10 +146,10 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-weight:400;font-size:28px;line-height:1}details[open] summary::after{content:"–"}
 details p{padding:0 40px 24px 0;color:var(--soft);max-width:62ch}
 /* footer */
-footer{background:var(--yellow);padding:clamp(48px,7vw,100px) 0 60px}
-.big{font-weight:900;font-stretch:116%;letter-spacing:-.05em;line-height:.84;font-size:clamp(50px,11.4vw,190px)}
+footer{background:var(--ink);color:#fff;padding:clamp(56px,8vw,120px) 0 56px;overflow:hidden;overflow:clip}
+.big{font-weight:900;font-stretch:62%;letter-spacing:-.045em;line-height:.86;font-size:min(12.4vw,206px);color:var(--yellow);white-space:nowrap}
 .ft{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:44px;font-weight:600}.ft a{padding:8px 0;text-decoration:none}.ft a:hover{text-decoration:underline;text-underline-offset:5px}
-.dis{margin-top:26px;font-size:15px;max-width:70ch}
+.dis{margin-top:26px;font-size:15px;max-width:70ch;color:#b9b4aa}
 /* cart */
 dialog{border:0;padding:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(440px,100vw);max-width:none;background:var(--paper);color:var(--ink)}
 dialog::backdrop{background:#0008}
@@ -141,23 +163,31 @@ dialog[open]{animation:in .28s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{trans
 .q{display:flex;align-items:center;margin-top:4px}.q button{width:40px;height:40px;font-size:22px;margin-left:-12px}.q button+span+button{margin-left:0}.q span{min-width:20px;text-align:center;font-weight:700}
 .tot{display:flex;justify-content:space-between;font-weight:800;font-size:22px;padding:18px 0}
 .ci .off{background:var(--sand);color:var(--soft);border-radius:26px;min-height:52px;display:grid;place-items:center;font-weight:600;text-align:center}
-@media(max-width:1100px){.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad);scrollbar-width:none}.prod{flex:0 0 min(70vw,290px);scroll-snap-align:start}}
+@media(hover:hover){.prod .im:hover .alt{clip-path:inset(0)}.prod .im:hover .alt img{transform:none}}
+@media(max-width:1100px){.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad);scrollbar-width:none;overflow-y:hidden;padding-block:2px}.rail::-webkit-scrollbar{display:none}.prod{flex:0 0 min(70vw,290px);scroll-snap-align:start}}
 @media(max-width:800px){
 .bar{height:62px}.bar nav{display:none}.menu{display:block}
 .bar nav.open{display:grid;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:8px var(--pad) 24px;gap:0;font-size:26px;font-weight:900;border-bottom:1px solid var(--sand)}
-.slide{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;height:auto}
-.slide img{order:-1;aspect-ratio:1/1.02;height:auto}
-.say{padding:26px var(--pad) 98px;gap:14px;justify-content:flex-start}.say h1,.say h2{font-size:clamp(42px,13vw,64px)}
-.ctl{bottom:18px;gap:5px}#pv,#nx{display:none}.pip{width:20px;min-width:20px}#pz{margin-left:6px}
-.sure{grid-template-columns:1fr 1fr}.sure p{padding:16px 12px 16px 0}
+:root{--hd:62px}
+.hero{height:clamp(470px,calc(100svh - var(--hd) - 38px - var(--bb)),760px)}
+.sc .say{width:100%;inset:0;justify-content:flex-start;padding:20px var(--pad) 0;gap:10px}
+.say h2{font-size:min(var(--fsm,15.4vw),11svh,96px)}.say p{font-size:16px;max-width:36ch}
+.sc .btn{position:absolute;left:var(--pad);bottom:66px;padding:0 20px;font-size:16px}
+.sc canvas{left:77%;top:auto;bottom:2.5%;height:min(57%,430px)}.sc::after{left:77%;bottom:1.5%;width:52%;height:5%}
+.sc::before{background-size:64px 64px}.man{background-size:64px 64px}
+.ctl{bottom:12px;gap:5px}#pv,#nx{display:none}.ctl .pip{width:26px;min-width:26px}#pz{margin-left:6px}
+.day{height:300vh}.clock{left:50%;top:4.5%;transform:translateX(-50%);padding:8px 20px}.dcta{left:var(--pad);right:var(--pad);bottom:14px;justify-content:center}.dcta p{display:none}
+.pg h2{position:static}.kpic{min-height:0;aspect-ratio:1/1.05}
+.cats{display:grid;grid-template-columns:1fr 1fr}.cats a{height:62vw}.cats span{left:10px;bottom:10px;padding:9px 14px;font-size:15.5px}
 .top{align-items:start;flex-direction:column;gap:12px}
 .pg,.cg,.rev,.kg,.why,.faq{grid-template-columns:1fr}
-.tests li{grid-template-columns:1fr;gap:4px}
-.cats{grid-template-columns:1fr 1fr}
-.kg>img{aspect-ratio:1;max-height:none;object-position:50% 40%}.kt{padding-block:52px}
+.tests li{grid-template-columns:1fr;gap:10px}
+.kt{padding-block:52px}
 .kit{grid-template-columns:1fr}.kit .buy{grid-row:auto;grid-column:1;width:100%;margin-top:10px}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(min-width:801px) and (max-width:980px){.bar nav{display:none}.menu{display:block}.bar nav.open{display:grid;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:8px var(--pad) 24px;gap:0;font-size:28px;font-weight:900;border-bottom:1px solid var(--sand)}}
+@media(min-width:801px) and (max-aspect-ratio:1/1){.hero{height:62svh}.say h2{font-size:9.4vw}.clock{left:50%;top:4.5%;transform:translateX(-50%)}.dcta{left:0;right:0;justify-content:center;bottom:3%}.dcta p{display:none}}
+@media(prefers-reduced-motion:reduce){.day{height:auto!important}.pin{position:relative!important;top:0!important}.man span{opacity:1!important}.big{font-stretch:112%!important}*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
@@ -169,32 +199,34 @@ dialog[open]{animation:in .28s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{trans
 <button class="cartb" id="openCart">Cart <b id="n">0</b></button>
 </div></header>
 <main id="top">
-<section class="hero" aria-roledescription="carousel" aria-label="Featured products">
-<div class="track" id="tr" tabindex="0">
-<article class="slide" style="--g:#d8c4a6;--op:50% 62%"><div class="say"><h1>We simply unlock you.</h1><p>Performance skincare and grooming, built for Indian skin and Indian heat.</p><a class="btn" href="#start">Shop all</a></div><img src="assets/h-range.webp" alt="Facewash, sunscreen, body wash and deodorant lotion on a sunlit stone counter"></article>
-<article class="slide" style="--g:#c9a27f;--op:50% 55%"><div class="say"><h2>Matte till midnight.</h2><p>Oil &amp; Acne Control Facewash. Washes out oil and breakouts, daily.</p><button class="btn" data-add="fw50">Add 50 ml for ₹149</button></div><img loading="lazy" src="assets/h-face.webp" alt="Yellow facewash bottle on travertine steps"></article>
-<article class="slide" style="--g:#dba586;--op:50% 40%"><div class="say"><h2>Fresh from gym to dinner.</h2><p>Odour Control Body Wash. A daily wash that removes odour bacteria.</p><button class="btn" data-add="bw100">Add 100 ml for ₹199</button></div><img loading="lazy" src="assets/h-shower.webp" alt="Man in a clay-tiled shower pouring blue body wash into his palm"></article>
-<article class="slide" style="--g:#c6d0d4;--op:50% 60%"><div class="say"><h2>Dry shirts all day.</h2><p>Deodorant and Antiperspirant Lotion, for underarms, chest, back and neck.</p><button class="btn" data-add="dl50">Add 50 ml for ₹199</button></div><img loading="lazy" src="assets/h-deo.webp" alt="Navy deodorant lotion bottle on pale stone"></article>
-</div>
-<div class="ctl" id="ctl"><button class="rd" id="pv" aria-label="Previous slide"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M11.5 3 5.5 9l6 6"/></svg></button><button class="pip" aria-label="Slide 1"><i></i></button><button class="pip" aria-label="Slide 2"><i></i></button><button class="pip" aria-label="Slide 3"><i></i></button><button class="pip" aria-label="Slide 4"><i></i></button><button class="rd" id="nx" aria-label="Next slide"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6.5 3 6 6-6 6"/></svg></button><button class="rd" id="pz" aria-label="Pause slideshow"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"/></svg></button></div>
+<h1 class="vh">flaunt MEN. We simply unlock you.</h1>
+<section class="hero" id="hero" tabindex="0" aria-roledescription="carousel" aria-label="Featured products">
+<article class="sc" data-k="face" style="--g:#a4bb52;--gl:#dfef7a55"><div class="say"><h2><span><i>Matte till</i></span><span><i>midnight.</i></span></h2><p>Oil &amp; Acne Control Facewash. Washes out oil and breakouts, daily.</p><button class="btn" data-add="fw100">Add 100 ml for ₹199</button></div><canvas width="620" height="1130" aria-hidden="true"></canvas></article>
+<article class="sc" data-k="wash" style="--g:#ffd21a;--gl:#fff6b480;--fs:8.1vw;--fh:15.5svh;--fsm:13.2vw"><div class="say"><h2><span><i>Fresh from</i></span><span><i>gym to</i></span><span><i>dinner.</i></span></h2><p>Odour Control Body Wash. A daily wash that removes odour bacteria.</p><button class="btn" data-add="bw250">Add 250 ml for ₹349</button></div><canvas width="620" height="1130" aria-hidden="true"></canvas></article>
+<article class="sc" data-k="deo" style="--g:#ee8c36;--gl:#ffd9a866"><div class="say"><h2><span><i>Dry shirts</i></span><span><i>all day.</i></span></h2><p>Deodorant and Antiperspirant Lotion, for underarms, chest, back and neck.</p><button class="btn" data-add="dl100">Add 100 ml for ₹349</button></div><canvas width="620" height="1130" aria-hidden="true"></canvas></article>
+<div class="ctl" id="ctl"><button class="rd" id="pv" aria-label="Previous slide"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M11.5 3 5.5 9l6 6"/></svg></button><button class="pip" aria-label="Slide 1"><i></i></button><button class="pip" aria-label="Slide 2"><i></i></button><button class="pip" aria-label="Slide 3"><i></i></button><button class="rd" id="nx" aria-label="Next slide"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6.5 3 6 6-6 6"/></svg></button><button class="rd" id="pz" aria-label="Pause slideshow"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"/></svg></button></div>
 </section>
-<div class="wrap"><div class="sure"><p>Made in India<span>For Indian men’s skin</span></p><p>Dermat tested<span>Before it ships</span></p><p>Lab reports, published<span>On every product page</span></p><p>30-day promise<span>Store credit if it doesn’t work</span></p></div></div>
+<div class="tick" aria-label="Made in India, dermat approved, scientifically tested, 30-day promise"><div aria-hidden="true"><span>MADE IN INDIA</span><span>DERMAT APPROVED</span><span>NO FAIRNESS BS</span><span>SCIENTIFICALLY TESTED</span><span>FREE SHIP ABOVE ₹499</span><span>30-DAY PROMISE</span><span>BUILT FOR MEN</span><span>MADE IN INDIA</span><span>DERMAT APPROVED</span><span>NO FAIRNESS BS</span><span>SCIENTIFICALLY TESTED</span><span>FREE SHIP ABOVE ₹499</span><span>30-DAY PROMISE</span><span>BUILT FOR MEN</span><span>MADE IN INDIA</span><span>DERMAT APPROVED</span><span>NO FAIRNESS BS</span><span>SCIENTIFICALLY TESTED</span><span>FREE SHIP ABOVE ₹499</span><span>30-DAY PROMISE</span><span>BUILT FOR MEN</span><span>MADE IN INDIA</span><span>DERMAT APPROVED</span><span>NO FAIRNESS BS</span><span>SCIENTIFICALLY TESTED</span><span>FREE SHIP ABOVE ₹499</span><span>30-DAY PROMISE</span><span>BUILT FOR MEN</span></div></div>
 
 <section class="sec wrap" id="start"><div class="top"><h2>Start here.</h2><a class="link" href="#kits">Not sure? Try a kit first</a></div><div class="rail" id="rail"></div></section>
 
-<section class="proof sec"><div class="wrap pg"><video id="film" muted loop playsinline preload="auto" poster="assets/poster.webp" aria-label="The facewash standing still while noon turns to midnight around it"><source src="assets/midnight.mp4" type="video/mp4"></video><div><h2>Proof is in the pudding.</h2><ul class="tests">
-<li><b>96%</b><div><strong>Oil &amp; Acne Control Facewash</strong><span>Reduction in acne-causing bacteria, with excess oil control</span></div></li>
-<li><b>SPF 51.9</b><div><strong>Sweat-Resistant Sunscreen</strong><span>Tested on real skin in an independent lab, sold as SPF 50</span></div></li>
-<li><b>99%</b><div><strong>Odour Control Body Wash</strong><span>Reduction in odour-causing bacteria</span></div></li>
-<li><b>100 hrs</b><div><strong>Deodorant and Antiperspirant Lotion</strong><span>Of odour defence and freshness, with sweat control</span></div></li></ul><p class="note">In-vitro and in-vivo studies at ISO-certified labs.</p></div></div></section>
+<section class="man sec"><div class="wrap"><p id="man"><span>Don’t</span> <span>be</span> <span>a</span> <span>minimalist.</span> <span>You’re</span> <span>not</span> <span>meant</span> <span>to</span> <span>be</span> <span>ordinary.</span> <span>Go</span> <span>F*cking</span> <span>Flaunt.</span></p></div></section>
 
-<nav class="cats" id="cats" aria-label="Categories"><a href="#start"><img loading="lazy" src="assets/c-face.webp" alt=""><span>Face care</span></a><a href="#start"><img loading="lazy" src="assets/c-body.webp" alt=""><span>Body care</span></a><a href="#start"><img loading="lazy" src="assets/c-hair.webp" alt=""><span>Hair removal</span></a><a href="#start"><img loading="lazy" src="assets/c-tat.webp" alt=""><span>Tattoo care</span></a></nav>
+<section class="day" id="day" aria-label="Matte till midnight. The facewash stays put while noon turns to midnight."><div class="pin"><canvas id="dc" aria-hidden="true"></canvas><p class="clock" aria-hidden="true"><span id="ck">12:00</span><small id="ap">PM</small></p><div class="dcta" id="dcta"><button class="btn" data-add="fw100">Add the facewash for ₹199</button><p>96% reduction in acne-causing bacteria, with oil control.</p></div></div></section>
+
+<section class="proof sec"><div class="wrap pg"><h2>Proof is in the pudding.</h2><div><ul class="tests">
+<li><b data-n="96" data-s="%">96%</b><div><strong>Oil &amp; Acne Control Facewash</strong><span>Reduction in acne-causing bacteria, with excess oil control</span></div></li>
+<li><b data-n="51.9" data-p="SPF "><small>SPF </small>51.9</b><div><strong>Sweat-Resistant Sunscreen</strong><span>Tested on real skin in an independent lab, sold as SPF 50</span></div></li>
+<li><b data-n="99" data-s="%">99%</b><div><strong>Odour Control Body Wash</strong><span>Reduction in odour-causing bacteria</span></div></li>
+<li><b data-n="100" data-u=" hrs">100<small> hrs</small></b><div><strong>Deodorant and Antiperspirant Lotion</strong><span>Of odour defence and freshness, with sweat control</span></div></li></ul><p class="note">In-vitro and in-vivo studies at ISO-certified labs.</p></div></div></section>
+
+<nav class="cats" id="cats" aria-label="Categories"><a href="#start" style="--c:#f5c518"><img loading="lazy" src="assets/c-face.webp" alt=""><span>Face care</span></a><a href="#start" style="--c:#1e3a8a"><img loading="lazy" src="assets/c-body.webp" alt=""><span>Body care</span></a><a href="#start" style="--c:#b22222"><img loading="lazy" src="assets/c-hair.webp" alt=""><span>Hair removal</span></a><a href="#start" style="--c:#222"><img loading="lazy" src="assets/c-tat.webp" alt=""><span>Tattoo care</span></a></nav>
 
 <section class="camp sec"><div class="wrap cg"><div><h2>Your daily three, sorted.</h2><p>The Routine Trio: full-size facewash, sunscreen and body wash. ₹849 together, ₹1,047 apart.</p><button class="btn" data-add="trio">Add the trio for ₹849</button><div class="pc"><button id="cp" aria-label="Previous poster"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M11.5 3 5.5 9l6 6"/></svg></button><button id="cn" aria-label="Next poster"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6.5 3 6 6-6 6"/></svg></button></div></div><div class="posts" id="posts" tabindex="0" aria-label="Campaign posters"><img src="assets/ad2.webp" alt="Your routine. Sorted. The Routine Trio"><img src="assets/ad1.webp" alt="Good grooming starts here."><img src="assets/ad3.webp" alt="Everything you need. Nothing you don’t."></div></div></section>
 
 <section class="sec wrap rev" aria-label="Reviews"><figure><blockquote>“Does not come off even when I sweat. Completely matte look, and no white cast.”</blockquote><figcaption><b>Vicky</b>, on the Sweat-Resistant Sunscreen</figcaption></figure><figure><blockquote>“Within minutes the burning sensation was replaced by a soothing feeling!”</blockquote><figcaption><b>Prakarsh</b>, on the Tattoo Aftercare Duo</figcaption></figure></section>
 
-<section class="kits" id="kits"><div class="kg"><img loading="lazy" src="assets/kit.webp" alt="Facewash bottle on travertine against a terracotta wall"><div class="kt"><h2>Still unsure? Start small.</h2><p>Trial sizes of the same products. They travel well too.</p>
+<section class="kits" id="kits"><div class="kg"><div class="kpic" id="kpic"><img loading="lazy" src="assets/range-tall.webp" alt="All four trial sizes on a sunlit stone counter"></div><div class="kt"><h2>Still unsure? Start small.</h2><p>Trial sizes of the same products. They travel well too.</p>
 <div class="kit"><h3>Face Trial Duo</h3><p>Facewash 50 ml, sunscreen 25 ml</p><button class="buy" data-add="ftd"><span>Add</span><span><s>₹498</s>₹349</span></button></div>
 <div class="kit"><h3>Body Trial Duo</h3><p>Body wash 100 ml, deo lotion 50 ml</p><button class="buy" data-add="btd"><span>Add</span><span><s>₹498</s>₹349</span></button></div>
 <div class="kit"><h3>Full Trial Set</h3><p>All four daily products, about ₹200 each</p><button class="buy" data-add="fts"><span>Add</span><span><s>₹996</s>₹799</span></button></div></div></div></section>
@@ -212,7 +244,7 @@ dialog[open]{animation:in .28s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{trans
 <footer><div class="wrap"><p class="big">simply<br>unlocks you.</p><div class="ft"><a href="#start">Shop all</a><a href="#kits">Trial kits</a><a href="#top">Back to top</a></div><p class="dis">This is a design concept by The Beyond Branding, not the live flaunt MEN. store. Nothing can be ordered here. Prices and claims are from flauntmen.com, 25 December 2026.</p></div></footer>
 <dialog id="cart" aria-label="Cart"><div class="ci"><div class="ch"><h2>Your cart</h2><button id="closeCart">Close</button></div><div class="meter"><span id="mt"></span><i id="mb"></i></div><ul class="items" id="items"></ul><div class="tot"><span>Total</span><span id="tt"></span></div><p class="off">Checkout is off in this concept</p></div></dialog>
 <script>
-const I={fw:"assets/p-face.webp",ss:"assets/p-sun.webp",bw:"assets/p-wash.webp",dl:"assets/p-deo.webp",hr:"assets/p-hair.webp",kit:"assets/ad2.webp"};
+const I={fw:"assets/k-fw.webp",ss:"assets/k-ss.webp",bw:"assets/k-bw.webp",dl:"assets/k-dl.webp",hr:"assets/k-hr.webp",kit:"assets/ad2.webp"},I2={fw:"assets/p-face.webp",ss:"assets/p-sun.webp",bw:"assets/p-wash.webp",dl:"assets/p-deo.webp",hr:"assets/k-hr2.webp"};
 const P=[["fw","Oil & Acne Control Facewash","Matte till midnight. Washes out oil and breakouts.",[["fw50","50 ml",149,199],["fw100","100 ml",199,249]]],
 ["ss","Sweat-Resistant Sunscreen","Holds through sweat. SPF 50, zero white cast.",[["ss25","25 ml",249,299],["ss40","40 ml",349,399]]],
 ["bw","Odour Control Body Wash","Fresh from gym to dinner. Removes odour bacteria.",[["bw100","100 ml",199,249],["bw250","250 ml",349,399]]],
@@ -222,7 +254,8 @@ const C={trio:["Routine Trio","Three full sizes",849,"kit"],ftd:["Face Trial Duo
 const $=s=>document.querySelector(s),R=n=>"₹"+n.toLocaleString("en-IN");
 P.forEach(([k,n,u,v])=>{v.forEach(x=>C[x[0]]=[n,x[1],x[2],k]);
  const a=document.createElement("article");a.className="prod";
- a.innerHTML=`<div class="im"><img loading="lazy" src="${I[k]}" alt="${n}"></div><h3>${n}</h3><p class="un">${u}</p><div class="sz">${v.map((x,i)=>`<button aria-pressed="${!i}">${x[1]}</button>`).join("")}</div><button class="buy"></button>`;
+ a.innerHTML=`<button class="im" aria-pressed="false" aria-label="Show another photo of ${n}"><img loading="lazy" src="${I[k]}" alt="${n}"><span class="alt"><img loading="lazy" src="${I2[k]}" alt=""></span></button><div class="tx"><h3>${n}</h3><p class="un">${u}</p><div class="sz">${v.map((x,i)=>`<button aria-pressed="${!i}">${x[1]}</button>`).join("")}</div><button class="buy"></button></div>`;
+ const im=a.querySelector(".im");im.onclick=e=>{if(!matchMedia("(hover:hover)").matches||e.detail==0)im.setAttribute("aria-pressed",im.getAttribute("aria-pressed")!="true")};
  const b=a.querySelector(".buy"),set=x=>{b.dataset.add=x[0];b.innerHTML=`<span>Add</span><span>${x[3]?`<s>${R(x[3])}</s>`:""}${R(x[2])}</span>`};set(v[0]);
  a.querySelectorAll(".sz button").forEach((e,i,l)=>e.onclick=()=>{l.forEach(q=>q.setAttribute("aria-pressed",q===e));set(v[i])});
  $("#rail").append(a)});
@@ -232,22 +265,67 @@ function draw(){const e=Object.entries(cart),t=e.reduce((s,[k,q])=>s+C[k][2]*q,0
  $("#mt").textContent=!t?"Add something and we’ll count you towards free shipping.":t>=499?"You’ve got free shipping.":`${R(499-t)} away from free shipping.`;$("#mb").style.setProperty("--w",Math.min(100,t/4.99)+"%");
  $("#items").innerHTML=e.map(([k,q])=>`<li><img src="${I[C[k][3]]}" alt=""><div><b>${C[k][0]}</b><small>${C[k][1]}</small><div class="q"><button data-d="${k}" aria-label="Remove one">–</button><span>${q}</span><button data-u="${k}" aria-label="Add one">+</button></div></div><b>${R(C[k][2]*q)}</b></li>`).join("")}
 document.addEventListener("click",e=>{const a=e.target.closest("[data-add]"),u=e.target.closest("[data-u]"),d=e.target.closest("[data-d]");
- if(a){cart[a.dataset.add]=(cart[a.dataset.add]||0)+1;draw();$("#cart").showModal()}
+ if(a){cart[a.dataset.add]=(cart[a.dataset.add]||0)+1;draw();const b=$("#n");b.classList.remove("hop");void b.offsetWidth;b.classList.add("hop");$("#cart").showModal()}
  if(u){cart[u.dataset.u]++;draw()}if(d&&!--cart[d.dataset.d])delete cart[d.dataset.d];if(d)draw()});
 $("#openCart").onclick=()=>$("#cart").showModal();$("#closeCart").onclick=()=>$("#cart").close();$("#cart").onclick=e=>{if(e.target.id=="cart")e.target.close()};draw();
-// hero
-const tr=$("#tr"),pips=[...document.querySelectorAll(".pip")],ctl=$("#ctl"),still=matchMedia("(prefers-reduced-motion:reduce)").matches;let at=0,auto=!still,tm;
-const go=i=>{i=(i+4)%4;tr.scrollTo({left:i*tr.clientWidth,behavior:still?"auto":"smooth"})};
-const mark=()=>{pips.forEach((p,i)=>{p.classList.remove("cur","done");p.classList.toggle("done",i<at);p.toggleAttribute("aria-current",i==at)});void ctl.offsetWidth;pips[at].classList.add("cur");ctl.classList.toggle("auto",auto);clearTimeout(tm);if(auto)tm=setTimeout(()=>document.hidden?mark():go(at+1),6000)};
-const stop=()=>{auto=false;clearTimeout(tm);$("#pz").innerHTML='<svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M3 1l10 6-10 6z"/></svg>';$("#pz").setAttribute("aria-label","Play slideshow");mark()};
-tr.addEventListener("scroll",()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);if(i!=at){at=i;mark()}},{passive:true});
-tr.addEventListener("pointerdown",()=>auto&&stop());tr.addEventListener("keydown",e=>{if(e.key=="ArrowRight"||e.key=="ArrowLeft"){e.preventDefault();stop();go(at+(e.key=="ArrowRight"?1:-1))}});
-pips.forEach((p,i)=>p.onclick=()=>{stop();go(i)});$("#pv").onclick=()=>{stop();go(at-1)};$("#nx").onclick=()=>{stop();go(at+1)};
-$("#pz").onclick=()=>{if(auto)stop();else{auto=true;$("#pz").innerHTML='<svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"/></svg>';$("#pz").setAttribute("aria-label","Pause slideshow");mark()}};mark();
-addEventListener("resize",()=>tr.scrollTo({left:at*tr.clientWidth,behavior:"instant"}));
+{const still=matchMedia("(prefers-reduced-motion:reduce)").matches,clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+// ---- hero. P is a continuous position; every layer, bottle angle included, is drawn from it.
+const hero=$("#hero"),ctl=$("#ctl"),pips=[...document.querySelectorAll(".pip")],N=3;
+const YAW=[...Array(11)].map((_,i)=>-80+5*i).concat([...Array(23)].map((_,i)=>-27.5+2.5*i),[...Array(11)].map((_,i)=>30+5*i));
+const S=[...document.querySelectorAll(".sc")].map(el=>({el,k:el.dataset.k,cv:el.querySelector("canvas"),say:el.querySelector(".say"),li:[...el.querySelectorAll("h2 i")],im:[],last:-1}));
+const REST=-9,near=y=>{let b=0;YAW.forEach((v,i)=>{if(Math.abs(v-y)<Math.abs(YAW[b]-y))b=i});return b};
+const load=(s,all)=>YAW.forEach((_,i)=>{if(s.im[i]||(!all&&i!=near(REST)))return;const m=new Image;m.decoding="async";m.onload=()=>{s.last=-1;kick()};m.src=`assets/spin/${s.k}-${String(i).padStart(2,"0")}.webp`;s.im[i]=m});
+S.forEach(s=>load(s));let intro=still?0:1,P=0,goal=0,v=0,tilt=0,tiltTo=0,run=false,prev=0,drag=null;
+function paint(){const w=hero.clientWidth;S.forEach((s,i)=>{let o=((i-P)%N+N)%N;if(o>N/2)o-=N;const on=Math.abs(o)<.999;s.el.style.visibility=on?"visible":"hidden";if(!on)return;
+ s.el.style.zIndex=o>0?2:1;s.el.style.clipPath=o>.0005?`inset(0 0 0 ${o*100}%)`:"none";
+ const st=s.el.style;st.setProperty("--gx",o*70+"px");st.setProperty("--bx",o*w*.34+"px");
+ const a=clamp(Math.abs(o)*1.9);s.say.style.setProperty("--op",1-a);s.say.style.setProperty("--tx",o*150+"px");
+ s.li.forEach((l,j)=>l.style.transform=`translate3d(0,${(o<0?-1:1)*115*clamp(Math.abs(o)*2.1-j*.12)+(i==0?115*clamp(intro*1.5-(2-j)*.0-.0):0)}%,0)`);
+ const y=clamp(REST+o*92+tilt-(i==0?intro*66:0),-80,80);let f=near(y);if(!(s.im[f]&&s.im[f].complete&&s.im[f].naturalWidth)){let b=-1;s.im.forEach((m,q)=>{if(m&&m.complete&&m.naturalWidth&&(b<0||Math.abs(q-f)<Math.abs(b-f)))b=q});f=b}
+ if(f>=0&&f!=s.last){const c=s.cv.getContext("2d");c.clearRect(0,0,620,1130);c.drawImage(s.im[f],0,0,620,1130);s.last=f}})}
+function tickH(t){const dt=Math.min(.034,(t-prev)/1000||.016);prev=t;if(!drag){v+=((goal-P)*70-v*15.5)*dt;P+=v*dt;if(Math.abs(goal-P)<.0004&&Math.abs(v)<.002){P=goal;v=0}}
+ tilt+=(tiltTo-tilt)*Math.min(1,dt*7);intro=intro>.001?intro*Math.pow(.02,dt):0;paint();
+ if(drag||P!=goal||Math.abs(tiltTo-tilt)>.05||intro)requestAnimationFrame(tickH);else run=false}
+const kick=()=>{if(!run){run=true;prev=performance.now();requestAnimationFrame(tickH)}};
+let auto=!still,tm;const cur=()=>((Math.round(goal)%N)+N)%N;
+const mark=()=>{const c=cur();pips.forEach((p,i)=>{p.classList.remove("cur");i==c?p.setAttribute("aria-current","true"):p.removeAttribute("aria-current")});S.forEach((s,i)=>s.say.inert=i!=c);void ctl.offsetWidth;pips[c].classList.add("cur");ctl.classList.toggle("auto",auto);clearTimeout(tm);if(auto)tm=setTimeout(()=>{if(document.hidden||scrollY>hero.offsetHeight)mark();else go(goal+1)},7000)};
+const go=g=>{goal=g;if(still)P=g;S.forEach(s=>load(s,!still));mark();kick()};
+const PAU='<svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"/></svg>',PLA='<svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M3 1l10 6-10 6z"/></svg>';
+const setAuto=a=>{auto=a;$("#pz").innerHTML=a?PAU:PLA;$("#pz").setAttribute("aria-label",a?"Pause slideshow":"Play slideshow");mark()};
+pips.forEach((p,i)=>p.onclick=()=>{setAuto(false);let d=i-cur();if(d>1)d-=N;if(d<-1)d+=N;go(goal+d)});$("#pv").onclick=()=>{setAuto(false);go(goal-1)};$("#nx").onclick=()=>{setAuto(false);go(goal+1)};$("#pz").onclick=()=>setAuto(!auto);
+hero.addEventListener("keydown",e=>{if(e.target==hero&&(e.key=="ArrowRight"||e.key=="ArrowLeft")){e.preventDefault();setAuto(false);go(goal+(e.key=="ArrowRight"?1:-1))}});
+let dn=null;hero.addEventListener("pointerdown",e=>{if(e.button||e.target.closest(".ctl"))return;dn={x:e.clientX,y:e.clientY,p:P,id:e.pointerId,t:e.timeStamp,lx:e.clientX,vx:0}});
+hero.addEventListener("pointermove",e=>{if(!dn){if(e.pointerType=="mouse"&&!still){const b=hero.getBoundingClientRect();tiltTo=((e.clientX-b.left)/b.width-.72)*38;tiltTo=clamp(tiltTo,-19,19);kick()}return}
+ const dx=e.clientX-dn.x,dy=e.clientY-dn.y;if(!drag){if(Math.abs(dx)<8||Math.abs(dx)<Math.abs(dy))return;drag=dn;hero.setPointerCapture(dn.id);hero.classList.add("drag");S.forEach(s=>load(s,true));setAuto(false)}
+ dn.vx=.6*dn.vx+.4*(e.clientX-dn.lx)/Math.max(1,e.timeStamp-dn.t);dn.lx=e.clientX;dn.t=e.timeStamp;P=dn.p-clamp(dx/(hero.clientWidth*.8),-.98,.98);v=0;kick()});
+const up=()=>{if(drag){const d=P-dn.p,s=-dn.vx;goal=Math.round(dn.p)+(d>.18||s>.45&&d>0?1:d<-.18||s<-.45&&d<0?-1:0);v=s*1000/(hero.clientWidth*.8);drag=null;hero.classList.remove("drag");mark();kick();hero.dataset.moved=1;setTimeout(()=>delete hero.dataset.moved,60)}dn=null};
+hero.addEventListener("pointerup",up);hero.addEventListener("pointercancel",up);hero.addEventListener("pointerleave",()=>{if(!dn){tiltTo=0;kick()}});hero.addEventListener("click",e=>{if(hero.dataset.moved){e.stopPropagation();e.preventDefault()}},true);
+hero.addEventListener("dragstart",e=>e.preventDefault());
+mark();kick();const later=()=>S.forEach((s,i)=>i?setTimeout(()=>load(s,!still),900*i):load(s,!still));if(document.readyState=="complete")later();else addEventListener("load",later);
+// ---- keep content clear of the bar at the bottom
+const bar=()=>{const b=document.querySelector(".bbbar");document.documentElement.style.setProperty("--bb",(b&&!b.classList.contains("min")?b.offsetHeight:0)+"px");size()};
+// ---- scroll scenes
+const D=$("#day"),dc=$("#dc"),NF=64;let mode="",fr=[],dp=0,dt_=0,dl=-1,want=false,srun=false;
+function pick(){const m=(a=>a>1.85?"xwide":a>1.2?"wide":a>.86?"mid":"tall")(dc.clientWidth/dc.clientHeight);if(m==mode)return;mode=m;fr=[];dl=-1;if(want)frames();else one(still?NF-1:0)}
+const one=i=>{if(fr[i])return;const m=new Image;m.decoding="async";m.onload=()=>{dl=-1;ks()};m.src=`assets/day/${mode}-${String(i).padStart(2,"0")}.webp`;fr[i]=m};
+const frames=()=>{for(const st of [8,4,2,1])for(let i=0;i<NF;i+=st)one(i);one(NF-1)};
+function size(){const d=Math.min(2,devicePixelRatio||1),w=Math.round(dc.clientWidth*d),h=Math.round(dc.clientHeight*d);if(w&&(dc.width!=w||dc.height!=h)){dc.width=w;dc.height=h;dl=-1}pick();ks()}
+const words=[...document.querySelectorAll("#man span")],man=$("#man"),big=$(".big"),kp=$("#kpic");
+function scene(){const vh=innerHeight,r=D.getBoundingClientRect(),pin=D.firstElementChild.offsetHeight;dt_=still?1:clamp((parseFloat(getComputedStyle(D.firstElementChild).top)-r.top)/(D.offsetHeight-pin||1)*1.06);dp+=(dt_-dp)*.24;if(Math.abs(dt_-dp)<.0008)dp=dt_;
+ if(r.top<vh*2&&!want&&!still){want=true;frames()}
+ if(r.top<vh&&r.bottom>0){let i=Math.round(dp*(NF-1)),b=-1;fr.forEach((m,q)=>{if(m&&m.complete&&m.naturalWidth&&(b<0||Math.abs(q-i)<Math.abs(b-i)))b=q});
+  if(b>=0&&b!=dl){const m=fr[b],w=dc.width,h=dc.height,k=Math.max(w/m.naturalWidth,h/m.naturalHeight),x=dc.getContext("2d");x.imageSmoothingQuality="high";x.drawImage(m,(w-m.naturalWidth*k)/2,(h-m.naturalHeight*k)/2,m.naturalWidth*k,m.naturalHeight*k);dl=b}
+  const q=dp*3.75,e=clamp((q-.1)/3.35),H=12+12*e*e*(3-2*e),mn=Math.round(H*12)*5;$("#ck").textContent=String((Math.floor(mn/60)-1)%12+1).padStart(2,"0")+":"+String(mn%60).padStart(2,"0");$("#ap").textContent=mn<1440?"PM":"AM";$("#dcta").classList.toggle("on",dp>.9)}
+ const a=man.getBoundingClientRect(),q=clamp((vh*.82-a.top)/(vh*.5+a.height*.5))*words.length;words.forEach((w,i)=>w.classList.toggle("on",i<q));
+ const g=big.getBoundingClientRect();if(!still&&g.top<vh&&g.bottom>0)big.style.fontStretch=62+54*clamp((vh-g.top)/(vh*.62+g.height*.2))+"%";
+ const kr=kp.getBoundingClientRect();if(!still&&kr.top<vh&&kr.bottom>0)kp.style.setProperty("--py",((kr.top+kr.height/2)/vh-.5)*-9+"%");
+ if(dp!=dt_)requestAnimationFrame(scene);else srun=false}
+const ks=()=>{if(!srun){srun=true;requestAnimationFrame(scene)}};addEventListener("scroll",ks,{passive:true});
+new ResizeObserver(()=>{size();kick()}).observe(document.documentElement);
+addEventListener("load",()=>{bar();const b=document.querySelector(".bbbar");if(b)new MutationObserver(bar).observe(b,{attributes:true,attributeFilter:["class"]})});addEventListener("resize",bar);size();
+// ---- numbers count once, when they arrive
+if(!still){const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,n=+el.dataset.n,dc_=n%1?1:0,fin=el.innerHTML,t0=performance.now(),f=t=>{const p=clamp((t-t0)/1100),x=(n*(1-Math.pow(1-p,4))).toFixed(dc_);if(p<1){el.innerHTML=(el.dataset.p?`<small>${el.dataset.p}</small>`:"")+x+(el.dataset.s||"")+(el.dataset.u?`<small>${el.dataset.u}</small>`:"");requestAnimationFrame(f)}else el.innerHTML=fin};requestAnimationFrame(f)}),{threshold:.6});document.querySelectorAll(".tests b").forEach(b=>io.observe(b))}}
 const po=$("#posts"),st=()=>po.firstElementChild.offsetWidth+18;$("#cn").onclick=()=>po.scrollBy({left:st(),behavior:"smooth"});$("#cp").onclick=()=>po.scrollBy({left:-st(),behavior:"smooth"});
-// film plays only while visible
-const f=$("#film");if(!still)new IntersectionObserver(([e])=>e.isIntersecting?f.play().catch(()=>{}):f.pause(),{threshold:.3}).observe(f);else f.controls=true;
 const m=$(".menu"),nv=$("#nav");m.onclick=()=>m.setAttribute("aria-expanded",nv.classList.toggle("open"));nv.onclick=()=>{nv.classList.remove("open");m.setAttribute("aria-expanded",false)};
 addEventListener("scroll",()=>$("#hd").classList.toggle("on",scrollY>40),{passive:true});
 </script>
