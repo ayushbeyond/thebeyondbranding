@@ -113,10 +113,19 @@ main,footer{position:relative;z-index:3}
 @media(max-width:760px){#roti .q{font-size:27vw;top:11svh}#a-roti{width:100vw;height:66vw;transform:translate(-50%,-60%)}#roti ol{grid-template-columns:1fr;gap:10px}#roti li{font-size:16px}#roti li b{display:inline;font-size:17px}}
 
 /* film */
-#film{background:var(--sun);padding:clamp(80px,14svh,160px) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(30px,6vw,110px);align-items:center}
-#film h2{font-size:clamp(50px,7.4vw,136px);margin-bottom:20px}#film p{max-width:26em;font-size:clamp(18px,1.5vw,23px)}#film .btn{margin-top:28px;background:var(--brown)}
-#film video{height:min(84svh,860px);aspect-ratio:9/16;border-radius:28px;background:#F2A21B;box-shadow:0 30px 70px rgba(90,30,8,.35);object-fit:cover}
-@media(max-width:860px){#film{grid-template-columns:1fr}#film video{width:min(100%,440px);height:auto;margin:auto}}
+#film{background:var(--sun);padding:clamp(80px,14svh,160px) var(--pad)}
+#film h2{font-size:clamp(50px,7.4vw,136px);margin-bottom:clamp(28px,5svh,60px)}
+.rls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,40px);max-width:1320px;margin:auto}.rl{margin:0}.rl>div{position:relative}
+.rl video{width:100%;aspect-ratio:9/16;border-radius:26px;background:#F7B93E;object-fit:cover;box-shadow:0 24px 54px rgba(90,30,8,.3)}
+.snd{position:absolute;top:14px;right:14px;min-height:44px;padding:0 18px;border-radius:99px;background:rgba(48,16,4,.72);color:#FFF6E2;font-weight:700;font-size:16px}
+.rl figcaption{margin-top:16px;font-size:18px}.rl b{display:block;font-size:24px;line-height:1.2}
+@media(max-width:860px){.rls{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--pad)*-1);padding:0 var(--pad) 24px;scrollbar-width:none}.rl{flex:0 0 76vw;max-width:400px;scroll-snap-align:center}}
+/* table */
+#table{background:var(--deep);color:#FFF3DC;padding-bottom:clamp(60px,10svh,120px)}
+.fam{overflow:hidden;border-radius:0 0 50% 50%/0 0 9vw 9vw}.fam img{width:100%;height:auto}
+.ft{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 60px;align-items:end;padding:clamp(40px,7svh,80px) var(--pad)}.ft h2{color:var(--gold);font-size:clamp(48px,6.6vw,120px);line-height:1.12}.ft p{font-size:clamp(18px,1.6vw,24px);max-width:24em}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0 var(--pad)}.tri img{width:100%;height:auto;border-radius:26px}.tri img:nth-child(2){border-radius:999px 999px 26px 26px}
+@media(max-width:760px){.fam img{height:74vw;object-fit:cover;object-position:60% 0}.ft{grid-template-columns:1fr}.tri{grid-template-columns:1fr 1fr}.tri img:nth-child(2){grid-column:1/-1;grid-row:1;border-radius:999px 999px 26px 26px}}
 
 /* shop */
 #shop{background:var(--cream);padding:clamp(80px,14svh,160px) var(--pad)}
@@ -157,7 +166,7 @@ footer .g{display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-co
 <div id="big" aria-hidden="true"><div class="big" lang="hi"><b>गेहूँ</b></div><div class="big w" lang="hi"><b>चना दाल</b></div><div class="big" lang="hi"><b>ओट्स</b></div><div class="big" lang="hi"><b>जौ</b></div><div class="big w" lang="hi"><b>इसबगोल</b></div><div class="big" lang="hi"><b>अलसी</b></div><div class="big" lang="hi"><b>सौंफ</b></div><div class="big w" lang="hi"><b>मेथी दाना</b></div></div>
 <canvas id="gl" aria-hidden="true"></canvas>
 
-<header class="hd"><a class="lg" href="#top" aria-label="Sattva Roots, home"><img src="assets/emblem.webp" width="46" height="46" alt=""><i></i></a><nav aria-label="Main"><a href="#eight">The eight</a><a href="#play">Play it</a><a href="#gi">Low GI</a><a href="#roti">Rotis</a><a href="#shop">Shop</a></nav><button class="bag" data-cart>Bag <span class="ct">0</span></button></header>
+<header class="hd"><a class="lg" href="#top" aria-label="Sattva Roots, home"><img src="assets/emblem.webp" width="46" height="46" alt=""><i></i></a><nav aria-label="Main"><a href="#eight">The eight</a><a href="#play">Play it</a><a href="#gi">Low GI</a><a href="#roti">Rotis</a><a href="#film">Films</a><a href="#shop">Shop</a></nav><button class="bag" data-cart>Bag <span class="ct">0</span></button></header>
 
 <main id="top">
 <section class="hero" data-bg="#FFE9B8" data-ink="#4F1A08">
@@ -187,7 +196,10 @@ footer .g{display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-co
 <section id="roti" data-bg="#5E1C0C" data-ink="#FFD45E"><div class="pin"><div class="heat"></div><h2 class="q a" lang="hi">फूलेगी?</h2><div class="q b" lang="hi" aria-hidden="true">फूली!</div><div id="a-roti"></div>
 <ol><li><b>Mix and knead. </b>1 cup atta, about ¾ cup water, one soft dough.</li><li><b>Let it rest. </b>Then divide it and roll your rotis.</li><li><b>Hot tawa. </b>Cook both sides until golden. Watch it puff.</li></ol></div></section>
 
-<section id="film" class="solid" data-bg="#F2A21B" data-ink="#4F1A08"><div><h2>Count to eight.</h2><p>Eight ingredients, one on every beat. Then one roti, on one hot tawa.</p><button class="btn" id="unmute">Play with sound</button></div><video muted loop playsinline preload="none" poster="assets/reel-poster.webp" aria-label="Sattva Roots film, 24 seconds"><source src="assets/reel.mp4" type="video/mp4"></video></section>
+<section id="film" class="solid" data-bg="#F2A21B" data-ink="#4F1A08"><h2>Watch it puff.</h2><div class="rls"><figure class="rl"><div><video muted loop playsinline preload="none" poster="assets/reel-roti.webp" aria-label="Reel: same roti, new atta"><source src="assets/reel-roti.mp4" type="video/mp4"></video><button class="snd" aria-label="Turn sound on: Same roti, new atta">Sound on</button></div><figcaption><b>Same roti, new atta</b>From tawa to table in 17 seconds.</figcaption></figure><figure class="rl"><div><video muted loop playsinline preload="none" poster="assets/reel-poster.webp" aria-label="Reel: count to eight"><source src="assets/reel.mp4" type="video/mp4"></video><button class="snd" aria-label="Turn sound on: Count to eight">Sound on</button></div><figcaption><b>Count to eight</b>Eight ingredients on eight beats.</figcaption></figure><figure class="rl"><div><video muted loop playsinline preload="none" poster="assets/reel-num.webp" aria-label="Reel: even roti has a number"><source src="assets/reel-num.mp4" type="video/mp4"></video><button class="snd" aria-label="Turn sound on: Even roti has a number">Sound on</button></div><figcaption><b>Even roti has a number</b>What a GI of 42 means.</figcaption></figure></div></section>
+
+<section id="table" class="solid" data-bg="#12351A" data-ink="#FFF3DC"><div class="fam"><img src="assets/v-family.webp" width="2000" height="892" loading="lazy" alt="A family of five sharing rotis at the kitchen table, with a Daily Fit Atta pack on the counter"></div><div class="ft"><h2 lang="hi">एक आटा। पूरा परिवार।</h2><p>No separate roti for anyone. One atta for the lunchbox, the office dabba and Dadi’s dinner.</p></div>
+<div class="tri"><img src="assets/v-mother.webp" width="900" height="1305" loading="lazy" alt="A woman in a printed sari rolling a roti beside the pack"><img src="assets/v-burst.webp" width="900" height="1305" loading="lazy" alt="The pack on a stone slab with flour bursting around it"><img src="assets/v-woman.webp" width="900" height="1305" loading="lazy" alt="A woman in a yellow kurta rolling a roti and smiling"></div></section>
 
 <section id="shop" class="solid" data-bg="#FFF6E2" data-ink="#4F1A08"><h2>Take the eight home</h2><div class="pr">
 <article class="p1"><img src="assets/pack-1kg.webp" width="800" height="992" loading="lazy" alt="Daily Fit Atta 1 kg pouch"><h3>Daily Fit Atta, 1 kg</h3><p>Low GI multigrain. A good first try.</p><div class="rw"><b>₹150</b><button class="btn" data-add>Add to bag</button></div></article>
@@ -199,7 +211,7 @@ footer .g{display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-co
 <footer class="solid" data-bg="#FFE9B8" data-ink="#4F1A08"><div class="t" lang="hi">आठ का आटा</div>
 <svg viewBox="0 0 1600 230" preserveAspectRatio="none" aria-hidden="true"><path fill="#C4DC93" d="M0 70C300 10 560 80 860 40S1360 10 1600 60V230H0Z"/><path fill="#7DB032" d="M0 130C300 70 600 150 900 100S1400 60 1600 110V230H0Z"/><path fill="#1C5528" d="M0 180C280 140 520 215 820 190S1360 140 1600 180V230H0Z"/></svg>
 <div class="ln" style="margin-top:-1px"><div class="g"><div><b>Sattva Roots Private Limited</b><br>B-89, Road No. 5, Indraprastha Industrial Area<br>Kota, Rajasthan</div><div><a href="https://sattvaroots.in" target="_blank" rel="noopener">sattvaroots.in</a><br><a href="https://www.instagram.com/sattvaroots_india/" target="_blank" rel="noopener">@sattvaroots_india</a></div><div><a href="proposal.html">Read the proposal</a></div></div>
-<small>A design concept by Beyond Branding, made for Sattva Roots. It is not the official store and no orders are taken here. The packs are 3D models based on the published artwork.</small></div></footer>
+<small>A design concept by Beyond Branding, made for Sattva Roots. It is not the official store and no orders are taken here. The packs are 3D models based on the published artwork, and the kitchen scenes are concept visuals made with AI.</small></div></footer>
 
 <div id="cartback"></div>
 <aside id="cart" role="dialog" aria-modal="true" aria-label="Your bag" inert><div class="top"><h2>Your bag</h2><button id="closecart" aria-label="Close bag">×</button></div>
