@@ -231,7 +231,7 @@ if((draw.n=(draw.n||0)+1)%12===1){const d=Math.hypot(aim[0]-pj[0],aim[1]-pj[1],9
 let on=true,run=0;const io=new IntersectionObserver(e=>{on=e[0].isIntersecting;if(on&&!run&&!calm)loop(performance.now())});io.observe(cv);
 const loop=n=>{run=0;if(!on)return;draw(n);run=requestAnimationFrame(loop)};
 const ro=new ResizeObserver(()=>{size();if(calm)draw(0)});ro.observe(cv);window.__draw=n=>{on=false;draw(n)};
-slide();if(calm)draw(0)}
+slide();if(calm)draw(0)}else $('aim').hidden=true;
 document.fonts.load(`italic 900 60px "Sofia Sans Extra Condensed"`).then(()=>{poster();slide();if(calm)draw(0)},poster);poster();
 }
 </script><script>if(self===top){document.querySelector('.hero').style.height='calc(100svh - 180px)';const b=document.createElement('script');b.src='/pitch/bar.js';Object.assign(b.dataset,{client:'Project Capri',sector:'project-capri',offer:'Site concept',note:'Made by Beyond Branding. No token exists.',proposal:'/pitch/project-capri/'});document.body.append(b)}</script>
