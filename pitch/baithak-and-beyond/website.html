@@ -70,11 +70,18 @@ nav .btn{min-height:44px;padding:0 20px}
 </style>
 <section class="eve" id="evening"><div class="w"><h2>Then the evening takes over.</h2><p class="l">Somebody makes chai. Somebody finds the carrom board. Nobody checks the time.</p>
 <div class="eg"><figure class="t"><img src="img/life-dining.jpg" alt="Two friends eating at the dining table with teal chairs" loading="lazy"><figcaption>Dinner, slowly</figcaption></figure>
-<figure><img src="img/life-living.jpg" alt="Two friends talking on the living room sofa" loading="lazy"><figcaption>Chai on the big sofa</figcaption></figure>
+<figure><img src="img/life-living.jpg?v=2" alt="Friends talking over chai in the living room" loading="lazy"><figcaption>Chai on the big sofa</figcaption></figure>
 <figure><img src="img/life-terrace.jpg" alt="Three friends around the terrace table at night" loading="lazy"><figcaption>The terrace, once it cools down</figcaption></figure>
 <figure><img src="img/life-games.jpg" alt="Three friends in the games lounge with carrom and cards" loading="lazy"><figcaption>One more round</figcaption></figure>
-<figure><img src="img/life-green.jpg" alt="Three friends sitting on a patterned rug with chai" loading="lazy"><figcaption>A rug and no plans</figcaption></figure></div>
+<figure><img src="img/life-green.jpg?v=2" alt="Three friends sitting on a patterned rug with chai" loading="lazy"><figcaption>A rug and no plans</figcaption></figure></div>
 <p class="note">Concept images made with AI from photos of the real rooms. The people are not real guests.</p></div></section>
+
+<style>
+.morn{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;background:var(--ivory)}.morn img{height:100%;min-height:min(86vh,720px);object-fit:cover;object-position:40% 60%}
+.morn div{padding:clamp(40px,6vw,96px)}.morn p{font-size:18px;margin-top:20px;max-width:28em}.morn .btn{margin-top:28px}.morn .note{font-size:14px}
+@media(max-width:800px){.morn{grid-template-columns:1fr}.morn img{min-height:0;aspect-ratio:1/1}.morn div{padding:36px 20px 64px}}
+</style>
+<section class="morn" id="morning"><img src="img/life-bedroom.jpg" alt="A woman reading on a bed with brown and white bedding, five framed prints above the headboard" loading="lazy"><div><h2>Mornings start when you do.</h2><p>A wide bed, too many cushions, and a book you meant to finish last time.</p><a class="btn" href="#dates">Ask for your dates</a><p class="note">AI concept image of the real room.</p></div></section>
 
 <style>
 .dates{background:var(--olive) url(img/wall-blossom.jpg) center/cover;position:relative;color:var(--ivory)}.dates::before{content:"";position:absolute;inset:0;background:#3d4020e0}
