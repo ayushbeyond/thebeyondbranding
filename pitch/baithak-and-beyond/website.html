@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baithak & Beyond, sample website</title>
+<meta name="claude:search" content="Sample one-page website for the homestay Baithak & Beyond. Full-screen dusk exterior, a photo walk through the seating room, and a date picker that writes a WhatsApp enquiry. Olive, amber and ivory with Playfair Display.">
+<meta name="robots" content="noindex,nofollow"><link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--olive:#5d5f33;--deep:#2f3219;--ivory:#f4efe5;--earth:#302b24;--brass:#b29659;--amber:#f0b65a;--blush:#efc9cc}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--earth);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.06;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(34px,5.4vw,68px)}p{margin:0}img{display:block;width:100%}a{color:inherit}
+.w{max-width:1240px;margin-inline:auto;padding-inline:clamp(20px,5vw,56px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--amber);color:#2b1f0a;font:600 16px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arch" viewBox="44 298 236 282"><path fill="currentColor" fill-rule="evenodd" d="M48 575V400A98 98 0 0 1 218 334V500H203V403A55.5 55.5 0 0 0 92 403V500H68V525H62V552H48ZM70 505H200V524H70ZM64 531H196V550H64ZM50 557H232V575H50Z"/><path fill="currentColor" d="M228 575C214 560 200 540 188 514 204 528 212 536 217 546 210 526 206 512 206 498 216 512 222 526 225 542 225 520 228 500 233 484 240 504 240 524 237 544 243 528 250 514 262 502 260 520 254 536 246 550 256 540 264 536 274 532 264 552 248 568 236 575Z"/></symbol></svg>
+
+<style>
+.hero{position:relative;min-height:100svh;background:#31466f;color:#fff;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.hero>img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:52% 82%;z-index:-2;animation:dusk 3.2s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#141d35d9,#141d3566 48%,#0000 78%),linear-gradient(#1b2a4a99,#0000 50%)}
+@keyframes dusk{0%{filter:brightness(.35) saturate(.5);transform:scale(1.05)}55%{filter:brightness(.5) saturate(.6)}62%{filter:brightness(1.12)}66%{filter:brightness(.75)}100%{filter:none;transform:none}}
+nav{display:flex;align-items:center;gap:28px;padding-block:20px}
+.logo{display:flex;align-items:center;gap:12px;font:500 17px Cinzel,serif;letter-spacing:.04em;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo svg{width:34px;height:42px;color:var(--amber)}nav a:not(.logo):not(.btn){text-decoration:none;font-weight:500}
+nav .btn{min-height:44px;padding:0 20px}
+.hero h1{font-size:clamp(34px,8.6vw + 4px,122px);line-height:.98;font-style:italic;padding-top:clamp(28px,5vh,64px)}
+.hero h1 span{display:block}
+.hero .sub{font-size:clamp(17px,1.7vw,21px);max-width:30em;margin:18px 0 26px}
+@media(max-width:720px){nav a:not(.logo):not(.btn){display:none}.logo{font-size:14px;gap:9px}nav .btn{padding:0 16px;font-size:15px}.hero>img{object-position:58% 100%}.hero::after{background:linear-gradient(#1b2a4acc,#1b2a4a66 42%,#0000 56%)}}
+</style>
+<header class="hero" id="top"><img src="img/dusk.jpg" alt="The homestay at dusk, warm light behind black railings"><div class="w" style="width:100%">
+<nav><a class="logo" href="#top"><svg><use href="#arch"/></svg>Baithak &amp; Beyond</a><a href="#space">The space</a><a href="#know">Good to know</a><a class="btn" href="#dates">Ask for dates</a></nav>
+<h1><span>Come. Sit.</span><span>Stay a little longer.</span></h1><p class="sub">A homestay in Indore, built around the room where everyone ends up.</p><a class="btn" href="#dates">Ask for your dates</a></div></header>
+
+<style>
+.story{background:var(--deep);color:var(--ivory)}
+.story .w{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,6vw,90px);align-items:center;padding-block:clamp(64px,10vw,140px)}
+.story p{font-size:18px;max-width:34em;margin-top:22px;color:#e2dcc8}
+.arch{border-radius:999px 999px 0 0;overflow:hidden;box-shadow:0 0 0 12px var(--deep),0 0 0 14px #777447,0 0 0 26px var(--deep),0 0 0 28px #777447,0 0 0 40px var(--deep),0 0 0 42px #777447}
+.arch img{aspect-ratio:4/5;object-fit:cover}
+@media(max-width:760px){.story .w{grid-template-columns:1fr;gap:80px}.arch{margin-inline:42px}}
+</style>
+<section class="story"><div class="w"><div><h2>Baithak is the old word for the room you sit in together.</h2><p>So that is where this house begins. A low table, a rug, cushions on the floor, and a ceiling of gathered jute with woven lamps hanging out of it.</p></div><div class="arch"><img src="img/room.jpg" alt="Low wooden table on a rug, olive ribbed wall with Baithak lettering, woven lamps above" loading="lazy" style="object-position:50% 50%"></div></div></section>
+
+<style>
+.space{padding-block:clamp(64px,9vw,120px)}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px max(20px,calc((100vw - 1128px)/2)) 12px;scrollbar-width:none}
+.reel figure{margin:0;flex:0 0 min(76vw,420px);scroll-snap-align:center}.reel img{aspect-ratio:3/4;object-fit:cover}
+.reel figcaption{font:italic 22px/1.3 "Playfair Display",serif;padding-top:14px}
+.arrows{display:flex;gap:10px;margin-top:18px}.arrows button{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--olive);background:none;color:var(--olive);font-size:20px;cursor:pointer}
+</style>
+<section class="space" id="space"><div class="w"><h2>Walk in slowly.</h2></div>
+<div class="reel" id="reel" tabindex="0" aria-label="Photos of the space">
+<figure><img src="img/real-sign.jpg" alt="Name plate at the gate" loading="lazy"><figcaption>The plate by the gate</figcaption></figure>
+<figure><img src="img/real-corridor.jpg" alt="Tiled passage leading to the seating room" loading="lazy"><figcaption>The way in</figcaption></figure>
+<figure><img src="img/ceiling.jpg" alt="Woven lamps under a draped jute ceiling" loading="lazy"><figcaption>Look up</figcaption></figure>
+<figure><img src="img/real-wall.jpg" alt="Olive ribbed wall with Baithak lettering" loading="lazy"><figcaption>The ribbed wall</figcaption></figure>
+<figure><img src="img/wall-blossom.jpg" alt="Pink blossom in front of the ribbed wall" loading="lazy"><figcaption>Blossom, close up</figcaption></figure></div>
+<div class="w arrows"><button type="button" data-d="-1" aria-label="Previous photo">←</button><button type="button" data-d="1" aria-label="Next photo">→</button></div></section>
+
+<style>
+.dates{background:var(--olive) url(img/wall-blossom.jpg) center/cover;position:relative;color:var(--ivory)}.dates::before{content:"";position:absolute;inset:0;background:#3d4020e0}
+.dates .w{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);padding-block:clamp(64px,9vw,120px);align-items:center}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select{font:500 16px Manrope,sans-serif;min-height:50px;border-radius:10px;border:0;padding:0 14px;background:var(--ivory);color:var(--earth);width:100%}
+.wide{grid-column:1/-1}
+.chat{background:#e9dfcd;border-radius:22px;padding:22px 18px 26px;color:#1f2a1c;box-shadow:0 24px 60px #0005}
+.chat b{display:flex;gap:10px;align-items:center;padding-bottom:16px}.chat b svg{width:20px;height:24px;color:#8b5a12}
+.bub{background:#d9f3c4;border-radius:14px 14px 3px 14px;padding:14px 16px;margin-left:12%;white-space:pre-line}
+.note{font-size:14px;margin-top:12px}
+@media(max-width:760px){.dates .w{grid-template-columns:1fr}}
+</style>
+<section class="dates" id="dates"><div class="w"><div><h2>Tell us when. We'll keep the lamps on.</h2>
+<form id="f"><label>Arriving<input type="date" id="arrive"></label><label>Leaving<input type="date" id="leave"></label><label>Guests<select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 or more</option></select></label><label>Coming for<select id="why"><option value="a short break">A short break</option><option value="a family visit">A family visit</option><option value="work">Work</option></select></label><button class="btn wide">Copy message for WhatsApp</button></form><p class="note" id="note" role="status">On the live site this opens a chat with the host, already written.</p></div>
+<div class="chat"><b><svg><use href="#arch"/></svg>Baithak &amp; Beyond</b><div class="bub" id="bub"></div></div></div></section>
+
+<style>
+.know{padding-block:clamp(64px,9vw,120px)}.know dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin:40px 0 0}
+dt{font:500 23px "Playfair Display",serif}dd{margin:6px 0 0;color:#5a5144}
+@media(max-width:760px){.know dl{grid-template-columns:1fr;gap:22px}}
+footer{background:var(--earth);color:var(--ivory);padding-block:56px 40px;text-align:center}footer svg{width:64px;height:78px;color:var(--amber)}
+footer p.n{font:400 clamp(24px,4vw,40px) Cinzel,serif;margin:12px 0 4px}footer small{display:block;font-size:14px;color:#cfc5b1;margin-top:26px}
+</style>
+<section class="know" id="know"><div class="w"><h2>Good to know</h2><dl>
+<div><dt>Rooms</dt><dd>How many rooms and how many guests, with a photo of each.</dd></div><div><dt>Finding us</dt><dd>Area, map pin and the easiest landmark.</dd></div><div><dt>Arriving and leaving</dt><dd>Check-in and check-out times.</dd></div><div><dt>Food</dt><dd>What is served, or where to eat close by.</dd></div><div><dt>House rules</dt><dd>The five or six that matter.</dd></div><div><dt>Rates</dt><dd>A starting rate, so guests ask with confidence.</dd></div></dl><p class="note">Sample layout. The host supplies these details.</p></div></section>
+<footer><div class="w"><svg aria-hidden="true"><use href="#arch"/></svg><p class="n">Baithak &amp; Beyond</p><p>A little escape. A little comfort.</p><small>Sample website by thebeyondbranding.com. Some images are concept visuals, to be replaced with photography of the property.</small></div></footer>
+<script>{
+const $=i=>document.getElementById(i),iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,0)}-${String(d.getDate()).padStart(2,0)}`,add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x},p=s=>new Date(s+'T00:00');
+const t=new Date(),fri=add(t,((5-t.getDay()+7)%7)||7);$('arrive').min=iso(t);$('arrive').value=iso(fri);$('leave').value=iso(add(fri,2));
+const say=d=>d.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
+const draw=()=>{if(!$('arrive').value)return;const a=p($('arrive').value);$('leave').min=iso(add(a,1));if(!$('leave').value||p($('leave').value)<=a)$('leave').value=iso(add(a,1));const b=p($('leave').value),n=Math.round((b-a)/864e5),g=$('guests').value;
+$('bub').textContent=`Hi! Is Baithak & Beyond free from ${say(a)} to ${say(b)}?\n\n${n} night${n>1?'s':''}, ${g} guest${g==='1'?'':'s'}. We're coming for ${$('why').value}.\n\nCould you share the rate?`};
+$('f').addEventListener('change',draw);$('f').addEventListener('submit',async e=>{e.preventDefault();try{await navigator.clipboard.writeText($('bub').textContent);$('note').textContent='Copied. Paste it into WhatsApp.'}catch{$('note').textContent='Copying is blocked here. Select the message to copy it.'}});draw();
+const r=$('reel'),go=d=>r.scrollBy({left:d*(r.firstElementChild.offsetWidth+14),behavior:'smooth'});document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>go(+b.dataset.d));r.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}});
+}</script><script>if(self===top){const b=document.createElement("script");b.src="/pitch/bar.js";b.dataset.client="Baithak & Beyond";b.dataset.sector="hospitality";b.dataset.offer="Make this real";b.dataset.note="Sample website · Ayush, Beyond Branding";b.dataset.proposal="https://thebeyondbranding.com/pitch/baithak-and-beyond/";document.body.append(b)}</script></body></html>
