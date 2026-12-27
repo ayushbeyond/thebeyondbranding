@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Baithak & Beyond, sample website</title>
-<meta name="claude:search" content="Sample one-page website for the homestay Baithak & Beyond. Full-screen dusk exterior, a photo walk through the seating room, and a date picker that writes a WhatsApp enquiry. Olive, amber and ivory with Playfair Display.">
+<meta name="claude:search" content="Sample one-page website for the homestay Baithak & Beyond. Full-screen dusk exterior, a photo walk through the seating room, an evening section with friends in the rooms, and a date picker that writes a WhatsApp enquiry. Olive, amber and ivory with Playfair Display.">
 <meta name="robots" content="noindex,nofollow"><link rel="icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
 <style>
@@ -19,7 +19,7 @@ h2{font-size:clamp(34px,5.4vw,68px)}p{margin:0}img{display:block;width:100%}a{co
 
 <style>
 .hero{position:relative;min-height:100svh;background:#31466f;color:#fff;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
-.hero>img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:52% 82%;z-index:-2;animation:dusk 3.2s ease-out both}
+.hero>img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 84%;z-index:-2;animation:dusk 3.2s ease-out both}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#141d35d9,#141d3566 48%,#0000 78%),linear-gradient(#1b2a4a99,#0000 50%)}
 @keyframes dusk{0%{filter:brightness(.35) saturate(.5);transform:scale(1.05)}55%{filter:brightness(.5) saturate(.6)}62%{filter:brightness(1.12)}66%{filter:brightness(.75)}100%{filter:none;transform:none}}
 nav{display:flex;align-items:center;gap:28px;padding-block:20px}
@@ -31,8 +31,8 @@ nav .btn{min-height:44px;padding:0 20px}
 .hero .sub{font-size:clamp(17px,1.7vw,21px);max-width:30em;margin:18px 0 26px}
 @media(max-width:720px){nav a:not(.logo):not(.btn){display:none}.logo{font-size:14px;gap:9px}nav .btn{padding:0 16px;font-size:15px}.hero>img{object-position:58% 100%}.hero::after{background:linear-gradient(#1b2a4acc,#1b2a4a66 42%,#0000 56%)}}
 </style>
-<header class="hero" id="top"><img src="img/dusk.jpg" alt="The homestay at dusk, warm light behind black railings"><div class="w" style="width:100%">
-<nav><a class="logo" href="#top"><svg><use href="#arch"/></svg>Baithak &amp; Beyond</a><a href="#space">The space</a><a href="#know">Good to know</a><a class="btn" href="#dates">Ask for dates</a></nav>
+<header class="hero" id="top"><img src="img/life-exterior.jpg" alt="A couple arriving at the homestay gate at dusk, warm light behind black railings"><div class="w" style="width:100%">
+<nav><a class="logo" href="#top"><svg><use href="#arch"/></svg>Baithak &amp; Beyond</a><a href="#space">The space</a><a href="#evening">Evenings</a><a href="#know">Good to know</a><a class="btn" href="#dates">Ask for dates</a></nav>
 <h1><span>Come. Sit.</span><span>Stay a little longer.</span></h1><p class="sub">A homestay in Indore, built around the room where everyone ends up.</p><a class="btn" href="#dates">Ask for your dates</a></div></header>
 
 <style>
@@ -62,6 +62,21 @@ nav .btn{min-height:44px;padding:0 20px}
 <div class="w arrows"><button type="button" data-d="-1" aria-label="Previous photo">←</button><button type="button" data-d="1" aria-label="Next photo">→</button></div></section>
 
 <style>
+.eve{background:var(--blush);padding-block:clamp(64px,9vw,120px)}.eve p.l{max-width:34em;margin-top:18px;font-size:18px}
+.eg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,36px) clamp(14px,2vw,24px);margin-top:clamp(32px,5vw,56px)}
+.eg figure{margin:0;display:flex;flex-direction:column}.eg img{aspect-ratio:3/2;object-fit:cover}.eg .t{grid-row:span 2}.eg .t img{flex:1;aspect-ratio:4/5}
+.eg figcaption{font:italic 22px/1.3 "Playfair Display",serif;padding-top:12px}
+@media(max-width:700px){.eg{grid-template-columns:1fr}.eg img{width:calc(100% + 40px);max-width:none;margin-inline:-20px}}
+</style>
+<section class="eve" id="evening"><div class="w"><h2>Then the evening takes over.</h2><p class="l">Somebody makes chai. Somebody finds the carrom board. Nobody checks the time.</p>
+<div class="eg"><figure class="t"><img src="img/life-dining.jpg" alt="Two friends eating at the dining table with teal chairs" loading="lazy"><figcaption>Dinner, slowly</figcaption></figure>
+<figure><img src="img/life-living.jpg" alt="Two friends talking on the living room sofa" loading="lazy"><figcaption>Chai on the big sofa</figcaption></figure>
+<figure><img src="img/life-terrace.jpg" alt="Three friends around the terrace table at night" loading="lazy"><figcaption>The terrace, once it cools down</figcaption></figure>
+<figure><img src="img/life-games.jpg" alt="Three friends in the games lounge with carrom and cards" loading="lazy"><figcaption>One more round</figcaption></figure>
+<figure><img src="img/life-green.jpg" alt="Three friends sitting on a patterned rug with chai" loading="lazy"><figcaption>A rug and no plans</figcaption></figure></div>
+<p class="note">Concept images made with AI from photos of the real rooms. The people are not real guests.</p></div></section>
+
+<style>
 .dates{background:var(--olive) url(img/wall-blossom.jpg) center/cover;position:relative;color:var(--ivory)}.dates::before{content:"";position:absolute;inset:0;background:#3d4020e0}
 .dates .w{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);padding-block:clamp(64px,9vw,120px);align-items:center}
 form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}label{display:grid;gap:6px;font-weight:600;font-size:15px}
@@ -86,7 +101,7 @@ footer p.n{font:400 clamp(24px,4vw,40px) Cinzel,serif;margin:12px 0 4px}footer s
 </style>
 <section class="know" id="know"><div class="w"><h2>Good to know</h2><dl>
 <div><dt>Rooms</dt><dd>How many rooms and how many guests, with a photo of each.</dd></div><div><dt>Finding us</dt><dd>Area, map pin and the easiest landmark.</dd></div><div><dt>Arriving and leaving</dt><dd>Check-in and check-out times.</dd></div><div><dt>Food</dt><dd>What is served, or where to eat close by.</dd></div><div><dt>House rules</dt><dd>The five or six that matter.</dd></div><div><dt>Rates</dt><dd>A starting rate, so guests ask with confidence.</dd></div></dl><p class="note">Sample layout. The host supplies these details.</p></div></section>
-<footer><div class="w"><svg aria-hidden="true"><use href="#arch"/></svg><p class="n">Baithak &amp; Beyond</p><p>A little escape. A little comfort.</p><small>Sample website by thebeyondbranding.com. Some images are concept visuals, to be replaced with photography of the property.</small></div></footer>
+<footer><div class="w"><svg aria-hidden="true"><use href="#arch"/></svg><p class="n">Baithak &amp; Beyond</p><p>A little escape. A little comfort.</p><small>Sample website by thebeyondbranding.com. Some images, including all those with people, are AI concept visuals, to be replaced with photography of the property.</small></div></footer>
 <script>{
 const $=i=>document.getElementById(i),iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,0)}-${String(d.getDate()).padStart(2,0)}`,add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x},p=s=>new Date(s+'T00:00');
 const t=new Date(),fri=add(t,((5-t.getDay()+7)%7)||7);$('arrive').min=iso(t);$('arrive').value=iso(fri);$('leave').value=iso(add(fri,2));
