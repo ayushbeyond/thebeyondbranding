@@ -88,105 +88,17 @@ nav.main a:hover{background:var(--soft)}
 .sheet a{text-decoration:none;font-size:19px;font-weight:500;padding:13px 0;border-bottom:1px solid var(--line)}
 .sheet a:last-child{border:0}
 
-/* hero */
-.hero{color:#fff;background:radial-gradient(70% 90% at 82% 18%,#4660D8 0%,rgba(70,96,216,0) 70%),linear-gradient(115deg,#101D5C 0%,#1B2F8F 62%,#2A42B0 100%);overflow:hidden}
-.hero-g{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
-.hero-c{display:flex;flex-direction:column;align-items:flex-start;gap:26px;align-self:center;padding-block:clamp(48px,6vw,96px)}
-.hero .kick{color:#B9C5FA}.hero .lede{color:#D8DEF8;max-width:44ch;font-size:clamp(17px,1.4vw,20px)}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero .btn{min-height:54px;padding:0 24px}
-.hero .btn-p{background:#fff;color:var(--blue)}.hero .btn-p:hover{background:var(--blue-lt)}
-.hero .btn-o{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}.hero .btn-o:hover{background:rgba(255,255,255,.2);border-color:#fff}
-.hero-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;border-top:1px solid rgba(255,255,255,.28);padding-top:22px;margin-top:10px}
-.hero-facts div{padding-right:16px}.hero-facts div+div{padding-left:18px;border-left:1px solid rgba(255,255,255,.28)}
-.hero-facts b{display:block;font-size:15px;font-weight:600}.hero-facts span{display:block;font-size:13.5px;line-height:1.4;color:#C9D2F6}
-.hero-v{position:relative;padding-top:44px}
-.hero-v>img{width:100%;max-width:600px;margin-left:auto}
-.gcard{position:absolute;right:0;top:44px;width:41%;min-width:226px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);border-radius:22px;padding:18px 12px 10px;display:grid;box-shadow:0 24px 60px rgba(8,16,60,.3)}
-.gcard .mono{color:#D8DEF8;padding:0 8px 8px;font-size:11.5px;letter-spacing:.07em}
-.gcard a{display:flex;align-items:center;gap:12px;padding:6px 8px;border-radius:12px;text-decoration:none;font-weight:500;font-size:14.5px;line-height:1.2;transition:background .2s}
-.gcard a:hover{background:rgba(255,255,255,.16)}
-.gcard .ic{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.16);display:grid;place-items:center;flex:none}
-.gcard .mi{width:25px;height:25px;--fl:#fff;--ft:rgba(255,255,255,.4)}
-
-.rail{border-bottom:1px solid var(--line);background:#fff}
-.rail .wrap{display:flex;overflow-x:auto;scrollbar-width:none}
-.rail .wrap::-webkit-scrollbar{display:none}
-.rail a{flex:1 0 auto;display:flex;align-items:center;gap:12px;padding:20px 18px;text-decoration:none;border-right:1px solid var(--line);font-size:14px;font-weight:500;white-space:nowrap;transition:background .2s}
-.rail a:first-child{border-left:1px solid var(--line)}.rail a:hover{background:var(--soft)}
-.rail .mi{width:32px;height:32px;color:var(--blue)}
-
 /* stage viewer */
 .frame{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#fff}
 .view{position:relative;aspect-ratio:1800/922;overflow:hidden;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
 .view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .view i{position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--blue);pointer-events:none}
-.rule{position:relative;padding:22px clamp(24px,3vw,44px) 10px}
+.rule{position:relative}
 .dim{position:relative;height:48px}
 .dim svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .dim input{position:absolute;inset:0;width:calc(100% + 44px);margin:0 -22px;height:48px;-webkit-appearance:none;appearance:none;background:none;cursor:ew-resize}
 .dim input::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;border-radius:99px;background:var(--blue);border:4px solid #fff;box-shadow:0 0 0 1.5px var(--blue),0 8px 20px rgba(27,47,143,.3)}
 .dim input::-moz-range-thumb{width:36px;height:36px;border-radius:99px;background:var(--blue);border:4px solid #fff;box-shadow:0 0 0 1.5px var(--blue)}
-.stops{position:relative;height:46px;list-style:none}
-.stops li{position:absolute;top:0}.stops li:nth-child(2){left:33.333%;transform:translateX(-50%)}.stops li:nth-child(3){left:66.667%;transform:translateX(-50%)}.stops li:nth-child(4){right:0}
-.stops button{border:0;background:none;padding:0;min-height:44px;font-size:15px;font-weight:500;color:var(--mut)}
-.stops button[aria-pressed=true]{color:var(--blue);font-weight:600}
-
-/* services */
-.filters{display:inline-flex;gap:4px;padding:5px;background:#fff;border:1px solid var(--line);border-radius:99px}
-.filters button{border:0;background:none;min-height:44px;padding:0 18px;border-radius:99px;font-size:14px;font-weight:500;color:var(--mut)}
-.filters button[aria-pressed=true]{background:var(--blue);color:#fff}
-.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.pc{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s var(--ease)}
-.pc:hover{box-shadow:0 16px 44px rgba(18,24,58,.1);transform:translateY(-2px)}
-.pc .vis{aspect-ratio:16/9.4;display:grid;place-items:center;color:var(--blue);background:linear-gradient(#fff0,#fff0),repeating-linear-gradient(0deg,#DCE0F4 0 1px,transparent 1px 24px),repeating-linear-gradient(90deg,#DCE0F4 0 1px,transparent 1px 24px),#F8F9FE;border-bottom:1px solid var(--line)}
-.pc[data-c=kit] .vis{color:#fff;background:repeating-linear-gradient(0deg,rgba(255,255,255,.1) 0 1px,transparent 1px 24px),repeating-linear-gradient(90deg,rgba(255,255,255,.1) 0 1px,transparent 1px 24px),var(--blue);--fl:#fff;--ft:rgba(255,255,255,.28)}
-.pc .bd{padding:22px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;flex:1}
-.pc .cat{font-family:var(--m);font-size:12px;letter-spacing:.04em;color:var(--blue)}
-.pc h3{font-size:21px;letter-spacing:-.02em}
-.pc p{font-size:15px;color:var(--mut);line-height:1.5}
-.uses{display:flex;flex-wrap:wrap;gap:6px;margin-block:2px 8px}
-.uses span{font-size:13px;padding:4px 11px;border-radius:99px;background:var(--soft);color:var(--ink2)}
-.addq{margin-top:auto;width:100%}
-.addq[aria-pressed=true]{background:var(--blue-lt);border-color:var(--blue);color:var(--blue)}
-
-/* roles */
-.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.role{text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:var(--r);padding:0;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s}
-.role .im{display:block;aspect-ratio:16/9;overflow:hidden;width:100%}
-.role img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-.role:hover img{transform:scale(1.04)}
-.role .tx{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex:1;width:100%;transition:background .2s,color .2s}
-.role b{display:block;font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.25}
-.role small{font-size:14px;color:var(--mut)}
-.role .ar{width:36px;height:36px;border-radius:99px;background:var(--soft);display:grid;place-items:center;flex:none}
-.role .ar svg{width:14px;height:14px}
-.role[aria-selected=true]{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-lt),0 18px 40px rgba(27,47,143,.18)}
-.role[aria-selected=true] .tx{background:var(--blue);color:#fff}.role[aria-selected=true] small{color:#D3D9F4}.role[aria-selected=true] .ar{background:#fff;color:var(--blue)}
-.rpanel{margin-top:16px;border-radius:var(--r);border:1px solid var(--line);padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
-.rpanel h3{margin-bottom:10px}.rpanel p{color:var(--mut)}
-.rpanel ul{list-style:none;display:grid;gap:10px;align-content:start}
-.rpanel li{display:flex;gap:10px;font-size:15.5px;line-height:1.45;color:var(--ink2)}
-.rpanel li svg{width:18px;height:18px;flex:none;color:var(--blue);margin-top:2px}
-.send b{font:500 12px/1.6 var(--m);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);display:block;margin-bottom:12px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tag{font-size:14px;padding:6px 13px;border-radius:99px;border:1px solid var(--line2);color:var(--ink2)}
-
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.duo figure{position:relative;border-radius:22px;overflow:hidden}
-.duo img{width:100%;aspect-ratio:3/2;object-fit:cover}
-.duo figcaption{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:14px;padding:12px 16px;line-height:1.35;box-shadow:0 12px 40px rgba(18,24,58,.16)}
-.duo b{display:block;font-size:15px;font-weight:600}.duo span{font-size:14px;color:var(--mut)}
-
-.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 20px}
-.steps .im{border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
-.steps img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:62% 50%}
-.st{display:flex;flex-direction:column;gap:16px;margin-top:-28px;padding-left:16px;position:relative}
-.steps .n{width:56px;height:56px;border-radius:99px;background:var(--blue);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 5px #fff;--fl:#fff;--ft:rgba(255,255,255,.35)}
-.steps .mi{width:32px;height:32px}
-.steps h3{font-size:19px;letter-spacing:-.015em;margin-bottom:6px}
-.steps p{font-size:15px;color:var(--mut);line-height:1.5}
-
 /* enquiry */
 .est{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#fff}
 .est .in{padding:clamp(24px,3vw,44px);display:grid;gap:28px}
@@ -222,7 +134,6 @@ footer p{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:
 
 /* motion icons: at rest every icon shows its finished drawing; it moves only while on screen */
 .mi{fill:none;stroke:currentColor;stroke-width:var(--sw,2);stroke-linejoin:round;overflow:visible;flex:none;--fl:var(--blue);--ft:#C9D1F3}
-.pc[data-c=kit] .mi,.gcard .mi,.steps .n .mi{--fl:#fff;--ft:rgba(255,255,255,.32)}
 .mi.big{width:min(46%,172px);height:auto;--sw:2}
 .mi.sm{--sw:4.6}.mi.sm .d{display:none}
 .mi .lit,.mi .blk,.mi .wipe,.mi .flip,.mi .flr{fill:var(--ft);stroke-width:calc(var(--sw,2)*.8)}
@@ -270,14 +181,9 @@ footer p{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:
 @keyframes bob{0%,100%{transform:translateY(3px)}50%{transform:translateY(-3px)}}
 
 
-/* project feature and case study */
-.duo-w{padding-top:clamp(72px,9vw,128px)}
-#services .filters{background:var(--soft)}
-#roles .rpanel{background:#fff}
+/* projects */
 .feat{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;text-decoration:none;transition:box-shadow .25s}
-.feat+.feat{margin-top:20px}
 .feat .cat{font-family:var(--m);font-size:12.5px;letter-spacing:.02em;color:var(--blue)}
-@media(min-width:821px){.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}.flip .im{order:2}}
 .feat:hover{box-shadow:0 18px 50px rgba(18,24,58,.12)}
 .feat .im{overflow:hidden}.feat img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}.feat:hover img{transform:scale(1.03)}
 .feat .tx{padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;align-items:flex-start;gap:16px}
@@ -285,46 +191,135 @@ footer p{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:
 .feat dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;margin:auto 0 8px;border-top:1px solid var(--line);padding-top:20px}
 .feat dt{font-size:clamp(20px,1.8vw,26px);font-weight:600;letter-spacing:-.025em;line-height:1.1;color:var(--blue)}.feat dd{margin:4px 0 0;font-size:14px;line-height:1.35;color:var(--mut)}
 .feat:hover .btn{background:var(--blue-dk)}.feat:hover .btn svg{transform:translateX(3px)}
-.chero{padding-block:clamp(48px,6vw,88px) clamp(150px,19vw,280px)}
-.chero .h1{max-width:900px;margin-top:22px}
-.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:clamp(32px,4vw,56px) 0 0;border-top:1px solid rgba(255,255,255,.28);padding-top:22px}
-.meta dt{font-size:14px;color:#C9D2F6}.meta dd{margin:4px 0 0;font-size:17px;line-height:1.4;font-weight:500;max-width:320px}
-.cover{margin-top:clamp(-250px,-17vw,-120px);position:relative}.cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:22px;background:var(--sky)}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px clamp(32px,6vw,96px)}
-.prose{display:grid;gap:18px;font-size:clamp(17px,1.35vw,20px);line-height:1.55;color:var(--ink2);max-width:62ch}
-.two img{aspect-ratio:4/3}
-.stopsg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 20px}
-.scr{border-radius:var(--r);overflow:hidden;background:#0c0d10}.scr img{width:100%}
-.stopsg h3{font-size:21px;letter-spacing:-.02em;margin:18px 0 6px}.stopsg p{color:var(--mut);max-width:54ch}
-.facts{background:var(--blue);color:#fff;padding-block:clamp(40px,5vw,72px)}
-.facts dl{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.facts dt{font-size:clamp(32px,4.4vw,64px);font-weight:600;letter-spacing:-.04em;line-height:1}.facts dd{margin:10px 0 0;color:#D8DEF8}
-.ticks{list-style:none;display:grid;gap:20px;font-size:clamp(17px,1.35vw,20px);line-height:1.5;color:var(--ink2)}
-.ticks li{display:flex;gap:14px}.ticks svg{width:22px;height:22px;flex:none;color:var(--blue);margin-top:4px}.ticks b{color:var(--ink);font-weight:600}
-.cta{background:var(--soft)}.cta .wrap{display:grid;gap:18px;justify-items:start}.cta .ctas{margin-top:10px}
-@media(max-width:820px){.feat,.split{grid-template-columns:minmax(0,1fr)}.feat .im{aspect-ratio:16/10}.meta{grid-template-columns:minmax(0,1fr);gap:16px}.cover img{aspect-ratio:4/3}.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.stopsg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr)}.feat .im{aspect-ratio:16/10}}
 
-@media(max-width:1080px){nav.main{display:none}.menu-btn{display:grid}.hactions{margin-left:auto}.gcard{display:none}.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.rpanel{grid-template-columns:minmax(0,1fr)}}
+/* hero film */
+.hero{position:relative;color:#fff;background:#1D3296;overflow:hidden}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;min-height:clamp(560px,calc(100svh - 118px),820px)}
+.hero-c{display:flex;flex-direction:column;align-items:flex-start;gap:26px;padding-block:56px}
+.hero .kick{color:#C3CDFB}.hero .lede{color:#DDE3FB;max-width:36ch;font-size:clamp(17px,1.4vw,20px)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn{min-height:54px;padding:0 24px}
+.hero .btn-p,.colc .btn-p{background:#fff;color:var(--blue)}.hero .btn-p:hover,.colc .btn-p:hover{background:var(--blue-lt)}
+.hero .btn-o{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}.hero .btn-o:hover{background:rgba(255,255,255,.2);border-color:#fff}
+.film{position:absolute;z-index:1;right:0;top:50%;transform:translateY(-50%);width:min(66%,1180px);aspect-ratio:1008/840;-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 90%,transparent),linear-gradient(transparent,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 16%,#000 90%,transparent),linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}
+.film video{display:block;width:100%;height:100%;object-fit:cover}
+.fbtn{position:absolute;z-index:3;right:var(--gr);bottom:20px;width:48px;height:48px;border-radius:99px;border:1px solid rgba(255,255,255,.4);background:rgba(16,29,92,.45);color:#fff;display:grid;place-items:center;padding:0}
+.fbtn svg{width:16px;height:16px}.fbtn .pl{display:none}.fbtn[aria-pressed=true] .pl{display:block}.fbtn[aria-pressed=true] .pa{display:none}
+
+/* walk the plan */
+.walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);border-radius:22px;overflow:hidden;color:#fff}
+.plan{position:relative;display:flex;flex-direction:column;justify-content:center;padding:clamp(12px,2vw,28px);background:repeating-linear-gradient(0deg,rgba(255,255,255,.055) 0 1px,transparent 1px 24px),repeating-linear-gradient(90deg,rgba(255,255,255,.055) 0 1px,transparent 1px 24px),#1B2F8F}
+.pbox{position:relative}
+.pbox>svg{display:block;width:100%;height:auto;touch-action:pan-y;overflow:visible}
+.pw{fill:#fff}.po{fill:none;stroke:#fff;stroke-width:.03}.pf{fill:none;stroke:#AEBBF3;stroke-width:.026;transition:stroke .2s}.pf .dash{stroke-dasharray:.09 .09;opacity:.7}
+.rm{fill:#fff;fill-opacity:0;cursor:pointer;transition:fill-opacity .25s;outline:none}
+.rm:hover{fill-opacity:.1}.rm.on{fill-opacity:.17}.rm:focus-visible{stroke:#fff;stroke-width:.09;stroke-dasharray:.2 .12}
+.pl span{position:absolute;transform:translate(-50%,-50%);font-size:12.5px;line-height:1;font-weight:500;padding:5px 9px;border-radius:99px;background:#1B2F8F;color:#fff;white-space:nowrap;pointer-events:none;transition:background .2s,color .2s}
+.pl span.on{background:#fff;color:var(--blue)}
+#path{fill:none;stroke:#FF9B63;stroke-width:.07;stroke-dasharray:.02 .19;stroke-linecap:round}
+#me{cursor:grab;touch-action:none}#me:active{cursor:grabbing}#me .hit{fill:transparent}#me .cone{fill:url(#cg)}#me .dot{fill:#FF8344;stroke:#fff;stroke-width:.09}
+.see{position:relative;aspect-ratio:4/3;min-height:100%;width:100%;background:#D8D2C6;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;overflow:hidden}
+.see:active{cursor:grabbing}.see:focus-visible{outline-offset:-4px;outline-color:#fff}
+.see img,.see canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.see canvas{opacity:0;transition:opacity .6s}.see.live canvas{opacity:1}
+.tagr{position:absolute;left:16px;top:16px;background:#fff;color:var(--ink);border-radius:14px;padding:10px 15px;line-height:1.3;box-shadow:0 10px 30px rgba(18,24,58,.18);pointer-events:none}
+.tagr b{display:block;font-size:16px;font-weight:600}.tagr span{font-size:13.5px;color:var(--mut)}
+.hintv{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:rgba(18,24,58,.72);color:#fff;font-size:13.5px;padding:8px 14px;border-radius:99px;pointer-events:none;white-space:nowrap;transition:opacity .4s}
+.used .hintv{opacity:0}
+.tools{grid-column:1/-1;background:#fff;color:var(--ink);border:1px solid var(--line);border-top:0;border-radius:0 0 22px 22px;display:flex;flex-wrap:wrap;gap:14px 34px;padding:16px clamp(16px,2vw,28px);align-items:center}
+.tool{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--mut)}
+.seg{display:inline-flex;gap:3px;padding:4px;background:var(--soft);border-radius:99px}
+.seg button{border:0;background:none;min-height:44px;padding:0 17px;border-radius:99px;font-size:14.5px;font-weight:500;color:var(--ink2)}
+.seg button[aria-pressed=true]{background:var(--blue);color:#fff}
+.sw{display:flex;gap:4px}
+.sw button{width:44px;height:44px;border-radius:99px;border:0;background:none;padding:0;display:grid;place-items:center}
+.sw i{display:block;width:30px;height:30px;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(18,24,58,.18)}
+.sw button[aria-pressed=true] i{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--blue)}
+
+/* Colchester */
+.colc{background:#14246F;color:#fff;border-radius:22px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.bp{position:relative;min-height:clamp(420px,52vw,680px);overflow:hidden;background:#14246F}
+.lvl{position:absolute;left:0;top:0;transform-origin:0 0;transition:transform 1.1s cubic-bezier(.3,.7,.1,1),opacity .45s;will-change:transform}
+.lvl[data-off]{opacity:0;pointer-events:none;visibility:hidden}
+.lvl img{display:block;width:100%;height:100%;max-width:none}
+.lvl svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.zn{fill:#fff;fill-opacity:.05;stroke:#fff;stroke-opacity:.45;stroke-width:1.3;stroke-dasharray:5 4;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill-opacity .3s,stroke .3s,fill .3s}
+.zn:hover{fill-opacity:.16}.zn.on{fill:#FF9B63;fill-opacity:.26;stroke:#FFB085;stroke-opacity:1;stroke-width:2.4;stroke-dasharray:none}
+.bldg{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .45s}.bldg.on{opacity:1;visibility:visible}
+.bldg img{width:100%;height:100%;object-fit:cover}
+.bp .seg{position:absolute;left:16px;top:16px;z-index:3;background:rgba(16,29,92,.82)}
+.bp .seg button{color:#fff}.bp .seg button[aria-pressed=true]{background:#fff;color:var(--blue)}
+.ci{padding:clamp(22px,2.6vw,38px);display:flex;flex-direction:column;gap:18px;border-left:1px solid rgba(255,255,255,.16)}
+.ci .ph{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:#101D5C}
+.ci .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.ci .ph span{position:absolute;left:12px;bottom:12px;font-size:13px;background:rgba(16,29,92,.8);padding:6px 12px;border-radius:99px}
+.ci .h3{font-size:clamp(23px,2vw,30px)}.ci p{color:#D3D9F4;min-height:6.4em}
+.nx{display:flex;align-items:center;gap:10px}.nx button{width:48px;height:48px;border-radius:99px;border:1.5px solid rgba(255,255,255,.45);background:none;color:#fff;display:grid;place-items:center;padding:0}.nx button:hover{background:rgba(255,255,255,.14)}
+.nx svg{width:16px;height:16px}.nx button:first-child svg{transform:scaleX(-1)}.nx span{font-size:14.5px;color:#D3D9F4;margin-left:6px}
+.cfoot{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.16);padding:22px clamp(22px,2.6vw,38px);display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center}
+.cfoot dl{display:flex;flex-wrap:wrap;gap:14px 40px;margin:0 auto 0 0}.cfoot dt{font-size:26px;font-weight:600;letter-spacing:-.025em;line-height:1.1}.cfoot dd{margin:3px 0 0;font-size:14px;color:#C9D2F6}
+.colc+.feat{margin-top:20px}
+
+/* four stages */
+.rule{padding:14px clamp(24px,3vw,44px) 26px}
+.dim{width:75%}
+.stages{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stages button{width:100%;text-align:left;border:0;background:none;padding:6px 24px 6px 0;color:var(--mut);display:block}
+.stages b{display:block;font-size:19px;font-weight:600;letter-spacing:-.015em;margin-bottom:5px;transition:color .2s}
+.stages span{font-size:15px;line-height:1.5}
+.stages button[aria-pressed=true]{color:var(--ink2)}.stages button[aria-pressed=true] b{color:var(--blue)}
+
+/* services */
+.svc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.acc{border-top:1px solid var(--line2)}
+.ac{border-bottom:1px solid var(--line2)}
+.ac>h3{font-weight:inherit;letter-spacing:0}
+.ac>h3 button{width:100%;display:flex;align-items:center;gap:16px;text-align:left;border:0;background:none;padding:14px 0;min-height:68px;font-size:clamp(19px,1.7vw,24px);font-weight:500;letter-spacing:-.02em;line-height:1.2;color:var(--ink2);transition:color .2s}
+.ac>h3 button:hover,.ac.on>h3 button{color:var(--blue)}
+.ac .mi{width:36px;height:36px;color:var(--blue)}
+.ac .in2{margin-left:auto;font-size:13.5px;letter-spacing:0;color:var(--blue);background:var(--blue-lt);border-radius:99px;padding:5px 11px;white-space:nowrap}
+.ac .bdy{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--ease)}.ac.on .bdy{grid-template-rows:1fr}
+.ac .bdy>div{overflow:hidden;visibility:hidden;transition:visibility .35s}.ac.on .bdy>div{visibility:visible}
+.ac p{color:var(--mut);max-width:52ch;padding-left:52px}.uses{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 16px 52px}.uses span{font-size:13.5px;padding:4px 11px;border-radius:99px;background:#fff;color:var(--ink2)}
+.ac .addq{margin:0 0 24px 52px}
+.addq[aria-pressed=true]{background:var(--blue-lt);border-color:var(--blue);color:var(--blue)}
+.pic{position:sticky;top:104px;aspect-ratio:1/1;border-radius:22px;overflow:hidden;background:var(--blue)}
+.pic>*{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .45s}.pic>.on{opacity:1}.pic img{object-fit:cover}
+.pic div{display:grid;place-items:center;color:#fff;background:repeating-linear-gradient(0deg,rgba(255,255,255,.09) 0 1px,transparent 1px 32px),repeating-linear-gradient(90deg,rgba(255,255,255,.09) 0 1px,transparent 1px 32px),var(--blue)}
+.pic .mi{width:46%;height:auto;--fl:#fff;--ft:rgba(255,255,255,.28)}
+.useful{font-size:15px;color:var(--mut);margin-top:12px}
+@media(max-width:1080px){nav.main{display:none}.menu-btn{display:grid}.hactions{margin-left:auto}}
+@media(max-width:900px){
+  .walk{grid-template-columns:minmax(0,1fr)}.see{order:-1;aspect-ratio:5/4;min-height:0}
+  .colc{grid-template-columns:minmax(0,1fr)}.bp{min-height:0;height:min(118vw,560px)}.ci{border-left:0;border-top:1px solid rgba(255,255,255,.16)}.ci p{min-height:0}
+  .svc{grid-template-columns:minmax(0,1fr)}.pic{position:relative;top:0;aspect-ratio:16/10;margin-bottom:16px}
+  .est{grid-template-columns:minmax(0,1fr)}
+}
 @media(max-width:820px){
-  .hero-g,.est,.duo{grid-template-columns:minmax(0,1fr)}
-  .hero-g{gap:0}.hero-c{padding-block:44px 12px}
-  .hero-v{padding-top:16px}.hero-v>img{width:80%}
+  .hero .wrap{display:block;min-height:0;padding-bottom:112px}.hero-c{padding-block:40px 0;gap:18px}
+  .hero-c .ctas{position:absolute;left:var(--gl);right:var(--gr);bottom:40px}
+  .hero .wrap::after{content:"";display:block;aspect-ratio:1008/985}
+  .film{width:112%;right:-6%;top:auto;bottom:98px;transform:none}
+  .fbtn{bottom:116px}
   .view{aspect-ratio:1/1}
-  .roles{grid-template-columns:minmax(0,1fr);gap:10px}
-  .role{flex-direction:row}.role .im{width:112px;flex:none;aspect-ratio:auto}.role .tx{padding:16px}
+  .dim{width:100%}.stages{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .stages button{padding:0;min-height:44px}.stages b{font-size:15px;margin:0;font-weight:500}.stages button[aria-pressed=true] b{font-weight:600}.stages span{display:none}
+  #scap{display:block}
   footer .wrap{grid-template-columns:minmax(0,1fr)}footer nav{justify-content:flex-start}
 }
+@media(min-width:821px){#scap{display:none}}
+#scap{color:var(--mut);font-size:16px;min-height:5em;margin-top:6px}
 @media(max-width:620px){
   .topbar .tl{display:none}.topbar .wrap{justify-content:space-between}.topbar .tr{width:100%;justify-content:space-between}
   header.site .wrap{height:70px;gap:12px}.logo img{height:42px}.sheet{top:70px}
   .hactions .btn{min-height:44px;padding:0 16px}.menu-btn{width:44px;height:44px}
-  .hero-facts{grid-template-columns:minmax(0,1fr);gap:12px}.hero-facts div{display:flex;justify-content:space-between;gap:16px;padding:0}.hero-facts div+div{padding:12px 0 0;border:0;border-top:1px solid rgba(255,255,255,.2)}.hero-facts span{text-align:right}
-  .pgrid{grid-template-columns:minmax(0,1fr);gap:14px}
-  .pc{flex-direction:row}.pc .vis{width:108px;flex:none;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}.pc .mi.big{width:68px;--sw:2.8}.big .door{stroke-width:2}.pc .bd{padding:18px 16px;gap:7px}.pc h3{font-size:19px}.pc .uses{display:none}.pc .addq{width:auto;min-height:44px;padding:0 18px;margin-top:6px}
-  .filters{width:100%}.filters button{flex:1;padding:0 8px}
+  .hero-c .ctas{flex-wrap:nowrap;gap:10px}.hero .btn{padding:0 10px;flex:1 1 auto}.kk{display:none}
+  .pl span{font-size:11.5px;padding:4px 7px}
+  .tools{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}.tool{justify-content:space-between}
+  .bp .seg button{padding:0 13px}
+  .ac p,.uses,.ac .addq{margin-left:0;padding-left:0}.ac .addq{padding:0 22px}
   .fgrid{grid-template-columns:minmax(0,1fr)}
-  .steps{gap:28px 14px}.st{padding-left:0}.steps .n{margin-left:12px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -333,29 +328,62 @@ footer p{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:
 <div class="topbar"><div class="wrap"><span class="tl">Architectural visualisation and real estate creative</span><span class="tr"><a href="https://wa.me/19108301588"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.2 18.8L4 20z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>WhatsApp us</a><a class="bb" href="https://thebeyondbranding.com/">A Beyond Branding Studio</a></span></div></div>
 <header class="site"><div class="wrap">
   <a class="logo" href="#top" aria-label="Beyond Spaces home"><img src="assets/logo-blue.svg" alt="Beyond Spaces" width="441" height="165"></a>
-  <nav class="main" aria-label="Main"><a href="#build">Drawing to dusk</a><a href="#work">Projects</a><a href="#services">Services</a><a href="#roles">Who we help</a><a href="#steps">How we work</a></nav>
+  <nav class="main" aria-label="Main"><a href="#plan">Walk the plan</a><a href="#work">Projects</a><a href="#steps">How we work</a><a href="#services">Services</a></nav>
   <div class="hactions"><a class="btn btn-p" href="#start">Start a project</a><button class="menu-btn" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
 </div></header>
-<nav class="sheet" id="sheet" aria-label="Menu" hidden><a href="#build">Drawing to dusk</a><a href="#work">Projects</a><a href="#services">Services</a><a href="#roles">Who we help</a><a href="#steps">How we work</a><a href="#start">Start a project</a></nav>
+<nav class="sheet" id="sheet" aria-label="Menu" hidden><a href="#plan">Walk the plan</a><a href="#work">Projects</a><a href="#steps">How we work</a><a href="#services">Services</a><a href="#start">Start a project</a></nav>
 
 <main>
-<section class="hero" aria-label="See it before it exists"><div class="wrap hero-g">
-  <div class="hero-c">
-    <span class="kick">Architectural visualisation &amp; creative</span>
+<section class="hero" id="hero" aria-label="See it before it exists">
+  <div class="film"><video id="film" muted loop playsinline autoplay preload="auto" poster="assets/intro-poster.webp" width="1008" height="840" aria-label="A blueprint of a home rises into a furnished 3D model, then evening falls"><source src="assets/intro.mp4" type="video/mp4"></video></div>
+  <div class="wrap"><div class="hero-c">
+    <span class="kick">Architectural visualisation<span class="kk"> &amp; creative</span></span>
     <h1 class="h1">See it before it exists.</h1>
-    <p class="lede">Architectural CGI, cinematic walkthroughs and property branding for the spaces you’re creating.</p>
-    <div class="ctas"><a class="btn btn-p" href="#start">Send us your drawings <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-o" href="#services">Explore services</a></div>
-    <div class="hero-facts"><div><b>Built from your vision</b><span>DWG, PDF or SketchUp</span></div><div><b>Defined scope</b><span>Quote agreed before work</span></div><div><b>Reviewed in stages</b><span>Model, materials and light</span></div></div>
-  </div>
-  <div class="hero-v">
-    <img src="assets/tower.webp" alt="White concept tower with six floor slabs, three of them wrapping into a lower wing, the same shape as the Beyond Spaces logo" width="836" height="1030" fetchpriority="high">
-    <div class="gcard"><span class="mono">What do you need?</span><a href="#services" data-mi><span class="ic"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path class="dr" pathLength="1" d="M8 84H88"/><path class="dr" pathLength="1" d="M18 84V32L46 20V84"/><path class="dr" pathLength="1" d="M46 50H82V84"/><rect class="lit s0" x="25" y="42" width="13" height="9"/><rect class="lit s1" x="25" y="60" width="13" height="9"/><rect class="lit s2" x="53" y="58" width="9" height="11"/><rect class="lit s3" x="67" y="58" width="9" height="11"/></svg></span>Exterior elevations</a><a href="#services" data-mi><span class="ic"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path class="dr" pathLength="1" d="M8 84H88"/><path d="M16 84V60a5 5 0 0 1 5-5h29a5 5 0 0 1 5 5v24M16 70h39"/><g class="swing"><path class="beam" d="M62 42H82L92 84H52Z"/><path d="M72 8V30M62 42L67 30H77L82 42Z"/></g></svg></span>Interiors</a><a href="#services" data-mi><span class="ic"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path class="flr" d="M48 88L10 67L48 46L86 67Z"/><path class="post" d="M10 67V45M48 88V66M86 67V45"/><g class="lift"><path d="M48 66L10 45L48 24L86 45Z"/><path d="M29 34.5L67 55.5M48 45L29 55.5"/></g></svg></span>3D floor plans</a><a href="#services" data-mi><span class="ic"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><rect class="door s0" x="20" y="14" width="56" height="70" style="--r:1.05"/><rect class="door s1" x="20" y="14" width="56" height="70" style="--r:0.68"/><rect class="door s2" x="20" y="14" width="56" height="70" style="--r:0.38"/><circle class="rec" cx="48" cy="52" r="4"/></svg></span>Walkthrough films</a></div>
+    <p class="lede">We turn drawings into homes, offices and restaurants people can walk around before they are built.</p>
+    <div class="ctas"><a class="btn btn-p" href="#start">Send us your drawings</a><a class="btn btn-o" href="#plan">Walk the plan</a></div>
+  </div></div>
+  <button class="fbtn" id="fbtn" type="button" aria-pressed="false" aria-label="Pause the film"><svg class="pa" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2h3v12H4zM9 2h3v12H9z" fill="currentColor"/></svg><svg class="pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg></button>
+</section>
+
+<section class="sec" id="plan"><div class="wrap">
+  <div class="head"><div class="l"><span class="kick">Try it yourself</span><h2 class="h2">A floor plan you can walk through.</h2></div><p class="lede r">Tap a room and you will walk there. Drag the view to look around, or move the orange dot anywhere on the plan.</p></div>
+  <div class="walk" id="walk">
+    <div class="plan"><div class="pbox">
+      <svg id="psvg" viewBox="-6.6 -5.1 13.2 10.2" role="group" aria-label="Floor plan of a concept home, 12 by 9 metres"><defs><radialGradient id="cg" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="2.3"><stop stop-color="#FF9B63" stop-opacity=".85"/><stop offset="1" stop-color="#FF9B63" stop-opacity="0"/></radialGradient></defs>
+      <g class="pf"><g transform="translate(-4.05 2.75) rotate(0.0)"><rect x="-1.450" y="-1.350" width="2.9" height="2.7" rx="0.02" class="dash"/></g><g transform="translate(-5.42 2.75) rotate(-90.0)"><rect x="-1.250" y="-0.490" width="2.5" height="0.98" rx="0.12"/><path d="M-1.03 0.49V-0.20999999999999996H1.03V0.49M0 -0.20999999999999996V0.49"/></g><g transform="translate(-3.95 2.75) rotate(0.0)"><rect x="-0.375" y="-0.600" width="0.75" height="1.2" rx="0.3409090909090909"/></g><g transform="translate(-3.55 4) rotate(-159.9)"><rect x="-0.400" y="-0.400" width="0.8" height="0.8" rx="0.16"/><rect x="-0.26" y="-0.2" width="0.52" height="0.6000000000000001" rx="0.08"/></g><g transform="translate(-2.32 3.05) rotate(90.0)"><rect x="-0.950" y="-0.210" width="1.9" height="0.42" rx="0.02"/></g><g transform="translate(-5.55 1.2) rotate(0.0)"><circle r=".2"/><circle r=".05"/></g><g transform="translate(-5.5 4.08) rotate(0.0)"><circle r="0.25"/><path d="M0 0L.02 -.2M0 0L.18 -.08M0 0L.13 .15M0 0L-.1 .18M0 0L-.19 -.05"/></g><g transform="translate(-0.62 3.1) rotate(0.0)"><rect x="-0.475" y="-1.000" width="0.95" height="2" rx="0.02"/></g><g transform="translate(-1.32 2.6) rotate(-90.0)"><rect x="-0.230" y="-0.240" width="0.46" height="0.48" rx="0.08"/><path d="M-0.19 -0.15H0.19"/></g><g transform="translate(-1.32 3.6) rotate(-90.0)"><rect x="-0.230" y="-0.240" width="0.46" height="0.48" rx="0.08"/><path d="M-0.19 -0.15H0.19"/></g><g transform="translate(0.08 2.6) rotate(90.0)"><rect x="-0.230" y="-0.240" width="0.46" height="0.48" rx="0.08"/><path d="M-0.19 -0.15H0.19"/></g><g transform="translate(0.08 3.6) rotate(90.0)"><rect x="-0.230" y="-0.240" width="0.46" height="0.48" rx="0.08"/><path d="M-0.19 -0.15H0.19"/></g><g transform="translate(1.42 3.15) rotate(0.0)"><rect x="-0.425" y="-1.050" width="0.85" height="2.1" rx="0.03"/></g><g transform="translate(0.8 2.55) rotate(-90.0)"><circle r="0.18"/></g><g transform="translate(0.8 3.15) rotate(-90.0)"><circle r="0.18"/></g><g transform="translate(0.8 3.75) rotate(-90.0)"><circle r="0.18"/></g><g transform="translate(2.83 3.2) rotate(90.0)"><rect x="-1.250" y="-0.310" width="2.5" height="0.62" rx="0"/><rect x="-1" y="-0.2" width="0.5" height="0.38" rx="0.05"/><circle cx=".42" cy="-.1" r=".09"/><circle cx=".72" cy="-.1" r=".09"/><circle cx=".42" cy=".13" r=".07"/><circle cx=".72" cy=".13" r=".07"/></g><g transform="translate(4.1 -3.35) rotate(0.0)"><rect x="-0.900" y="-1.050" width="1.8" height="2.1" rx="0.06"/><rect x="-0.78" y="-0.93" width="0.72" height="0.42" rx="0.08"/><rect x="0.06" y="-0.93" width="0.72" height="0.42" rx="0.08"/><path d="M-0.9 -0.25H0.9"/></g><g transform="translate(2.88 -4.2) rotate(0.0)"><rect x="-0.230" y="-0.210" width="0.46" height="0.42" rx="0.02"/></g><g transform="translate(5.32 -4.2) rotate(0.0)"><rect x="-0.230" y="-0.210" width="0.46" height="0.42" rx="0.02"/></g><g transform="translate(2.38 -1.75) rotate(-90.0)"><rect x="-1.050" y="-0.300" width="2.1" height="0.6" rx="0"/><path d="M-1.05 -0.3L1.05 0.3"/></g><g transform="translate(5.35 -0.1) rotate(-214.4)"><rect x="-0.400" y="-0.400" width="0.8" height="0.8" rx="0.16"/><rect x="-0.26" y="-0.2" width="0.52" height="0.6000000000000001" rx="0.08"/></g><g transform="translate(5.6 -1.5) rotate(0.0)"><circle r="0.225"/><path d="M0 0L.02 -.2M0 0L.18 -.08M0 0L.13 .15M0 0L-.1 .18M0 0L-.19 -.05"/></g><g transform="translate(4.1 -2.5) rotate(0.0)"><rect x="-1.350" y="-0.900" width="2.7" height="1.8" rx="0.02" class="dash"/></g><g transform="translate(5 3.1) rotate(90.0)"><rect x="-0.750" y="-1.000" width="1.5" height="2" rx="0.06"/><rect x="-0.63" y="-0.88" width="0.5700000000000001" height="0.42" rx="0.08"/><rect x="0.06" y="-0.88" width="0.5700000000000001" height="0.42" rx="0.08"/><path d="M-0.75 -0.19999999999999996H0.75"/></g><g transform="translate(5.78 4.18) rotate(0.0)"><rect x="-0.200" y="-0.200" width="0.4" height="0.4" rx="0.02"/></g><g transform="translate(5.3 1.16) rotate(0.0)"><rect x="-0.650" y="-0.290" width="1.3" height="0.58" rx="0"/><path d="M-0.65 -0.29L0.65 0.29"/></g><g transform="translate(-4.9 -2.95) rotate(-90.0)"><rect x="-0.800" y="-1.025" width="1.6" height="2.05" rx="0.06"/><rect x="-0.68" y="-0.9049999999999999" width="0.6200000000000001" height="0.42" rx="0.08"/><rect x="0.06" y="-0.9049999999999999" width="0.6200000000000001" height="0.42" rx="0.08"/><path d="M-0.8 -0.22499999999999987H0.8"/></g><g transform="translate(-5.75 -1.88) rotate(-90.0)"><rect x="-0.210" y="-0.210" width="0.42" height="0.42" rx="0.02"/></g><g transform="translate(-5.75 -4.12) rotate(-90.0)"><rect x="-0.210" y="-0.210" width="0.42" height="0.42" rx="0.02"/></g><g transform="translate(-2.86 -2.9) rotate(90.0)"><rect x="-1.200" y="-0.300" width="2.4" height="0.6" rx="0"/><path d="M-1.2 -0.3L1.2 0.3"/></g><g transform="translate(-5.1 0.42) rotate(-180.0)"><rect x="-0.700" y="-0.300" width="1.4" height="0.6" rx="0.02"/></g><g transform="translate(-5.65 -0.95) rotate(0.0)"><circle r="0.2"/><path d="M0 0L.02 -.2M0 0L.18 -.08M0 0L.13 .15M0 0L-.1 .18M0 0L-.19 -.05"/></g><g transform="translate(0.75 -4.08) rotate(0.0)"><rect x="-0.900" y="-0.340" width="1.8" height="0.68" rx="0.02"/></g><g transform="translate(0.75 -3.35) rotate(-180.0)"><rect x="-0.250" y="-0.250" width="0.5" height="0.5" rx="0.08"/><path d="M-0.21 -0.16H0.21"/></g><g transform="translate(1.78 -1.9) rotate(90.0)"><rect x="-1.200" y="-0.170" width="2.4" height="0.34" rx="0.02"/></g><g transform="translate(0.1 -1.55) rotate(-51.6)"><rect x="-0.400" y="-0.400" width="0.8" height="0.8" rx="0.16"/><rect x="-0.26" y="-0.2" width="0.52" height="0.6000000000000001" rx="0.08"/></g><g transform="translate(0.75 -2.6) rotate(0.0)"><rect x="-0.850" y="-1.100" width="1.7" height="2.2" rx="0.02" class="dash"/></g><g transform="translate(-1.5 -4.02) rotate(0.0)"><rect x="-0.850" y="-0.390" width="1.7" height="0.78" rx="0.04"/><rect x="-0.76" y="-0.30000000000000004" width="1.52" height="0.6000000000000001" rx="0.28"/></g><g transform="translate(-2.2 -2) rotate(-90.0)"><rect x="-0.700" y="-0.250" width="1.4" height="0.5" rx="0"/><ellipse cx="-0.35" cy="0" rx=".2" ry=".15"/><ellipse cx="0.35" cy="0" rx=".2" ry=".15"/></g><g transform="translate(-0.88 -2.2) rotate(90.0)"><rect x="-0.2" y="-0.31" width="0.4" height="0.2" rx="0.03"/><ellipse cy=".1" rx=".18" ry=".22"/></g></g><g class="pw"><rect x="-6.300" y="4.500" width="0.700" height="0.3"/><rect x="-2.700" y="4.500" width="0.350" height="0.3"/><rect x="-1.400" y="4.500" width="0.400" height="0.3"/><rect x="2.500" y="4.500" width="1.400" height="0.3"/><rect x="5.400" y="4.500" width="0.900" height="0.3"/><rect x="-6.300" y="-4.800" width="1.200" height="0.3"/><rect x="-3.400" y="-4.800" width="1.500" height="0.3"/><rect x="-1.100" y="-4.800" width="1.100" height="0.3"/><rect x="1.500" y="-4.800" width="1.500" height="0.3"/><rect x="5.000" y="-4.800" width="1.300" height="0.3"/><rect x="-6.300" y="-4.500" width="0.3" height="2.800"/><rect x="-6.300" y="-0.300" width="0.3" height="2.000"/><rect x="-6.300" y="3.700" width="0.3" height="0.800"/><rect x="6.000" y="-4.500" width="0.3" height="1.300"/><rect x="6.000" y="-0.900" width="0.3" height="5.400"/><rect x="-6.000" y="0.740" width="2.450" height="0.12"/><rect x="-2.650" y="0.740" width="0.750" height="0.12"/><rect x="-1.000" y="0.740" width="1.000" height="0.12"/><rect x="0.900" y="0.740" width="1.250" height="0.12"/><rect x="3.050" y="0.740" width="2.950" height="0.12"/><rect x="-2.560" y="-4.500" width="0.12" height="5.240"/><rect x="-0.560" y="-4.500" width="0.12" height="5.240"/><rect x="1.940" y="-4.500" width="0.12" height="5.240"/><rect x="3.140" y="0.860" width="0.12" height="0.090"/><rect x="3.140" y="1.850" width="0.12" height="2.650"/></g><g class="po"><path d="M-5.6 4.5H-2.7M-5.6 4.65H-2.7M-5.6 4.800000000000001H-2.7"/><path d="M-2.35 4.65V3.700A0.950 0.950 0 0 1 -1.4 4.65"/><path d="M-1 4.5H2.5M-1 4.65H2.5M-1 4.800000000000001H2.5"/><path d="M3.9 4.5H5.4M3.9 4.65H5.4M3.9 4.800000000000001H5.4"/><path d="M-5.1 -4.800000000000001H-3.4M-5.1 -4.65H-3.4M-5.1 -4.5H-3.4"/><path d="M-1.9 -4.800000000000001H-1.1M-1.9 -4.65H-1.1M-1.9 -4.5H-1.1"/><path d="M0 -4.800000000000001H1.5M0 -4.65H1.5M0 -4.5H1.5"/><path d="M3 -4.800000000000001H5M3 -4.65H5M3 -4.5H5"/><path d="M-6.300000000000001 -1.7V-0.3M-6.15 -1.7V-0.3M-6 -1.7V-0.3"/><path d="M-6.300000000000001 1.7V3.7M-6.15 1.7V3.7M-6 1.7V3.7"/><path d="M6 -3.2V-0.9M6.15 -3.2V-0.9M6.300000000000001 -3.2V-0.9"/><path d="M-3.55 0.8V-0.100A0.900 0.900 0 0 1 -2.65 0.8"/><path d="M-1 0.8V-0.100A0.900 0.900 0 0 0 -1.9 0.8"/><path d="M0 0.8V-0.100A0.900 0.900 0 0 1 0.9 0.8"/><path d="M3.05 0.8V-0.100A0.900 0.900 0 0 0 2.15 0.8"/><path d="M3.2 0.95H4.100A0.900 0.900 0 0 1 3.2 1.85"/></g><g id="rooms"><rect class="rm" id="rm-living" data-r="living" role="button" tabindex="0" aria-label="Walk to: Living" x="-6" y="0.8" width="4" height="3.7"/><rect class="rm" id="rm-kitchen" data-r="kitchen" role="button" tabindex="0" aria-label="Walk to: Kitchen and dining" x="-2" y="0.8" width="5.2" height="3.7"/><rect class="rm" id="rm-main" data-r="main" role="button" tabindex="0" aria-label="Walk to: Main bedroom" x="2" y="-4.5" width="4" height="5.3"/><rect class="rm" id="rm-guest" data-r="guest" role="button" tabindex="0" aria-label="Walk to: Guest bedroom" x="3.2" y="0.8" width="2.8" height="3.7"/><rect class="rm" id="rm-two" data-r="two" role="button" tabindex="0" aria-label="Walk to: Bedroom two" x="-6" y="-4.5" width="3.5" height="5.3"/><rect class="rm" id="rm-study" data-r="study" role="button" tabindex="0" aria-label="Walk to: Study" x="-0.5" y="-4.5" width="2.5" height="5.3"/><rect class="rm" id="rm-bath" data-r="bath" role="button" tabindex="0" aria-label="Walk to: Bathroom" x="-2.5" y="-4.5" width="2.0" height="5.3"/></g><path id="path" d=""/><g id="me" transform="translate(-2.75 1.5)"><circle class="hit" r=".85"/><path class="cone" id="cone" d="M0 0L-1.25 1.95A2.3 2.3 0 0 0 1.25 1.95Z" transform="rotate(54)"/><circle class="dot" r=".2"/></g></svg>
+      <div class="pl" id="plabels" aria-hidden="true"><span data-l="living" style="left:20.08%;top:61.57%">Living</span><span data-l="kitchen" style="left:54.17%;top:62.25%">Kitchen</span><span data-l="main" style="left:82.95%;top:39.71%">Main bed</span><span data-l="guest" style="left:80.30%;top:88.73%">Guest</span><span data-l="two" style="left:16.29%;top:36.76%">Bed two</span><span data-l="study" style="left:55.45%;top:35.29%">Study</span><span data-l="bath" style="left:38.64%;top:39.22%">Bath</span></div>
+    </div></div>
+    <div class="see" id="see" tabindex="0" role="application" aria-label="3D view from where you are standing. Left and right arrows turn, up and down arrows walk."><img id="still" src="assets/home/living.webp" alt="" width="1200" height="900" loading="lazy"><canvas id="cv"></canvas><div class="tagr" aria-live="polite"><b id="rn">Living</b><span id="rs">4.0 × 3.7 m, 14.8 m²</span></div><span class="hintv" id="hintv">Drag to look around</span></div>
+    <div class="tools" id="tools">
+      <div class="tool"><span>View</span><div class="seg" role="group" aria-label="View" data-t="view"><button type="button" data-v="walk" aria-pressed="true">Inside</button><button type="button" data-v="above" aria-pressed="false">From above</button></div></div>
+      <div class="tool"><span>Light</span><div class="seg" role="group" aria-label="Light" data-t="light"><button type="button" data-v="0" aria-pressed="true">Day</button><button type="button" data-v="1" aria-pressed="false">Dusk</button></div></div>
+      <div class="tool"><span>Floor</span><div class="sw" role="group" aria-label="Floor" data-t="floor"><button type="button" data-v="oak" aria-label="Oak" aria-pressed="true"><i style="background:#C79A68"></i></button><button type="button" data-v="walnut" aria-label="Walnut" aria-pressed="false"><i style="background:#74492D"></i></button><button type="button" data-v="stone" aria-label="Stone" aria-pressed="false"><i style="background:#CFCBC2"></i></button></div></div>
+      <div class="tool"><span>Fabric</span><div class="sw" role="group" aria-label="Fabric" data-t="fabric"><button type="button" data-v="#CB5A2A" aria-label="Terracotta" aria-pressed="true"><i style="background:#CB5A2A"></i></button><button type="button" data-v="#3F6B4A" aria-label="Forest green" aria-pressed="false"><i style="background:#3F6B4A"></i></button><button type="button" data-v="#D9A441" aria-label="Ochre" aria-pressed="false"><i style="background:#D9A441"></i></button></div></div>
+    </div>
   </div>
 </div></section>
-<nav class="rail" aria-label="Services"><div class="wrap"><a href="#services" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path class="dr" pathLength="1" d="M8 84H88"/><path class="dr" pathLength="1" d="M18 84V32L46 20V84"/><path class="dr" pathLength="1" d="M46 50H82V84"/><rect class="lit s0" x="25" y="42" width="13" height="9"/><rect class="lit s1" x="25" y="60" width="13" height="9"/><rect class="lit s2" x="53" y="58" width="9" height="11"/><rect class="lit s3" x="67" y="58" width="9" height="11"/></svg>Exterior elevations</a><a href="#services" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path class="dr" pathLength="1" d="M8 84H88"/><path d="M16 84V60a5 5 0 0 1 5-5h29a5 5 0 0 1 5 5v24M16 70h39"/><g class="swing"><path class="beam" d="M62 42H82L92 84H52Z"/><path d="M72 8V30M62 42L67 30H77L82 42Z"/></g></svg>Interiors</a><a href="#services" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path class="flr" d="M48 88L10 67L48 46L86 67Z"/><path class="post" d="M10 67V45M48 88V66M86 67V45"/><g class="lift"><path d="M48 66L10 45L48 24L86 45Z"/><path d="M29 34.5L67 55.5M48 45L29 55.5"/></g></svg>3D floor plans</a><a href="#services" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><rect class="door s0" x="20" y="14" width="56" height="70" style="--r:1.05"/><rect class="door s1" x="20" y="14" width="56" height="70" style="--r:0.68"/><rect class="door s2" x="20" y="14" width="56" height="70" style="--r:0.38"/><circle class="rec" cx="48" cy="52" r="4"/></svg>Walkthrough films</a><a href="#services" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><g class="fill" transform="translate(-1 -1)"><path class="sl s5" d="M16 25.9L44 17.0V24.0L16 31.9Z"/><path class="sl s4" d="M16 35.9L44 29.2V36.2L16 41.9Z"/><path class="sl s3" d="M16 45.9L44 41.4V48.4L16 51.9Z"/><path class="sl s2" d="M16 56.0L44 53.6V60.6L16 62.0ZM44 53.6L82 56.5V62.1L44 60.6Z"/><path class="sl s1" d="M16 66.0L44 65.8V72.8L16 72.0ZM44 65.8L82 66.1V71.7L44 72.8Z"/><path class="sl s0" d="M16 76.0L44 78.0V85.0L16 82.0ZM44 78.0L82 75.6V81.2L44 85.0Z"/></g></svg>Project name and logo</a><a href="#services" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path d="M48 26C38 19 24 18 12 21V77C24 74 38 75 48 82M48 26V82M48 26C58 19 72 18 84 21V77C72 74 58 75 48 82"/><path class="d" d="M20 34c7-1 13 0 19 3M20 46c7-1 13 0 19 3"/><path class="flip" d="M48 26C58 19 72 18 84 21V77C72 74 58 75 48 82Z"/></svg>Brochures and sales decks</a><a href="#services" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><rect x="10" y="16" width="76" height="64" rx="5"/><path d="M10 30H86"/><g class="d"><circle cx="18" cy="23" r="1.4"/><circle cx="24" cy="23" r="1.4"/></g><svg x="11" y="31" width="74" height="48" viewBox="0 0 74 48"><g class="scr"><rect class="blk" x="8" y="8" width="58" height="24"/><path d="M8 41H50M8 50H36"/><rect class="blk" x="8" y="60" width="26" height="22"/><rect class="blk" x="40" y="60" width="26" height="22"/></g></svg></svg>Project websites</a><a href="#services" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path d="M26 62V88M70 62V88M8 88H88"/><rect x="10" y="20" width="76" height="42"/><rect class="wipe" x="14" y="24" width="68" height="34"/><path class="lamp d" d="M28 20V12H34M62 20V12H68"/></svg>Hoardings and signage</a><a href="#services" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><rect x="28" y="8" width="40" height="80" rx="7"/><path class="play" d="M42 36L58 47L42 58Z"/><path class="trk" d="M35 76H61"/><path class="bar" pathLength="1" d="M35 76H61"/></svg>Reels and ads</a></div></nav>
 
-<section class="sec" id="build"><div class="wrap">
-  <div class="head"><div class="l"><span class="kick">Drawing to dusk</span><h2 class="h2">From line to living space.</h2></div><p class="lede r">Drag to explore four stages of the same studio concept, from drawing and form to material and atmosphere.</p></div>
+<section class="sec soft" id="work"><div class="wrap">
+  <div class="head"><div class="l"><span class="kick">Client project, ESPERTI</span><h2 class="h2">Colchester, from drawing to site.</h2></div><p class="lede r">A restaurant fit-out for the contractor ESPERTI. Tap an area of their drawing to see the same spot during the build.</p></div>
+  <div class="colc" id="colc">
+    <div class="bp" id="bp">
+      <div class="seg" role="group" aria-label="Show"><button type="button" data-lv="g" aria-pressed="true">Ground floor</button><button type="button" data-lv="b" aria-pressed="false">Basement</button><button type="button" data-lv="m" aria-pressed="false">3D model</button></div>
+      <div class="lvl" id="lv-g" style="width:505px;height:700px"><img src="assets/colchester/bp-ground.webp" srcset="assets/colchester/bp-ground-m.webp 1000w,assets/colchester/bp-ground.webp 1738w" sizes="(max-width:900px) 500px,1700px" alt="Ground floor drawing of the Colchester restaurant" loading="lazy"><svg viewBox="0 0 505 700" aria-hidden="true"><polygon class="zn" data-z="2" points="88,170 316,170 316,615 170,615 130,435"/><polygon class="zn" data-z="3" points="316,33 454,33 454,505 316,505"/><polygon class="zn" data-z="0" points="24,37 50,39 165,657 146,661"/><polygon class="zn" data-z="1" points="148,597 248,597 248,685 148,685"/></svg></div>
+      <div class="lvl" id="lv-b" data-off style="width:410px;height:630px"><img src="assets/colchester/bp-basement.webp" srcset="assets/colchester/bp-basement-m.webp 1000w,assets/colchester/bp-basement.webp 1410w" sizes="(max-width:900px) 500px,1400px" alt="Basement drawing of the Colchester restaurant" loading="lazy"><svg viewBox="0 0 410 630" aria-hidden="true"><polygon class="zn" data-z="4" points="92,250 170,250 170,460 92,460"/></svg></div>
+      <div class="bldg" id="lv-m"><img src="assets/colchester/model-aerial.webp" alt="Our 3D model of the brick corner building in Colchester" width="1600" height="1000" loading="lazy"></div>
+    </div>
+    <div class="ci"><div class="ph"><img id="cph" src="assets/colchester/site-dining.webp" alt="The dining floor during the build" width="900" height="1200" loading="lazy"><span id="cpt">On site, October 2026</span></div>
+      <div aria-live="polite"><h3 class="h3" id="ct">Dining floor</h3><p id="cd" style="margin-top:10px"></p></div>
+      <div class="nx"><button type="button" id="cprev" aria-label="Previous area"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" id="cnext" aria-label="Next area"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span id="cn">3 of 6</span></div></div>
+    <div class="cfoot"><dl><div><dt>402 m²</dt><dd>Over two levels</dd></div><div><dt>84</dt><dd>Covers on the plan</dd></div><div><dt>10</dt><dd>Stops on the full tour</dd></div></dl><a class="btn btn-p" href="colchester/">Read the case study <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+  <a class="feat" href="office-floor-plan/"><div class="im"><img src="assets/office/overview.webp" alt="3D model of a whole office floor seen from above, with desks, cabins, meeting rooms and a lounge" width="1370" height="900" loading="lazy"></div>
+  <div class="tx"><span class="cat">Private client</span><h3 class="h3">An office you can step inside.</h3><p>One furniture layout became an interactive 3D floor. Explore the plan, measure distances and step inside its rooms, directly in a browser.</p>
+  <dl><div><dt>21</dt><dd>Rooms and areas</dd></div><div><dt>24</dt><dd>Open-plan desks</dd></div><div><dt>1</dt><dd>Drawing to start from</dd></div></dl><span class="btn btn-p">Read the case study <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+</div></section>
+
+<section class="sec" id="steps"><div class="wrap">
+  <div class="head"><div class="l"><span class="kick">How we work</span><h2 class="h2">From first line to final light.</h2></div><p class="lede r">Drag across the house to move through our four stages. You review the work at every one.</p></div>
   <div class="frame">
     <div class="view" id="view">
     <picture><source media="(max-width:860px)" srcset="assets/line-m.webp"><img src="assets/line.webp" alt="Line drawing of a two-storey concept house with a pool" width="1800" height="922"></picture>
@@ -364,65 +392,33 @@ footer p{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:
     <picture><source media="(max-width:860px)" srcset="assets/dusk-m.webp"><img src="assets/dusk.webp" alt="The same house at dusk with the lights on" width="1800" height="922"></picture>
     <i id="edge" hidden></i>
   </div>
-    <div class="rule"><label class="vh" for="scrub">Stage, from drawing to dusk</label>
-      <div class="dim"><svg aria-hidden="true" id="dimline"></svg><input id="scrub" type="range" min="0" max="3" step="0.01" value="3" aria-valuetext="Dusk"></div>
-      <ul class="stops" id="stops"><li><button type="button" data-v="0" aria-pressed="false">Drawing</button></li><li><button type="button" data-v="1" aria-pressed="false">Model</button></li><li><button type="button" data-v="2" aria-pressed="false">Day</button></li><li><button type="button" data-v="3" aria-pressed="true">Dusk</button></li></ul>
+    <div class="rule"><label class="vh" for="scrub">Stage, from drawing to final light</label>
+      <div class="dim"><svg aria-hidden="true" id="dimline"></svg><input id="scrub" type="range" min="0" max="3" step="0.01" value="3" aria-valuetext="Final light"></div>
+      <ol class="stages" id="stops"><li><button type="button" data-v="0" aria-pressed="false"><b>Drawing</b><span>Share your drawings, references and where the images will be used. We agree scope and quote first.</span></button></li><li><button type="button" data-v="1" aria-pressed="false"><b>Model</b><span>You review shape, massing and camera angles in plain grey, while changes are quick.</span></button></li><li><button type="button" data-v="2" aria-pressed="false"><b>Materials</b><span>We add finishes, planting and daylight for you to check against your palette.</span></button></li><li><button type="button" data-v="3" aria-pressed="true"><b>Final light</b><span>You approve the lighting and mood, then receive the visuals in the agreed formats.</span></button></li></ol>
+      <p id="scap" aria-hidden="true">You approve the lighting and mood, then receive the visuals in the agreed formats.</p>
     </div>
   </div>
 </div></section>
 
-<section class="sec soft" id="work"><div class="wrap">
-  <div class="head"><div class="l"><span class="kick">Projects</span><h2 class="h2">We make the unbuilt believable.</h2></div><p class="lede r">Selected client projects. From technical drawings to spatial experiences people can explore.</p></div>
-  <a class="feat" href="office-floor-plan/"><div class="im"><img src="assets/office/overview.webp" alt="3D model of a whole office floor seen from above, with desks, cabins, meeting rooms and a lounge" width="1370" height="900" loading="lazy"></div>
-  <div class="tx"><span class="cat">Private client</span><h3 class="h3">An office you can step inside.</h3><p>One furniture layout became an interactive 3D floor. Explore the plan, measure distances and step inside its rooms, directly in a browser.</p>
-  <dl><div><dt>21</dt><dd>Rooms and areas</dd></div><div><dt>24</dt><dd>Open-plan desks</dd></div><div><dt>1</dt><dd>Drawing to start from</dd></div></dl><span class="btn btn-p">Read the case study <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
-  <a class="feat flip" href="colchester/"><div class="im"><img src="assets/colchester/model-aerial.webp" alt="3D model of a brick corner building in Colchester with a painted shopfront" width="1600" height="1000" loading="lazy"></div>
-  <div class="tx"><span class="cat">ESPERTI, contractor</span><h3 class="h3">Colchester: from street to space.</h3><p>An exterior model informed by drawings and photographs, paired with a guided floor-plan experience and on-site imagery.</p>
-  <dl><div><dt>402 m²</dt><dd>Over two levels</dd></div><div><dt>84</dt><dd>Covers on the plan</dd></div><div><dt>10</dt><dd>Stops on the tour</dd></div></dl><span class="btn btn-p">Read the case study <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+<section class="sec soft" id="services"><div class="wrap">
+  <div class="head"><div class="l"><span class="kick">Services</span><h2 class="h2">One image, or the whole launch.</h2></div><p class="lede r">Open a service to see what it covers, then add what you need to your enquiry.</p></div>
+  <div class="svc"><div class="acc" id="acc"><div class="ac on" data-i="0"><h3><button type="button" id="sb0" aria-expanded="true" aria-controls="sp0"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path class="dr" pathLength="1" d="M8 84H88"/><path class="dr" pathLength="1" d="M18 84V32L46 20V84"/><path class="dr" pathLength="1" d="M46 50H82V84"/><rect class="lit s0" x="25" y="42" width="13" height="9"/><rect class="lit s1" x="25" y="60" width="13" height="9"/><rect class="lit s2" x="53" y="58" width="9" height="11"/><rect class="lit s3" x="67" y="58" width="9" height="11"/></svg><span>Exterior elevations</span><span class="in2" hidden>In your enquiry</span></button></h3><div class="bdy" id="sp0" role="region" aria-labelledby="sb0"><div><p>Exterior CGI that communicates form, materials and context, from street-level views to aerial perspectives.</p><div class="uses"><span>Client approvals</span><span>Site hoardings</span><span>Listings</span></div><button class="btn btn-o addq" type="button" data-s="Exterior elevations" aria-pressed="false">Add to enquiry</button></div></div></div>
+<div class="ac" data-i="1"><h3><button type="button" id="sb1" aria-expanded="false" aria-controls="sp1"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path class="dr" pathLength="1" d="M8 84H88"/><path d="M16 84V60a5 5 0 0 1 5-5h29a5 5 0 0 1 5 5v24M16 70h39"/><g class="swing"><path class="beam" d="M62 42H82L92 84H52Z"/><path d="M72 8V30M62 42L67 30H77L82 42Z"/></g></svg><span>Interiors</span><span class="in2" hidden>In your enquiry</span></button></h3><div class="bdy" id="sp1" role="region" aria-labelledby="sb1"><div><p>Immersive interior imagery based on your material, furniture and lighting references, helping clients visualise decisions before procurement.</p><div class="uses"><span>Homes</span><span>Offices</span><span>Show flats</span></div><button class="btn btn-o addq" type="button" data-s="Interiors" aria-pressed="false">Add to enquiry</button></div></div></div>
+<div class="ac" data-i="2"><h3><button type="button" id="sb2" aria-expanded="false" aria-controls="sp2"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path class="flr" d="M48 88L10 67L48 46L86 67Z"/><path class="post" d="M10 67V45M48 88V66M86 67V45"/><g class="lift"><path d="M48 66L10 45L48 24L86 45Z"/><path d="M29 34.5L67 55.5M48 45L29 55.5"/></g></svg><span>3D floor plans</span><span class="in2" hidden>In your enquiry</span></button></h3><div class="bdy" id="sp2" role="region" aria-labelledby="sb2"><div><p>Furnished cutaway views based on your plans, making circulation, scale and layout easier to understand.</p><div class="uses"><span>Brochures</span><span>Unit types</span><span>Buyers</span></div><button class="btn btn-o addq" type="button" data-s="3D floor plans" aria-pressed="false">Add to enquiry</button></div></div></div>
+<div class="ac" data-i="3"><h3><button type="button" id="sb3" aria-expanded="false" aria-controls="sp3"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><rect class="door s0" x="20" y="14" width="56" height="70" style="--r:1.05"/><rect class="door s1" x="20" y="14" width="56" height="70" style="--r:0.68"/><rect class="door s2" x="20" y="14" width="56" height="70" style="--r:0.38"/><circle class="rec" cx="48" cy="52" r="4"/></svg><span>Walkthrough films</span><span class="in2" hidden>In your enquiry</span></button></h3><div class="bdy" id="sp3" role="region" aria-labelledby="sb3"><div><p>Cinematic journeys through proposed spaces, developed with Beyond Motion to communicate atmosphere and movement.</p><div class="uses"><span>Sales office</span><span>Social</span><span>Presentations</span></div><button class="btn btn-o addq" type="button" data-s="Walkthrough films" aria-pressed="false">Add to enquiry</button></div></div></div>
+<div class="ac" data-i="4"><h3><button type="button" id="sb4" aria-expanded="false" aria-controls="sp4"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><g class="fill" transform="translate(-1 -1)"><path class="sl s5" d="M16 25.9L44 17.0V24.0L16 31.9Z"/><path class="sl s4" d="M16 35.9L44 29.2V36.2L16 41.9Z"/><path class="sl s3" d="M16 45.9L44 41.4V48.4L16 51.9Z"/><path class="sl s2" d="M16 56.0L44 53.6V60.6L16 62.0ZM44 53.6L82 56.5V62.1L44 60.6Z"/><path class="sl s1" d="M16 66.0L44 65.8V72.8L16 72.0ZM44 65.8L82 66.1V71.7L44 72.8Z"/><path class="sl s0" d="M16 76.0L44 78.0V85.0L16 82.0ZM44 78.0L82 75.6V81.2L44 85.0Z"/></g></svg><span>Project name and logo</span><span class="in2" hidden>In your enquiry</span></button></h3><div class="bdy" id="sp4" role="region" aria-labelledby="sb4"><div><p>Distinctive naming and visual identity for a development, architectural practice or property brand.</p><div class="uses"><span>Naming</span><span>Logo</span><span>Guidelines</span></div><button class="btn btn-o addq" type="button" data-s="Project name and logo" aria-pressed="false">Add to enquiry</button></div></div></div>
+<div class="ac" data-i="5"><h3><button type="button" id="sb5" aria-expanded="false" aria-controls="sp5"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path d="M48 26C38 19 24 18 12 21V77C24 74 38 75 48 82M48 26V82M48 26C58 19 72 18 84 21V77C72 74 58 75 48 82"/><path class="d" d="M20 34c7-1 13 0 19 3M20 46c7-1 13 0 19 3"/><path class="flip" d="M48 26C58 19 72 18 84 21V77C72 74 58 75 48 82Z"/></svg><span>Brochures and sales decks</span><span class="in2" hidden>In your enquiry</span></button></h3><div class="bdy" id="sp5" role="region" aria-labelledby="sb5"><div><p>Editorial brochures and presentations that bring architectural imagery, plans and project information together.</p><div class="uses"><span>Print</span><span>PDF</span><span>Pitch deck</span></div><button class="btn btn-o addq" type="button" data-s="Brochures and sales decks" aria-pressed="false">Add to enquiry</button></div></div></div>
+<div class="ac" data-i="6"><h3><button type="button" id="sb6" aria-expanded="false" aria-controls="sp6"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><rect x="10" y="16" width="76" height="64" rx="5"/><path d="M10 30H86"/><g class="d"><circle cx="18" cy="23" r="1.4"/><circle cx="24" cy="23" r="1.4"/></g><svg x="11" y="31" width="74" height="48" viewBox="0 0 74 48"><g class="scr"><rect class="blk" x="8" y="8" width="58" height="24"/><path d="M8 41H50M8 50H36"/><rect class="blk" x="8" y="60" width="26" height="22"/><rect class="blk" x="40" y="60" width="26" height="22"/></g></svg></svg><span>Project websites</span><span class="in2" hidden>In your enquiry</span></button></h3><div class="bdy" id="sp6" role="region" aria-labelledby="sb6"><div><p>Image-led property websites that present the development, its plans and location, with a clear enquiry journey.</p><div class="uses"><span>Landing page</span><span>Unit plans</span><span>Enquiries</span></div><button class="btn btn-o addq" type="button" data-s="Project websites" aria-pressed="false">Add to enquiry</button></div></div></div>
+<div class="ac" data-i="7"><h3><button type="button" id="sb7" aria-expanded="false" aria-controls="sp7"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path d="M26 62V88M70 62V88M8 88H88"/><rect x="10" y="20" width="76" height="42"/><rect class="wipe" x="14" y="24" width="68" height="34"/><path class="lamp d" d="M28 20V12H34M62 20V12H68"/></svg><span>Hoardings and signage</span><span class="in2" hidden>In your enquiry</span></button></h3><div class="bdy" id="sp7" role="region" aria-labelledby="sb7"><div><p>A consistent visual identity across site hoardings, signage and sales-office graphics, prepared to agreed print specifications.</p><div class="uses"><span>Site boards</span><span>Gates</span><span>Sales office</span></div><button class="btn btn-o addq" type="button" data-s="Hoardings and signage" aria-pressed="false">Add to enquiry</button></div></div></div>
+<div class="ac" data-i="8"><h3><button type="button" id="sb8" aria-expanded="false" aria-controls="sp8"><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><rect x="28" y="8" width="40" height="80" rx="7"/><path class="play" d="M42 36L58 47L42 58Z"/><path class="trk" d="M35 76H61"/><path class="bar" pathLength="1" d="M35 76H61"/></svg><span>Reels and ads</span><span class="in2" hidden>In your enquiry</span></button></h3><div class="bdy" id="sp8" role="region" aria-labelledby="sb8"><div><p>Social-first property films and campaign creatives, built around a consistent visual language.</p><div class="uses"><span>Instagram</span><span>Ads</span><span>WhatsApp</span></div><button class="btn btn-o addq" type="button" data-s="Reels and ads" aria-pressed="false">Add to enquiry</button></div></div></div>
+</div><div class="pic" id="pic"><img class="on" src="assets/day.webp" alt="A two-storey concept house in daylight" style="object-position:70% 50%" loading="lazy"><img class="" src="assets/interior.webp" alt="Concept living room with a teak slat wall" style="object-position:60% 50%" loading="lazy"><img class="" src="assets/plan.webp" alt="Furnished 3D floor plan of a concept apartment" style="object-position:50% 50%" loading="lazy"><img class="" src="assets/home/living-dusk.webp" alt="Living room at dusk with the lamps on" style="object-position:50% 50%" loading="lazy"><img class="" src="assets/tower.webp" alt="Concept tower in the shape of the Beyond Spaces logo" style="object-position:50% 20%" loading="lazy"><div><svg class="mi" viewBox="0 0 96 96" aria-hidden="true"><path d="M48 26C38 19 24 18 12 21V77C24 74 38 75 48 82M48 26V82M48 26C58 19 72 18 84 21V77C72 74 58 75 48 82"/><path class="d" d="M20 34c7-1 13 0 19 3M20 46c7-1 13 0 19 3"/><path class="flip" d="M48 26C58 19 72 18 84 21V77C72 74 58 75 48 82Z"/></svg></div><img class="" src="assets/colchester/plan-dining.webp" alt="The Colchester floor plan tour we built for ESPERTI" style="object-position:100% 50%" loading="lazy"><div><svg class="mi" viewBox="0 0 96 96" aria-hidden="true"><path d="M26 62V88M70 62V88M8 88H88"/><rect x="10" y="20" width="76" height="42"/><rect class="wipe" x="14" y="24" width="68" height="34"/><path class="lamp d" d="M28 20V12H34M62 20V12H68"/></svg></div><div><svg class="mi" viewBox="0 0 96 96" aria-hidden="true"><rect x="28" y="8" width="40" height="80" rx="7"/><path class="play" d="M42 36L58 47L42 58Z"/><path class="trk" d="M35 76H61"/><path class="bar" pathLength="1" d="M35 76H61"/></svg></div></div></div>
 </div></section>
 
-<section class="sec" id="services"><div class="wrap">
-  <div class="head"><div class="l"><span class="kick">Services</span><h2 class="h2">Beyond the render.</h2><p class="lede">From architectural imagery to a complete property launch. Commission a single deliverable or build a coherent visual experience with one creative partner.</p></div>
-  <div class="filters" role="group" aria-label="Filter services"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="3d" aria-pressed="false">3D visuals</button><button type="button" data-f="kit" aria-pressed="false">Launch kit</button></div></div>
-  <div class="pgrid"><article class="pc" data-c="3d"><div class="vis" data-mi><svg class="mi big" viewBox="0 0 96 96" aria-hidden="true"><path class="dr" pathLength="1" d="M8 84H88"/><path class="dr" pathLength="1" d="M18 84V32L46 20V84"/><path class="dr" pathLength="1" d="M46 50H82V84"/><rect class="lit s0" x="25" y="42" width="13" height="9"/><rect class="lit s1" x="25" y="60" width="13" height="9"/><rect class="lit s2" x="53" y="58" width="9" height="11"/><rect class="lit s3" x="67" y="58" width="9" height="11"/></svg></div><div class="bd"><span class="cat">3D visuals</span><h3>Exterior elevations</h3><p>Exterior CGI that communicates form, materials and context, from street-level views to aerial perspectives.</p><div class="uses"><span>Client approvals</span><span>Site hoardings</span><span>Listings</span></div><button class="btn btn-o addq" type="button" data-s="Exterior elevations" aria-pressed="false">Add to enquiry</button></div></article>
-<article class="pc" data-c="3d"><div class="vis" data-mi><svg class="mi big" viewBox="0 0 96 96" aria-hidden="true"><path class="dr" pathLength="1" d="M8 84H88"/><path d="M16 84V60a5 5 0 0 1 5-5h29a5 5 0 0 1 5 5v24M16 70h39"/><g class="swing"><path class="beam" d="M62 42H82L92 84H52Z"/><path d="M72 8V30M62 42L67 30H77L82 42Z"/></g></svg></div><div class="bd"><span class="cat">3D visuals</span><h3>Interiors</h3><p>Immersive interior imagery based on your material, furniture and lighting references, helping clients visualise decisions before procurement.</p><div class="uses"><span>Homes</span><span>Offices</span><span>Show flats</span></div><button class="btn btn-o addq" type="button" data-s="Interiors" aria-pressed="false">Add to enquiry</button></div></article>
-<article class="pc" data-c="3d"><div class="vis" data-mi><svg class="mi big" viewBox="0 0 96 96" aria-hidden="true"><path class="flr" d="M48 88L10 67L48 46L86 67Z"/><path class="post" d="M10 67V45M48 88V66M86 67V45"/><g class="lift"><path d="M48 66L10 45L48 24L86 45Z"/><path d="M29 34.5L67 55.5M48 45L29 55.5"/></g></svg></div><div class="bd"><span class="cat">3D visuals</span><h3>3D floor plans</h3><p>Furnished cutaway views based on your plans, making circulation, scale and layout easier to understand.</p><div class="uses"><span>Brochures</span><span>Unit types</span><span>Buyers</span></div><button class="btn btn-o addq" type="button" data-s="3D floor plans" aria-pressed="false">Add to enquiry</button></div></article>
-<article class="pc" data-c="3d"><div class="vis" data-mi><svg class="mi big" viewBox="0 0 96 96" aria-hidden="true"><rect class="door s0" x="20" y="14" width="56" height="70" style="--r:1.05"/><rect class="door s1" x="20" y="14" width="56" height="70" style="--r:0.68"/><rect class="door s2" x="20" y="14" width="56" height="70" style="--r:0.38"/><circle class="rec" cx="48" cy="52" r="4"/></svg></div><div class="bd"><span class="cat">3D visuals</span><h3>Walkthrough films</h3><p>Cinematic journeys through proposed spaces, developed with Beyond Motion to communicate atmosphere and movement.</p><div class="uses"><span>Sales office</span><span>Social</span><span>Presentations</span></div><button class="btn btn-o addq" type="button" data-s="Walkthrough films" aria-pressed="false">Add to enquiry</button></div></article>
-<article class="pc" data-c="kit"><div class="vis" data-mi><svg class="mi big" viewBox="0 0 96 96" aria-hidden="true"><g class="fill" transform="translate(-1 -1)"><path class="sl s5" d="M16 25.9L44 17.0V24.0L16 31.9Z"/><path class="sl s4" d="M16 35.9L44 29.2V36.2L16 41.9Z"/><path class="sl s3" d="M16 45.9L44 41.4V48.4L16 51.9Z"/><path class="sl s2" d="M16 56.0L44 53.6V60.6L16 62.0ZM44 53.6L82 56.5V62.1L44 60.6Z"/><path class="sl s1" d="M16 66.0L44 65.8V72.8L16 72.0ZM44 65.8L82 66.1V71.7L44 72.8Z"/><path class="sl s0" d="M16 76.0L44 78.0V85.0L16 82.0ZM44 78.0L82 75.6V81.2L44 85.0Z"/></g></svg></div><div class="bd"><span class="cat">Launch kit</span><h3>Project name and logo</h3><p>Distinctive naming and visual identity for a development, architectural practice or property brand.</p><div class="uses"><span>Naming</span><span>Logo</span><span>Guidelines</span></div><button class="btn btn-o addq" type="button" data-s="Project name and logo" aria-pressed="false">Add to enquiry</button></div></article>
-<article class="pc" data-c="kit"><div class="vis" data-mi><svg class="mi big" viewBox="0 0 96 96" aria-hidden="true"><path d="M48 26C38 19 24 18 12 21V77C24 74 38 75 48 82M48 26V82M48 26C58 19 72 18 84 21V77C72 74 58 75 48 82"/><path class="d" d="M20 34c7-1 13 0 19 3M20 46c7-1 13 0 19 3"/><path class="flip" d="M48 26C58 19 72 18 84 21V77C72 74 58 75 48 82Z"/></svg></div><div class="bd"><span class="cat">Launch kit</span><h3>Brochures and sales decks</h3><p>Editorial brochures and presentations that bring architectural imagery, plans and project information together.</p><div class="uses"><span>Print</span><span>PDF</span><span>Pitch deck</span></div><button class="btn btn-o addq" type="button" data-s="Brochures and sales decks" aria-pressed="false">Add to enquiry</button></div></article>
-<article class="pc" data-c="kit"><div class="vis" data-mi><svg class="mi big" viewBox="0 0 96 96" aria-hidden="true"><rect x="10" y="16" width="76" height="64" rx="5"/><path d="M10 30H86"/><g class="d"><circle cx="18" cy="23" r="1.4"/><circle cx="24" cy="23" r="1.4"/></g><svg x="11" y="31" width="74" height="48" viewBox="0 0 74 48"><g class="scr"><rect class="blk" x="8" y="8" width="58" height="24"/><path d="M8 41H50M8 50H36"/><rect class="blk" x="8" y="60" width="26" height="22"/><rect class="blk" x="40" y="60" width="26" height="22"/></g></svg></svg></div><div class="bd"><span class="cat">Launch kit</span><h3>Project websites</h3><p>Image-led property websites that present the development, its plans and location, with a clear enquiry journey.</p><div class="uses"><span>Landing page</span><span>Unit plans</span><span>Enquiries</span></div><button class="btn btn-o addq" type="button" data-s="Project websites" aria-pressed="false">Add to enquiry</button></div></article>
-<article class="pc" data-c="kit"><div class="vis" data-mi><svg class="mi big" viewBox="0 0 96 96" aria-hidden="true"><path d="M26 62V88M70 62V88M8 88H88"/><rect x="10" y="20" width="76" height="42"/><rect class="wipe" x="14" y="24" width="68" height="34"/><path class="lamp d" d="M28 20V12H34M62 20V12H68"/></svg></div><div class="bd"><span class="cat">Launch kit</span><h3>Hoardings and signage</h3><p>A consistent visual identity across site hoardings, signage and sales-office graphics, prepared to agreed print specifications.</p><div class="uses"><span>Site boards</span><span>Gates</span><span>Sales office</span></div><button class="btn btn-o addq" type="button" data-s="Hoardings and signage" aria-pressed="false">Add to enquiry</button></div></article>
-<article class="pc" data-c="kit"><div class="vis" data-mi><svg class="mi big" viewBox="0 0 96 96" aria-hidden="true"><rect x="28" y="8" width="40" height="80" rx="7"/><path class="play" d="M42 36L58 47L42 58Z"/><path class="trk" d="M35 76H61"/><path class="bar" pathLength="1" d="M35 76H61"/></svg></div><div class="bd"><span class="cat">Launch kit</span><h3>Reels and ads</h3><p>Social-first property films and campaign creatives, built around a consistent visual language.</p><div class="uses"><span>Instagram</span><span>Ads</span><span>WhatsApp</span></div><button class="btn btn-o addq" type="button" data-s="Reels and ads" aria-pressed="false">Add to enquiry</button></div></article>
-</div>
-</div></section>
-
-<section class="sec soft" id="roles"><div class="wrap">
-  <div class="head"><div class="l"><span class="kick">Who we help</span><h2 class="h2">Good design deserves to be understood.</h2></div><p class="lede r">Choose your discipline to see how we can support your next project.</p></div>
-  <div class="roles" role="tablist" aria-label="Choose your role"><button class="role" role="tab" id="r0" aria-controls="rp" aria-selected="true" tabindex="0" type="button"><span class="im"><img src="assets/clay.webp" alt="" width="1800" height="922" loading="lazy"></span><span class="tx"><span><b>Architects</b><small>Communicate design intent</small></span><span class="ar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></button>
-<button class="role" role="tab" id="r1" aria-controls="rp" aria-selected="false" tabindex="-1" type="button"><span class="im"><img src="assets/dusk.webp" alt="" width="1800" height="922" loading="lazy"></span><span class="tx"><span><b>Builders and developers</b><small>Present before completion</small></span><span class="ar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></button>
-<button class="role" role="tab" id="r2" aria-controls="rp" aria-selected="false" tabindex="-1" type="button"><span class="im"><img src="assets/interior.webp" alt="" width="1800" height="922" loading="lazy"></span><span class="tx"><span><b>Interior designers</b><small>Make material decisions visible</small></span><span class="ar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></button>
-</div>
-  <div class="rpanel" id="rp" role="tabpanel" aria-labelledby="r0"><div><h3 class="h3">For architects</h3><p>Translate your design intent into images that clients and stakeholders can understand, review and discuss.</p></div><ul><li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Views informed by your drawings and levels</span></li><li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Review massing before adding detail</span></li><li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Daylight and dusk visual studies</span></li><li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Images for boards and presentations</span></li></ul><div class="send"><b>Send us</b><div class="tags"><span class="tag">Plans and sections</span><span class="tag">Elevations</span><span class="tag">SketchUp or CAD model</span><span class="tag">Material references</span></div></div></div>
-</div></section>
-
-<section class="wrap duo-w"><div class="duo">
-  <figure><img src="assets/interior.webp" alt="Concept living room with a teak slat wall, cream sofa and orange armchair in afternoon light" width="1560" height="1040" loading="lazy"><figcaption><b>Interiors</b><span>Concept study: materials and light</span></figcaption></figure>
-  <figure><img src="assets/plan.webp" alt="Furnished 3D floor plan of a three-bedroom concept apartment" width="1500" height="1000" loading="lazy"><figcaption><b>3D floor plans</b><span>Concept study: layout and scale</span></figcaption></figure>
-</div></section>
-
-<section class="sec" id="steps"><div class="wrap">
-  <div class="head"><div class="l"><span class="kick">How we work</span><h2 class="h2">Precision before polish.</h2></div><p class="lede r">Our four-stage visualisation workflow. We agree what to review and refine at each stage before final delivery.</p></div>
-  <ol class="steps"><li><div class="im"><img src="assets/line.webp" alt="" width="1800" height="922" loading="lazy"></div><div class="st"><span class="n" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><path class="dr" pathLength="1" d="M20 84V12H60L76 28V84Z"/><path class="dr" pathLength="1" d="M30 44H66V70H30ZM48 44V70"/></svg></span><div><h3>Drawing</h3><p>Share drawings, references and intended use. We agree the scope, quote and deliverables before production.</p></div></div></li>
-<li><div class="im"><img src="assets/clay.webp" alt="" width="1800" height="922" loading="lazy"></div><div class="st"><span class="n" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><g class="lift2"><path d="M48 12L82 30V66L48 84L14 66V30Z"/><path d="M14 30L48 48L82 30M48 48V84"/></g></svg></span><div><h3>Model</h3><p>Review geometry, massing and camera direction before adding materials.</p></div></div></li>
-<li><div class="im"><img src="assets/day.webp" alt="" width="1800" height="922" loading="lazy"></div><div class="st"><span class="n" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><rect x="12" y="12" width="34" height="34"/><rect x="50" y="50" width="34" height="34"/><rect class="lit s0" x="50" y="12" width="34" height="34"/><rect class="lit s2" x="12" y="50" width="34" height="34"/></svg></span><div><h3>Materials</h3><p>Review the material palette, finishes and landscape in daylight.</p></div></div></li>
-<li><div class="im"><img src="assets/dusk.webp" alt="" width="1800" height="922" loading="lazy"></div><div class="st"><span class="n" data-mi><svg class="mi sm" viewBox="0 0 96 96" aria-hidden="true"><circle class="beat" cx="48" cy="48" r="15"/><g class="spin"><path d="M48 10V22M48 74V86M10 48H22M74 48H86M21 21L30 30M66 66L75 75M75 21L66 30M30 66L21 75"/></g></svg></span><div><h3>Final light</h3><p>Approve lighting and atmosphere, then receive visuals in the agreed formats.</p></div></div></li>
-</ol>
-</div></section>
-
-<section class="sec soft" id="start"><div class="wrap">
+<section class="sec" id="start"><div class="wrap">
   <div class="head"><div class="l"><span class="kick">Start a project</span><h2 class="h2">Send us your drawings</h2></div><p class="lede r">Tell us about your project, where it stands and what you need to communicate. We’ll discuss the scope and quote.</p></div>
   <form class="est" id="form">
     <div class="in">
+      <fieldset><legend>I work as</legend><div class="picks" id="roles"><label><input type="radio" name="role" value="0"><span>An architect</span></label><label><input type="radio" name="role" value="1"><span>A builder or developer</span></label><label><input type="radio" name="role" value="2"><span>An interior designer</span></label></div><p class="useful" id="useful" aria-live="polite">Plans, sections, sketches or site photos are all enough to start.</p></fieldset>
       <fieldset><legend>What do you need?</legend><div class="picks"><label><input type="checkbox" id="n0" value="Exterior elevations" checked><span>Exterior elevations</span></label><label><input type="checkbox" id="n1" value="Interiors"><span>Interiors</span></label><label><input type="checkbox" id="n2" value="3D floor plans"><span>3D floor plans</span></label><label><input type="checkbox" id="n3" value="Walkthrough films"><span>Walkthrough films</span></label><label><input type="checkbox" id="n4" value="Project name and logo"><span>Project name and logo</span></label><label><input type="checkbox" id="n5" value="Brochures and sales decks"><span>Brochures and sales decks</span></label><label><input type="checkbox" id="n6" value="Project websites"><span>Project websites</span></label><label><input type="checkbox" id="n7" value="Hoardings and signage"><span>Hoardings and signage</span></label><label><input type="checkbox" id="n8" value="Reels and ads"><span>Reels and ads</span></label></div></fieldset>
       <div class="fgrid"><div class="fld"><label for="name">Your name or firm</label><input id="name" autocomplete="name"></div><div class="fld"><label for="place">City</label><input id="place" autocomplete="address-level2"></div><div class="fld full"><label for="project">The project</label><textarea id="project" placeholder="Project type, location, stage, deliverables and target date. Let us know what drawings you have."></textarea></div></div>
     </div>
@@ -440,14 +436,14 @@ footer p{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:
 (function(){
   var $=function(i){return document.getElementById(i)}, view=$("view"), scrub=$("scrub"), edge=$("edge"),
       imgs=[].slice.call(view.querySelectorAll("img")), btns=[].slice.call(document.querySelectorAll("#stops button")),
-      names=["Drawing","Model","Day","Dusk"], raf=0;
+      names=["Drawing","Model","Materials","Final light"], raf=0, still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function show(v){
     v=Math.max(0,Math.min(3,v)); scrub.value=v;
     var f=v-Math.floor(v), split=f>.005&&f<.995;
     imgs.forEach(function(im,i){ var p=Math.max(0,Math.min(1,v-i+1)); im.style.clipPath=i===0||p>=.995?"none":"inset(0 "+(100-p*100)+"% 0 0)"; });
     edge.hidden=!split; edge.style.left=f*100+"%";
-    var n=Math.round(v); btns.forEach(function(b,i){ b.setAttribute("aria-pressed",!split&&i===n); });
+    var n=Math.round(v); btns.forEach(function(b,i){ b.setAttribute("aria-pressed",i===n); }); $("scap").textContent=btns[n].querySelector("span").textContent;
     scrub.setAttribute("aria-valuetext",split?names[Math.floor(v)]+" to "+names[Math.ceil(v)]:names[n]);
   }
   function stop(){ cancelAnimationFrame(raf); }
@@ -480,11 +476,6 @@ footer p{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:
     io.observe(view);
   }
 
-  // icons move only while they are on screen
-  var mis=[].slice.call(document.querySelectorAll("[data-mi]"));
-  if("IntersectionObserver" in window){ var mo=new IntersectionObserver(function(en){ en.forEach(function(e){ e.target.classList.toggle("on",e.isIntersecting); }); },{threshold:.35}); mis.forEach(function(m){ mo.observe(m); }); }
-  else mis.forEach(function(m){ m.classList.add("on"); });
-
   // menu
   var menu=$("menu"),sheet=$("sheet");
   function setMenu(open){ sheet.hidden=!open; menu.setAttribute("aria-expanded",open); menu.setAttribute("aria-label",open?"Close menu":"Open menu"); }
@@ -492,24 +483,137 @@ footer p{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:
   sheet.addEventListener("click",function(e){ if(e.target.closest("a")) setMenu(false); });
   document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&!sheet.hidden){ setMenu(false); menu.focus(); } });
 
-  // service filter
-  var fs=[].slice.call(document.querySelectorAll(".filters button")),cards=[].slice.call(document.querySelectorAll(".pc"));
-  fs.forEach(function(b){ b.addEventListener("click",function(){ fs.forEach(function(x){ x.setAttribute("aria-pressed",x===b); }); cards.forEach(function(c){ c.hidden=b.dataset.f!=="all"&&c.dataset.c!==b.dataset.f; }); }); });
+  // hero film: the page behind it darkens with the evening in the film
+  var film=$("film"),hero=$("hero"),fbtn=$("fbtn");
+  function sm(a,b,t){ var v=Math.max(0,Math.min(1,(t-a)/(b-a))); return v*v*v*(v*(v*6-15)+10); }
+  function tint(){ var t=film.currentTime,k=1-.58*sm(6.3,7.9,t)*(1-sm(9.6,10.9,t)); hero.style.backgroundColor="rgb("+[.0123,.0319,.305].map(function(c){ c*=k; return Math.round(255*(c<=.0031308?c*12.92:1.055*Math.pow(c,1/2.4)-.055)); }).join()+")"; }
+  function playing(p){ fbtn.setAttribute("aria-pressed",!p); fbtn.setAttribute("aria-label",p?"Pause the film":"Play the film"); }
+  (function loop(){ if(film.requestVideoFrameCallback) film.requestVideoFrameCallback(function(){ tint(); loop(); }); else film.addEventListener("timeupdate",tint); })();
+  film.addEventListener("play",function(){ playing(true); }); film.addEventListener("pause",function(){ playing(false); });
+  var held=still; if(still){ film.autoplay=false; film.pause(); film.addEventListener("loadeddata",function(){ film.currentTime=5.8; },{once:true}); playing(false); }
+  fbtn.addEventListener("click",function(){ held=!film.paused; if(held) film.pause(); else film.play(); });
+  if("IntersectionObserver" in window) new IntersectionObserver(function(e){ if(held) return; if(e[0].isIntersecting){ var p=film.play(); if(p) p.catch(function(){ playing(false); }); } else film.pause(); }).observe(hero);
 
-  // role tabs
-  var R=[{"t": "For architects", "p": "Translate your design intent into images that clients and stakeholders can understand, review and discuss.", "l": ["Views informed by your drawings and levels", "Review massing before adding detail", "Daylight and dusk visual studies", "Images for boards and presentations"], "s": ["Plans and sections", "Elevations", "SketchUp or CAD model", "Material references"]}, {"t": "For builders and developers", "p": "Show prospective buyers how a development could look and feel before construction is complete.", "l": ["Exterior CGI for hoardings and listings", "3D plans for agreed unit types", "Walkthrough films for sales presentations", "Property identity, brochure and website"], "s": ["Approved drawings", "Unit layouts", "Site photos", "Launch date"]}, {"t": "For interior designers", "p": "Show clients the relationship between finishes, furniture and light before the proposed interior is realised.", "l": ["Rooms based on your material references", "Furniture based on your selections", "Lighting studies based on the brief", "Editorial images for presentations"], "s": ["Room layout", "Finish schedule", "Furniture links", "Reference images"]}],tabs=[].slice.call(document.querySelectorAll(".role")),rp=$("rp"),ck=rp.querySelector("li svg").outerHTML;
-  function role(i,f){ var r=R[i]; tabs.forEach(function(t,k){ t.setAttribute("aria-selected",k===i); t.tabIndex=k===i?0:-1; }); if(f) tabs[i].focus(); rp.setAttribute("aria-labelledby","r"+i);
-    rp.innerHTML='<div><h3 class="h3">'+r.t+'</h3><p>'+r.p+'</p></div><ul>'+r.l.map(function(x){ return "<li>"+ck+"<span>"+x+"</span></li>"; }).join("")+'</ul><div class="send"><b>Send us</b><div class="tags">'+r.s.map(function(x){ return '<span class="tag">'+x+"</span>"; }).join("")+"</div></div>"; }
-  tabs.forEach(function(t,i){ t.addEventListener("click",function(){ role(i); }); t.addEventListener("keydown",function(e){ var d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0; if(d){ e.preventDefault(); role((i+d+tabs.length)%tabs.length,true); } }); });
+  // walk the plan
+  (function(){
+    var walk=$("walk"),see=$("see"),cv=$("cv"),psvg=$("psvg"),me=$("me"),cone=$("cone"),pathEl=$("path"),stillImg=$("still"),B=null,V=null,ready=false,seen=false,touched=false,
+        pos=[-2.75,1.5],yaw=-.95,pitch=-.07,above=false,az=.94,pol=.86,trip=null,raf2=0,room="living",moving=0,lightTo=0,pr=1,slow=0,last=0,rooms=[].slice.call(document.querySelectorAll(".rm"));
+    function fmt(r){ var w=r.x1-r.x0,d=r.z1-r.z0; return w.toFixed(1)+" × "+d.toFixed(1)+" m, "+(w*d).toFixed(1)+" m²"; }
+    function mark(){
+      me.setAttribute("transform","translate("+pos[0].toFixed(3)+" "+pos[1].toFixed(3)+")"); cone.setAttribute("transform","rotate("+(-yaw*180/Math.PI).toFixed(1)+")"); if(!B) return;
+      var r=B.roomAt(pos[0],pos[1]); if(r&&r.id!==room){ room=r.id; $("rn").textContent=r.n; $("rs").textContent=fmt(r); if(!V) stillImg.src="assets/home/"+r.id+".webp"; }
+      rooms.forEach(function(x){ x.classList.toggle("on",x.dataset.r===room); }); [].forEach.call($("plabels").children,function(x){ x.classList.toggle("on",x.dataset.l===room); });
+    }
+    function aim(){
+      if(!V) return; var c=V.cam;
+      if(above){ c.fov=c.aspect<1.2?31:27; var r=34; c.position.set(r*Math.sin(pol)*Math.sin(az),r*Math.cos(pol),r*Math.sin(pol)*Math.cos(az)); c.lookAt(0,.2,.15); }
+      else { c.fov=c.aspect<1.3?70:64; c.position.set(pos[0],1.55,pos[1]); c.lookAt(pos[0]+Math.sin(yaw)*Math.cos(pitch),1.55+Math.sin(pitch),pos[1]+Math.cos(yaw)*Math.cos(pitch)); }
+      c.updateProjectionMatrix();
+    }
+    function wake(ms){ moving=Math.max(moving,performance.now()+(ms||140)); if(!raf2&&V&&seen){ last=0; raf2=requestAnimationFrame(tick); } }
+    function turn(a,b){ return ((b-a+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI; }
+    function tick(t){
+      raf2=0; if(!seen) return; var dt=last?Math.min(.05,(t-last)/1000):.016,real=last?t-last:16; last=t;
+      if(trip) step(dt);
+      if(V.S.dusk!==lightTo){ V.S.dusk=still?lightTo:lightTo>V.S.dusk?Math.min(lightTo,V.S.dusk+dt/1.1):Math.max(lightTo,V.S.dusk-dt/1.1); V.apply(); moving=Math.max(moving,t+80); }
+      if(trip||t<moving){
+        aim(); V.fast(); slow=real>34?slow+1:Math.max(0,slow-1); if(slow>14&&pr>.8){ pr*=.8; slow=0; fit(); }
+        raf2=requestAnimationFrame(tick);
+      } else { aim(); if(V.refine()) raf2=requestAnimationFrame(tick); }
+    }
+    function step(dt){
+      var q=trip,k; q.s=Math.min(q.len,q.s+dt*q.v*Math.min(1,.35+q.s*1.4,.3+(q.len-q.s)*1.5)); 
+      function at(s){ for(k=1;k<q.p.length;k++){ if(s<=q.d[k]||k===q.p.length-1){ var f=q.d[k]>q.d[k-1]?Math.min(1,(s-q.d[k-1])/(q.d[k]-q.d[k-1])):1; return [q.p[k-1][0]+(q.p[k][0]-q.p[k-1][0])*f,q.p[k-1][1]+(q.p[k][1]-q.p[k-1][1])*f]; } } return q.p[0]; }
+      pos=at(q.s); var rem=q.len-q.s,ah=at(Math.min(q.len,q.s+1)),want=rem<.9?q.yaw:Math.atan2(ah[0]-pos[0],ah[1]-pos[1]),df=turn(yaw,want); yaw+=df*Math.min(1,dt*(rem<.9?3.4:4.6)); pitch+=(-.07-pitch)*Math.min(1,dt*3);
+      if(rem<.01&&Math.abs(df)<.012){ yaw=q.yaw; trip=null; pathEl.setAttribute("d",""); moving=0; }
+      mark();
+    }
+    function go(to,y){
+      if(!B) return; if(above) setAbove(false);
+      if(!V||still){ pos=B.near(to[0],to[1]); yaw=y; pitch=-.07; trip=null; mark(); wake(); return; }
+      var p=B.route(pos,to); p[0]=pos.slice(); p[p.length-1]=B.near(to[0],to[1]); if(p.length<2) p.push(p[0].slice()); var d=[0]; for(var i=1;i<p.length;i++) d[i]=d[i-1]+Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);
+      trip={p:p,d:d,len:d[d.length-1],s:0,yaw:y,v:Math.max(1.9,d[d.length-1]/3)}; pathEl.setAttribute("d","M"+p.map(function(a){ return a[0].toFixed(2)+" "+a[1].toFixed(2); }).join("L")); wake();
+    }
+    function use(){ touched=true; walk.classList.add("used"); }
+    function toRoom(id){ var r=B&&B.ROOMS.filter(function(x){ return x.id===id; })[0]; if(r) go(r.at,r.yaw); }
+    function press(g,b){ [].forEach.call(g.querySelectorAll("button"),function(x){ x.setAttribute("aria-pressed",x===b); }); }
+    function setAbove(on){ above=on; press(document.querySelector("[data-t=view]"),document.querySelector("[data-v="+(on?"above":"walk")+"]")); $("hintv").textContent=on?"Drag to turn the model":"Drag to look around"; trip=null; pathEl.setAttribute("d",""); document.querySelector(".tagr").hidden=on; if(V){ V.S.inside=!on; V.apply(); } wake(); }
+    rooms.forEach(function(r){ r.addEventListener("click",function(){ use(); toRoom(r.dataset.r); }); r.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); use(); toRoom(r.dataset.r); } }); });
+
+    // move the dot on the plan
+    var hold=false; function spot(e){ var m=psvg.getScreenCTM().inverse(),p=psvg.createSVGPoint(); p.x=e.clientX; p.y=e.clientY; p=p.matrixTransform(m); return [p.x,p.y]; }
+    me.addEventListener("pointerdown",function(e){ if(!B) return; e.preventDefault(); use(); hold=true; if(above) setAbove(false); trip=null; pathEl.setAttribute("d",""); me.setPointerCapture(e.pointerId); });
+    me.addEventListener("pointermove",function(e){ if(!hold) return; var p=spot(e),n=B.free(p[0],p[1])&&B.roomAt(p[0],p[1])?p:B.near(Math.max(-5.9,Math.min(5.9,p[0])),Math.max(-4.4,Math.min(4.4,p[1]))),dx=n[0]-pos[0],dz=n[1]-pos[1]; if(Math.hypot(dx,dz)>.015) yaw+=turn(yaw,Math.atan2(dx,dz))*Math.min(.35,Math.hypot(dx,dz)*1.5); pos=n; mark(); wake(); });
+    ["pointerup","pointercancel"].forEach(function(n){ me.addEventListener(n,function(){ hold=false; }); });
+
+    // look around
+    var lx=null,ly=0;
+    see.addEventListener("pointerdown",function(e){ if(!V) return; use(); lx=e.clientX; ly=e.clientY; if(trip){ trip=null; pathEl.setAttribute("d",""); } see.setPointerCapture(e.pointerId); });
+    see.addEventListener("pointermove",function(e){ if(lx===null) return; var dx=e.clientX-lx,dy=e.clientY-ly; lx=e.clientX; ly=e.clientY; if(above){ az-=dx*.006; pol=Math.max(.2,Math.min(1.12,pol-dy*.004)); } else { yaw+=dx*.0052; pitch=Math.max(-.6,Math.min(.45,pitch+dy*.003)); mark(); } wake(); });
+    ["pointerup","pointercancel"].forEach(function(n){ see.addEventListener(n,function(){ lx=null; }); });
+    see.addEventListener("keydown",function(e){ var k=e.key,d=k==="ArrowUp"?.25:k==="ArrowDown"?-.25:0; if(!V||!/^Arrow/.test(k)) return; e.preventDefault(); use(); trip=null; pathEl.setAttribute("d",""); if(above){ if(!d) az+=k==="ArrowLeft"?-.12:.12; } else if(d){ var n=[pos[0]+Math.sin(yaw)*d,pos[1]+Math.cos(yaw)*d]; if(B.free(n[0],n[1])) pos=n; } else yaw+=k==="ArrowLeft"?.12:-.12; mark(); wake(); });
+
+    $("tools").addEventListener("click",function(e){ var b=e.target.closest("button"); if(!b) return; var g=b.parentNode,t=g.dataset.t,v=b.dataset.v; use(); if(t==="view"){ if(V) setAbove(v==="above"); return; } press(g,b); if(!V) return; if(t==="light") lightTo=+v; if(t==="floor") V.setFinish(v); if(t==="fabric") V.setAccent(v); wake(); });
+
+    function fit(){ var w=see.clientWidth,h=see.clientHeight; if(V&&w&&h) V.size(w,h,Math.min(pr,Math.sqrt(1500000/(w*h)))); }
+    function load(src){ return new Promise(function(ok,no){ var x=document.createElement("script"); x.src=src; x.onload=ok; x.onerror=no; document.body.appendChild(x); }); }
+    function start(){
+      load("assets/home/home.js").then(function(){ B=window.BSHome; mark(); return load("assets/home/three.min.js"); }).then(function(){
+        V=B.create(cv,{}); V.S.inside=true; V.apply(); pr=Math.min(window.devicePixelRatio||1,2); fit(); new ResizeObserver(function(){ fit(); aim(); wake(); }).observe(see);
+        if(!still&&!touched){ pos=[-1.8,4.05]; yaw=Math.PI; mark(); }
+        aim(); V.fast(); see.classList.add("live"); ready=true; wake(); intro();
+      }).catch(function(){ V=null; $("hintv").hidden=true; $("tools").hidden=true; see.tabIndex=-1; });
+    }
+    var began=false; function intro(){ if(ready&&seen&&!began){ began=true; if(!still&&!touched) setTimeout(function(){ if(!touched) toRoom("living"); },500); } }
+    new IntersectionObserver(function(e,o){ if(e[0].isIntersecting){ o.disconnect(); start(); } },{rootMargin:"900px"}).observe(walk);
+    new IntersectionObserver(function(e){ seen=e[0].isIntersecting; if(seen){ wake(); intro(); } },{threshold:.25}).observe(see);
+  })();
+
+  // Colchester: the drawing, the site and the model
+  (function(){
+    var Z=[
+      {lv:"g",t:"Street frontage",i:"site-street",a:"The painted shopfront along the side street",d:"The glazed frontage runs along the angled left wall of the plan. The window graphics were already announcing the opening."},
+      {lv:"g",t:"Entrance corner",i:"site-entrance",a:"The entrance doors seen from inside, with scaffolding",d:"Where the shopfront turns the corner. On site, the glazed double doors were in with the scaffold still up."},
+      {lv:"g",t:"Dining floor",i:"site-dining",a:"The dining floor during the build",d:"The main seating area, with 84 covers on the drawing. The photo looks along the same room before the furniture went in."},
+      {lv:"g",t:"Kitchen and back of house",i:"site-kitchen",a:"The kitchen area before equipment, with a brick wall on the right",d:"Cooking line and prep along the right-hand wall, seen here before the equipment arrived."},
+      {lv:"b",t:"Basement corridor",i:"site-corridor",a:"A plastered basement corridor with cable trays overhead",d:"One level down, the passage that links the crew areas to the chiller, freezer and stores."},
+      {lv:"m",t:"The building in 3D",i:"site-shopfront",a:"The brick corner building in Colchester",d:"We modelled the exterior from drawings and photographs, down to the sash windows, balconettes and panelled shopfront. The photo shows the real corner."}
+    ],cur=2,bp=$("bp"),L={g:$("lv-g"),b:$("lv-b")},size={g:[505,700],b:[410,630]},tabs=[].slice.call(bp.querySelectorAll("[data-lv]")),zn=[].slice.call(bp.querySelectorAll(".zn"));
+    function place(lv,poly){
+      var W=bp.clientWidth,H=bp.clientHeight,top=76,w=size[lv][0],h=size[lv][1],s=Math.min(W/w,(H-top-14)/h),cx=w/2,cy=h/2;
+      if(poly){ var b=poly.getBBox(),z=Math.min(W*.62/b.width,(H-top)*.72/b.height,s*2.4); s=Math.max(s*1.06,z); cx=b.x+b.width/2; cy=b.y+b.height/2; }
+      var x=W/2-cx*s,y=top+(H-top)/2-cy*s; if(poly){ x=w*s>W?Math.min(10,Math.max(W-w*s-10,x)):(W-w*s)/2; y=Math.min(top,Math.max(H-h*s-14,y)); }
+      L[lv].style.transform="translate("+x.toFixed(1)+"px,"+y.toFixed(1)+"px) scale("+s.toFixed(4)+")";
+    }
+    function show(i,flat){
+      cur=(i+Z.length)%Z.length; var q=Z[cur]; tabs.forEach(function(b){ b.setAttribute("aria-pressed",b.dataset.lv===q.lv); });
+      zn.forEach(function(p){ p.classList.toggle("on",+p.dataset.z===cur); }); $("lv-m").classList.toggle("on",q.lv==="m");
+      ["g","b"].forEach(function(k){ L[k].toggleAttribute("data-off",k!==q.lv); place(k,k===q.lv&&!flat?bp.querySelector('[data-z="'+cur+'"]'):null); });
+      $("cph").src="assets/colchester/"+q.i+".webp"; $("cph").alt=q.a; $("cpt").textContent=q.lv==="m"?"The corner on site":"On site, October 2026"; $("ct").textContent=q.t; $("cd").textContent=q.d; $("cn").textContent=(cur+1)+" of "+Z.length;
+    }
+    zn.forEach(function(p){ p.addEventListener("click",function(){ show(+p.dataset.z); }); });
+    tabs.forEach(function(b){ b.addEventListener("click",function(){ show({g:2,b:4,m:5}[b.dataset.lv],b.dataset.lv==="g"); }); });
+    $("cprev").addEventListener("click",function(){ show(cur-1); }); $("cnext").addEventListener("click",function(){ show(cur+1); });
+    var flat=true; show(2,true); ["cprev","cnext"].forEach(function(n){ $(n).addEventListener("click",function(){ flat=false; }); }); bp.addEventListener("click",function(e){ flat=!!e.target.closest("[data-lv=g]"); });
+    new ResizeObserver(function(){ show(cur,flat); }).observe(bp);
+  })();
+
+  // services
+  var acs=[].slice.call(document.querySelectorAll(".ac")),pics=[].slice.call($("pic").children);
+  var narrow=matchMedia("(max-width:900px)"),svcBox=$("pic").parentNode;
+  function dock(){ var a=document.querySelector(".ac.on"),h=narrow.matches&&a?a.querySelector(".bdy>div"):narrow.matches?null:svcBox; if(h===svcBox) h.appendChild($("pic")); else if(h) h.insertBefore($("pic"),h.firstChild); }
+  narrow.addEventListener("change",dock); dock();
+  acs.forEach(function(a,i){ a.querySelector("h3 button").addEventListener("click",function(){ var open=!a.classList.contains("on"); acs.forEach(function(x,k){ var on=open&&k===i; x.classList.toggle("on",on); x.querySelector("h3 button").setAttribute("aria-expanded",on); }); if(open) pics.forEach(function(p,k){ p.classList.toggle("on",k===i); }); dock(); }); });
 
   // enquiry: cards and chips share one selection, and the message writes itself
-  var picks=[].slice.call(document.querySelectorAll(".picks input")),adds=[].slice.call(document.querySelectorAll(".addq"));
+  var picks=[].slice.call(document.querySelectorAll(".picks input[type=checkbox]")),adds=[].slice.call(document.querySelectorAll(".addq"));
   function text(){
     var need=picks.filter(function(p){ return p.checked; }).map(function(p){ return p.value; }),n=$("name").value.trim(),c=$("place").value.trim(),p=$("project").value.trim();
-    return "Hi Beyond Spaces"+(n?", this is "+n:"")+(c?" from "+c:"")+". "+(need.length?"I need: "+need.join(", ")+".":"I have a project to discuss.")+(p?" "+p:"");
+    var ro=document.querySelector("#roles input:checked"); return "Hi Beyond Spaces"+(n?", this is "+n:"")+(c?" from "+c:"")+". "+(ro?"I work as "+["an architect","a builder or developer","an interior designer"][ro.value]+". ":"")+(need.length?"I need: "+need.join(", ")+".":"I have a project to discuss.")+(p?" "+p:"");
   }
   function sync(){
-    adds.forEach(function(b){ var on=picks.some(function(p){ return p.checked&&p.value===b.dataset.s; }); b.setAttribute("aria-pressed",on); b.textContent=on?"Added to enquiry":"Add to enquiry"; });
+    adds.forEach(function(b){ var on=picks.some(function(p){ return p.checked&&p.value===b.dataset.s; }); b.setAttribute("aria-pressed",on); b.textContent=on?"Remove from enquiry":"Add to enquiry"; b.closest(".ac").querySelector(".in2").hidden=!on; });
+    var ro=document.querySelector("#roles input:checked"); if(ro) $("useful").textContent=["Most useful to send: plans, sections, elevations, a SketchUp or CAD model, and material references.","Most useful to send: approved drawings, unit layouts, site photos and your launch date.","Most useful to send: room layout, finish schedule, furniture links and reference images."][ro.value];
     $("msg").textContent=text();
   }
   adds.forEach(function(b){ b.addEventListener("click",function(){ picks.forEach(function(p){ if(p.value===b.dataset.s) p.checked=!p.checked; }); sync(); }); });
