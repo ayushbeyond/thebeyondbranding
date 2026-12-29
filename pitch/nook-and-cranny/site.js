@@ -76,7 +76,7 @@ function draw(t) {
   gl.drawArrays(gl.TRIANGLES, 0, 3);
 }
 async function trip() {
-  if (!gl) { cv.style.background = 'url(ph/hero.webp) center/cover'; return }
+  if (!gl) { cv.style.display = 'none'; cv.insertAdjacentHTML('afterend', '<div class="fb" aria-hidden="true"><img src="ph/garden.webp" alt=""><i></i><img src="ph/hero.webp" alt=""><b><span>nook</span><em>&amp;</em><span>cranny</span></b></div>'); return }
   const [a, k, g] = await Promise.all([img('ph/hero.webp'), img('ph/mask.png'), img('ph/garden.webp'), document.fonts.load('400 100px NS', 'nook'), document.fonts.load('italic 400 100px NS', '&')]);
   const pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(pr); gl.useProgram(pr);
   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); const l = gl.getAttribLocation(pr, 'a'); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 2, gl.FLOAT, false, 0, 0);
@@ -125,6 +125,7 @@ $$('.sl img').forEach((im, i) => im.style.objectPosition = `${C[i][4] * 100}% ${
 function scenes() {
   const O = { trigger: '#trip', start: 'top top', end: 'bottom bottom', scrub: true };
   const tl = gsap.timeline({ scrollTrigger: O, defaults: { ease: 'none' } });
+  if (!gl) tl.to('.fb img:last-of-type', { scale: 14, duration: 24, ease: 'power3.in' }, 0).to('.fb img:last-of-type', { opacity: 0, duration: 6, ease: 'power1.in' }, 17).to('.fb b', { opacity: 0, scale: 2.2, duration: 9, ease: 'power2.in' }, 0).fromTo('.fb img:first-child', { scale: 1.4 }, { scale: 1.05, duration: 27 }, 0).to('.fb i', { opacity: .72, duration: 9 }, 37);
   tl.to(T, { p: 1, duration: 27 }, 0).to('#hint', { autoAlpha: 0, duration: 3 }, 0);
   const s1 = new SplitText('#st1', { type: 'chars' }), s2 = new SplitText('#st2', { type: 'chars' }), s3 = new SplitText('#st3', { type: 'chars' });
   const come = (id, sp, at) => tl.set(id, { visibility: 'visible' }, at).from(sp.chars, { opacity: 0, scale: .2, filter: 'blur(12px)', duration: 4, stagger: { amount: 3, from: 'center' }, ease: 'power2.out' }, at);
