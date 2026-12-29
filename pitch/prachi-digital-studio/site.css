@@ -181,3 +181,10 @@ body{font-size:16.5px}.hdr .wrap{height:66px}.menu{display:block}
 @media(max-width:900px){.nav{gap:0}.card,.c-orm,.c-social{grid-column:1/-1}.card{border-radius:24px}.card .art{height:276px}.white .scope{box-shadow:0 0 0 12px #fff}.deep{grid-template-columns:1fr}.posts{grid-template-columns:1fr}.posts a{min-height:0}.svc a{padding-right:16px}.svc .go{bottom:auto;top:14px;right:14px}.names .wrap{min-height:0}.a-web .br{right:20%}}
 @media(max-width:560px){.a-web .ph{width:112px}.bd{grid-template-columns:1fr;padding-right:34%}.bd span{display:none}.p1{transform:translate(-58%,16px) rotate(-9deg)}.p3{transform:translate(58%,16px) rotate(9deg)}.card .btn{align-self:stretch}}
 .card .tx{padding-top:28px}.card h3,.stage h3{letter-spacing:-.03em;word-spacing:.04em}.p3{text-align:right}.p3 u{margin-left:auto}
+
+/* together: the four studios */
+.stus{display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,6vw,84px) clamp(24px,3.4vw,48px)}.stu{display:flex;flex-direction:column}.stu .im{border-radius:26px;overflow:hidden;aspect-ratio:1.5;background:var(--navy)}.stu .im img,.stu .im video{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--out)}.stu:hover .im img{transform:scale(1.03)}
+.stu .tx{padding-top:26px;display:flex;flex-direction:column;flex:1}.stu h3{font-size:clamp(30px,3.2vw,42px);letter-spacing:-.03em;line-height:1.08;margin-bottom:10px}.stu p{color:var(--muted);max-width:48ch}.stu ul{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0 22px}.stu li{border-radius:999px;background:var(--wash);color:var(--ink-2);padding:6px 14px;font-size:14.5px}
+.stu dl div{padding:14px 0;border-top:1px solid var(--line)}.stu dt{font-weight:500}.stu dd{color:var(--muted)}.stu .act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:auto;padding-top:14px}
+@media(max-width:900px){.stus{grid-template-columns:1fr}}
+.reels{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;height:100%}.stu .reels>*{min-height:0}

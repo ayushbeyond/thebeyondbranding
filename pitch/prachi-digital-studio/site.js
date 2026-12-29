@@ -117,6 +117,10 @@
     draw();
   }
 
+  /* studio film plays only while on screen */
+  if (!reduce && 'IntersectionObserver' in window) { const vo = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .25 }); $$('video').forEach(v => vo.observe(v)); }
+  else $$('video').forEach(v => { v.controls = true; });
+
   const boot = () => { document.body.classList.add('loaded'); $('#hero-title')?.classList.add('in'); measure(); last = -1; requestAnimationFrame(frame); };
   boot();
   addEventListener('resize', measure); addEventListener('load', () => { measure(); lenis && lenis.resize(); });
