@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Soul AV Support app proposal by Beyond Branding</title>
+<meta name="description" content="Your report form as a proper app, with live chat and every ticket in Zendesk. How it works, what it costs and what we need from you.">
+<meta property="og:type" content="website"><meta property="og:title" content="Soul AV Support app proposal"><meta property="og:description" content="Your report form as a proper app, with live chat and every ticket in Zendesk."><meta property="og:url" content="https://thebeyondbranding.com/pitch/soul-av-app/"><meta property="og:image" content="https://thebeyondbranding.com/pitch/soul-av-app/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<style>
+/* Beyond Branding proposal theme: white, near-black, one red. Soul AV's dark look appears only inside its own app. */
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(fonts/inter.woff2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-weight:100 900;font-display:swap;src:url(fonts/inter-tight.woff2) format("woff2")}
+:root{color-scheme:light;--red:#D91C2B;--ink:#0B0B0C;--grey:#55534f;--line:#e6e4e1;--soft:#F5F5F7;--av:#06070C;--pad:max(4vw,20px);--h:"Inter Tight",Inter,sans-serif}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,fieldset{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--h);letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,70px);line-height:1;font-weight:800;max-width:14em}
+h3{font-size:22px;line-height:1.25;font-weight:700;letter-spacing:-.02em}
+p{max-width:64ch;text-wrap:pretty}img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:3px}
+.w{max-width:1240px;margin:0 auto;padding-inline:var(--pad)}.sec{padding-block:clamp(72px,9vw,132px)}.soft{background:var(--soft)}
+.lead{font-size:clamp(19px,1.6vw,23px);line-height:1.45;color:#2b2a28;margin-top:20px;max-width:36em}
+.g{color:var(--grey)}.sm{font-size:15px;color:var(--grey)}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:99px;border:0;background:var(--red);color:#fff;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}.b:hover{background:#b31220}
+.b.o{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.b.o:hover{background:rgba(127,127,127,.14)}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .w{display:flex;justify-content:space-between;align-items:center;gap:16px;height:62px;font-size:15px}
+.top b{font:700 17px var(--h);letter-spacing:-.02em;white-space:nowrap}.top i{font-style:normal;color:var(--red)}
+.top nav{display:flex;gap:26px;align-items:center}.top nav a{text-decoration:none;color:var(--grey);padding:12px 0}.top nav a:hover{color:var(--ink)}.top nav a.b{color:#fff;white-space:nowrap;min-height:42px;padding:0 18px;font-size:14px}
+
+.cov{padding-top:clamp(44px,5.5vw,84px)}
+.cov h1{font-size:clamp(48px,8.6vw,128px);line-height:.92;font-weight:800;letter-spacing:-.045em;max-width:9em}
+.cov .r{display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:end;margin-top:32px}.cov .lead{margin:0}.cov .acts{justify-content:flex-end}
+.stage{position:relative;margin-top:clamp(40px,5vw,68px);background:var(--av) url(img/venue.webp) center/cover;height:clamp(480px,56vw,780px);overflow:hidden}
+.stage::before{content:"";position:absolute;inset:0;background:rgba(6,7,12,.66)}
+.ph{border-radius:9%/4.2%;overflow:hidden;border:1px solid #3a4050;box-shadow:0 30px 80px rgba(0,0,0,.55);background:var(--av)}.ph img{width:100%}
+.stage .ph{position:absolute;width:clamp(220px,24vw,330px);left:50%;top:clamp(48px,6vw,84px);transform:translateX(-50%);z-index:2}
+.stage .ph.l{transform:translateX(-162%);top:clamp(100px,13vw,190px);z-index:1}.stage .ph.rr{transform:translateX(62%);top:clamp(100px,13vw,190px);z-index:1}
+
+.try{display:grid;grid-template-columns:1fr 390px;gap:clamp(36px,7vw,110px);align-items:center}
+.frame{width:390px;height:844px;border:0;border-radius:36px;background:var(--av);box-shadow:0 24px 60px rgba(11,11,12,.22)}
+.how{margin-top:32px;display:grid;gap:18px}.how li{border-top:1px solid var(--line);padding-top:16px}.how b{display:block}.try .acts{margin-top:32px}
+.mob{display:none}
+
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:clamp(36px,5vw,60px);counter-reset:s}
+.flow li{counter-increment:s}.flow .ph{box-shadow:none;margin-bottom:22px;border-radius:22px;height:330px}.flow .ph img{height:100%;object-fit:cover;object-position:top}
+.flow h3::before{content:counter(s) ". ";color:var(--red)}.flow p{color:var(--grey);margin-top:6px;font-size:16px}
+.zd{height:330px;margin-bottom:22px;border-radius:22px;background:var(--ink);color:#fff;padding:24px;display:flex;flex-direction:column;justify-content:space-between}.zd b{font:700 26px/1.15 var(--h);letter-spacing:-.03em}.zd dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:9px 16px;font-size:14px}.zd dt{color:#a5a3a0}.zd dd{margin:0}
+
+table{width:100%;border-collapse:collapse;margin-top:clamp(32px,4vw,52px);font-size:17px}
+th,td{text-align:left;vertical-align:top;padding:18px 20px 18px 0;border-top:1px solid var(--line)}thead th{border:0;font:700 22px/1.2 var(--h);letter-spacing:-.02em;padding-bottom:16px}thead small{display:block;font:500 15px Inter;letter-spacing:0;color:var(--grey);margin-top:4px}thead .rec small{color:var(--red)}
+thead td{border:0}tbody th{font-weight:600;width:23%}
+.verdict{margin-top:36px;background:var(--ink);color:#fff;padding:clamp(26px,3.6vw,48px);display:grid;grid-template-columns:1fr 1.25fr;gap:28px}.verdict h3{font-size:clamp(24px,2.5vw,36px);line-height:1.1}
+
+.tl{margin-top:clamp(32px,4.5vw,56px)}.tl li{display:grid;grid-template-columns:200px 1fr 1.5fr;gap:24px;padding:22px 0;border-top:1px solid #d9d8d6}.tl span{color:var(--red);font-weight:600}.tl p{color:var(--grey)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);margin-top:clamp(36px,4.5vw,56px)}
+.two p{margin-top:10px;color:#3a3936}.two p+p{margin-top:12px}
+
+.buy td:last-child,.buy th:last-child{text-align:right;padding-right:0;white-space:nowrap;font-weight:600}.buy tbody th{width:auto;min-width:200px}.buy td{color:var(--grey)}.buy td:last-child{color:var(--ink)}
+.need{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(28px,5vw,72px);margin-top:clamp(32px,4vw,52px)}.need li{border-top:1px solid #d9d8d6;padding:20px 0;display:grid;gap:4px}.need span{color:var(--grey)}
+
+.pr{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;margin-top:clamp(36px,5vw,60px)}
+.pk{padding:clamp(26px,3.2vw,44px);background:var(--soft);display:flex;flex-direction:column}.pk.on{background:var(--red);color:#fff}
+.pk strong{font:800 clamp(52px,6.4vw,92px)/1 var(--h);letter-spacing:-.06em;margin:20px 0 6px}.pk:not(.on) strong{font-size:clamp(40px,4.6vw,64px);line-height:1.12}
+.pk ul{margin:24px 0 0;display:grid;gap:11px}.pk li{padding-top:11px;border-top:1px solid rgba(11,11,12,.13)}.pk.on li{border-color:rgba(255,255,255,.32)}
+.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px);margin-top:44px}.terms p{color:var(--grey);margin-top:8px;font-size:16px}
+
+.qs{margin-top:clamp(32px,4.5vw,56px);display:grid;gap:0}
+.qs fieldset{border:0;border-top:1px solid #d9d8d6;padding:24px 0;display:grid;grid-template-columns:1fr 1.35fr;gap:20px 40px;align-items:start}
+.qs legend{float:left;font:700 21px/1.3 var(--h);letter-spacing:-.02em;padding:0}.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{cursor:pointer}.opts input{position:absolute;opacity:0}.opts span{display:inline-flex;align-items:center;min-height:46px;padding:9px 18px;border-radius:24px;background:#fff;box-shadow:inset 0 0 0 1.5px #cfcdca;line-height:1.3;font-size:16px}
+.opts label:hover span{box-shadow:inset 0 0 0 1.5px var(--ink)}.opts input:checked+span{background:var(--ink);color:#fff;box-shadow:none}.opts input:focus-visible+span{outline:3px solid var(--red);outline-offset:3px}
+.send{margin-top:28px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.end{padding-block:36px 48px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:15px;color:var(--grey)}
+
+@media(max-width:900px){
+.top nav a:not(.b){display:none}.top b{font-size:15px}
+.cov .r,.try,.two,.pr,.terms,.verdict{grid-template-columns:1fr}.cov .acts{justify-content:flex-start}
+.stage{height:520px}.stage .ph{width:236px;top:44px}.stage .ph.l{transform:translateX(-128%);top:92px}.stage .ph.rr{transform:translateX(28%);top:92px}
+.frame{display:none}.mob{display:block;max-width:250px;margin:0 auto}
+.flow{grid-template-columns:1fr 1fr;gap:32px 16px}.flow .ph,.zd{height:270px}.zd{padding:18px}.zd b{font-size:19px}.zd dl{font-size:13px;gap:6px 10px}
+.tl li{grid-template-columns:1fr;gap:4px}.need,.qs fieldset{grid-template-columns:1fr}.qs fieldset{display:block}.qs legend{width:100%;margin-bottom:14px}.qs .opts{clear:both}
+}
+@media(max-width:640px){
+.acts .b{flex:1 1 100%}
+.cmp thead{display:none}.cmp,.cmp tbody,.cmp tr,.cmp th,.cmp td{display:block;width:100%}.cmp tr{border-top:1px solid var(--line);padding:18px 0}.cmp th,.cmp td{border:0;padding:0}.cmp tbody th{font:700 19px var(--h);margin-bottom:8px}.cmp td{padding:4px 0}.cmp td::before{content:attr(data-l) ": ";font-weight:600}
+.buy thead{display:none}.buy,.buy tbody{display:block}.buy tr{display:grid;grid-template-columns:1fr auto;gap:4px 14px;border-top:1px solid var(--line);padding:18px 0}.buy th,.buy td{border:0;padding:0}.buy tbody th{min-width:0;grid-column:1;grid-row:1}.buy td:last-child{grid-column:2;grid-row:1;white-space:normal;max-width:160px}.buy td:nth-child(2){grid-column:1/3}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w"><b>Soul AV <i>×</i> Beyond Branding</b><nav><a href="#how">How it works</a><a href="#choice">Web app or App Store</a><a href="#buy">What to buy</a><a href="#price">Price</a><a class="b" href="#questions">5 questions</a></nav></div></header>
+<main>
+<section class="cov"><div class="w"><h1>Your report form, as a real app.</h1><div class="r"><p class="lead">Your customers report a fault, follow it and chat with your team, all from one icon on their phone. Every ticket still lands in your Zendesk.</p><div class="acts"><a class="b" href="demo/">Try the demo</a><a class="b o" href="#price">See the price</a></div></div></div>
+<div class="stage" role="img" aria-label="Three screens from the Soul AV Support demo: choosing the fault, the home screen, and support chat"><div class="ph l"><img src="img/category.webp" alt=""></div><div class="ph"><img src="img/home.webp" alt="" fetchpriority="high"></div><div class="ph rr"><img src="img/chat.webp" alt=""></div></div></section>
+
+<section class="sec" id="demo"><div class="w try"><div><h2>Try it on your phone</h2><p class="lead">This is a working demo, so tap through it. Report a pretend fault, submit it and follow the ticket. Nothing goes to Zendesk yet.</p>
+<ul class="how"><li><b>To install it on iPhone</b>Open the demo in Safari, tap Share, then Add to Home Screen.</li><li><b>To install it on Android</b>Open it in Chrome, tap the menu, then Add to Home screen.</li></ul>
+<div class="acts"><a class="b" href="demo/">Open the demo</a></div></div>
+<iframe class="frame" src="demo/?capture" title="Soul AV Support interactive demo" loading="lazy"></iframe><a class="ph mob" href="demo/"><img src="img/home.webp" alt="Open the Soul AV Support demo" width="585" height="1266"></a></div></section>
+
+<section class="sec soft" id="how"><div class="w"><h2>Your team keeps working in Zendesk</h2><p class="lead">The app is a better front door. Behind it, nothing changes for the people answering tickets.</p>
+<ol class="flow"><li><div class="ph"><img src="img/details.webp" alt="Report screen with subject, description, impact and photo" loading="lazy"></div><h3>Customer reports it</h3><p>They pick the screen or system, say what’s wrong and add a photo. Their name and site are already filled in.</p></li>
+<li><div class="zd"><b>New ticket in your Zendesk</b><dl><dt>Issue</dt><dd>Menu Screens</dd><dt>Site</dt><dd>Central London</dd><dt>Impact</dt><dd>One screen</dd><dt>Photo</dt><dd>Attached</dd></dl></div><h3>Zendesk gets the ticket</h3><p>It uses the same seven issue types you have today, and arrives with the details your team needs.</p></li>
+<li><div class="ph"><img src="img/detail.webp" alt="Ticket screen showing status and activity" loading="lazy"></div><h3>Your team replies</h3><p>They answer in Zendesk as usual. The customer sees the status and reply in the app.</p></li>
+<li><div class="ph"><img src="img/chat.webp" alt="Live chat screen" loading="lazy"></div><h3>Or they just chat</h3><p>Live chat goes to the same Zendesk. Outside your hours, the app says so and takes a message.</p></li></ol></div></section>
+
+<section class="sec" id="choice"><div class="w"><h2>Web app or App Store?</h2><p class="lead">Both give you an icon on the phone and the same features. The difference is how people get it, and how much it takes to launch and look after.</p>
+<table class="cmp"><thead><tr><td></td><th class="rec">Web app<small>Our recommendation to start</small></th><th>App Store and Google Play<small>Best for a bigger rollout</small></th></tr></thead><tbody>
+<tr><th>How people get it</th><td data-l="Web app">Open your link and add it to the home screen</td><td data-l="App stores">Download it from the store</td></tr>
+<tr><th>Approval needed</th><td data-l="Web app">None</td><td data-l="App stores">Apple and Google both review it, including most updates</td></tr>
+<tr><th>Ready in</th><td data-l="Web app">3 to 4 weeks</td><td data-l="App stores">5 to 8 weeks, plus account setup and review</td></tr>
+<tr><th>Updates</th><td data-l="Web app">Live straight away</td><td data-l="App stores">Submitted again, then users update</td></tr>
+<tr><th>Notifications</th><td data-l="Web app">Possible on Android, and on iPhone once it’s on the home screen. Ticket emails cover the first version</td><td data-l="App stores">Built in</td></tr>
+<tr><th>Store fees</th><td data-l="Web app">None</td><td data-l="App stores">US$99 a year to Apple, US$25 once to Google</td></tr>
+</tbody></table>
+<div class="verdict"><h3>For around five users, start with the web app</h3><p>You launch sooner, spend less and find out what customers really use. If you want the stores later, the sign-in and Zendesk connection we build now carry over, so you’re not starting again.</p></div></div></section>
+
+<section class="sec soft" id="stores"><div class="w"><h2>If you choose the stores, here’s how approval works</h2><p class="lead">We prepare and submit everything. The accounts need to be in Soul AV’s name, so you always own the app.</p>
+<ol class="tl"><li><span>Before we build</span><h3>Open the two accounts</h3><p>Apple and Google check that Soul AV is a real company using a free ID called a D‑U‑N‑S number. You may already have one. If not, it can take up to 30 days, so start here.</p></li>
+<li><span>Weeks 1 to 6</span><h3>Build the store version</h3><p>Apple turns down apps that are just a website in a wrapper. Ours needs to feel like an app, with camera, notifications and saved sign-in.</p></li>
+<li><span>Weeks 6 to 8</span><h3>Test and prepare the listing</h3><p>Your users test it. We write the store page, screenshots and privacy answers, and give the reviewers a demo login.</p></li>
+<li><span>After we submit</span><h3>Apple and Google review it</h3><p>Apple says 90% of submissions are reviewed within 24 hours. Google can take up to 7 days, sometimes longer. Allow two weeks in case they ask for changes.</p></li>
+<li><span>Approved</span><h3>It goes live</h3><p>Later updates go through review too, and are usually quicker.</p></li></ol>
+<div class="two"><div><h3>Public or private?</h3><p>With a small group of customers, a public listing may be the wrong fit, and Apple can refuse it for that reason. We’d ask Apple for an unlisted app: it’s in the App Store, but only people with your link can find it.</p></div><div><h3>Can approval be guaranteed?</h3><p>No. Apple and Google make the decision. We build to their rules, and if they ask for changes to what we’ve built, we fix it and resubmit as part of the price.</p></div></div></div></section>
+
+<section class="sec" id="buy"><div class="w"><h2>What you’d need to buy</h2><p class="lead">These are paid directly to each company, separately from our price. You may already have the biggest one.</p>
+<table class="buy"><thead><tr><th>Item</th><th>What it’s for</th><th>Cost</th></tr></thead><tbody>
+<tr><th>Zendesk with live chat</th><td>Chat starts on the Suite Team plan. You pay per support agent, not per customer. We’ll check your current plan first, so please don’t upgrade yet.</td><td>From US$55 per agent a month</td></tr>
+<tr><th>Hosting and sign-in</th><td>Keeps the app online and handles secure logins. Our estimate for a small group.</td><td>About £20–£40 a month</td></tr>
+<tr><th>Web address</th><td>Something like app.soulav.co.uk, using the domain you own.</td><td>Free</td></tr>
+<tr><th>Apple account</th><td>Only for the App Store version.</td><td>US$99 a year</td></tr>
+<tr><th>Google Play account</th><td>Only for the Android store version.</td><td>US$25 once</td></tr>
+</tbody></table><p class="sm" style="margin-top:20px">Zendesk price is per agent, billed yearly, checked in November 2026. It’s US$69 if paid monthly. Local tax may be added to any of these.</p></div></section>
+
+<section class="sec soft" id="need"><div class="w"><h2>What we need from you</h2><p class="lead">About an hour of your time at the start, then quick feedback as we go.</p>
+<ul class="need"><li><b>A Zendesk admin invite</b><span>So we can connect the app securely. Please don’t send passwords.</span></li><li><b>One screenshot of a ticket</b><span>How a request looks to your team when it arrives in Zendesk.</span></li><li><b>Your user list</b><span>Names, emails and which sites each person looks after.</span></li><li><b>Your support hours</b><span>And who picks up live chat, so the app never promises someone who isn’t there.</span></li><li><b>Access to your domain</b><span>For the app’s web address. It’s one small setting.</span></li><li><b>Two or three testers</b><span>Real customers or staff, for about a week before launch.</span></li></ul></div></section>
+
+<section class="sec" id="price"><div class="w"><h2>The price</h2><p class="lead">These are estimates. We’ll confirm a fixed price once we’ve seen your Zendesk setup and your answers below.</p>
+<div class="pr"><div class="pk on"><h3>Web app</h3><strong>£2,500</strong><p>Ready in 3 to 4 weeks. Our recommendation.</p><ul><li>Secure sign-in for your first five users</li><li>Fault reporting with photos and video</li><li>Every request created in your Zendesk</li><li>Ticket status, updates and replies</li><li>Zendesk live chat</li><li>Testing on iPhone and Android, launch and handover</li></ul></div>
+<div class="pk"><h3>App Store and Google Play</h3><strong>£4,500–£6,500</strong><p>Ready in 5 to 8 weeks, plus review. This is the full price, not an extra on top.</p><ul><li>Everything in the web app</li><li>iPhone and Android versions</li><li>Notifications for ticket updates</li><li>Store pages, privacy forms and submission</li><li>Fixes if the reviewers ask for changes</li></ul></div></div>
+<div class="terms"><div><h3>How you pay</h3><p>50% to start, 30% when you’ve tested a working version, and 20% at launch.</p></div><div><h3>Looking after it</h3><p>Optional care from £100 to £250 a month, covering updates, monitoring and small fixes. The store version needs more upkeep.</p></div><div><h3>Not included</h3><p>The subscriptions above, tax, and later ideas such as QR codes on each screen or an equipment register.</p></div></div></div></section>
+
+<section class="sec soft" id="questions"><div class="w"><h2>Five quick questions</h2><p class="lead">Tap your answers and send them to us on WhatsApp. That’s enough for us to confirm the price.</p>
+<form class="qs" id="qf">
+<fieldset><legend>Who are the five users?</legend><div class="opts"><label><input type="radio" name="Five users are" value="Our customers"><span>Our customers</span></label><label><input type="radio" name="Five users are" value="Our support team"><span>Our support team</span></label><label><input type="radio" name="Five users are" value="A trial before more join"><span>A trial before more join</span></label></div></fieldset>
+<fieldset><legend>How should people get the app?</legend><div class="opts"><label><input type="radio" name="App type" value="Web app first"><span>Web app first</span></label><label><input type="radio" name="App type" value="Must be in the app stores"><span>Must be in the app stores</span></label><label><input type="radio" name="App type" value="Not sure, let’s talk"><span>Not sure, let’s talk</span></label></div></fieldset>
+<fieldset><legend>Which Zendesk plan are you on?</legend><div class="opts"><label><input type="radio" name="Zendesk plan" value="Suite (has chat)"><span>Suite (has chat)</span></label><label><input type="radio" name="Zendesk plan" value="Support only"><span>Support only</span></label><label><input type="radio" name="Zendesk plan" value="Don’t know, please check"><span>Don’t know, please check</span></label></div></fieldset>
+<fieldset><legend>When can someone answer live chat?</legend><div class="opts"><label><input type="radio" name="Live chat hours" value="Office hours"><span>Office hours</span></label><label><input type="radio" name="Live chat hours" value="Evenings and weekends too"><span>Evenings and weekends too</span></label><label><input type="radio" name="Live chat hours" value="Still deciding"><span>Still deciding</span></label></div></fieldset>
+<fieldset><legend>Does each user look after one site?</legend><div class="opts"><label><input type="radio" name="Sites per user" value="One site each"><span>One site each</span></label><label><input type="radio" name="Sites per user" value="Several sites"><span>Several sites</span></label><label><input type="radio" name="Sites per user" value="A mix"><span>A mix</span></label></div></fieldset>
+<div class="send"><button class="b" type="submit">Send on WhatsApp</button><span class="sm" id="cnt" role="status">You can skip any you’re not sure about.</span></div></form></div></section>
+</main>
+<footer class="w end"><span>Prepared for Soul AV by Ayush Vyas, Beyond Branding. 31 December 2026.</span><span>App screens are a design concept with sample data.</span></footer>
+<script>
+(function(){var f=document.getElementById('qf'),c=document.getElementById('cnt');
+f.addEventListener('change',function(){var n=f.querySelectorAll('input:checked').length;c.textContent=n+' of 5 answered'});
+f.addEventListener('submit',function(e){e.preventDefault();var t='Hi Ayush, about the Soul AV Support app:';
+f.querySelectorAll('input:checked').forEach(function(i){t+='\n'+i.name+': '+i.value});
+location.href='https://wa.me/19108301588?text='+encodeURIComponent(t)})})();
+</script>
+<script src="/pitch/bar.js" defer data-client="Soul AV" data-sector="app" data-offer="Soul AV Support app" data-note="Web app from £2,500, ready in 3 to 4 weeks" data-logos="marriott,radisson,dubai-media-office,esperti,aiolec,wazirx,wemasy"></script>
+</body></html>
