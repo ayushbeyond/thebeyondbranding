@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cake Please website concept v2, with your real menu, by Beyond Branding</title>
+<meta name="claude:search" content="A website design concept for a pink Los Angeles cookie bakery, made by a branding studio as a pitch. Visitors fill a pink box with cookies, read the menu, and write a custom cake request. Orders are not live.">
+<meta name="description" content="A website concept for Cake Please Bake Shop, designed by Beyond Branding. Not the bakery's official website.">
+<meta property="og:title" content="Cake Please website concept v2"><meta property="og:description" content="Fill a pink box with your real flavours, read your full menu, request a cake. V2 concept by Beyond Branding."><meta property="og:image" content="https://thebeyondbranding.com/pitch/cake-please/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:DMSerif;src:url(fonts/dm-serif-display-latin-400-italic.woff2) format('woff2');font-style:italic;font-display:swap}
+@font-face{font-family:DMSerif;src:url(fonts/dm-serif-display-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-latin-wght-normal.woff2) format('woff2');font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--crim:#B1002F;--deep:#74061F;--ink:#4A0615;--pink:#F6A9C1;--blush:#FCD9E1;--cream:#FFF1EA;--pad:clamp(18px,5vw,80px)}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;font:400 17px/1.5 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--cream);overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}
+h1,h2{font:italic 400 clamp(46px,6.6vw,104px)/.95 DMSerif,Georgia,serif;letter-spacing:-.02em;color:var(--crim);text-wrap:balance}
+h3{font:400 27px/1.1 DMSerif,Georgia,serif}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--crim);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border:0;border-radius:99px;background:var(--crim);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:var(--deep)}.btn:disabled{background:#d9a3b0;cursor:not-allowed}
+.btn.line{background:none;color:var(--crim);box-shadow:inset 0 0 0 2px var(--crim)}.btn.line:hover{background:#fff6}
+section{padding:clamp(70px,9vw,140px) var(--pad)}
+.wrap{max-width:1280px;margin:auto}
+.lead{font-size:clamp(18px,1.5vw,21px);max-width:40ch;margin-top:18px}
+.note{font-size:14px;opacity:.85;max-width:62ch}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.flag{background:var(--deep);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:var(--cream);display:flex;align-items:center;gap:clamp(16px,3vw,44px);padding:10px var(--pad)}
+header .logo{margin-right:auto}header .logo img{width:clamp(126px,12vw,164px)}
+header a{font-weight:650;text-decoration:none;padding:10px 0}header nav{display:flex;gap:inherit}header nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+#bagBtn{border:0;border-radius:99px;background:var(--crim);color:#fff;min-height:44px;padding:0 20px;font-weight:700}
+.hero{position:relative;background:#fbc5d1 url(img/hero.jpg) 100% 50%/cover;min-height:clamp(520px,42vw,860px);display:flex;align-items:center;padding-block:40px}.hero .lead{max-width:min(31ch,34vw)}
+.hero h1{max-width:5.6em;font-size:clamp(60px,7.6vw,140px)}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+@media(max-width:760px){header nav{display:none}
+.hero{display:block;background:linear-gradient(#fde3e2,#fac3cf 62%);padding:40px 0 0;min-height:0}.hero .lead{max-width:36ch}.hero>div{padding:0 var(--pad)}.hero::after{content:"";display:block;margin-top:-6px;aspect-ratio:1/.7;background:url(img/hero-m.jpg) 62% 100%/cover;-webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%)}}
+</style>
+<p class="flag">V2 for Keena by Beyond Branding, now with your real menu inside. Orders aren’t live here yet.</p>
+<header>
+  <a class="logo" href="#top" aria-label="Cake Please Bake Shop, top of page"><img src="img/logo.webp" alt="Cake Please Bake Shop" width="840" height="266"></a>
+  <nav aria-label="Main"><a href="#box">Build a box</a><a href="#menu">Menu</a><a href="#cakes">Custom cakes</a><a href="#visit">Visit</a></nav>
+  <button id="bagBtn" type="button" aria-haspopup="dialog">Bag <span id="bagN">0</span></button>
+</header>
+<main id="top">
+<section class="hero"><div>
+  <h1>You’ve got a gooey side.</h1>
+  <p class="lead">Quarter-pound cookies, crunchy outside and gooey inside. Baked in Downtown LA, shipped to all 50 states.</p>
+  <div class="acts"><a class="btn" href="#box">Build your box</a><a class="btn line" href="#visit">Visit the shop</a></div>
+</div></section>
+
+<style>
+.build{background:var(--pink)}
+.build .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center}
+.build h2,.build .lead{color:var(--deep)}
+.stage{perspective:1500px;padding:25% 3% 0}
+.carton{position:relative;aspect-ratio:3/2;transform-style:preserve-3d;filter:drop-shadow(0 30px 26px #74061f55)}
+.base{position:absolute;inset:0;border-radius:10px;background:#e77f9f;padding:3.2%;box-shadow:inset 0 0 0 5px #f3a0b9}
+.slots{height:100%;background:repeating-linear-gradient(118deg,#fff2f4 0 22px,#ffe4ea 22px 46px);border-radius:5px;box-shadow:inset 0 12px 26px #74061f40;display:grid;grid-template:repeat(var(--r),1fr)/repeat(var(--c),1fr);padding:2.5%;gap:1.5%}
+.slot{border:0;background:none;padding:0;display:grid;place-items:center;border-radius:50%;position:relative}
+.slot::before{content:"";width:min(74%,170px);aspect-ratio:1.18;border-radius:50%;border:2px dashed #d9708f}
+.slot.on::before{display:none}
+.slot img{width:min(94%,180px);aspect-ratio:1;height:auto;object-fit:cover;border-radius:50%;filter:drop-shadow(0 7px 5px #4a061555);animation:drop .38s cubic-bezier(.3,1.5,.5,1)}
+@keyframes drop{from{transform:translateY(-70px) scale(1.25);opacity:0}}
+.lid{position:absolute;inset:auto 0 100%;height:100%;transform-origin:50% 100%;transform:rotateX(58deg);transform-style:preserve-3d;transition:transform .8s cubic-bezier(.5,0,.3,1)}
+.lid div{position:absolute;inset:0;border-radius:10px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-items:center;text-align:center}
+.lid .in{background:#f7b3c7;font:italic 400 clamp(30px,4.6vw,68px)/.95 DMSerif,serif;color:var(--deep);box-shadow:inset 0 0 0 5px #f3a0b9}
+.lid .in span{transform:scaleY(1.65)}.lid .out{background:linear-gradient(150deg,#f59ab6,#ec7fa1);transform:rotateX(180deg)}.lid .out img{width:60%}
+.shut .lid{transform:rotateX(-180deg)}
+.sizes{display:flex;gap:8px;margin:26px 0 20px;border:0;padding:0}
+.sizes button{flex:1;min-height:60px;border:2px solid var(--deep);border-radius:14px;background:none;line-height:1.15;color:var(--deep)}.sizes b{display:block}
+.sizes [aria-pressed=true]{background:var(--deep);color:#fff}
+.tray{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;max-height:430px;overflow:auto;padding:4px;scrollbar-width:thin}
+.tray button{border:0;background:none;padding:6px 2px;font-weight:650;font-size:15px;line-height:1.15;border-radius:14px;color:var(--ink)}
+.tray img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;filter:drop-shadow(0 8px 6px #74061f44);transition:transform .2s;margin-bottom:6px}.tray button:hover img{transform:translateY(-6px) rotate(-4deg)}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 14px;align-items:center}.go .btn:first-child{flex:1 1 210px}
+.count{font-weight:700;min-height:1.5em;margin-top:14px}
+@media(max-width:880px){.build .wrap{grid-template-columns:minmax(0,1fr)}.txt1{display:contents}.build h2{order:-3}.build .lead{order:-2;margin:-8px 0 0}.stage{order:-1;padding-top:31%}.build .wrap{gap:22px}.sizes{margin:0}.go,.count{margin:0}}
+@media(max-width:560px){.tray{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-height:380px}}
+</style>
+<section class="build" id="box"><div class="wrap">
+  <div class="stage"><div class="carton" id="carton">
+    <div class="base"><div class="slots" id="slots"></div></div>
+    <div class="lid" aria-hidden="true"><div class="in"><span>Good things<br>come in<br>pink boxes.</span></div><div class="out"><img src="img/logo.webp" alt=""></div></div>
+  </div></div>
+  <div class="txt1">
+    <h2>Fill a pink box.</h2>
+    <p class="lead">Tap a flavor to drop it in. Tap a cookie in the box to take it out.</p>
+    <div class="sizes" id="sizes" role="group" aria-label="Box size"></div>
+    <div class="tray" id="tray" role="group" aria-label="Flavors"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="go"><button class="btn" id="add" type="button" disabled></button><button class="btn line" id="mix" type="button">Fill it for me</button></div>
+    <p class="note">V2 note: every flavour, photo and price here is from your live Shopify store, checked 1 January 2027. Box prices follow your current packs, 3 for $16 up to 24 for $75. Premium flavours like Dubai Chocolate Pistachio are confirmed at your Shopify checkout.</p>
+  </div>
+</div></section>
+
+<style>
+.menu{background:var(--deep);color:#ffe9ee}.menu h2{color:#ffc2d3}
+.menu .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(30px,6vw,100px)}
+.menu h3{color:#fff;margin-bottom:10px}.menu div+div h3:not(:first-child){margin-top:40px}
+.menu li{display:flex;align-items:baseline;gap:12px;font:400 clamp(21px,2vw,28px)/1.25 DMSerif,serif;padding:9px 0}
+.menu li::after{content:"";order:1;flex:1;border-bottom:3px dotted #c24a68;transform:translateY(-4px)}.menu li b{order:2;font-weight:400}.menu li img{width:46px;height:46px;border-radius:12px;object-fit:cover;flex:none}.menu li span{order:0}.menu li small{font-size:.62em;opacity:.75}
+.menu .note{margin-top:22px}
+@media(max-width:800px){.menu .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="menu" id="menu"><div class="wrap">
+  <div><h2>Meet the cravings.</h2><p class="lead">Your full Shopify menu, all 32 products with your photos and prices, so a QR code at the door opens this page.</p>
+  <p class="note">Most flavours come in 3, 6, 12 and 24 packs: $16, $32, $50 and $75. The assorted pack is $18, $36, $60 and $80.</p></div>
+  <div>
+    <h3>Cookies, by the 3-pack</h3>
+    <ul><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-2819.jpg?v=1740931836&width=533" alt="" loading="lazy"><span>Banana Pudding Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-2814.jpg?v=1740927455&width=533" alt="" loading="lazy"><span>Birthday Cake Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/B6E6BCE0-B42F-4DB2-BECC-F9EFCFA1FA04.jpg?v=1769370912&width=533" alt="" loading="lazy"><span>Biscoff Cookie Butter Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-0140.jpg?v=1791233771&width=533" alt="" loading="lazy"><span>Blueberry Raspberry Crunch</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/56DA0334-B900-4E68-9A6F-8A3E066BB94E_47461bcf-0509-43e6-a24c-198c1395abd7.png?v=1798372309&width=533" alt="" loading="lazy"><span>Carrot Cake Cookie <small>(limited)</small></span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-2816.jpg?v=1740927352&width=533" alt="" loading="lazy"><span>Chocolate Chip Walnut Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-9742.jpg?v=1789156874&width=533" alt="" loading="lazy"><span>Cinnamon Pumpkin Cookie</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/2F9FB181-50CC-489A-A10D-0E97390258F4.jpg?v=1769371474&width=533" alt="" loading="lazy"><span>Classic OG Chocolate Chip Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-7264.jpg?v=1768594586&width=533" alt="" loading="lazy"><span>Dubai Chocolate Pistachio Cookies <small>(premium)</small></span><b>$20</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-8417.png?v=1778364640&width=533" alt="" loading="lazy"><span>Fruity Pebble Cookie</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/1E1ADAE2-D0F0-4702-BC64-8A55FD3BF9B3.jpg?v=1792100412&width=533" alt="" loading="lazy"><span>Honey Cornbread Cookie</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/845C7670-60CA-4985-92A7-DCAE7C301D38.jpg?v=1778266298&width=533" alt="" loading="lazy"><span>Lemon Blueberry Cookie</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/AE949F37-3115-4643-9BB5-01C518342B5E.png?v=1786584543&width=533" alt="" loading="lazy"><span>Mango Dream Crunch</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/D10A6E85-BA86-43D8-971D-B167956DC7B0.png?v=1779134944&width=533" alt="" loading="lazy"><span>Matcha White Chocolate <small>(limited)</small></span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-3051.jpg?v=1742611122&width=533" alt="" loading="lazy"><span>Oatmeal Raisin Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/862E3043-8B1A-4AB7-A10E-23D0FF234CE5.jpg?v=1769371310&width=533" alt="" loading="lazy"><span>Oreo S’mores Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-3052.jpg?v=1742611033&width=533" alt="" loading="lazy"><span>Peanut Butter Pecan Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-2815.jpg?v=1740927505&width=533" alt="" loading="lazy"><span>Red Velvet White Chocolate Chip Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/0660A824-E6E0-47E3-9FFE-69AE1CD1FEEA.png?v=1740937386&width=533" alt="" loading="lazy"><span>Rocky Road Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-7530.jpg?v=1769981771&width=533" alt="" loading="lazy"><span>Royal Reese’s Peanut Butter</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/E3499831-6446-4835-8EC7-8A90549DDF68.png?v=1740932168&width=533" alt="" loading="lazy"><span>Snickerdoodle Cookies</span><b>$16</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/89CA420B-9BAE-4470-AEC9-96D3565BE568.png?v=1740937538&width=533" alt="" loading="lazy"><span>Assorted Cookie Pack</span><b>$18</b></li></ul>
+    <h3>Cookie cakes</h3>
+    <ul><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/D0490AA3-2237-451E-924C-1E0FF2BCCB6E.png?v=1740930769&width=533" alt="" loading="lazy"><span>Birthday Cake Cookie Cake</span><b>$32</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/16FB791C-C401-4759-B993-25C93927C6BD.png?v=1740927625&width=533" alt="" loading="lazy"><span>Chocolate Chip Jumbo Cookie <small>(25 oz · serves ~6)</small></span><b>$32</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/62851569-4154-4741-B624-888451233C09.png?v=1740930916&width=533" alt="" loading="lazy"><span>Heart-Shaped Birthday Cake Cookie Cake <small>(heart-shaped)</small></span><b>$35</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/2AA51153-5654-4FF8-B2A7-17ECC4976557.png?v=1740931052&width=533" alt="" loading="lazy"><span>Heart-Shaped Red Velvet Cookie Cake <small>(heart-shaped)</small></span><b>$35</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/9DF54AB0-8BFE-4B24-AAD5-DBCE106D0928.png?v=1740930861&width=533" alt="" loading="lazy"><span>Heart-Shaped Rocky Road Cookie Cake <small>(heart-shaped)</small></span><b>$35</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/9AAF776D-D723-469C-835A-BDE8C979F43E.png?v=1740927897&width=533" alt="" loading="lazy"><span>Jumbo Chocolate Chip Walnut Cookie <small>(jumbo)</small></span><b>$32</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/7A25DAFF-A47E-48EA-BF3C-7AC64516F63C.png?v=1740930802&width=533" alt="" loading="lazy"><span>Red Velvet Cookie Cake</span><b>$32</b></li></ul>
+    <h3>Extras</h3>
+    <ul><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/IMG-6944.jpg?v=1765664170&width=533" alt="" loading="lazy"><span>Cookie Fries</span><b>$20</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/81C05F3D-7805-4234-AADD-808DE9684231.png?v=1740931988&width=533" alt="" loading="lazy"><span>Mini Pack of Cookies</span><b>$20</b></li><li><img src="https://cakepleasebakeshop.com/cdn/shop/files/BF0D28BE-BE40-4BDD-AC6C-8F7DB5F87203.png?v=1796418334&width=533" alt="" loading="lazy"><span>Our OG Cinnamon Rolls</span><b>$28</b></li></ul>
+    <p class="note">Products, photos and prices from cakepleasebakeshop.com, checked 1 January 2027. Keena confirms every price before anything goes live.</p>
+  </div>
+</div></section>
+
+<style>
+.cakes{background:var(--blush);padding-bottom:clamp(60px,7vw,110px)}
+.cakes .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,76px);align-items:start}
+.cakes .pic{width:100%;border-radius:26px;margin-top:34px;aspect-ratio:1/1.12;object-fit:cover;object-position:50% 0}
+form{background:#fff8f6;border-radius:26px;padding:clamp(20px,3vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+form h3,form .full{grid-column:1/-1}form h3{font-size:34px;color:var(--crim)}
+label,legend{display:block;font-weight:700;margin-bottom:6px;padding:0}
+input,select,textarea{width:100%;min-height:50px;border:1.5px solid #d98fa3;border-radius:12px;background:#fff;padding:11px 14px;font-size:16px}
+textarea{min-height:92px;resize:vertical;display:block}fieldset{border:0;margin:0;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{margin:0;position:relative}.chips input{position:absolute;opacity:0;inset:0;min-height:0;height:100%}
+.chips span{display:flex;align-items:center;min-height:46px;padding:0 17px;border:1.5px solid #d98fa3;border-radius:99px;font-weight:600;background:#fff}
+.chips input:checked+span{background:var(--crim);border-color:var(--crim);color:#fff}.chips input:focus-visible+span{outline:3px solid var(--crim);outline-offset:3px}
+.up{border:2px dashed #d98fa3;border-radius:12px;padding:14px;display:flex;gap:14px;align-items:center;background:#fff;cursor:pointer;font-weight:600}.up input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}.up:focus-within{outline:3px solid var(--crim)}
+.up img{width:54px;height:54px;object-fit:cover;border-radius:8px}
+#mail{background:#fff8f6;border-radius:26px;padding:clamp(20px,3vw,40px)}#mail h3{font-size:34px;color:var(--crim);margin-bottom:8px}
+#mail dl{margin:20px 0;border-top:1.5px solid #ecc3cd}#mail dl div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:10px 0;border-bottom:1.5px solid #ecc3cd}#mail dt{font-weight:700}#mail dd{overflow-wrap:anywhere}
+@media(max-width:880px){.cakes .wrap{grid-template-columns:minmax(0,1fr)}.cakes .pic{aspect-ratio:1/1.05}}
+@media(max-width:430px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="cakes" id="cakes"><div class="wrap">
+  <div><h2>Make it a celebration.</h2><p class="lead">Tell us the day, the crowd and the look. Custom cakes need 10 to 14 days’ notice.</p>
+  <img class="pic" src="img/cake.jpg" alt="Cream cake with pink piped frosting and cherries on a stand" loading="lazy"></div>
+  <div>
+  <form id="cakeForm">
+    <h3>Request a custom cake</h3>
+    <div><label for="occ">Occasion</label><select id="occ"><option>Birthday</option><option>Baby shower</option><option>Wedding</option><option>Graduation</option><option>Just because</option></select></div>
+    <div><label for="srv">Servings</label><select id="srv"><option>Up to 10</option><option selected>10 to 20</option><option>20 to 40</option><option>More than 40</option></select></div>
+    <fieldset class="full"><legend>Flavor</legend><div class="chips" id="fl"></div></fieldset>
+    <div><label for="day">Date needed</label><input type="date" id="day" required></div>
+    <div><label for="how">How you’ll get it</label><select id="how"><option>Pickup in DTLA</option><option>SoCal delivery (travel fee)</option></select></div>
+    <div class="full"><label for="look">Theme or colors</label><input id="look" placeholder="Pink, cherries, a little extra"></div>
+    <label class="up full"><input type="file" id="pic" accept="image/*"><span id="picT">Add an inspiration photo</span></label>
+    <div><label for="nm">Your name</label><input id="nm" autocomplete="name" required></div>
+    <div><label for="ct">Phone or email</label><input id="ct" autocomplete="email" required></div>
+    <button class="btn full" type="submit">Send cake request</button>
+    <p class="note full">A 50% deposit confirms the order. Nothing is charged with this form.</p>
+  </form>
+  <div id="mail" hidden tabindex="-1"><h3>Here’s what Keena gets.</h3><p>One tidy email with everything needed to quote. This is a concept, so nothing was sent.</p><dl id="sum"></dl><button class="btn line" id="again" type="button">Edit request</button></div>
+  </div>
+</div></section>
+
+<style>
+.keep{background:var(--crim);color:#fff}.keep h2{color:#fff}
+.keep ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,60px);margin-top:50px}
+.keep b{display:block;font:400 clamp(44px,6vw,92px)/1 DMSerif,serif;color:#ffd0dc;margin-bottom:10px}
+@media(max-width:700px){.keep ul{grid-template-columns:minmax(0,1fr);gap:28px}}
+.visit{padding:0;background:#3d0512;color:#ffe9ee;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.visit>img{width:100%;height:100%;min-height:340px;object-fit:cover}
+.visit>div{padding:clamp(50px,7vw,110px) var(--pad)}.visit h2{color:#ffc2d3;font-size:clamp(44px,5.2vw,82px)}
+.visit dl{margin:32px 0;display:grid;gap:18px}.visit dt{font-weight:700;color:#ffc2d3}
+.visit .btn{background:#ffc2d3;color:var(--deep)}.visit .btn:hover{background:#fff}
+@media(max-width:860px){.visit{grid-template-columns:minmax(0,1fr)}}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(24px,6vw,100px)}
+details{border-bottom:2px solid #edb9c6}summary{cursor:pointer;font:400 clamp(21px,1.9vw,27px)/1.2 DMSerif,serif;padding:20px 40px 20px 0;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:32px;color:var(--crim)}details[open] summary::after{content:"–"}details p{padding:0 30px 22px 0;max-width:60ch}
+@media(max-width:800px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--pink);padding:50px var(--pad);display:flex;flex-wrap:wrap;gap:20px 50px;align-items:center}footer img{width:210px;margin-right:auto}
+</style>
+<section class="keep"><div class="wrap"><h2>Keep it gooey.</h2><ul>
+  <li><b>3 min</b>at 375°F in the oven or air fryer brings the middle back.</li>
+  <li><b>5 days</b>fresh on the counter, if they last that long.</li>
+  <li><b>3 months</b>in the freezer. Thaw on the counter for 30 minutes.</li></ul></div></section>
+
+<section class="visit" id="visit"><img src="img/store.jpg" alt="Concept visual of the Cake Please storefront with its pink neon sign" loading="lazy">
+  <div><h2>Downtown just got sweeter.</h2><dl>
+    <div><dt>Address</dt><dd>334 S Main St, Unit 1017<br>Los Angeles, CA 90013</dd></div>
+    <div><dt>Hours</dt><dd>Keena’s opening hours go here, with a live “open now” line.</dd></div>
+    <div><dt>Order ahead</dt><dd>Order online and pick up at the shop.</dd></div></dl>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=334+S+Main+St+Unit+1017+Los+Angeles+CA+90013" target="_blank" rel="noopener">Get directions</a></div></section>
+
+<section class="faq"><div class="wrap"><h2>Good to know.</h2><div>
+  <details open><summary>What’s in the kitchen?</summary><p>Everything is made in one kitchen that handles wheat, milk, eggs, soy, peanuts and tree nuts, so cross-contact is possible. Nothing is dairy-free, vegan or sugar-free right now. Ask about gluten-free before ordering.</p></details>
+  <details><summary>How does shipping work?</summary><p>Orders take about 2 days to bake, then ship Monday to Thursday and Saturday. Standard shipping is $13.99 up to 7 lb and $25.99 up to 15 lb. Nothing ships on holidays, and cakes don’t ship.</p></details>
+  <details><summary>How early should I order?</summary><p>Give 24 hours for small store items, 48 hours for full-size pies and larger cupcake orders, and 10 to 14 days for anything custom.</p></details>
+</div></div></section>
+</main>
+<footer><img src="img/logo.webp" alt="Cake Please Bake Shop" loading="lazy"><a href="https://instagram.com/cakepleasebakeshop" target="_blank" rel="noopener">Instagram</a><span>cakepleasebakeshop@mail.com</span></footer>
+
+<style>
+dialog{border:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(440px,100vw);max-width:none;background:var(--cream);color:var(--ink);padding:26px 26px 110px;overflow:auto}
+dialog::backdrop{background:#4a061599}dialog h2{font-size:46px}
+dialog .top{display:flex;justify-content:space-between;align-items:center}dialog .x{border:0;background:var(--blush);border-radius:50%;width:46px;height:46px;font-size:24px}
+.item{border-bottom:2px solid #edb9c6;padding:18px 0;display:grid;grid-template-columns:1fr auto;gap:4px 12px}.item p{font-size:15px}.item button{border:0;background:none;text-decoration:underline;padding:8px 0;text-align:left;justify-self:start}
+.tot{display:flex;justify-content:space-between;font-weight:700;padding:6px 0}#chk{width:100%;margin-top:18px}#live{background:var(--blush);border-radius:14px;padding:16px;margin-top:16px}
+</style>
+<dialog id="bag" aria-label="Your bag"><div class="top"><h2>Your bag</h2><button class="x" type="button" aria-label="Close bag">×</button></div><div id="items"></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const F=[["banana-pudding-cookies", "Banana Pudding", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-2819.jpg?v=1740931836&width=533"], ["birthday-cake-cookies", "Birthday Cake", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-2814.jpg?v=1740927455&width=533"], ["biscoff-cookie-butter-cookies", "Biscoff Butter", "https://cakepleasebakeshop.com/cdn/shop/files/B6E6BCE0-B42F-4DB2-BECC-F9EFCFA1FA04.jpg?v=1769370912&width=533"], ["blueberry-raspberry-crunch", "Blueberry Raspberry Crunch", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-0140.jpg?v=1791233771&width=533"], ["carrot-cake-cookie", "Carrot Cake", "https://cakepleasebakeshop.com/cdn/shop/files/56DA0334-B900-4E68-9A6F-8A3E066BB94E_47461bcf-0509-43e6-a24c-198c1395abd7.png?v=1798372309&width=533"], ["chocolate-chip-walnut-cookies", "Chocolate Chip Walnut", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-2816.jpg?v=1740927352&width=533"], ["cinnamon-pumpkin-cookie", "Cinnamon Pumpkin", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-9742.jpg?v=1789156874&width=533"], ["classic-og-chocolate-chip-cookies", "Classic OG Chocolate Chip", "https://cakepleasebakeshop.com/cdn/shop/files/2F9FB181-50CC-489A-A10D-0E97390258F4.jpg?v=1769371474&width=533"], ["dubai-chocolate-pistachio-cookies", "Dubai Chocolate Pistachio", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-7264.jpg?v=1768594586&width=533"], ["fruity-pebble-cookie", "Fruity Pebble", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-8417.png?v=1778364640&width=533"], ["honey-cornbread-cookie", "Honey Cornbread", "https://cakepleasebakeshop.com/cdn/shop/files/1E1ADAE2-D0F0-4702-BC64-8A55FD3BF9B3.jpg?v=1792100412&width=533"], ["lemon-blueberry-cookie", "Lemon Blueberry", "https://cakepleasebakeshop.com/cdn/shop/files/845C7670-60CA-4985-92A7-DCAE7C301D38.jpg?v=1778266298&width=533"], ["mango-dream-crunch", "Mango Dream Crunch", "https://cakepleasebakeshop.com/cdn/shop/files/AE949F37-3115-4643-9BB5-01C518342B5E.png?v=1786584543&width=533"], ["matcha-white-chocolate", "Matcha White Chocolate", "https://cakepleasebakeshop.com/cdn/shop/files/D10A6E85-BA86-43D8-971D-B167956DC7B0.png?v=1779134944&width=533"], ["oatmeal-raisin-cookies", "Oatmeal Raisin", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-3051.jpg?v=1742611122&width=533"], ["oreo-s-mores-cookies", "Oreo S’mores", "https://cakepleasebakeshop.com/cdn/shop/files/862E3043-8B1A-4AB7-A10E-23D0FF234CE5.jpg?v=1769371310&width=533"], ["peanut-butter-pecan-cookies", "Peanut Butter Pecan", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-3052.jpg?v=1742611033&width=533"], ["red-velvet-white-chocolate-chip-cookies", "Red Velvet White Chocolate Chip", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-2815.jpg?v=1740927505&width=533"], ["rocky-road-cookies", "Rocky Road", "https://cakepleasebakeshop.com/cdn/shop/files/0660A824-E6E0-47E3-9FFE-69AE1CD1FEEA.png?v=1740937386&width=533"], ["royal-reese-s-peanut-butter", "Royal Reese’s Peanut Butter", "https://cakepleasebakeshop.com/cdn/shop/files/IMG-7530.jpg?v=1769981771&width=533"], ["snickerdoodle-cookies", "Snickerdoodle", "https://cakepleasebakeshop.com/cdn/shop/files/E3499831-6446-4835-8EC7-8A90549DDF68.png?v=1740932168&width=533"]];
+const S={3:[16,3,1],6:[32,3,2],12:[50,4,3],24:[75,6,4]},name=Object.fromEntries(F.map(f=>[f[0],f[1]])),src=k=>F.find(f=>f[0]===k)[2];
+let size=6,box=[],busy=false,last=-1;const bag=[];
+F.forEach(([k,n])=>{const b=el('button',{type:'button',onclick(){if(busy)return;if(box.filter(Boolean).length>=size){$('count').textContent='That box is full. Take one out to swap.';return}let i=0;while(box[i])i++;box[i]=k;last=i;draw()}},el('img',{src:src(k),alt:''}),n);b.setAttribute('aria-label','Add '+n);$('tray').append(b)});
+for(const n in S){const b=el('button',{type:'button',onclick(){if(busy)return;size=+n;box=box.filter(Boolean).slice(0,size);last=-1;draw()}},el('b',{textContent:n+' cookies'}),'$'+S[n][0]);b.dataset.n=n;$('sizes').append(b)}
+function draw(){
+  const [p,c,r]=S[size],s=$('slots');s.style.setProperty('--c',c);s.style.setProperty('--r',r);s.replaceChildren();
+  for(let i=0;i<size;i++){const k=box[i],b=el('button',{type:'button',className:'slot'+(k?' on':''),disabled:!k});
+    b.setAttribute('aria-label',k?'Remove '+name[k]:'Empty space');
+    if(k){const m=el('img',{src:src(k),alt:''});if(i!==last&&last!==-2)m.style.animation='none';if(last===-2)m.style.animationDelay=i*45+'ms',m.style.animationFillMode='backwards';b.append(m);b.onclick=()=>{if(busy)return;box[i]=null;last=-1;draw()}}
+    s.append(b)}
+  document.querySelectorAll('#sizes button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===size));
+  const n=box.filter(Boolean).length;$('count').textContent=n===size?'Box full. Close the lid?':`${n} of ${size} in the box`;
+  $('add').disabled=n<size;$('add').textContent=`Add box to bag, $${p}`}
+$('mix').onclick=()=>{if(busy)return;const o=Math.floor(Math.random()*F.length);for(let i=0;i<size;i++)box[i]=box[i]||F[(i+o)%F.length][0];last=-2;draw()};
+$('add').onclick=()=>{busy=true;$('add').disabled=true;$('carton').classList.add('shut');bag.push({size,p:S[size][0],c:[...box]});$('bagN').textContent=bag.length;$('count').textContent='Added to your bag.';
+  setTimeout(()=>{box=[];last=-1;draw();$('carton').classList.remove('shut');busy=false},2200)};
+function items(){const w=$('items');w.replaceChildren();
+  if(!bag.length){w.append(el('p',{textContent:'Nothing in here yet. Fill a pink box to get started.',className:'lead'}));return}
+  bag.forEach((b,i)=>{const n={};b.c.forEach(k=>n[k]=(n[k]||0)+1);w.append(el('div',{className:'item'},el('b',{textContent:`Box of ${b.size}`}),el('b',{textContent:'$'+b.p}),el('p',{textContent:Object.entries(n).map(([k,q])=>q+' '+name[k]).join(', ')}),el('span'),el('button',{type:'button',textContent:'Remove',onclick(){bag.splice(i,1);$('bagN').textContent=bag.length;items()}})))});
+  const t=bag.reduce((a,b)=>a+b.p,0),lb=bag.reduce((a,b)=>a+b.size,0)/4,sh=lb<=7?13.99:lb<=15?25.99:0;
+  const row=(a,b)=>el('p',{className:'tot'},el('span',{textContent:a}),el('span',{textContent:b}));
+  const note=el('p',{id:'live',hidden:true,textContent:'On the live site, this opens Keena’s own Shopify checkout with these boxes already in the cart. This is a concept, so it stops here.'});
+  w.append(row('Subtotal','$'+t),row('Pickup in DTLA','Free'),row('Or ship nationwide',sh?'$'+sh:'Worked out at checkout'),el('button',{className:'btn',id:'chk',type:'button',textContent:'Go to checkout',onclick(){note.hidden=false}}),note)}
+$('bagBtn').onclick=()=>{items();$('bag').showModal()};
+$('bag').onclick=e=>{if(e.target===$('bag')||e.target.className==='x')$('bag').close()};
+// cake request
+['Red Velvet','Chocolate Chip','Birthday Cake','Rocky Road','Chocolate Chip Walnut','Something else'].forEach((n,i)=>$('fl').append(el('label',{},el('input',{type:'radio',name:'fl',value:n,checked:!i}),el('span',{textContent:n}))));
+const d=new Date();d.setDate(d.getDate()+10);const iso=x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`;$('day').min=iso(d);
+let file='';
+$('pic').onchange=e=>{const f=e.target.files[0];file=f?f.name:'';const l=$('pic').parentNode;l.querySelector('img')?.remove();if(f)l.prepend(el('img',{src:URL.createObjectURL(f),alt:''}));$('picT').textContent=f?file:'Add an inspiration photo'};
+$('cakeForm').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value,s=$('sum');s.replaceChildren();
+  const day=new Date(v('day')+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+  [['From',v('nm')+', '+v('ct')],['Occasion',v('occ')],['Needed',day],['Servings',v('srv')],['Flavor',document.querySelector('[name=fl]:checked').value],['Look',v('look')||'Open to ideas'],['Photo',file||'None added'],['Getting it',v('how')]].forEach(([a,b])=>s.append(el('div',{},el('dt',{textContent:a}),el('dd',{textContent:b}))));
+  $('cakeForm').hidden=true;$('cakeForm').style.display='none';$('mail').hidden=false;$('mail').focus({preventScroll:true});$('mail').scrollIntoView({block:'center'})};
+$('again').onclick=()=>{$('mail').hidden=true;$('cakeForm').hidden=false;$('cakeForm').style.display=''};
+box=['classic-og-chocolate-chip','lemon-blueberry','rocky-road','biscoff-cookie-butter'];draw();
+}
+</script>
+<script src="../bar.js" defer data-client="Cake Please" data-offer="V2, with your real menu, Keena" data-note="V2 design concept by Beyond Branding, with your real products. Orders aren’t live here yet." data-sector="bakery" data-assets="../../assets/" data-proposal="proposal.html"></script>
+</body>
+</html>
